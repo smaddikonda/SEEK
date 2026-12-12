@@ -495,9 +495,56 @@ export default defineConfig({
     ],
   },
 			  {
-			    "label": "Technical Leadership", "items": [{ "autogenerate": {
-			      "directory": "technical-leadership"
-			    } }]
+			    "label": "Technical Leadership", "items": [{
+  "label": "Leadership and collaboration",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "technical-leadership/leadership-and-behavioral"
+    },
+    {
+      "label": "Ownership and judgment",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/leadership-and-behavioral/ownership",
+        "technical-leadership/leadership-and-behavioral/customer-focus",
+        "technical-leadership/leadership-and-behavioral/ambiguity",
+        "technical-leadership/leadership-and-behavioral/prioritization",
+        "technical-leadership/leadership-and-behavioral/judgment"
+      ]
+    },
+    {
+      "label": "Working with people",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/leadership-and-behavioral/disagreement",
+        "technical-leadership/leadership-and-behavioral/influence-without-authority",
+        "technical-leadership/leadership-and-behavioral/stakeholder-alignment",
+        "technical-leadership/leadership-and-behavioral/mentoring",
+        "technical-leadership/leadership-and-behavioral/delegation",
+        "technical-leadership/leadership-and-behavioral/conflict",
+        "technical-leadership/leadership-and-behavioral/failure",
+        "technical-leadership/leadership-and-behavioral/feedback"
+      ]
+    },
+    {
+      "label": "Outcomes and team practice",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/leadership-and-behavioral/ethical-decisions",
+        "technical-leadership/leadership-and-behavioral/delivering-results",
+        "technical-leadership/leadership-and-behavioral/improving-standards",
+        "technical-leadership/leadership-and-behavioral/organizational-learning",
+        "technical-leadership/leadership-and-behavioral/shared-goals-and-team-working-agreements",
+        "technical-leadership/leadership-and-behavioral/collaborative-decision-making",
+        "technical-leadership/leadership-and-behavioral/cross-functional-communication",
+        "technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes"
+      ]
+    },
+    "technical-leadership/leadership-and-behavioral/interview-application"
+  ]
+}, "technical-leadership/technical-strategy-and-influence", "technical-leadership/project-deep-dives-and-articulation"]
 			  },
 			  {
 			    "label": "Specialization Paths", "items": [{ "autogenerate": {
@@ -529,3 +576,4 @@ export default defineConfig({
 		}),
 	],
 });
+
