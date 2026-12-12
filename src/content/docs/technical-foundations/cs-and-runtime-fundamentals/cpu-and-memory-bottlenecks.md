@@ -34,7 +34,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Linux: Pressure Stall Information](https://www.kernel.org/doc/html/latest/accounting/psi.html) — Distinguishing CPU, memory, and I/O resource stalls. <a class="resource-details" href="/start-here/resource-catalog/#pressure" aria-label="Resource details for Linux: Pressure Stall Information">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Computerphile: How CPU Memory & Caches Work](https://www.youtube.com/watch?v=SAk-6gVkio0) — Focus on cache lines, locality, and the latency gap between caches and RAM.
+- **Watch · YouTube:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Read width and stack ancestry; sample the CPU and off-CPU examples rather than assuming width means latency.
+- **Read · diagnostic method:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Inspect utilization, saturation, and errors per resource; use the checklist to form a falsifiable bottleneck hypothesis.
+- **Read · original article:** [Brendan Gregg: CPU Utilization is Wrong](https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html) — Distinguish cycles doing useful work from cycles stalled on memory.
+- **Explore · diagnostic walkthrough:** [Brendan Gregg: Linux Performance Analysis in 60,000 Milliseconds](https://www.brendangregg.com/Articles/Netflix_Linux_Perf_Analysis_60s.pdf) — Walk through vmstat, mpstat, pidstat, iostat, and free; explain the evidence from each command.
+- **Explore · tool tutorial:** [Brendan Gregg: Linux perf Examples](https://www.brendangregg.com/perf.html) — Choose CPU sampling and hardware-counter examples only; treat the rest as optional reference.
+- **Read · original experiments:** [Linux kernel guide: False Sharing](https://www.kernel.org/doc/html/latest/kernel-hacking/false-sharing.html) — Read the opening cache-line example and mitigation section; distinguish atomic correctness from scalability.
+- **Further reading:** [Linux: Pressure Stall Information](https://www.kernel.org/doc/html/latest/accounting/psi.html) — Distinguishing CPU, memory, and I/O resource stalls. <a class="resource-details" href="/start-here/resource-catalog/#pressure" aria-label="Resource details for Linux: Pressure Stall Information">Resource details</a>
 
 ## Practice
 
@@ -53,3 +62,4 @@ Offer competing explanations for a latency spike and choose measurements that di
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

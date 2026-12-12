@@ -35,6 +35,17 @@ Planning preparation time, setting expectations, and avoiding surprises on inter
 - **Primary:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Compare the process described with what you expect from your target company. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
 - **Complementary:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — See how another company splits its full loop into conversations. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Watch the clarification, approach, implementation, and explanation stages; pause to score them.
+- **Video demonstration:** [Life at Google: Example Coding/Engineering Interview](https://www.youtube.com/watch?v=XKu_SEDAykw) — A second worked interview for comparing communication and problem-solving; historical example, not current hiring policy.
+- **Employer guide:** [Atlassian Engineering Interview Guide](https://www.atlassian.com/company/careers/resources/interviewing/engineering) — Compare coding, design, management, and values conversations; confirm your own loop with the recruiter.
+- **Guide:** [Will Larson: Interviewing for Staff-plus roles](https://staffeng.com/guides/interviewing-staff-plus-roles/) — Map technical leadership evidence and experience depth to senior interview conversations.
+- **Practice rubric:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, problem solving, implementation, and verification separately; an editorial rubric, not company policy.
+- **Planning tutorial:** [Tech Interview Handbook: Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Use the time-budget alternatives to build a realistic coding practice schedule.
+
 ## Practice
 
 - List the rounds for two companies you are considering, with what each assesses.
@@ -52,3 +63,4 @@ Describe each round in a loop, what it measures, and how you will prepare for it
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

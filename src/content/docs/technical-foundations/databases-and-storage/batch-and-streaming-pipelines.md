@@ -30,7 +30,26 @@ Processing mode determines state, failure recovery, late-data behavior, and the 
 
 ## Learn
 
-- **Primary:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Study event/processing time and watermarks; follow state and fault-tolerance guides for checkpoint and sink guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-stream-doc" aria-label="Resource details for Apache Flink: Timely Stream Processing">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Event time and watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Video · Trace late events and watermark progress; pause at the timeline examples.
+- [Confluent: Checkpoints and recovery](https://www.youtube.com/watch?v=zkWa2ZDjwb4) — Video · Trace state snapshots, restart, and sink/source recovery boundaries.
+
+### Read and practice
+
+- **Start here:** [Tyler Akidau: The world beyond batch: Streaming 101](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/) — Original illustrated article · Work through bounded/unbounded data and processing-time diagrams.
+- **Explore:** [Tyler Akidau: The world beyond batch: Streaming 102](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/) — Original illustrated article · Trace windows, watermarks, triggers, and accumulation.
+- **Explore:** [Apache Flink: Stateful stream processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Concept tutorial · Follow checkpoints, state, and recovery boundaries.
+- **Explore:** [Apache Beam: Programming guide](https://beam.apache.org/documentation/programming-guide/) — Tutorial · Select windowing, watermarks, triggers, and late-data examples.
+- **Explore:** [Apache Spark: Structured Streaming programming guide](https://spark.apache.org/docs/latest/streaming/index.html) — Tutorial · Select basic examples, output modes, checkpoints, and supported guarantees.
+- **Explore:** [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) — Open book chapter · Select pipeline SLOs, freshness, validation, and operational examples.
+- **Explore:** [Debezium: Tutorial](https://debezium.io/documentation/reference/stable/kc-tutorial.html) — Hands-on tutorial · Capture inserts, updates, and deletes; inspect offsets and event envelopes.
+
+### Further reading and reference
+
+- **Reference:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Study event/processing time and watermarks; follow state and fault-tolerance guides for checkpoint and sink guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-stream-doc" aria-label="Resource details for Apache Flink: Timely Stream Processing">Resource details</a>
 
 ## Practice
 
@@ -49,3 +68,4 @@ Defend a processing model and explain its late-data, restart, state, and sink gu
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

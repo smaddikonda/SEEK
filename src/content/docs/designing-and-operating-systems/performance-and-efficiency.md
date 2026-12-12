@@ -53,6 +53,26 @@ Use local or disposable environments for load, stress, fault, and memory experim
 
 Sources include original systems-performance guidance, Google SRE, OpenJDK, Prometheus, Grafana k6, and official runtime/storage documentation. ByteByteGo provides a latency-scale refresher, and a Brendan Gregg USENIX tutorial illustrates systematic analysis. Historic tool details and numerical examples need environment-specific verification. Scope and study time are in the [resource catalog](/start-here/resource-catalog/).
 
+## Books for deeper study
+
+Choose a general performance book first, then a runtime or mathematical treatment for your work. These are commercial books; author sites provide supporting material and previews rather than guaranteed free full editions.
+
+| Book | Where it helps in this track | Suggested starting point |
+|---|---|---|
+| [Systems Performance, 2nd Edition — Brendan Gregg](https://www.brendangregg.com/systems-performance-2nd-edition-book.html) | Workload characterization, utilization, saturation, CPU, memory, storage, and network analysis | Methodologies, then the resource chapter matching your bottleneck |
+| [BPF Performance Tools — Brendan Gregg](https://www.brendangregg.com/bpf-performance-tools-book.html) | Production profiling, tracing, and investigating otherwise hidden waits | Tools for one measured question; Linux and kernel background is helpful |
+| [Performance Modeling and Design of Computer Systems — Mor Harchol-Balter](https://www.cs.cmu.edu/~harchol/PerformanceModeling/book.html) | Queueing, scheduling, variability, and capacity reasoning | Little’s Law and introductory queueing before advanced probability |
+| [Java Performance, 2nd Edition — Scott Oaks](https://www.oreilly.com/library/view/java-performance-2nd/9781492056102/) | Benchmarking, JVM behavior, memory, garbage collection, and profiling | Measurement principles, then the collector and runtime sections relevant to your JDK |
+
+## Overarching courses and resources
+
+- **Practical method:** [Brendan Gregg: Performance Analysis Methodology](https://www.brendangregg.com/methodology.html) — Start with problem statement, workload characterization, and USE; consult tools after forming a hypothesis.
+- **Video tutorial:** [USENIX LISA19: Linux Systems Performance](https://www.youtube.com/watch?v=fhBHvsi0Ql0) — A broad tour of analysis, observability, benchmarking, profiling, and tuning; watch the sections relevant to your resource inventory.
+- **Open book:** [Site Reliability Engineering](https://sre.google/sre-book/table-of-contents/) — Select monitoring, overload, and cascading-failure chapters to connect performance with useful service behavior.
+- **Hands-on load-testing guide:** [Grafana k6: Testing guides](https://grafana.com/docs/k6/latest/testing-guides/) — Work from a representative baseline through stress, soak, and spike tests, with correctness and recovery checks.
+- **Executable benchmark examples:** [OpenJDK JMH samples](https://github.com/openjdk/jmh/tree/master/jmh-samples/src/main/java/org/openjdk/jmh/samples) — Practice dead-code, warm-up, and fork pitfalls rather than trusting a simple timer.
+- **Cost framework:** [FinOps Framework](https://www.finops.org/framework/) — Use allocation, unit economics, and usage optimization to connect technical work to useful outcomes and cost.
+
 ## Track readiness
 
 - [ ] Define useful throughput and end-to-end latency for a particular workload.
@@ -67,3 +87,4 @@ Sources include original systems-performance guidance, Google SRE, OpenJDK, Prom
 ## Connected tracks
 
 [Runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/), [Networking](/technical-foundations/networking-and-web-foundations/), and [Databases](/technical-foundations/databases-and-storage/) explain underlying mechanisms. [System design](/designing-and-operating-systems/high-level-system-design/) sets architecture constraints; [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) covers objectives, admission, capacity, and recovery. [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) defines controls that efficiency changes must preserve.
+

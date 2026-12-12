@@ -46,3 +46,27 @@ Begin with requirements and domain concepts. Define contracts and invariants, th
 - **Conceptual understanding:** Explain the model, its limits, and the assumptions in your chosen language or design.
 - **Hands-on ability:** Implement and test a small solution, including boundary and failure cases, then adapt it to a changed requirement.
 - **Experience evidence:** Discuss a real decision with alternatives, outcomes, and limitations. Label practice projects separately from production experience.
+
+
+## Books for deeper study
+
+Choose a book to accompany an implementation project. The books below span modeling, code design, and testing; they are not prerequisites for every topic.
+
+| Book | Why read it / suggested scope | Access |
+|---|---|---|
+| [Refactoring, 2nd edition — Martin Fowler](https://martinfowler.com/books/refactoring.html) | Start with the opening worked example, then choose transformations needed by your project. JavaScript examples illustrate language-independent changes. | Paid book; catalog free online |
+| [Architecture Patterns with Python — Harry Percival and Bob Gregory](https://www.cosmicpython.com/book/preface.html) | Follow the allocation example through domain models, repositories, aggregates, testing, and dependency injection. Python knowledge helps. | Free online; print available |
+| [Game Programming Patterns — Robert Nystrom](https://gameprogrammingpatterns.com/) | Read Command, State, Observer, and Component for concrete designs and explicit tradeoffs. C++ examples; concepts extend beyond games. | Free online; print available |
+| [A Philosophy of Software Design — John Ousterhout](https://web.stanford.edu/~ouster/cgi-bin/book.php) | Read about complexity, module depth, information hiding, and interfaces; apply the ideas while reviewing a small design. | Paid book; author material online |
+| [Domain-Driven Design Distilled — Vaughn Vernon](https://www.informit.com/store/domain-driven-design-distilled-9780134434421) | A concise bridge from shared language and bounded contexts to entities, value objects, and aggregates. | Paid book |
+| [Dependency Injection Principles, Practices, and Patterns — Steven van Deursen and Mark Seemann](https://www.manning.com/books/dependency-injection-principles-practices-patterns) | Constructor injection, composition roots, lifecycle, and design pitfalls; uses C# examples. | Paid book; publisher samples available |
+
+## Overarching resources
+
+- [MIT Software Construction](https://web.mit.edu/6.031/www/sp21/) — Free university readings and exercises covering specifications, abstract data types, invariants, testing, and thread safety.
+- [Google Engineering Practices](https://google.github.io/eng-practices/) — Free practical guides for authors and reviewers; apply them to each increment of a project.
+- [Martin Fowler's refactoring catalog](https://refactoring.com/catalog/) — Free transformation summaries; pick a specific change instead of reading the catalog linearly.
+- [Cosmic Python project repository](https://github.com/cosmicpython/code) — Free runnable companion project with chapter branches; compare each design increment with its tests.
+- [Google API Improvement Proposals](https://google.aip.dev/) — Free focused API design guides. Start with resource-oriented design, compatibility, pagination, and errors; this is reference material rather than a beginner course.
+
+Use the topic Learn sections for focused introductions; return to these longer paths when you want a coherent project or deeper treatment.

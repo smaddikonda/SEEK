@@ -29,8 +29,21 @@ A continuously running handler becomes a stateful distributed system when it agg
 
 ## Learn
 
-- **Primary:** [Apache Flink: Stateful Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Study keyed state, recovery, checkpoints, and source/sink boundaries; exact support depends on connectors and version. <a class="resource-details" href="/start-here/resource-catalog/#ds-flink-state" aria-label="Resource details for Apache Flink: Stateful Stream Processing">Resource details</a>
-- **Complementary:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Study event time, processing time, and watermarks; follow window/state guides for complete correction and recovery behavior. <a class="resource-details" href="/start-here/resource-catalog/#db-stream-doc" aria-label="Resource details for Apache Flink: Timely Stream Processing">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: Event Time and Watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Compare processing time and event time and trace watermark-driven progress.
+- **YouTube tutorial:** [Confluent: Windowing and Watermarks in Flink](https://www.youtube.com/watch?v=j1Ud8blbMKo) — Follow Java window operators and watermark examples; basic Java and stream concepts help.
+- **Video course introduction:** [Confluent: Apache Flink 101](https://developer.confluent.io/courses/apache-flink/intro/) — Start with streams, tables, event time, and stateful computation; select lessons for your gaps.
+- **Illustrated guide:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Read event time, processing time, and watermark progress before window examples.
+- **Hands-on tutorial:** [Apache Flink: Working with State](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/state/) — Compare keyed/operator state and inspect state TTL and checkpoint assumptions.
+- **Scoped implementation guide:** [Apache Flink: Checkpointing](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/checkpointing/) — Trace source positions, operator snapshots, checkpoint completion, and restore.
+- **Scoped tutorial:** [Apache Flink: Windows](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/operators/windows/) — Work one tumbling-window example, then read triggers, allowed lateness, and side outputs.
+- **Scoped tutorial:** [Apache Beam: Programming Guide](https://beam.apache.org/documentation/programming-guide/) — Read only windowing, watermarks/late data, triggers, and state/timers; run one bounded example first.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Flink: Stateful Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Study keyed state, recovery, checkpoints, and source/sink boundaries; exact support depends on connectors and version. <a class="resource-details" href="/start-here/resource-catalog/#ds-flink-state" aria-label="Resource details for Apache Flink: Stateful Stream Processing">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Explain where state lives and how inputs, state, and outputs remain consistent d
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

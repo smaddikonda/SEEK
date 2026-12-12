@@ -33,6 +33,17 @@ Choosing a target level, judging whether a job description fits your experience,
 - **Primary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Compare the archetypes with the work you have actually done. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 - **Complementary:** [On Being A Senior Engineer (John Allspaw)](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) — Test your habits against the traits of a senior engineer. <a class="resource-details" href="/start-here/resource-catalog/#senior-engineer" aria-label="Resource details for On Being A Senior Engineer (John Allspaw)">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
+- **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
+- **Company framework:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Read adjacent levels for explicit examples of technical scope, influence, and impact.
+- **Essay:** [Will Larson: Does the title even matter?](https://staffeng.com/guides/does-the-title-even-matter/) — Separate formal titles, organizational access, accountability, and the work you want.
+- **Guide:** [Will Larson: What do Staff engineers actually do?](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Concrete activities that distinguish Staff work from simply writing more code.
+- **Annotated ladder collection:** [Staff-plus career ladders](https://staffeng.com/guides/staff-career-ladders/) — Choose two published ladders and compare scope dimensions rather than equating titles.
+
 ## Practice
 
 - Pick two job postings at different levels and list the differences in scope, ambiguity, and influence.
@@ -50,3 +61,4 @@ Describe the scope expected at each level without relying on titles, and place y
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

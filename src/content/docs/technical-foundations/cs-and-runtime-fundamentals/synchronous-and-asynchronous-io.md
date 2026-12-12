@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: Overview of Blocking vs Non-Blocking](https://nodejs.org/learn/asynchronous-work/overview-of-blocking-vs-non-blocking) — Relating asynchronous APIs to runtime execution. <a class="resource-details" href="/start-here/resource-catalog/#blocking-io" aria-label="Resource details for Node.js: Overview of Blocking vs Non-Blocking">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
+- **Watch · YouTube:** [Jake Archibald: In The Loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0) — Browser-focused: compare tasks, microtasks, and rendering. Transfer the queue model, not browser phases, to Node.js.
+- **Read · guide:** [libuv: Design Overview](https://docs.libuv.org/en/v1.x/design.html) — Read event-loop and I/O polling diagrams to distinguish readiness-driven sockets from worker-pool file operations.
+- **Read · guide:** [Node.js: Backpressuring in Streams](https://nodejs.org/en/learn/modules/backpressuring-in-streams) — Trace write returning false and the drain event; follow one producer/consumer example.
+- **Read · guide:** [MDN: AbortController](https://developer.mozilla.org/en-US/docs/Web/API/AbortController) — Follow cancellation of a fetch and connect cancellation signals to resource cleanup.
+- **Read · guide:** [Python: Coroutines and Tasks](https://docs.python.org/3/library/asyncio-task.html) — Choose task cancellation, timeouts, and TaskGroup; distinguish awaiting an operation from parallel CPU execution.
+- **Read · guide:** [Node.js: Don’t Block the Event Loop (or the Worker Pool)](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) — Read the event-loop/worker-pool distinction and bounded-work examples; start with the first half.
+- **Further reading:** [Node.js: Overview of Blocking vs Non-Blocking](https://nodejs.org/learn/asynchronous-work/overview-of-blocking-vs-non-blocking) — Relating asynchronous APIs to runtime execution. <a class="resource-details" href="/start-here/resource-catalog/#blocking-io" aria-label="Resource details for Node.js: Overview of Blocking vs Non-Blocking">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Trace what executes on the caller, a worker, and the operating system. Explain h
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

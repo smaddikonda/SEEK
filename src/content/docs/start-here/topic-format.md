@@ -13,7 +13,7 @@ How a topic page is meant to be used:
 
 1. Read the **Definition** and **Why it matters** to learn what the concept is and when it matters.
 2. Use **What to know** as a checklist to find your gaps.
-3. Follow the links under **Learn** to study the concept in depth. The resource catalog records the format, length, and prerequisites for each link.
+3. Follow the links under **Learn** to study the concept in depth. Each link explains its format and useful scope inline or through a Resource details badge.
 4. Work through **Practice**, then try the **Readiness check** to confirm you can apply the concept, not only recognize it.
 5. Use **Related topics** to continue to connected concepts.
 
@@ -28,7 +28,7 @@ How a topic page is meant to be used:
 > - **What to know:** A precise checklist of concepts.
 > - **Depth:** Explain, apply, implement, or defend.
 > - **Priority:** Core, role-dependent, or advanced.
-> - **Learn:** One primary resource and up to two complementary resources.
+> - **Learn:** At least eight focused resources across formats, with an accessible starting point and two to three useful videos where available.
 > - **Practice:** Two to four bullet points with concrete problems or scenarios.
 >   - In Coding and problem solving, and the SQL and Joins and window functions topics, Practice lists relevant LeetCode problems grouped by difficulty (Easy, Medium, Hard) after the exercises.
 > - **Readiness check:** An observable demonstration of understanding.
@@ -57,18 +57,20 @@ Design an idempotent payment request API. Explain concurrent retries, key expira
 
 ## Resource rules
 
-- Prefer original papers, official documentation, and strong educational material.
+- Lead with clear explanations, worked examples, and focused tutorials from original authors, educators, universities, or official project sources. Keep papers, RFCs, and specifications as optional depth references.
 - Offer a free route wherever possible; label paid resources, prerequisites, format, and length.
 - Say briefly what each resource is good for.
 - Separate vendor-neutral concepts from vendor-specific implementations.
-- One primary link plus at most two complementary; no stacks of interchangeable links.
+- Provide at least eight distinct direct resources per implemented topic, including two to three relevant videos where available and a mix of articles, tutorials, selected documentation, and open book chapters. Each must cover a specific checklist item or add a distinct teaching approach; avoid padding with broad homepages, search results, or repeated URLs.
+- Link to the useful section or chapter of a long resource and state the reading scope. Put whole books and broad courses on track overviews, with author, purpose, and cost/access notes.
 - Record the last-reviewed date. Attribute sources and write original summaries.
-- Keep one [resource catalog](/start-here/resource-catalog/) and reference it from topics.
+- Preserve the [resource catalog](/start-here/resource-catalog/) for existing detailed entries. New additions may carry format and scope inline. Verify destinations and titles; distinguish a blocked check from a confirmed broken link.
 
 ## Resource details badges
 
-Use a clickable **Resource details** badge beside each learning resource to link to its catalog entry. Keep format, prerequisites, and suggested reading time in the catalog instead of repeating a sentence beside every link. Give the badge an accessible label identifying the resource.
+Keep existing clickable **Resource details** badges linked to their catalog entries, with an accessible label identifying the resource. New resources can instead state format and suggested scope inline. Use editorial estimates for reading time, and do not present unverified video durations as measured facts.
 
 ## Further reading exception
 
 The Further reading section is a reading list rather than a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.
+

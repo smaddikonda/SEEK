@@ -30,7 +30,26 @@ Safe evolution avoids incidents caused by deployment skew, blocked writes, or ir
 
 ## Learn
 
-- **Primary:** [PostgreSQL: ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html) — Study lock levels, validation, rewrites, and compatible staged changes; rehearse the exact engine/version migration. <a class="resource-details" href="/start-here/resource-catalog/#db-alter-doc" aria-label="Resource details for PostgreSQL: ALTER TABLE">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Partitioning and partition evolution](https://www.youtube.com/watch?v=KPI3YsmNzzg) — Video · Trace changed partition specifications and pruning; Tableflow provisioning is optional.
+- [Confluent: Iceberg updates and deletes](https://www.youtube.com/watch?v=64NKr3kBm-8) — Video · Compare copy-on-write, merge-on-read, delete files, and rewrite cost.
+
+### Read and practice
+
+- **Start here:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Short original article · Apply expand, migrate, and contract to mixed-version deployments.
+- **Explore:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Original article · Read the migration, transition, and automated-test sections.
+- **Explore:** [Confluent: Schema evolution and compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Guide · Compare backward/forward compatibility and mixed-version consumers.
+- **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
+- **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
+- **Explore:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
+- **Explore:** [Apache Avro: Getting started with Java](https://avro.apache.org/docs/current/getting-started-java/) — Tutorial · Write and read records; focus on writer/reader schema resolution.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html) — Study lock levels, validation, rewrites, and compatible staged changes; rehearse the exact engine/version migration. <a class="resource-details" href="/start-here/resource-catalog/#db-alter-doc" aria-label="Resource details for PostgreSQL: ALTER TABLE">Resource details</a>
 
 ## Practice
 
@@ -49,3 +68,4 @@ Present a staged migration with measurable gates, bounded load, and an honest ro
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

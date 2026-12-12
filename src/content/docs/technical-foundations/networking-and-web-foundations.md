@@ -50,6 +50,27 @@ Every topic starts with primary documentation or an original engineering source.
 
 The [resource catalog](/start-here/resource-catalog/) records format, prerequisites, scope, and suggested study time. Audience metrics change, so they are not used as a readiness measure.
 
+## Books for deeper study
+
+Choose one general networking text, then use the browser and sockets books for practical depth. Topic pages provide shorter starting points.
+
+| Book | Best fit and suggested reading | Access |
+|---|---|---|
+| [Computer Networking: A Top-Down Approach — James Kurose and Keith Ross](https://gaia.cs.umass.edu/kurose_ross/) | A coherent first networking course. Start with application and transport layers, then IP/routing; pair the reading with the authors' Wireshark labs. | Paid textbook; companion lectures, animations, and labs are free. |
+| [High Performance Browser Networking — Ilya Grigorik](https://hpbn.co/) | Latency, TCP/UDP/TLS, HTTP, and browser streaming APIs. Select chapters to match the request path. Historical optimization advice and older TLS examples need comparison with current implementations. | Free online; print edition available. |
+| [Computer Networks: A Systems Approach — Larry Peterson and Bruce Davie](https://book.systemsapproach.org/) | Layering, network architecture, reliable transport, congestion control, and implementation tradeoffs. Useful after the first browser-to-backend walkthrough. | Open online textbook. |
+| [Beej's Guide to Network Programming — Brian Hall](https://beej.us/guide/bgnet/) | Socket programming, address resolution, TCP clients/servers, and UDP. Work through one local client/server; basic C is a prerequisite. | Free online; print edition available. |
+| [Everything curl — Daniel Stenberg and contributors](https://everything.curl.dev/) | A practical companion for inspecting HTTP, DNS, proxies, TLS, timeouts, and connection reuse from a terminal. Read by the failure you are investigating. | Free online. |
+
+## Overarching courses and practical resources
+
+- [Kurose's online networking lectures](https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm) — Short university videos arranged by the textbook's layers; start with HTTP, DNS, transport, and congestion control.
+- [Kurose/Ross Wireshark labs](https://gaia.cs.umass.edu/kurose_ross/wireshark.php) — Guided packet observations for HTTP, DNS, TCP, UDP, IP, and TLS; use the supplied traces when capture is unavailable.
+- [MDN: HTTP guides](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides) — A reference map for HTTP semantics, caching, cookies, CORS, connections, and proxies. Follow the focused links on topic pages rather than reading the whole index.
+- [Julia Evans: DNS in a weekend](https://implement-dns.wizardzines.com/) — A small Python resolver project that makes recursion and packet formats concrete.
+- [The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/) — An interactive annotated handshake for connecting certificate and key-exchange concepts to wire data.
+- [Shopify: Toxiproxy](https://github.com/Shopify/toxiproxy#readme) — A local fault-injection tool for latency, bandwidth limits, resets, and recovery exercises.
+
 ## Track readiness
 
 - [ ] Trace a cold and warm browser request through caches, DNS, transport, TLS, intermediaries, application code, and dependencies.
@@ -60,3 +81,4 @@ The [resource catalog](/start-here/resource-catalog/) records format, prerequisi
 - [ ] For realtime work, implement reconnect and recovery behavior and bound resources for slow consumers.
 
 Keep a request-path diagram, a measured waterfall or trace, and one failure investigation as evidence. Aim to explain decisions and demonstrate behavior rather than memorize protocol trivia.
+

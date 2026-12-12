@@ -33,8 +33,21 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: Navigation and resource timings](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Navigation_and_resource_timings) — Measuring browser request phases and interpreting timing data. <a class="resource-details" href="/start-here/resource-catalog/#net-lifecycle-doc" aria-label="Resource details for MDN: Navigation and resource timings">Resource details</a>
-- **Complementary:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Requests, responses, intermediaries, and HTTP properties. <a class="resource-details" href="/start-here/resource-catalog/#net-http-doc" aria-label="Resource details for MDN: Overview of HTTP">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
+- **YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
+- **Illustrated guide:** [MDN: How browsers work](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work) — Follow navigation, DNS lookup, connection setup, response, parsing, and rendering.
+- **Illustrated explainer:** [Cloudflare: What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/) — Follow recursive resolution and distinguish authoritative servers from resolvers.
+- **Open book chapter:** [Ilya Grigorik: Building Blocks of TCP](https://hpbn.co/building-blocks-of-tcp/) — Read handshake, flow control, congestion control, and head-of-line blocking; skip tuning on a first pass.
+- **Illustrated explainer:** [Cloudflare: What is TLS?](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/) — Separate encryption, authentication, and integrity.
+- **Guide:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Trace requests, responses, intermediaries, and HTTP's extensibility.
+- **Open book section:** [Everything curl: Timeouts](https://everything.curl.dev/usingcurl/timeouts.html) — Compare connect timeout, total time, low-speed limits, and retry behavior with local commands.
+
+For precise details after the introductions:
+
+- **Optional reference:** [MDN: Navigation and resource timings](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Navigation_and_resource_timings) — Measuring browser request phases and interpreting timing data. <a class="resource-details" href="/start-here/resource-catalog/#net-lifecycle-doc" aria-label="Resource details for MDN: Navigation and resource timings">Resource details</a>
 
 ## Practice
 
@@ -53,3 +66,4 @@ Narrate an authenticated request and a page navigation end to end, identifying c
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

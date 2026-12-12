@@ -30,8 +30,26 @@ SQL fluency turns business questions into correct, inspectable data operations a
 
 ## Learn
 
-- **Primary:** [PostgreSQL: The SQL Language tutorial](https://www.postgresql.org/docs/current/tutorial-sql.html) — Work through querying and modifying tables; syntax and types are PostgreSQL-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-sql-doc" aria-label="Resource details for PostgreSQL: The SQL Language tutorial">Resource details</a>
-- **Complementary:** [freeCodeCamp.org: SQL Tutorial — Full Database Course for Beginners](https://www.youtube.com/watch?v=HXV3zeQKqGY) — A structured SQL refresher; follow query and join chapters and account for dialect/version differences in an older course. <a class="resource-details" href="/start-here/resource-catalog/#db-sql-video" aria-label="Resource details for freeCodeCamp.org: SQL Tutorial — Full Database Course for Beginners">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Modern SQL](https://www.youtube.com/watch?v=MzigBKf84aY) — University video · Watch the sections matching joins, grouping, and windows; use a local SQL shell. Full lecture is optional.
+- [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
+- **Explore:** [SQLZoo: SELECT within SELECT](https://sqlzoo.net/wiki/SELECT_within_SELECT_Tutorial) — Interactive tutorial · Practice subqueries and compare them with joins.
+- **Explore:** [PostgreSQL: Comparison functions and operators](https://www.postgresql.org/docs/current/functions-comparison.html) — Focused guide · Test NULL, IS DISTINCT FROM, and three-valued comparisons.
+- **Explore:** [PostgreSQL: WITH queries](https://www.postgresql.org/docs/current/queries-with.html) — Tutorial · Practice CTEs and understand materialization choices.
+- **Explore:** [Use The Index, Luke: Partial results](https://use-the-index-luke.com/sql/partial-results) — Open book chapter · Compare OFFSET and keyset pagination.
+- **Explore:** [PostgreSQL: Table expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) — Guide · Focus on JOIN predicates, WHERE, grouping, and output grain.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: The SQL Language tutorial](https://www.postgresql.org/docs/current/tutorial-sql.html) — Work through querying and modifying tables; syntax and types are PostgreSQL-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-sql-doc" aria-label="Resource details for PostgreSQL: The SQL Language tutorial">Resource details</a>
+- **Reference:** [freeCodeCamp.org: SQL Tutorial — Full Database Course for Beginners](https://www.youtube.com/watch?v=HXV3zeQKqGY) — A structured SQL refresher; follow query and join chapters and account for dialect/version differences in an older course. <a class="resource-details" href="/start-here/resource-catalog/#db-sql-video" aria-label="Resource details for freeCodeCamp.org: SQL Tutorial — Full Database Course for Beginners">Resource details</a>
 
 ## Practice
 
@@ -69,3 +87,4 @@ Produce a correct query for an unfamiliar schema, explain edge cases, and keep u
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

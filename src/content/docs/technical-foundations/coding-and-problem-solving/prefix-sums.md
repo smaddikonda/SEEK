@@ -33,8 +33,16 @@ Range queries and subarray counting appear often, and prefix sums remove repeate
 
 ## Learn
 
-- **Primary:** [USACO Guide — Prefix Sums](https://usaco.guide/silver/prefix-sums/) — Study prefix sums in one and two dimensions with worked problems. <a class="resource-details" href="/start-here/resource-catalog/#usaco-prefix-sums" aria-label="Resource details for USACO Guide — Prefix Sums">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — See where prefix sums sit in a curated problem sequence. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Range Sum Query - Immutable](https://www.youtube.com/watch?v=2pndAmo_sMA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [USACO Guide: Prefix Sums](https://usaco.guide/silver/prefix-sums/) — Build one- and two-dimensional sums and get half-open range boundaries right.
+- **Read · tutorial:** [USACO Guide: More on Prefix Sums](https://usaco.guide/silver/more-prefix-sums/) — Read difference arrays and frequency-based range reasoning.
+- **Worked tutorial · NeetCode:** [Range Sum Query 2D Immutable](https://neetcode.io/solutions/range-sum-query-2d-immutable) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Product of Array Except Self](https://neetcode.io/solutions/product-of-array-except-self) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Reference implementation · NeetCode:** [Range Sum Query - Immutable in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0303-range-sum-query-immutable.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
+- **Reference implementation · NeetCode:** [Subarray Sum Equals K in Java](https://github.com/neetcode-gh/leetcode/blob/main/java/0560-subarray-sum-equals-k.java) — Compare ownership, integer, and collection behavior with the walkthrough; transfer the algorithm to your working language.
 
 ## Practice
 
@@ -82,3 +90,4 @@ Convert a subarray-counting problem into a prefix-difference problem, and explai
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

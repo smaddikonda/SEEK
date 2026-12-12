@@ -31,7 +31,19 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Microsoft: Architectural Principles](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles) — Evaluate separation of concerns, encapsulation, and coupling. <a class="resource-details" href="/start-here/resource-catalog/#architecture-ms" aria-label="Resource details for Microsoft: Architectural Principles">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **University reading:** [MIT Software Construction: Abstract Data Types](https://web.mit.edu/6.031/www/sp21/classes/10-abstract-data-types/) — Separate operations from representations and compare mutable and immutable types.
+- **University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
+- **University reading:** [MIT Software Construction: Mutability and Immutability](https://web.mit.edu/6.031/www/sp21/classes/08-immutability/) — Trace aliasing, mutation, and defensive-copy boundaries with snapshot diagrams.
+- **Worked catalog entry:** [Refactoring: Encapsulate Collection](https://refactoring.com/catalog/encapsulateCollection.html) — Protect collection mutation through intentional operations.
+- **Short tutorial:** [Java Tutorials: A Strategy for Defining Immutable Objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/imstrat.html) — Study final fields, defensive copies, and constructor escape; older syntax, lasting principles.
+- **Short original article:** [Martin Fowler: Value Object](https://martinfowler.com/bliki/ValueObject.html) — Connect value equality, identity, and immutability in domain objects.
+- **University reading:** [MIT Software Construction: Interfaces, Generics, and Enums](https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/) — Connect subtyping, generic abstractions, and enum-based domain models.
+- **YouTube conference talk:** [Richard Feldman: Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) — Replace contradictory flags with explicit alternatives; Elm examples illuminate domain invariants.
+- **YouTube conference talk:** [Sandi Metz: Nothing Is Something](https://www.youtube.com/watch?v=OMPfEXIlTVE) — Name hidden concepts and compare delegation, null objects, and inheritance; Ruby examples.
+
+- **Reference:** [Microsoft: Architectural Principles](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles) — Evaluate separation of concerns, encapsulation, and coupling. <a class="resource-details" href="/start-here/resource-catalog/#architecture-ms" aria-label="Resource details for Microsoft: Architectural Principles">Resource details</a>
 
 ## Practice
 
@@ -50,3 +62,4 @@ Show that callers cannot bypass the intended rules and explain why each public o
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,7 +30,25 @@ Physical layout explains why the same logical schema can have very different sca
 
 ## Learn
 
-- **Primary:** [DuckDB: Storage Format](https://duckdb.org/docs/stable/internals/storage) — Study column-oriented storage, row groups, and compression as an implementation example; storage internals can change across versions. <a class="resource-details" href="/start-here/resource-catalog/#db-column-doc" aria-label="Resource details for DuckDB: Storage Format">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Storage Models & Compression](https://www.youtube.com/watch?v=nhlpwmOBEiE) — University video · Select row/column layout and compression sections. Full lecture is optional.
+- [CMU Database Group: Database Storage I](https://www.youtube.com/watch?v=dSxV5Sob5V8) — University video · Focus on pages, tuples, and physical organization. Full lecture is optional.
+
+- [CMU Database Group: Query Execution II](https://www.youtube.com/watch?v=Vy2t_wZx4Is) — University video · Select vectorization and parallel execution. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Apache Parquet: File format](https://parquet.apache.org/docs/file-format/) — Illustrated guide · Study row groups, column chunks, pages, and metadata.
+- **Explore:** [DuckDB: Querying Parquet files](https://duckdb.org/docs/stable/data/parquet/overview) — Hands-on tutorial · Inspect projection/filter pushdown and row-group metadata.
+- **Explore:** [DuckDB: File formats performance guide](https://duckdb.org/docs/stable/guides/performance/file_formats) — Practical guide · Test file sizes, row groups, parallelism, and compression.
+- **Explore:** [Apache ORC: Introduction](https://orc.apache.org/docs/) — Short guide · Compare stripes, lightweight indexes, and encoding.
+
+### Further reading and reference
+
+- **Reference:** [DuckDB: Storage Format](https://duckdb.org/docs/stable/internals/storage) — Study column-oriented storage, row groups, and compression as an implementation example; storage internals can change across versions. <a class="resource-details" href="/start-here/resource-catalog/#db-column-doc" aria-label="Resource details for DuckDB: Storage Format">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Predict layout costs for contrasting access patterns and confirm the prediction 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,16 @@ Operational effectiveness depends on coordinated decisions and communication as 
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Incident Response](https://sre.google/workbook/incident-response/) — Study coordination, roles, communication, and learning from exercises; adapt severity and authority to the organization. <a class="resource-details" href="/start-here/resource-catalog/#hro-incident" aria-label="Resource details for Google SRE Workbook: Incident Response">Resource details</a>
-- **Complementary:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Study mitigating impact, preparing for emergencies, and recovery; verify procedures in an isolated drill. <a class="resource-details" href="/start-here/resource-catalog/#hro-sre-emergencies" aria-label="Resource details for Google SRE: Emergency Response">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
+- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+- **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
+- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
+- **YouTube video:** [SREcon: Incident Analysis — Sue Lueder](https://www.youtube.com/watch?v=3v5-IRbenHc) — Learn from operational evidence and recurring incident patterns.
+- **YouTube video:** [SREcon: Postmortem Action Items](https://www.youtube.com/watch?v=wp3JySvBknM) — Turn incident lessons into owned, verifiable work.
+- **Open book chapter:** [Google SRE: Monitoring](https://sre.google/workbook/monitoring/) — Choose useful signals and investigate gaps.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Lead a short incident simulation with coordinated mitigation, useful updates, a 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

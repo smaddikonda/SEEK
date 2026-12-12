@@ -29,8 +29,17 @@ Availability depends on controlling admitted work and recovery load, not just ad
 
 ## Learn
 
-- **Primary:** [AWS Builders' Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Study admission, capacity signals, and overload recovery with bounded work; validate behavior under increasing offered load. <a class="resource-details" href="/start-here/resource-catalog/#ds-overload" aria-label="Resource details for AWS Builders' Library: Using load shedding to avoid overload">Resource details</a>
-- **Complementary:** [Google SRE: Handling Overload](https://sre.google/sre-book/handling-overload/) — Study resource exhaustion, load shedding, and practical capacity protection; policies depend on work priority and user impact. <a class="resource-details" href="/start-here/resource-catalog/#ds-load-shed" aria-label="Resource details for Google SRE: Handling Overload">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: System models](https://www.youtube.com/watch?v=y8f7ZG_UnGI) — Compare network, node, and synchrony assumptions before designing recovery.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Engineering article:** [AWS Builders' Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Study admission, queue age, overload signals, and useful-work preservation.
+- **Engineering article:** [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Compare arrival/service rates, prioritization, backlog drain, and recovery runway.
+- **Open book chapter:** [Google SRE: Handling Overload](https://sre.google/sre-book/handling-overload/) — Read client throttling, admission, load shedding, and graceful degradation.
+- **Open book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — Trace retry amplification, capacity loss, and recovery from overloaded dependencies.
+- **Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
+- **Short guide:** [gRPC: Flow Control](https://grpc.io/docs/guides/flow-control/) — Understand write buffering and slow receivers in streaming RPCs.
 
 ## Practice
 
@@ -49,3 +58,4 @@ Defend an admission and recovery policy with measurable queue, latency, concurre
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,17 @@ Communication consistency can be valuable, but the added dependency and policy s
 
 ## Learn
 
-- **Primary:** [Istio: What is a service mesh?](https://istio.io/latest/about/service-mesh/) — Study communication capabilities and operating responsibilities through one implementation; evaluate applicability against simpler alternatives. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-concepts" aria-label="Resource details for Istio: What is a service mesh?">Resource details</a>
-- **Complementary:** [Istio: Data Plane Modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare sidecar and ambient placement and capabilities; verify support and behavior for the selected version. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-modes" aria-label="Resource details for Istio: Data Plane Modes">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
+- **Tutorial:** [Istio: Bookinfo application](https://istio.io/latest/docs/examples/bookinfo/) — Use the example to follow mesh request paths.
+- **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
+- **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
+- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
+- **Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
+- **Guide:** [Microsoft: API gateways](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway) — North-south aggregation and gateway tradeoffs.
+- **Further reading:** [Istio: What is a service mesh?](https://istio.io/latest/about/service-mesh/) — Study communication capabilities and operating responsibilities through one implementation; evaluate applicability against simpler alternatives. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-concepts" aria-label="Resource details for Istio: What is a service mesh?">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Explain the benefit and added operating burden of a mesh without attributing bus
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

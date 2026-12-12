@@ -36,9 +36,16 @@ Trees model hierarchies and sorted data, and tree recursion is a core interview 
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Validate Binary Search Tree](https://www.youtube.com/watch?v=s6ATEkipzow) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Binary Tree Level Order Traversal](https://www.youtube.com/watch?v=6ZnyEApgFYg) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [VisuAlgo: Binary Search Tree](https://visualgo.net/en/bst) — Trace search, insertion, deletion, predecessor, and balancing.
+- **Read · tutorial:** [cp-algorithms: Lowest Common Ancestor — Binary Lifting](https://cp-algorithms.com/graph/lca_binary_lifting.html) — Optional extension: contrast one-off recursive LCA with preprocessing many queries.
+- **Worked tutorial · NeetCode:** [Delete Node in a BST](https://neetcode.io/solutions/delete-node-in-a-bst) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Serialize and Deserialize Binary Tree](https://neetcode.io/solutions/serialize-and-deserialize-binary-tree) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees](https://algs4.cs.princeton.edu/32bst/) — Study binary search trees, including ordered operations and deletion. <a class="resource-details" href="/start-here/resource-catalog/#algs4-bst" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees">Resource details</a>
 - **Complementary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.3 Balanced Search Trees](https://algs4.cs.princeton.edu/33balanced/) — See how balanced trees keep operations logarithmic. <a class="resource-details" href="/start-here/resource-catalog/#algs4-balanced" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.3 Balanced Search Trees">Resource details</a>
-- **Complementary:** [VisuAlgo](https://visualgo.net/en) — Watch BST operations step by step. <a class="resource-details" href="/start-here/resource-catalog/#visualgo" aria-label="Resource details for VisuAlgo">Resource details</a>
 
 ## Practice
 
@@ -103,3 +110,4 @@ Solve a new tree problem by stating what each recursive call receives and return
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

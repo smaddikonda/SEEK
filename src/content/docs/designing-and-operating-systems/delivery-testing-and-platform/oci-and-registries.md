@@ -31,8 +31,20 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Open Container Initiative: Specifications](https://opencontainers.org/) — Compare image, runtime, and distribution responsibilities through linked specifications. <a class="resource-details" href="/start-here/resource-catalog/#dpe-oci" aria-label="Resource details for Open Container Initiative: Specifications">Resource details</a>
-- **Complementary:** [CNCF Distribution: Documentation](https://distribution.github.io/distribution/) — Study registry operation and distribution interfaces; authentication, retention, availability, and promotion need explicit policy. <a class="resource-details" href="/start-here/resource-catalog/#dpe-registry" aria-label="Resource details for CNCF Distribution: Documentation">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: What is a registry?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/) — Repository, registry, and tag distinctions.
+- **Guide:** [Docker: Build, tag, and publish an image](https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/) — Artifact names, publication, and registry workflow.
+- **Guide:** [Docker: What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/) — Immutable image versus running process.
+- **Guide:** [Docker: Understanding image layers](https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/) — Visual introduction to layered filesystems.
+- **Guide:** [Docker: Image digests](https://docs.docker.com/dhi/core-concepts/digests/) — Content-addressed identity versus mutable names.
+- **Guide:** [Docker: Build attestations](https://docs.docker.com/build/metadata/attestations/) — Provenance and SBOM attachment to artifacts.
+- **Project tutorial:** [SLSA: Container provenance with GitHub Actions](https://slsa.dev/blog/2023/02/slsa-github-workflows-container-ga) — Follow the generation and verification flow; use current generator releases for commands.
+- **Guide:** [Sigstore: Cosign overview](https://docs.sigstore.dev/cosign/signing/overview/) — Signing artifacts and choosing trusted identities.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=7476s) — Watch 2:04:36–2:19:06: tagging, registry authentication, and pushing an artifact; check current ECR commands.
+- **YouTube video:** [Holger Levsen: Reproducible Builds, the first eleven years](https://www.youtube.com/watch?v=afJEjSf1m2Q) — A project-level overview of reproducibility, verification, and remaining gaps.
+- **Further reading:** [Open Container Initiative: Specifications](https://opencontainers.org/) — Compare image, runtime, and distribution responsibilities through linked specifications. <a class="resource-details" href="/start-here/resource-catalog/#dpe-oci" aria-label="Resource details for Open Container Initiative: Specifications">Resource details</a>
+- **Further reading:** [CNCF Distribution: Documentation](https://distribution.github.io/distribution/) — Study registry operation and distribution interfaces; authentication, retention, availability, and promotion need explicit policy. <a class="resource-details" href="/start-here/resource-catalog/#dpe-registry" aria-label="Resource details for CNCF Distribution: Documentation">Resource details</a>
 
 ## Practice
 
@@ -51,3 +63,4 @@ Separate artifact, runtime, and distribution contracts and defend trusted promot
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,7 +29,18 @@ Measurable quality scenarios connect architecture choices to evidence and compet
 
 ## Learn
 
-- **Primary:** [SEI: Reasoning About Software Quality Attributes](https://www.sei.cmu.edu/library/reasoning-about-software-quality-attributes/) — Study scenario-based quality requirements and architectural reasoning through the freely available report; detailed tactics are optional. <a class="resource-details" href="/start-here/resource-catalog/#hro-quality" aria-label="Resource details for SEI: Reasoning About Software Quality Attributes">Resource details</a>
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Start with models, options, and explaining decisions; use the chapters relevant to your gap.
+- **Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
+
+- **Guide with examples:** [arc42: Quality Requirements](https://docs.arc42.org/section-10/) — Write concrete quality scenarios rather than adjectives.
+- **Open book chapter:** [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Read the user-journey and SLI specification examples first.
+- **Short guide:** [arc42: Introduction and Goals](https://docs.arc42.org/section-1/) — Capture stakeholders, requirements, and the few quality goals that drive decisions.
+- **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use context, decision, status, and consequences to record a tradeoff.
+
+- **Optional deeper reference:** [SEI: Reasoning About Software Quality Attributes](https://www.sei.cmu.edu/library/reasoning-about-software-quality-attributes/) — Study scenario-based quality requirements and architectural reasoning through the freely available report; detailed tactics are optional. <a class="resource-details" href="/start-here/resource-catalog/#hro-quality" aria-label="Resource details for SEI: Reasoning About Software Quality Attributes">Resource details</a>
 - **Complementary:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) — Use the pillars as a review framework; AWS product choices and implementation examples are not universal architecture requirements. <a class="resource-details" href="/start-here/resource-catalog/#hro-well-architected" aria-label="Resource details for AWS Well-Architected Framework">Resource details</a>
 
 ## Practice
@@ -49,3 +60,4 @@ Rank quality scenarios and explain which architectural choice satisfies each one
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,18 @@ Shared infrastructure is reliable only when authority and operating responsibili
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Study responsibility boundaries, readiness, collaboration, and support commitments; adapt organization structure to actual needs. <a class="resource-details" href="/start-here/resource-catalog/#hro-engagement" aria-label="Resource details for Google SRE Workbook: SRE Engagement Model">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Study recurring operational burden and safe removal or automation; preserve feedback and accountable ownership. <a class="resource-details" href="/start-here/resource-catalog/#hro-toil" aria-label="Resource details for Google SRE Workbook: Eliminating Toil">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+- **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
+- **Open book chapter:** [Google SRE: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Identify recurring work and choose safe automation.
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **Open white paper, selected sections:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Read the user needs and platform-as-product sections first.
+- **Guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — User outcomes, adoption, and platform responsibilities.
+- **YouTube video:** [CNCF: Platform Engineering, Day Zero](https://www.youtube.com/watch?v=dIgxuxdDYCs) — Start with current developer friction and iterate toward a supported platform.
+- **YouTube video:** [Christof Leng: How Google SRE and Developers Work Together](https://www.youtube.com/watch?v=DOQqOrHs3VY) — Ownership and collaboration across development and operations.
 
 ## Practice
 
@@ -49,3 +59,4 @@ Show who can detect, change, contain, recover, and retire each capability and ho
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -35,6 +35,18 @@ Deciding when to start interviewing and avoiding both premature applications and
 - **Primary:** [Tracks](/start-here/tracks/) — The readiness scorecard lists proposed evidence for each area.
 - **Complementary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Re-rate yourself against your criteria after a block of practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Watch the clarification, approach, implementation, and explanation stages; pause to score them.
+- **Short video:** [The Learning Scientists: Retrieval Practice — A video for Students](https://www.youtube.com/watch?v=jfREWvtd_DM) — Test what you can recall before rereading; use missed recall to diagnose learning gaps.
+- **Practice rubric:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, problem solving, implementation, and verification separately; an editorial rubric, not company policy.
+- **Employer guide:** [Atlassian Engineering Interview Guide](https://www.atlassian.com/company/careers/resources/interviewing/engineering) — Compare coding, design, management, and values conversations; confirm your own loop with the recruiter.
+- **Guide:** [Will Larson: Interviewing for Staff-plus roles](https://staffeng.com/guides/interviewing-staff-plus-roles/) — Map technical leadership evidence and experience depth to senior interview conversations.
+- **Practical template:** [Will Larson: Promotion packets](https://staffeng.com/guides/promo-packets/) — Write impact evidence and missing capabilities before planning development work.
+- **Illustrated study guide:** [The Learning Scientists: Retrieval Practice](https://www.learningscientists.org/retrieval-practice) — Try independent recall, check errors, and use feedback to choose the next study block.
+
 ## Practice
 
 - Write criteria for each area you will be assessed on, in observable terms.
@@ -52,3 +64,4 @@ Show written criteria, dated results from at least two attempts per area, and a 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

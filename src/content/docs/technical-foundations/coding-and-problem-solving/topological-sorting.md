@@ -35,8 +35,16 @@ Build systems, course prerequisites, and task scheduling all reduce to dependenc
 
 ## Learn
 
-- **Primary:** [Topological Sorting — cp-algorithms](https://cp-algorithms.com/graph/topological-sort.html) — Study the DFS-based algorithm and its correctness. <a class="resource-details" href="/start-here/resource-catalog/#cp-toposort" aria-label="Resource details for Topological Sorting — cp-algorithms">Resource details</a>
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Course Schedule II](https://www.youtube.com/watch?v=Akt3glAwyfY) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [cp-algorithms: Topological Sorting](https://cp-algorithms.com/graph/topological-sort.html) — Read reverse finishing order, DAG assumptions, and cycle handling.
+- **Read · tutorial:** [USACO Guide: Topological Sort](https://usaco.guide/gold/toposort/) — Compare indegree-based Kahn traversal with DFS ordering.
+- **Worked tutorial · NeetCode:** [Alien Dictionary](https://neetcode.io/solutions/alien-dictionary) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Course Schedule IV](https://neetcode.io/solutions/course-schedule-iv) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Complementary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 4.2 Directed Graphs](https://algs4.cs.princeton.edu/42digraph/) — Study directed graphs and topological order in a university text. <a class="resource-details" href="/start-here/resource-catalog/#algs4-digraph" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 4.2 Directed Graphs">Resource details</a>
+- **Reference implementation · NeetCode:** [Course Schedule in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0207-course-schedule.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -75,3 +83,4 @@ Detect a cycle and produce an order with both Kahn’s algorithm and DFS, and ad
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

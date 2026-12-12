@@ -30,7 +30,25 @@ Telemetry and event platforms need predictable ingestion costs and correct time-
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-- **Primary:** [Timescale: Hypertables](https://docs.timescale.com/use-timescale/latest/hypertables/) — A concrete example of time-based partitioning, ingestion, and series layout; verify edition and version before using features. <a class="resource-details" href="/start-here/resource-catalog/#db-timeseries-doc" aria-label="Resource details for Timescale: Hypertables">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Event time and watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Video · Trace late events and watermark progress; pause at the timeline examples.
+- [CMU Database Group: Storage Models & Compression](https://www.youtube.com/watch?v=nhlpwmOBEiE) — University video · Select row/column layout and compression sections. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Prometheus: Storage](https://prometheus.io/docs/prometheus/latest/storage/) — Concept guide · Study local time-series blocks, retention, and disk planning.
+- **Explore:** [Prometheus: Metric types](https://prometheus.io/docs/concepts/metric_types/) — Short tutorial · Distinguish counters, gauges, histograms, and summaries.
+- **Explore:** [Prometheus: Instrumentation best practices](https://prometheus.io/docs/practices/instrumentation/) — Practical guide · Focus on label cardinality and measurement semantics.
+- **Explore:** [Prometheus: Query functions](https://prometheus.io/docs/prometheus/latest/querying/functions/) — Worked reference · Select rate, increase, resets, and aggregation examples.
+- **Explore:** [PostgreSQL: Table partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html) — Guide · Try range partitions, pruning, and partition maintenance.
+- **Explore:** [Tyler Akidau: The world beyond batch: Streaming 102](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/) — Original illustrated article · Trace windows, watermarks, triggers, and accumulation.
+
+### Further reading and reference
+
+- **Reference:** [Timescale: Hypertables](https://docs.timescale.com/use-timescale/latest/hypertables/) — A concrete example of time-based partitioning, ingestion, and series layout; verify edition and version before using features. <a class="resource-details" href="/start-here/resource-catalog/#db-timeseries-doc" aria-label="Resource details for Timescale: Hypertables">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Choose a time-series layout and retention policy while defending late-data, card
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

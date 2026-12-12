@@ -33,8 +33,18 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [gRPC: Core concepts, architecture and lifecycle](https://grpc.io/docs/what-is-grpc/core-concepts/) — Call patterns, metadata, deadlines, and RPC lifecycle. <a class="resource-details" href="/start-here/resource-catalog/#net-rpc-doc" aria-label="Resource details for gRPC: Core concepts, architecture and lifecycle">Resource details</a>
-- **Complementary:** [ByteByteGo: What is RPC? gRPC Introduction.](https://www.youtube.com/watch?v=gnchfOojMk4) — A visual introduction to remote calls and gRPC. <a class="resource-details" href="/start-here/resource-catalog/#net-rpc-video" aria-label="Resource details for ByteByteGo: What is RPC? gRPC Introduction.">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **Guide:** [gRPC: Core concepts, architecture and lifecycle](https://grpc.io/docs/what-is-grpc/core-concepts/) — Compare all four call shapes, metadata, statuses, deadlines, and cancellation.
+- **Hands-on tutorial:** [gRPC: Node quick start](https://grpc.io/docs/languages/node/quickstart/) — Run a generated client/server locally, modify the service, and regenerate stubs.
+- **Short guide:** [gRPC: Deadlines](https://grpc.io/docs/guides/deadlines/) — Set a deadline and trace propagation, expiry, and cancellation.
+- **Scoped guide:** [gRPC: Retry](https://grpc.io/docs/guides/retry/) — Read retryable statuses, backoff, throttling, and policy limits; retries need business-level safety.
+- **Short guide:** [gRPC: Flow Control](https://grpc.io/docs/guides/flow-control/) — Understand write buffering and slow receivers in streaming RPCs.
+- **Scoped guide:** [gRPC: Authentication](https://grpc.io/docs/guides/auth/) — Compare channel credentials, call credentials, and TLS examples.
+- **Scoped tutorial:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Read field numbers, defaults, reserved fields, and updating a message type.
 
 ## Practice
 
@@ -53,3 +63,4 @@ Defend an RPC contract, including deadline propagation, version compatibility, a
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

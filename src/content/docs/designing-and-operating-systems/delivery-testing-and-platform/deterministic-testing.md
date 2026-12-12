@@ -29,8 +29,18 @@ Trustworthy feedback requires distinguishing a genuine regression from uncontrol
 
 ## Learn
 
-- **Primary:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Study test scope, confidence, scale, determinism, and tradeoffs; focus on useful behavioral evidence rather than test-count targets. <a class="resource-details" href="/start-here/resource-catalog/#dpe-swe-testing" aria-label="Resource details for Software Engineering at Google: Testing Overview">Resource details</a>
-- **Complementary:** [Playwright: Isolation](https://playwright.dev/docs/browser-contexts) — A concrete example of isolated browser state; database and external effects still need separate control. <a class="resource-details" href="/start-here/resource-catalog/#dpe-playwright-isolation" aria-label="Resource details for Playwright: Isolation">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Select test size, fidelity, and confidence sections.
+- **Guide:** [Playwright: Isolation](https://playwright.dev/docs/browser-contexts) — Separate browser state between tests.
+- **Tutorial:** [Playwright: Clock](https://playwright.dev/docs/clock) — Control time and advance deterministic timer scenarios.
+- **Tutorial:** [Hypothesis: Quickstart](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate inputs, shrink failures, and reproduce examples.
+- **Practitioner article:** [Google Testing Blog: Flaky Tests at Google](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html) — Recognize unreliable evidence and remediation tradeoffs.
+- **Guide:** [Playwright: Best practices](https://playwright.dev/docs/best-practices) — Use user-visible behavior, isolation, and resilient waits.
+- **Open book chapter:** [Software Engineering at Google: Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html) — Behavior, maintainability, and clear failures.
+- **Open book chapter:** [Software Engineering at Google: Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html) — Choose real objects, fakes, stubs, and mocks deliberately.
+- **YouTube video:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY) — A focused explanation of what to test and when.
+- **YouTube video:** [Dave Farley: Acceptance Testing webinar](https://www.youtube.com/watch?v=SuDIYk9GBpE) — Select the test-design and maintenance discussion; compare it with your critical user journeys.
 
 ## Practice
 
@@ -49,3 +59,4 @@ Reproduce a failing test from its recorded inputs and explain how time, state, r
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

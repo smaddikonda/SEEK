@@ -29,8 +29,16 @@ Explicit service goals make reliability work measurable and connect engineering 
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Study user-centered indicators, objectives, windows, and adoption; specify eligible events and measurement implementation clearly. <a class="resource-details" href="/start-here/resource-catalog/#hro-slos" aria-label="Resource details for Google SRE Workbook: Implementing SLOs">Resource details</a>
-- **Complementary:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE) — A visual introduction from SRE practitioners; use the workbook to write precise indicator and objective definitions. <a class="resource-details" href="/start-here/resource-catalog/#hro-slo-video" aria-label="Resource details for Google Cloud Tech: SLIs, SLOs, SLAs, oh my!">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
+- **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
+- **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
+- **Open book chapter:** [Google SRE: Monitoring](https://sre.google/workbook/monitoring/) — Choose useful signals and investigate gaps.
+- **YouTube video:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE) — Start with indicators, objectives, and agreements; then define an example for your service.
+- **YouTube video:** [SREcon: Service Levels and Error Budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I) — Connect reliability targets with product decisions.
+- **YouTube video:** [SREcon: Error Budgets and Risks](https://www.youtube.com/watch?v=zmhjJmHD8x4) — Reason about reliability investment and acceptable risk.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Write an SLI/SLO specification that two independent implementations could measur
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

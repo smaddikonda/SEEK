@@ -30,8 +30,25 @@ Contention and retained versions explain many latency spikes, blocked migrations
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Concurrency Control](https://www.postgresql.org/docs/current/mvcc.html) — Read the multiversion introduction and visibility/concurrency model; follow vacuum documentation for version cleanup. <a class="resource-details" href="/start-here/resource-catalog/#db-mvcc-doc" aria-label="Resource details for PostgreSQL: Concurrency Control">Resource details</a>
-- **Complementary:** [PostgreSQL: Explicit Locking](https://www.postgresql.org/docs/current/explicit-locking.html) — Study lock modes, conflicts, deadlocks, and advisory locks using local experiments. <a class="resource-details" href="/start-here/resource-catalog/#db-locks-doc" aria-label="Resource details for PostgreSQL: Explicit Locking">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Multi-Version Concurrency Control](https://www.youtube.com/watch?v=niLwbfE3V9Q) — University video · Select version visibility, snapshots, and garbage collection. Full lecture is optional.
+- [CMU Database Group: Two-Phase Locking](https://www.youtube.com/watch?v=bXpkEt5P_Js) — University video · Select lock modes, deadlocks, and transaction scheduling. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [PostgreSQL: Multiversion concurrency control](https://www.postgresql.org/docs/current/mvcc-intro.html) — Short guide · Start with snapshot visibility before studying implementation details.
+- **Explore:** [PostgreSQL: Routine vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html) — Guide · Read the reasons for vacuum, dead tuples, and long-running transaction effects.
+- **Explore:** [PostgreSQL: Transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Guide · Compare anomalies and retry behavior using two concurrent sessions.
+- **Explore:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
+- **Explore:** [PostgreSQL: The statistics collector](https://www.postgresql.org/docs/current/monitoring-stats.html) — Guide · Select activity, replication, and I/O views for an operational question.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Concurrency Control](https://www.postgresql.org/docs/current/mvcc.html) — Read the multiversion introduction and visibility/concurrency model; follow vacuum documentation for version cleanup. <a class="resource-details" href="/start-here/resource-catalog/#db-mvcc-doc" aria-label="Resource details for PostgreSQL: Concurrency Control">Resource details</a>
+- **Reference:** [PostgreSQL: Explicit Locking](https://www.postgresql.org/docs/current/explicit-locking.html) — Study lock modes, conflicts, deadlocks, and advisory locks using local experiments. <a class="resource-details" href="/start-here/resource-catalog/#db-locks-doc" aria-label="Resource details for PostgreSQL: Explicit Locking">Resource details</a>
 
 ## Practice
 
@@ -50,3 +67,4 @@ Diagnose a blocked transaction and distinguish lock contention from a slow query
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

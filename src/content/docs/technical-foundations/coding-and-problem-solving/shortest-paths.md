@@ -36,9 +36,16 @@ Routing, scheduling, and cost-minimization problems often reduce to shortest pat
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Network Delay Time](https://www.youtube.com/watch?v=EaphyqKU4PQ) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Cheapest Flights Within K Stops](https://www.youtube.com/watch?v=5eIK3zUdYmE) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [cp-algorithms: Dijkstra on Sparse Graphs](https://cp-algorithms.com/graph/dijkstra_sparse.html) — Study the priority queue and stale-entry guard.
+- **Read · tutorial:** [cp-algorithms: Bellman–Ford](https://cp-algorithms.com/graph/bellman_ford.html) — Read relaxation, unreachable nodes, and negative-cycle detection.
+- **Worked tutorial · NeetCode:** [Shortest Path in Binary Matrix](https://neetcode.io/solutions/shortest-path-in-binary-matrix) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Path with Minimum Effort](https://neetcode.io/solutions/path-with-minimum-effort) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 4.4 Shortest Paths](https://algs4.cs.princeton.edu/44sp/) — Study edge-weighted digraphs, Dijkstra’s algorithm, and Bellman-Ford. <a class="resource-details" href="/start-here/resource-catalog/#algs4-sp" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 4.4 Shortest Paths">Resource details</a>
 - **Complementary:** [Dijkstra — cp-algorithms](https://cp-algorithms.com/graph/dijkstra.html) — Study Dijkstra’s algorithm and its implementations. <a class="resource-details" href="/start-here/resource-catalog/#cp-dijkstra" aria-label="Resource details for Dijkstra — cp-algorithms">Resource details</a>
-- **Complementary:** [Bellman-Ford — cp-algorithms](https://cp-algorithms.com/graph/bellman_ford.html) — Study shortest paths with negative weights. <a class="resource-details" href="/start-here/resource-catalog/#cp-bellman-ford" aria-label="Resource details for Bellman-Ford — cp-algorithms">Resource details</a>
 
 ## Practice
 
@@ -80,3 +87,4 @@ Pick the right shortest-path algorithm from the edge weights, implement Dijkstra
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

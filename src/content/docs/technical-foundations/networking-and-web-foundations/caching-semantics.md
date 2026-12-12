@@ -33,7 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) — Freshness, validation, cache controls, and shared caches. <a class="resource-details" href="/start-here/resource-catalog/#net-cache-doc" aria-label="Resource details for MDN: HTTP caching">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: What Is A CDN? How Does It Work?](https://www.youtube.com/watch?v=RI9np1LWzqw) — Trace edge hits, misses, and origin requests.
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **Guide:** [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) — Follow freshness, validation, private/shared caches, and Vary examples.
+- **Focused reference:** [MDN: Cache-Control](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control) — Compare no-cache, no-store, private, s-maxage, and stale directives.
+- **Short guide:** [MDN: ETag](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag) — Trace conditional requests and 304 responses using If-None-Match.
+- **Short guide:** [MDN: Vary](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Vary) — Understand representation selection and the cache key.
+- **Tutorial:** [web.dev: Keeping things fresh with stale-while-revalidate](https://web.dev/articles/stale-while-revalidate) — Apply freshness and stale windows to a concrete response.
+- **Author tutorial:** [Mark Nottingham: Caching Tutorial](https://www.mnot.net/cache_docs/) — Read validators, shared caches, freshness, and practical cache-control pitfalls.
 
 ## Practice
 
@@ -52,3 +62,4 @@ Predict whether a browser and a shared cache may reuse five example responses, e
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

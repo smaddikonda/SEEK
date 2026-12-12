@@ -29,8 +29,26 @@ Explicit threat reasoning reveals missing controls before security depends on ac
 
 ## Learn
 
-- **Primary:** [OWASP: Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) — Study assets, data flows, threats, controls, and continuous review; tailor the method to the workload. <a class="resource-details" href="/start-here/resource-catalog/#pse-threat" aria-label="Resource details for OWASP: Threat Modeling Cheat Sheet">Resource details</a>
-- **Complementary:** [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) — A concise set of values and principles for useful, collaborative threat modeling; not a complete assessment checklist. <a class="resource-details" href="/start-here/resource-catalog/#pse-threat-manifesto" aria-label="Resource details for Threat Modeling Manifesto">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [OWASP: Threat modeling for developers](https://www.youtube.com/watch?v=ekwOAPlkf9c) — Video · Select the four-question method and examples connecting threats to engineering decisions.
+- [OWASP: Striding your way to LINDDUN](https://www.youtube.com/watch?v=P1mpVL1lXlM) — Video · Select privacy-threat examples covering disclosure, identifiability, and data lifecycle.
+
+### Read and practice
+
+- **Start here:** [AWS: How to approach threat modeling](https://aws.amazon.com/blogs/security/how-to-approach-threat-modeling/) — Original engineering article · Trace scope, assets, threats, mitigations, and validation.
+- **Explore:** [Microsoft: Threats in the threat modeling tool](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) — Worked guide · Apply STRIDE categories to a data-flow diagram.
+- **Explore:** [OWASP Threat Dragon: Getting started](https://www.threatdragon.com/docs/) — Hands-on tutorial · Draw data flows, trust boundaries, and linked threats.
+- **Explore:** [LINDDUN: Getting started](https://linddun.org/) — Illustrated method · Add privacy threats and data subjects to security-focused diagrams.
+- **Explore:** [PortSwigger Academy: Business logic vulnerabilities](https://portswigger.net/web-security/logic-flaws) — Tutorial and labs · Trace trusted workflow assumptions and invalid state transitions. Read the explanation, then try one relevant lab.
+- **Explore:** [OWASP: Automated threats to web applications](https://owasp.org/www-project-automated-threats-to-web-applications/) — Threat collection · Select credential stuffing, scraping, and workflow-abuse cases.
+
+### Further reading and reference
+
+- **Reference:** [OWASP: Threat Modeling Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html) — Study assets, data flows, threats, controls, and continuous review; tailor the method to the workload. <a class="resource-details" href="/start-here/resource-catalog/#pse-threat" aria-label="Resource details for OWASP: Threat Modeling Cheat Sheet">Resource details</a>
+- **Reference:** [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) — A concise set of values and principles for useful, collaborative threat modeling; not a complete assessment checklist. <a class="resource-details" href="/start-here/resource-catalog/#pse-threat-manifesto" aria-label="Resource details for Threat Modeling Manifesto">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Produce an actionable model that connects trust boundaries to prioritized threat
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

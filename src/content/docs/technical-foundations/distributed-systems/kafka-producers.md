@@ -29,8 +29,21 @@ Producer settings change latency, ordering, failure visibility, and the meaning 
 
 ## Learn
 
-- **Primary:** [Apache Kafka: Producer Configs](https://kafka.apache.org/44/configuration/producer-configs/) — Study acks, idempotence, batching, compression, in-flight requests, and timeout interactions; defaults are version-specific. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-producer" aria-label="Resource details for Apache Kafka: Producer Configs">Resource details</a>
-- **Complementary:** [ByteByteGo: System Design — Why is Kafka fast?](https://www.youtube.com/watch?v=UNUz1-msbOM) — A short visual explanation of batching and log-oriented I/O; performance claims require workload-specific measurement. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-fast-video" aria-label="Resource details for ByteByteGo: System Design — Why is Kafka fast?">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: Producers, Kafka 101](https://www.youtube.com/watch?v=abzdPZlIf88) — Follow a producer example, serialization, keys, batching, and acknowledgement configuration.
+- **YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Producers](https://developer.confluent.io/courses/apache-kafka/producers/) — Follow record creation, keys, batching, acknowledgements, and producer settings.
+- **Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
+- **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
+- **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
+- **Engineering article:** [Confluent: Exactly-Once Semantics Are Possible](https://www.confluent.io/blog/simplified-robust-exactly-one-semantics-in-kafka-2-5/) — Study transactions, idempotent producers, fencing, and read-process-write boundaries; historical release context is labeled.
+- **Hands-on tutorial:** [Apache Kafka: Quickstart](https://kafka.apache.org/quickstart/) — Create a local topic, publish keyed records, consume them, and inspect metadata.
+
+For precise details after the introductions:
+
+- **Optional reference:** [ByteByteGo: System Design — Why is Kafka fast?](https://www.youtube.com/watch?v=UNUz1-msbOM) — A short visual explanation of batching and log-oriented I/O; performance claims require workload-specific measurement. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-fast-video" aria-label="Resource details for ByteByteGo: System Design — Why is Kafka fast?">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Configure a producer from latency and durability requirements and explain its ti
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

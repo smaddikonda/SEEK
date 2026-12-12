@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: The Node.js Event Loop](https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick) — Event-loop phases, timers, and callback scheduling. <a class="resource-details" href="/start-here/resource-catalog/#event-loop" aria-label="Resource details for Node.js: The Node.js Event Loop">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
+- **Watch · YouTube:** [Jake Archibald: In The Loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0) — Browser-focused: compare tasks, microtasks, and rendering. Transfer the queue model, not browser phases, to Node.js.
+- **Read · illustrated original article:** [Jake Archibald: Tasks, microtasks, queues and schedules](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/) — Run the animated ordering examples and predict callbacks before advancing each step.
+- **Read · guide:** [MDN: Using microtasks in JavaScript with queueMicrotask](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide) — Read task versus microtask order and why recursively adding microtasks can starve other work.
+- **Read · guide:** [Node.js: Don’t Block the Event Loop (or the Worker Pool)](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) — Read the event-loop/worker-pool distinction and bounded-work examples; start with the first half.
+- **Read · guide:** [Node.js: worker_threads](https://nodejs.org/api/worker_threads.html) — Read the introduction and CPU-intensive-work example; compare pool reuse with spawning a worker per request.
+- **Explore · diagnostic API:** [Node.js: monitorEventLoopDelay](https://nodejs.org/api/perf_hooks.html#perf_hooksmonitoreventloopdelayoptions) — Try the histogram example and distinguish delay from CPU utilization.
+- **Further reading:** [Node.js: The Node.js Event Loop](https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick) — Event-loop phases, timers, and callback scheduling. <a class="resource-details" href="/start-here/resource-catalog/#event-loop" aria-label="Resource details for Node.js: The Node.js Event Loop">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Explain why an async function can still block the loop and why a timer fires lat
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

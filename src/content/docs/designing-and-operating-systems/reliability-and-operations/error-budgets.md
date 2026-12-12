@@ -29,8 +29,16 @@ A shared budget converts vague reliability disputes into explicit policies and m
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Example Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Study a concrete reliability decision policy; adapt thresholds, ownership, exceptions, and reset behavior to the service. <a class="resource-details" href="/start-here/resource-catalog/#hro-budget-policy" aria-label="Resource details for Google SRE Workbook: Example Error Budget Policy">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Study burn rates, precision, detection time, and multiwindow alerting; account for low traffic and missing data. <a class="resource-details" href="/start-here/resource-catalog/#hro-slo-alerts" aria-label="Resource details for Google SRE Workbook: Alerting on SLOs">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
+- **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
+- **Open book chapter:** [Google SRE: Reliable Product Launches at Scale](https://sre.google/sre-book/reliable-product-launches/) — Read launch readiness and dependency planning.
+- **YouTube video:** [SREcon: Service Levels and Error Budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I) — Connect reliability targets with product decisions.
+- **YouTube video:** [SREcon: Error Budgets and Risks](https://www.youtube.com/watch?v=zmhjJmHD8x4) — Reason about reliability investment and acceptable risk.
+- **YouTube video:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE) — Start with indicators, objectives, and agreements; then define an example for your service.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Derive budget and burn rate from an SLI and use an explicit policy to justify a 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

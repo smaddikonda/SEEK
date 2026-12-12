@@ -33,8 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [NGINX: HTTP load balancing](https://nginx.org/en/docs/http/load_balancing.html) — Balancing methods, persistence, and backend behavior. <a class="resource-details" href="/start-here/resource-catalog/#net-lb-doc" aria-label="Resource details for NGINX: HTTP load balancing">Resource details</a>
-- **Complementary:** [PowerCert Animated Videos: Load Balancer Explained](https://www.youtube.com/watch?v=1fN2UDbtGDQ) — Animated load-balancing methods and use cases. <a class="resource-details" href="/start-here/resource-catalog/#net-lb-video" aria-label="Resource details for PowerCert Animated Videos: Load Balancer Explained">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [PowerCert: Load Balancer Explained](https://www.youtube.com/watch?v=1fN2UDbtGDQ) — Compare balancing strategies visually before examining health and draining.
+- **YouTube video:** [ByteByteGo: Reverse Proxy vs API Gateway vs Load Balancer](https://www.youtube.com/watch?v=RqfaTIWc3LQ) — Separate routing, traffic distribution, and API policy responsibilities.
+- **Tutorial:** [NGINX: HTTP load balancing](https://nginx.org/en/docs/http/load_balancing.html) — Compare round-robin, least-connections, affinity, weights, and passive failure detection.
+- **Scoped documentation:** [Envoy: Health checking](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/health_checking) — Compare active checks with traffic-derived failure signals.
+- **Scoped documentation:** [Envoy: Outlier detection](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/outlier) — Study backend ejection, thresholds, recovery, and cluster-wide limits.
+- **Conceptual guide:** [Envoy: Load balancing](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/load_balancing) — Compare algorithms and explain how long-lived connections can produce skew.
+- **Scoped documentation:** [Envoy: Draining](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/operations/draining) — Read graceful draining and shutdown behavior for HTTP connections.
+- **Open book chapter:** [Ilya Grigorik: HTTP/2](https://hpbn.co/http2/) — Focus on binary framing, multiplexing, flow control, and connection reuse.
 
 ## Practice
 
@@ -53,3 +62,4 @@ Defend a routing and health-check design for a mixed HTTP and streaming service,
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

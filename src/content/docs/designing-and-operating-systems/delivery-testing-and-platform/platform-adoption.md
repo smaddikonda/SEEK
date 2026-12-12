@@ -29,8 +29,18 @@ A platform's impact depends on usable adoption and continuing feedback, not the 
 
 ## Learn
 
-- **Primary:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Study platforms as products, users, capabilities, and operating considerations; adopt according to demonstrated needs. <a class="resource-details" href="/start-here/resource-catalog/#dpe-platform-whitepaper" aria-label="Resource details for CNCF: Platforms White Paper">Resource details</a>
-- **Complementary:** [Backstage: Documentation](https://backstage.io/docs/overview/what-is-backstage/) — Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. <a class="resource-details" href="/start-here/resource-catalog/#dpe-backstage" aria-label="Resource details for Backstage: Documentation">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open white paper, selected sections:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Read the user needs and platform-as-product sections first.
+- **Guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — User outcomes, adoption, and platform responsibilities.
+- **Guide:** [Backstage: TechDocs](https://backstage.io/docs/features/techdocs/) — Task-oriented docs near the code and service catalog.
+- **Guide:** [Backstage: What is Backstage?](https://backstage.io/docs/overview/what-is-backstage/) — Portal, catalog, and templates as a concrete example.
+- **Guide:** [Backstage: Software Templates](https://backstage.io/docs/features/software-templates/) — Scaffold workflows while identifying ongoing lifecycle gaps.
+- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+- **Guide:** [DORA: Continuous integration](https://dora.dev/capabilities/continuous-integration/) — Small changes and fast trustworthy feedback.
+- **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record options, context, consequences, and review triggers.
+- **YouTube video:** [CNCF: Platform Engineering, Day Zero](https://www.youtube.com/watch?v=dIgxuxdDYCs) — Start with current developer friction and iterate toward a supported platform.
+- **YouTube video:** [Christof Leng: How Google SRE and Developers Work Together](https://www.youtube.com/watch?v=DOQqOrHs3VY) — Ownership and collaboration across development and operations.
 
 ## Practice
 
@@ -49,3 +59,4 @@ Demonstrate sustained user value and a feedback process that changes platform pr
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

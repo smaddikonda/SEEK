@@ -35,8 +35,16 @@ Many “nearest larger or smaller” and window-extreme problems drop from quadr
 
 ## Learn
 
-- **Primary:** [Minimum Stack / Minimum Queue — cp-algorithms](https://cp-algorithms.com/data_structures/stack_queue_modification.html) — Study how to maintain a running minimum with stacks and queues. <a class="resource-details" href="/start-here/resource-catalog/#cp-min-stack-queue" aria-label="Resource details for Minimum Stack / Minimum Queue — cp-algorithms">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — See where monotonic-stack problems sit in a curated sequence. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Daily Temperatures](https://www.youtube.com/watch?v=cTBiBSnjO3c) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Sliding Window Maximum](https://www.youtube.com/watch?v=DfljaUwZsOk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [cp-algorithms: Minimum Stack / Minimum Queue](https://cp-algorithms.com/data_structures/stack_queue_modification.html) — Derive the monotonic queue and amortized argument rather than memorizing a template.
+- **Read · tutorial:** [USACO Guide: Sliding Window](https://usaco.guide/gold/sliding-window/) — Contrast monotonic deque minima/maxima with ordered-set windows.
+- **Read · tutorial:** [USACO Guide: Stacks](https://usaco.guide/gold/stacks/) — Read nearest-smaller-element scans and the invariant behind popping.
+- **Worked tutorial · NeetCode:** [Online Stock Span](https://neetcode.io/solutions/online-stock-span) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Largest Rectangle in Histogram](https://neetcode.io/solutions/largest-rectangle-in-histogram) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Reference implementation · NeetCode:** [Daily Temperatures in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0739-daily-temperatures.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -84,3 +92,4 @@ For a “next greater” style problem, state what the stack holds, when element
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,7 +30,24 @@ A backup strategy is only useful if it can restore correct data within the busin
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Compare logical dumps, filesystem backups, continuous archiving, and point-in-time recovery; test full restoration. <a class="resource-details" href="/start-here/resource-catalog/#db-backups-doc" aria-label="Resource details for PostgreSQL: Backup and Restore">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Database Recovery](https://www.youtube.com/watch?v=yVpzHdAP0TY) — University video · Select redo/undo and checkpoint examples. Full lecture is optional.
+- [CMU Database Group: Database Logging](https://www.youtube.com/watch?v=mbelzgz-97s) — University video · Select write-ahead logging and commit durability. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+- **Explore:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — Hands-on guide · Follow backup prerequisites and recovery-target examples.
+- **Explore:** [PostgreSQL: pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html) — Tool tutorial · Focus on format, consistency, restore scope, and version compatibility.
+- **Explore:** [PostgreSQL: pg_restore](https://www.postgresql.org/docs/current/app-pgrestore.html) — Tool guide · Practice restoring a disposable database and checking the result.
+- **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Compare logical dumps, filesystem backups, continuous archiving, and point-in-time recovery; test full restoration. <a class="resource-details" href="/start-here/resource-catalog/#db-backups-doc" aria-label="Resource details for PostgreSQL: Backup and Restore">Resource details</a>
 
 ## Practice
 
@@ -49,3 +66,4 @@ Demonstrate a restore and show measured evidence that RPO/RTO and data validatio
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

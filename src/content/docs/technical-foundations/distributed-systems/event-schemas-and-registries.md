@@ -29,7 +29,18 @@ An event contract outlives one deployment and must remain meaningful to both liv
 
 ## Learn
 
-- **Primary:** [Confluent: Schema Evolution and Compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Study compatibility modes, transitivity, subject scope, and format differences; registry acceptance does not establish business-semantic compatibility. <a class="resource-details" href="/start-here/resource-catalog/#ds-schema-registry" aria-label="Resource details for Confluent: Schema Evolution and Compatibility">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: Schema Registry, Kafka 101](https://www.youtube.com/watch?v=RgEoYw6u0sg) — Understand schema IDs, producer/consumer contracts, and independent deployment.
+- **YouTube lesson:** [Confluent: Producers, Kafka 101](https://www.youtube.com/watch?v=abzdPZlIf88) — Follow a producer example, serialization, keys, batching, and acknowledgement configuration.
+- **Example-led guide:** [Confluent: Schema Evolution and Compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Compare backward/forward/full and transitive compatibility with field changes.
+- **Scoped introduction:** [Confluent: Schema Registry overview](https://docs.confluent.io/platform/current/schema-registry/index.html) — Read schema IDs, serialization/deserialization, subjects, and registry responsibilities.
+- **Video course introduction:** [Confluent: Schema Registry 101](https://developer.confluent.io/courses/governing-data-streams/schema-registry/) — Understand the contract boundary before choosing format and compatibility policy.
+- **Hands-on tutorial:** [Apache Avro: Getting Started with Java](https://avro.apache.org/docs/current/getting-started-java/) — Write/read records with a schema and compare generated versus generic data; basic Java helps.
+- **Scoped tutorial:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Read field numbers, defaults, reserved fields, and updating a message type.
+- **Focused guide:** [Protocol Buffers: Field Presence](https://protobuf.dev/programming-guides/field_presence/) — Distinguish absent fields, defaults, optional values, and merge behavior.
+- **Focused reference:** [Protocol Buffers: ProtoJSON Format](https://protobuf.dev/programming-guides/json/) — Compare numeric representation, null values, presence, and JSON compatibility hazards.
 
 ## Practice
 
@@ -48,3 +59,4 @@ Demonstrate compatible rollout and historical replay while separately validating
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

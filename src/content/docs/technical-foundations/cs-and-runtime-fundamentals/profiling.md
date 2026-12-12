@@ -34,8 +34,17 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: Profiling Applications](https://nodejs.org/learn/getting-started/profiling) — Collecting and interpreting a CPU profile. <a class="resource-details" href="/start-here/resource-catalog/#node-profile" aria-label="Resource details for Node.js: Profiling Applications">Resource details</a>
-- **Complementary:** [Dev.java: JFR, Monitoring and Troubleshooting](https://dev.java/learn/jvm/monitoring-troubleshooting/) — Finding JVM monitoring and recording tools. <a class="resource-details" href="/start-here/resource-catalog/#jvm-monitoring" aria-label="Resource details for Dev.java: JFR, Monitoring and Troubleshooting">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Read width and stack ancestry; sample the CPU and off-CPU examples rather than assuming width means latency.
+- **Watch · YouTube:** [MIT Missing Semester: Debugging and Profiling](https://www.youtube.com/watch?v=l812pUnKxME) — Choose debugging or profiling sections for your current gap, then attempt the corresponding exercise.
+- **Read · visual tutorial:** [Brendan Gregg: CPU Flame Graphs](https://www.brendangregg.com/FlameGraphs/cpuflamegraphs.html) — Read stack width, sampling, and symbol requirements; do not treat the x-axis as elapsed time.
+- **Read · original guide:** [Brendan Gregg: Off-CPU Analysis](https://www.brendangregg.com/offcpuanalysis.html) — Compare time spent running with time blocked or waiting; choose the stack-based examples.
+- **Explore · university tutorial:** [MIT Missing Semester: Debugging and Profiling — notes](https://missing.csail.mit.edu/2020/debugging-profiling/) — Choose one debugger, CPU profiler, or memory exercise; explanations include practical commands.
+- **Explore · tool tutorial:** [Brendan Gregg: Linux perf Examples](https://www.brendangregg.com/perf.html) — Choose CPU sampling and hardware-counter examples only; treat the rest as optional reference.
+- **Read · guide:** [Chrome DevTools: Analyze runtime performance](https://developer.chrome.com/docs/devtools/performance) — Use a recording to relate call trees, self time, and activity; capture a representative interaction.
+- **Further reading:** [Node.js: Profiling Applications](https://nodejs.org/learn/getting-started/profiling) — Collecting and interpreting a CPU profile. <a class="resource-details" href="/start-here/resource-catalog/#node-profile" aria-label="Resource details for Node.js: Profiling Applications">Resource details</a>
+- **Further reading:** [Dev.java: JFR, Monitoring and Troubleshooting](https://dev.java/learn/jvm/monitoring-troubleshooting/) — Finding JVM monitoring and recording tools. <a class="resource-details" href="/start-here/resource-catalog/#jvm-monitoring" aria-label="Resource details for Dev.java: JFR, Monitoring and Troubleshooting">Resource details</a>
 
 ## Practice
 
@@ -54,3 +63,4 @@ Explain what your profile measures and omits. Support a recommendation with both
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

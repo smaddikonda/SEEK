@@ -29,8 +29,17 @@ Basic artifact and process literacy makes container failures much easier to diag
 
 ## Learn
 
-- **Primary:** [Docker: Build overview](https://docs.docker.com/build/concepts/overview/) — Study Dockerfile, context, builder, and artifact responsibilities; follow linked context and Dockerfile references. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-build" aria-label="Resource details for Docker: Build overview">Resource details</a>
-- **Complementary:** [TechWorld with Nana: Docker Tutorial for Beginners](https://www.youtube.com/watch?v=3c-iBn73dDE) — Select image, container, build, networking, and storage chapters; this older course requires current documentation for commands and security defaults. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-video" aria-label="Resource details for TechWorld with Nana: Docker Tutorial for Beginners">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: Writing a Dockerfile](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/) — Build a small image before reading the full reference.
+- **Guide:** [Docker: Build context](https://docs.docker.com/build/concepts/context/) — Local inputs, COPY scope, and ignore rules.
+- **Guide:** [Docker: What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/) — Immutable image versus running process.
+- **Guide:** [Docker: Publishing and exposing ports](https://docs.docker.com/engine/network/port-publishing/) — Bind addresses and host/container port boundaries.
+- **Guide:** [Docker: Build, tag, and publish an image](https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/) — Artifact names, publication, and registry workflow.
+- **Guide:** [Docker: Compose quickstart](https://docs.docker.com/compose/gettingstarted/) — Build a small multi-service development environment.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=6122s) — Watch 1:42:02–2:04:36: build a Dockerfile and image; use current build-secret practices.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
+- **Further reading:** [Docker: Build overview](https://docs.docker.com/build/concepts/overview/) — Study Dockerfile, context, builder, and artifact responsibilities; follow linked context and Dockerfile references. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-build" aria-label="Resource details for Docker: Build overview">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Build and run an inspectable service image with deliberate context, configuratio
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

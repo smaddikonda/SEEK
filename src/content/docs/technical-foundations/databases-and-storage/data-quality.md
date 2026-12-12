@@ -30,7 +30,27 @@ Data systems can remain operational while silently producing wrong answers; qual
 
 ## Learn
 
-- **Primary:** [Great Expectations: Documentation](https://docs.greatexpectations.io/docs/) — Study expectations, validation, results, and actions; focus on quality rules before framework APIs. <a class="resource-details" href="/start-here/resource-catalog/#db-quality-doc" aria-label="Resource details for Great Expectations: Documentation">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [DataHub: Investigating data quality issues](https://www.youtube.com/watch?v=i1HqnMmXzBQ) — Video · Watch the ownership, context, and investigation workflow; this is a product-specific operational example.
+- [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
+
+### Read and practice
+
+- **Start here:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
+- **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
+- **Explore:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
+- **Explore:** [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) — Open book chapter · Select pipeline SLOs, freshness, validation, and operational examples.
+- **Explore:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Guide · Work through key, check, nullability, and referential-action examples.
+- **Explore:** [OpenLineage: Facets](https://openlineage.io/docs/spec/facets/) — Focused guide · Select schema, ownership, quality, and version metadata.
+- **Explore:** [Apache Airflow: Best practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) — Practical guide · Select transaction-like tasks, partitions, and repeatable output.
+- **Explore:** [Kimball Group: ETL architecture's 34 subsystems](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/etl-architecture-34-subsystems/) — Original architecture guide · Select extraction, cleansing, conforming, and delivery responsibilities.
+
+### Further reading and reference
+
+- **Reference:** [Great Expectations: Documentation](https://docs.greatexpectations.io/docs/) — Study expectations, validation, results, and actions; focus on quality rules before framework APIs. <a class="resource-details" href="/start-here/resource-catalog/#db-quality-doc" aria-label="Resource details for Great Expectations: Documentation">Resource details</a>
 
 ## Practice
 
@@ -49,3 +69,4 @@ Show that a published dataset meets defined business checks and can detect and r
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

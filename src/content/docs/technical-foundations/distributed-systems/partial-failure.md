@@ -29,8 +29,17 @@ Many distributed bugs come from treating a missing response as proof that nothin
 
 ## Learn
 
-- **Primary:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Reason about independent failures, uncertain outcomes, and debugging; examples are not a universal network-failure model. <a class="resource-details" href="/start-here/resource-catalog/#net-failures-doc" aria-label="Resource details for AWS Builders' Library: Challenges with distributed systems">Resource details</a>
-- **Complementary:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Study bounded retries, timeout selection, and overload amplification; choose settings from workload evidence. <a class="resource-details" href="/start-here/resource-catalog/#net-timeouts-doc" aria-label="Resource details for AWS Builders' Library: Timeouts, retries, and backoff with jitter">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: System models](https://www.youtube.com/watch?v=y8f7ZG_UnGI) — Compare network, node, and synchrony assumptions before designing recovery.
+- **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
+- **Engineering article:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Read independent failures, uncertain outcomes, and why local reasoning breaks down.
+- **Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
+- **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
+- **Hands-on tutorial:** [Shopify: Toxiproxy](https://github.com/Shopify/toxiproxy#readme) — Inject latency, resets, and bandwidth limits into a disposable local client/server.
+- **Open book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — Trace retry amplification, capacity loss, and recovery from overloaded dependencies.
+- **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
 
 ## Practice
 
@@ -49,3 +58,4 @@ Explain an uncertain operation outcome and propose recovery that preserves its i
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

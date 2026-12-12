@@ -29,8 +29,16 @@ Asynchronous acceptance is only useful when work completes safely within the req
 
 ## Learn
 
-- **Primary:** [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Study backlog growth, recovery rates, work age, and protective limits; queue depth alone is insufficient. <a class="resource-details" href="/start-here/resource-catalog/#hro-queue-backlog" aria-label="Resource details for AWS Builders' Library: Avoiding insurmountable queue backlogs">Resource details</a>
-- **Complementary:** [RabbitMQ: Consumer Acknowledgements and Publisher Confirms](https://www.rabbitmq.com/docs/confirms) — Study publisher acceptance versus consumer processing, acknowledgement modes, and redelivery; behavior depends on queue type and configuration. <a class="resource-details" href="/start-here/resource-catalog/#ds-rabbit-confirms" aria-label="Resource details for RabbitMQ: Consumer Acknowledgements and Publisher Confirms">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Practitioner article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Work age, drain rate, and recovery runway.
+- **Guide:** [RabbitMQ: Acknowledgements and confirms](https://www.rabbitmq.com/docs/confirms) — Publisher acceptance, consumer completion, and redelivery.
+- **Guide:** [Amazon SQS: Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) — Set retry limits and investigate poison messages.
+- **Guide:** [Amazon SQS: Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html) — Leases, progress, redelivery, and duplicate work.
+- **Guide:** [Amazon SQS: Dead-letter queue redrive](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html) — Control replay rate and validate downstream safety.
+- **Open book chapter:** [Google SRE: Data Processing Pipelines](https://sre.google/sre-book/data-processing-pipelines/) — Select retry, checkpoint, and data-correctness sections.
+- **YouTube video:** [AWS Supports You: Message Patterns and SQS Queues](https://www.youtube.com/watch?v=RAf6uniKOX4) — Watch 3:50–19:04 for queue behavior versus streaming; the later regional demo is optional.
+- **YouTube video:** [AWS: Why messages reach an SQS dead-letter queue](https://www.youtube.com/watch?v=ilqSaeQ_Ebc) — A focused troubleshooting example for poison messages and retry limits.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Diagnose queue health from age and flow, then execute a bounded recovery without
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,7 +30,25 @@ Replica consistency and failover assumptions directly affect user-visible correc
 
 ## Learn
 
-- **Primary:** [PostgreSQL: High Availability, Load Balancing, and Replication](https://www.postgresql.org/docs/current/high-availability.html) — Compare synchronous/asynchronous models, standby behavior, and failover; deployment details are PostgreSQL-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-replication-doc" aria-label="Resource details for PostgreSQL: High Availability, Load Balancing, and Replication">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Distributed OLTP Database Systems](https://www.youtube.com/watch?v=3wNmpE6DsSs) — University video · Select transactions, replication, and coordination tradeoffs. Full lecture is optional.
+- [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [PostgreSQL: Log-shipping standby servers](https://www.postgresql.org/docs/current/warm-standby.html) — Guide · Read streaming replication, lag, synchronous commits, and failover sections.
+- **Explore:** [PostgreSQL: Logical replication](https://www.postgresql.org/docs/current/logical-replication.html) — Guide · Focus on publications, subscriptions, and limitations.
+- **Explore:** [PostgreSQL: Logical decoding concepts](https://www.postgresql.org/docs/current/logicaldecoding-explanation.html) — Concept guide · Trace replication slots, retained WAL, and restart positions.
+- **Explore:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — Hands-on guide · Follow backup prerequisites and recovery-target examples.
+- **Explore:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+- **Explore:** [PostgreSQL: The statistics collector](https://www.postgresql.org/docs/current/monitoring-stats.html) — Guide · Select activity, replication, and I/O views for an operational question.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: High Availability, Load Balancing, and Replication](https://www.postgresql.org/docs/current/high-availability.html) — Compare synchronous/asynchronous models, standby behavior, and failover; deployment details are PostgreSQL-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-replication-doc" aria-label="Resource details for PostgreSQL: High Availability, Load Balancing, and Replication">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Defend a replication and failover design against stale reads, leader loss, and a
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -13,4 +13,7 @@ Content is Markdown in `src/content/docs/`. Edit a page and the site, sidebar, a
 - Suggest a topic: name the track, the concept, and the depth and priority you would assign.
 - Report a broken link or outdated guidance with the page and the date you checked.
 
+For Learn sections, follow the [resource rules](/start-here/topic-format/#resource-rules): at least eight focused direct resources per implemented topic, a useful mix of formats, and two to three relevant videos where available. Explain which checklist gap each resource helps close. Long specifications belong under optional depth; track overviews hold books and broad courses.
+
 Attribute sources, and write original summaries rather than copying.
+

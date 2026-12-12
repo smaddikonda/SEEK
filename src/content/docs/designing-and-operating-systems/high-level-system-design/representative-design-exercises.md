@@ -29,6 +29,17 @@ End-to-end exercises reveal gaps between knowing individual patterns and defendi
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: Scalability Simply Explained in 10 Minutes](https://www.youtube.com/watch?v=EWS_CIxttVw) — Connect bottlenecks, workload growth, caching, and partitioning.
+- **Video:** [ByteByteGo: Good APIs Vs Bad APIs](https://www.youtube.com/watch?v=_gQaygjm_hg) — A short visual introduction to contract design choices.
+
+- **Illustrated pattern:** [Enterprise Integration Patterns: Scatter-Gather](https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html) — Follow concurrent requests, reply correlation, and completion policy.
+- **Pattern tutorial:** [Microsoft: Sharding](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Compare range, lookup, and hash routing and movement costs.
+- **Engineering article:** [AWS Builders’ Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Start with modal behavior, cold caches, and source protection.
+- **Open book chapter:** [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Read the user-journey and SLI specification examples first.
+
 - **Primary:** [Google SRE Workbook: Non-Abstract Large System Design](https://sre.google/workbook/non-abstract-design/) — Use quantitative design, concrete requirements, and failure-domain reasoning; adapt the worked example rather than memorizing it. <a class="resource-details" href="/start-here/resource-catalog/#hro-nalsd" aria-label="Resource details for Google SRE Workbook: Non-Abstract Large System Design">Resource details</a>
 - **Complementary:** [ByteByteGo: 8 Most Important System Design Concepts You Should Know](https://www.youtube.com/watch?v=BTjxUS_PylA) — A compact visual refresher on common design building blocks; practice requirements and failure reasoning beyond the component overview. <a class="resource-details" href="/start-here/resource-catalog/#hro-design-video" aria-label="Resource details for ByteByteGo: 8 Most Important System Design Concepts You Should Know">Resource details</a>
 
@@ -49,3 +60,4 @@ Defend an unfamiliar design end to end and revise it coherently when a major ass
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

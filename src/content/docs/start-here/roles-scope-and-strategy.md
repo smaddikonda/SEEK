@@ -39,3 +39,22 @@ Begin with how the levels differ and how companies level roles, then read job de
 - **Conceptual understanding:** Explain what each level expects, how companies differ, and how interview loops are structured.
 - **Hands-on ability:** Assess yourself against a target role, rank your gaps, and produce a prioritized, scheduled plan.
 - **Experience evidence:** Show dated assessments, a written gap list, and results measured against your own criteria. Label plans separately from results you have actually achieved.
+
+## Books for this track
+
+Choose according to your goal; these are deeper companions, not prerequisites for every topic.
+
+| Book | Author | What to read it for | Access |
+|---|---|---|---|
+| [Staff Engineer: Leadership beyond the management track](https://staffeng.com/book/) | Will Larson | Staff archetypes, scope, promotion evidence, and choosing a suitable organization. | Paid book; most guides and career interviews are free on the author's site. |
+| [The Staff Engineer's Path](https://www.oreilly.com/library/view/the-staff-engineers/9781098118723/) | Tanya Reilly | Operating as a senior IC: organizational context, technical direction, and helping others succeed. | Paid book or subscription; publisher preview available. |
+| [Cracking the Coding Interview](https://www.crackingthecodinginterview.com/) | Gayle Laakmann McDowell | Interview preparation structure and deliberate coding practice; use the preparation sections before the problem collection. | Paid book; author resources and solution code available online. |
+
+## Overarching resources
+
+- [Staff Engineer guides](https://staffeng.com/guides/) — Free linked essays. Read the overview and archetypes, then select operating, promotion, or interviewing chapters for your target.
+- [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Free employer framework. Compare two adjacent levels and turn the differences into evidence questions.
+- [Tech Interview Handbook study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Free preparation guide with time-budget alternatives; adapt it to the actual interview loop.
+- [Atlassian Engineering Interview Guide](https://www.atlassian.com/company/careers/resources/interviewing/engineering) — Free employer walkthrough of distinct interview rounds. Use it as an example and confirm your own process with the recruiter.
+- [The Learning Scientists: six strategies](https://www.learningscientists.org/videos) — Free short teaching videos about recall, spacing, and choosing practice methods.
+

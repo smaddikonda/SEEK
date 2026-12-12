@@ -35,8 +35,16 @@ They appear directly in problems, and they underlie graph traversal and recursio
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Valid Parentheses](https://www.youtube.com/watch?v=WTzjTskDFMg) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Min Stack](https://www.youtube.com/watch?v=qkLl7nAwDPo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Python: deque](https://docs.python.org/3/library/collections.html#collections.deque) — Compare end operations with list front-removal and bound a queue explicitly.
+- **Read · tutorial:** [VisuAlgo: Linked List, Stack, Queue](https://visualgo.net/en/list) — Trace head/tail updates and stack/queue operations visually.
+- **Worked tutorial · NeetCode:** [Evaluate Reverse Polish Notation](https://neetcode.io/solutions/evaluate-reverse-polish-notation) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Implement Stack Using Queues](https://neetcode.io/solutions/implement-stack-using-queues) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks](https://algs4.cs.princeton.edu/13stacks/) — Study stacks and queues, their implementations, and uses such as expression evaluation. <a class="resource-details" href="/start-here/resource-catalog/#algs4-stacks" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks">Resource details</a>
-- **Complementary:** [Data Structure Visualizations (David Galles, USFCA)](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html) — Watch stack and queue operations step by step. <a class="resource-details" href="/start-here/resource-catalog/#usfca-visualizations" aria-label="Resource details for Data Structure Visualizations (David Galles, USFCA)">Resource details</a>
+- **Reference implementation · NeetCode:** [Valid Parentheses in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0020-valid-parentheses.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -88,3 +96,4 @@ Explain which structure fits a new problem and why, state each operation’s cos
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

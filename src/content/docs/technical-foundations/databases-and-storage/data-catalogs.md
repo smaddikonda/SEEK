@@ -30,8 +30,28 @@ Reliable metadata is necessary for multi-engine queries, understandable datasets
 
 ## Learn
 
-- **Primary:** [Apache Iceberg: Configuration and catalogs](https://iceberg.apache.org/docs/latest/configuration/) — Understand catalog responsibilities and implementation options for locating and committing table metadata. <a class="resource-details" href="/start-here/resource-catalog/#db-catalog-doc" aria-label="Resource details for Apache Iceberg: Configuration and catalogs">Resource details</a>
-- **Complementary:** [OpenMetadata: Documentation](https://docs.open-metadata.org/) — Select discovery, ownership, data contracts, and lineage guides; a discovery system is distinct from an engine's transactional table catalog. <a class="resource-details" href="/start-here/resource-catalog/#db-openmetadata-doc" aria-label="Resource details for OpenMetadata: Documentation">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
+- [DataHub: Ingestion transformers](https://www.youtube.com/watch?v=V3Oz8SoK5hU) — Video · Watch the metadata enrichment demonstration: tags, browse paths, and transformation ownership.
+
+### Read and practice
+
+- **Start here:** [AWS Glue: Data Catalog](https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html) — Concept guide · Trace metadata, crawlers, ownership, and discovery.
+- **Explore:** [Apache Iceberg: Catalog configuration](https://github.com/apache/iceberg/blob/main/docs/docs/spark-configuration.md) — Source documentation · Select catalog configuration and identify who owns atomic table metadata commits.
+- **Explore:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
+- **Explore:** [OpenLineage: Object model](https://openlineage.io/docs/spec/object-model/) — Illustrated guide · Trace identifiers, facets, runs, and input/output datasets.
+- **Explore:** [OpenLineage: Facets](https://openlineage.io/docs/spec/facets/) — Focused guide · Select schema, ownership, quality, and version metadata.
+- **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
+- **Explore:** [Apache Iceberg: Reliability](https://iceberg.apache.org/docs/latest/reliability/) — Concept guide · Trace optimistic commits, retries, and concurrent writers.
+- **Explore:** [Amazon S3: Data consistency model](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel) — Focused section · Identify the object-level consistency boundary.
+
+### Further reading and reference
+
+- **Reference:** [Apache Iceberg: Configuration and catalogs](https://iceberg.apache.org/docs/latest/configuration/) — Understand catalog responsibilities and implementation options for locating and committing table metadata. <a class="resource-details" href="/start-here/resource-catalog/#db-catalog-doc" aria-label="Resource details for Apache Iceberg: Configuration and catalogs">Resource details</a>
+- **Reference:** [OpenMetadata: Documentation](https://docs.open-metadata.org/) — Select discovery, ownership, data contracts, and lineage guides; a discovery system is distinct from an engine's transactional table catalog. <a class="resource-details" href="/start-here/resource-catalog/#db-openmetadata-doc" aria-label="Resource details for OpenMetadata: Documentation">Resource details</a>
 
 ## Practice
 
@@ -50,3 +70,4 @@ Explain how an engine resolves a table and how a person discovers its meaning, o
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

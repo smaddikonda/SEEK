@@ -96,6 +96,27 @@ Resources favor Docker, OCI, Kubernetes, Istio, SPIFFE, DORA, CNCF, testing-tool
 
 Product examples illustrate contracts and tradeoffs rather than prescribe one stack. The [resource catalog](/start-here/resource-catalog/) records prerequisites, scope, format, and suggested study time.
 
+## Books for deeper study
+
+Choose one book for your current role; the topic pages supply shorter alternatives. Paid books are optional, and examples in older editions should be checked against current tool documentation.
+
+| Book | Best use in this track | Access |
+|---|---|---|
+| [Continuous Delivery — Jez Humble and David Farley](https://continuousdelivery.com/) | Deployment pipelines, automated confidence, artifact promotion, configuration, and release safety | Paid book; free author site and essays |
+| [Software Engineering at Google — Titus Winters, Tom Manshreck, and Hyrum Wright, editors](https://abseil.io/resources/swe-book/html/toc.html) | Read testing chapters 11–14, then build systems and continuous delivery for a coherent testing and delivery model | Free online |
+| [Kubernetes: Up and Running, 3rd edition — Brendan Burns, Joe Beda, Kelsey Hightower, and Lachlan Evenson](https://www.oreilly.com/library/view/kubernetes-up-and/9781098110192/) | Work through Pods, deployments, storage, discovery, and the Kubernetes API in one small cluster | Paid book or subscription; publisher preview |
+| [Container Security — Liz Rice](https://github.com/lizrice/container-security) | Linux isolation, privilege, images, and runtime security; linked repository accompanies the paid book | Paid book; free companion resources |
+| [Team Topologies — Matthew Skelton and Manuel Pais](https://teamtopologies.com/book) | Platform-as-product thinking, team interfaces, cognitive load, and ownership; especially useful for platform adoption decisions | Paid book; free author resources |
+
+## Overarching courses and resources
+
+- **Visual container foundation:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE). Use the image, Dockerfile, networking, and volume chapters before the container exercises; commands may have changed since recording.
+- **Visual orchestration foundation:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do). Work through components and a local deployment, then choose the configuration, networking, or storage chapters relevant to your role.
+- **Hands-on path:** [Docker workshop](https://docs.docker.com/get-started/workshop/). Build and run one application, then move to the [Kubernetes basics tutorial](https://kubernetes.io/docs/tutorials/kubernetes-basics/) to observe reconciliation and deployment behavior.
+- **Delivery practice:** [DORA capabilities](https://dora.dev/capabilities/). Use continuous integration, test automation, deployment automation, and platform engineering as a menu of improvements tied to observed bottlenecks.
+- **Platform perspective:** [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/). Read the purpose, users, and platform-as-product sections; revisit implementation detail when a specific developer need justifies it.
+- **Testing perspective:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY). A concise starting point for selecting evidence across development, release, and production.
+
 ## Track readiness
 
 - [ ] Identify build inputs and trace a promoted artifact through validation and release.
@@ -112,3 +133,4 @@ Product examples illustrate contracts and tradeoffs rather than prescribe one st
 ## Connected tracks
 
 [System design](/designing-and-operating-systems/high-level-system-design/) establishes architecture and migration tradeoffs. [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) supplies capacity, incident, and recovery practices. [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) covers identities, supply chains, secrets, and tenant boundaries. [Distributed systems](/technical-foundations/distributed-systems/) explains delivery and coordination guarantees. [Further reading](/further-reading/) includes cluster-management papers and production case studies.
+

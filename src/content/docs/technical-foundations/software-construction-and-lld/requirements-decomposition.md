@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Cucumber: Behaviour-Driven Development](https://cucumber.io/docs/bdd/) — Turn uncertainty into examples and acceptance criteria. <a class="resource-details" href="/start-here/resource-catalog/#req-bdd" aria-label="Resource details for Cucumber: Behaviour-Driven Development">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Practical workshop guide:** [Cucumber: Example Mapping](https://cucumber.io/docs/bdd/example-mapping/) — Split rules, examples, and unanswered questions before coding.
+- **Worked guide:** [Cucumber: Gherkin Reference](https://cucumber.io/docs/gherkin/reference/) — Focus on Given/When/Then and scenario outlines rather than the entire grammar.
+- **Practice overview:** [Agile Alliance: User Stories](https://www.agilealliance.org/glossary/user-stories/) — Connect a user goal with discussion and acceptance evidence; avoid treating a sentence as a complete specification.
+- **Practice guide:** [Agile Alliance: Splitting a User Story](https://www.agilealliance.org/glossary/story-splitting/) — Compare slices that deliver behavior with layers that cannot be demonstrated independently.
+- **University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
+- **Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
+- **YouTube conference talk:** [Ian Cooper: TDD Revisited](https://www.youtube.com/watch?v=vOO3hulIcsY) — Focus on developer tests and test principles; compare behavior tests with tests coupled to classes.
+- **YouTube conference talk:** [Richard Feldman: Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) — Replace contradictory flags with explicit alternatives; Elm examples illuminate domain invariants.
+
+- **Reference:** [Cucumber: Behaviour-Driven Development](https://cucumber.io/docs/bdd/) — Turn uncertainty into examples and acceptance criteria. <a class="resource-details" href="/start-here/resource-catalog/#req-bdd" aria-label="Resource details for Cucumber: Behaviour-Driven Development">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Distinguish requirements from design choices and explain how each slice can be a
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

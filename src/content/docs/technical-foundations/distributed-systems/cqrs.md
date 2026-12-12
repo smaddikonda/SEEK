@@ -31,7 +31,17 @@ Understand the tradeoffs broadly; go to the stated depth when your application u
 
 ## Learn
 
-- **Primary:** [Microsoft: CQRS pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) — Study separate read/write models, synchronization, and complexity; CQRS does not require physically separate stores. <a class="resource-details" href="/start-here/resource-catalog/#ds-cqrs" aria-label="Resource details for Microsoft: CQRS pattern">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube author talk:** [Chris Richardson: Not Just Events, Developing Asynchronous Microservices](https://www.youtube.com/watch?v=kyNL7yCvQQc) — Focus on the saga and CQRS case studies, separating transaction steps from query projections.
+- **YouTube author talk:** [Greg Young: CQRS and Event Sourcing](https://www.youtube.com/watch?v=JHGkaShoyNs) — Compare command/query models and event history; watch the CQRS introduction before implementation detail.
+- **Short author article:** [Martin Fowler: CQRS](https://martinfowler.com/bliki/CQRS.html) — Compare separate read/write models with simpler CRUD and examine the complexity warning.
+- **Illustrated guide:** [Microsoft: CQRS pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) — Study independent read/write models, synchronization, lag, and access control.
+- **Short author article:** [Martin Fowler: What do you mean by Event-Driven?](https://martinfowler.com/articles/201701-event-driven.html) — Separate notification, event-carried state transfer, event sourcing, and CQRS.
+- **Author tutorial:** [Martin Fowler: Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) — Read reconstruction, temporal queries, external queries, and replay side effects.
+- **Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
+- **Example-led guide:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Trace concurrent-update anomalies and isolation boundaries with two local sessions.
 
 ## Practice
 
@@ -50,3 +60,4 @@ Explain command acceptance separately from read-model visibility and demonstrate
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

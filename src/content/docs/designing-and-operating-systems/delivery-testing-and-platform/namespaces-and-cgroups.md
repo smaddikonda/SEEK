@@ -31,9 +31,19 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Linux man-pages: namespaces(7)](https://man7.org/linux/man-pages/man7/namespaces.7.html) — Study namespace-scoped views and types; namespace isolation is not an independent guest kernel. <a class="resource-details" href="/start-here/resource-catalog/#dpe-namespaces" aria-label="Resource details for Linux man-pages: namespaces(7)">Resource details</a>
-- **Complementary:** [Linux man-pages: cgroups(7)](https://man7.org/linux/man-pages/man7/cgroups.7.html) — Study resource organization, accounting, and control; behavior depends on hierarchy, kernel, and runtime configuration. <a class="resource-details" href="/start-here/resource-catalog/#dpe-cgroups" aria-label="Resource details for Linux man-pages: cgroups(7)">Resource details</a>
-- **Complementary:** [Docker Engine: Security](https://docs.docker.com/engine/security/) — Study kernel isolation, capabilities, daemon authority, and security profiles; verify effective deployed settings. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-security" aria-label="Resource details for Docker Engine: Security">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: What is a container?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/) — Short comparison with virtual machines.
+- **Guide:** [Docker: Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/) — CPU and memory accounting, limits, and failure.
+- **Guide:** [Docker: Docker security](https://docs.docker.com/engine/security/) — Shared kernel, daemon authority, and capabilities.
+- **Guide:** [Docker: Rootless mode](https://docs.docker.com/engine/security/rootless/) — Differentiate runtime authority from application UID.
+- **Guide:** [Kubernetes: Configure security context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) — Try non-root identity, capabilities, and filesystem controls.
+- **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=656s) — Watch 10:56–23:53: containers and the VM comparison. Current runtime details may differ.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=6376s) — Watch 1:46:16–2:01:52: Kubernetes namespace scope. Kernel namespaces and security isolation require the separate guides.
+- **YouTube video:** [Liz Rice: Containers from scratch](https://www.youtube.com/watch?v=8fi7uSYlOdc) — A live coding explanation of kernel isolation; prerequisites: basic Go and Linux.
+- **Further reading:** [Linux man-pages: namespaces(7)](https://man7.org/linux/man-pages/man7/namespaces.7.html) — Study namespace-scoped views and types; namespace isolation is not an independent guest kernel. <a class="resource-details" href="/start-here/resource-catalog/#dpe-namespaces" aria-label="Resource details for Linux man-pages: namespaces(7)">Resource details</a>
+- **Further reading:** [Linux man-pages: cgroups(7)](https://man7.org/linux/man-pages/man7/cgroups.7.html) — Study resource organization, accounting, and control; behavior depends on hierarchy, kernel, and runtime configuration. <a class="resource-details" href="/start-here/resource-catalog/#dpe-cgroups" aria-label="Resource details for Linux man-pages: cgroups(7)">Resource details</a>
 
 ## Practice
 
@@ -52,3 +62,4 @@ Explain the actual kernel-enforced boundaries and resource controls of a contain
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

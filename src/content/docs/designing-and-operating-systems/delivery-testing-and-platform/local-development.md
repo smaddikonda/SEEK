@@ -29,7 +29,17 @@ A fast local path helps engineers discover problems early when its limits are ex
 
 ## Learn
 
-- **Primary:** [Docker Compose: Introduction](https://docs.docker.com/compose/) — Study multi-service declarations, configuration, networking, and lifecycle; local composition is not proof of production equivalence. <a class="resource-details" href="/start-here/resource-catalog/#dpe-compose" aria-label="Resource details for Docker Compose: Introduction">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: Compose quickstart](https://docs.docker.com/compose/gettingstarted/) — Build a small multi-service development environment.
+- **Guide:** [Docker: Control startup order](https://docs.docker.com/compose/how-tos/startup-order/) — Readiness differs from process start; add health checks.
+- **Guide:** [Docker: Develop with containers](https://docs.docker.com/get-started/workshop/06_bind_mounts/) — Practice a local edit/reload loop.
+- **Guide:** [Docker: Sharing local files](https://docs.docker.com/get-started/docker-concepts/running-containers/sharing-local-files/) — Bind mounts and file permissions.
+- **Guide:** [Docker: Persisting container data](https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/) — Hands-on named-volume lifecycle.
+- **Guide:** [Playwright: Isolation](https://playwright.dev/docs/browser-contexts) — Separate browser state between tests.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=5389s) — Watch 1:29:49–1:42:02: coordinate local services with Compose. Follow current Compose syntax.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
+- **Further reading:** [Docker Compose: Introduction](https://docs.docker.com/compose/) — Study multi-service declarations, configuration, networking, and lifecycle; local composition is not proof of production equivalence. <a class="resource-details" href="/start-here/resource-catalog/#dpe-compose" aria-label="Resource details for Docker Compose: Introduction">Resource details</a>
 
 ## Practice
 
@@ -48,3 +58,4 @@ Enable a new contributor to start, inspect, test, and reset the environment whil
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

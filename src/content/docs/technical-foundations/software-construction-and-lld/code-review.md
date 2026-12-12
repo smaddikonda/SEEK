@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/) — Review design, functionality, complexity, tests, and clarity. <a class="resource-details" href="/start-here/resource-catalog/#review-google" aria-label="Resource details for Google Engineering Practices: Code Review">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Practical guide:** [Google Engineering Practices: What to Look for in a Code Review](https://google.github.io/eng-practices/review/reviewer/looking-for.html) — Use design, function, complexity, tests, naming, and documentation as a review checklist.
+- **Practical guide:** [Google Engineering Practices: Writing Review Comments](https://google.github.io/eng-practices/review/reviewer/comments.html) — Distinguish blocking issues from preferences and explain reasons constructively.
+- **Practical guide:** [Google Engineering Practices: Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html) — Choose change boundaries that reviewers can understand and verify.
+- **Practical guide:** [Google Engineering Practices: Handling Pushback in Code Reviews](https://google.github.io/eng-practices/review/reviewer/pushback.html) — Resolve disagreements using evidence, standards, and escalation when necessary.
+- **Practical guide:** [Google Engineering Practices: CL Descriptions](https://google.github.io/eng-practices/review/developer/cl-descriptions.html) — Explain the problem, implementation, and reviewer context in a durable change description.
+- **YouTube video:** [Trisha Gee: Better Code Reviews in 6 Simple Steps](https://www.youtube.com/watch?v=d9_fweNDjKw) — Focus on review scope, communication, and actionable feedback.
+- **Original article:** [Martin Fowler: Refinement Code Review](https://martinfowler.com/bliki/RefinementCodeReview.html) — Compare review workflows and incremental design improvement.
+- **YouTube conference talk:** [Sandi Metz: All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE) — Follow the Gilded Rose refactoring and examine the cost of conditional logic and speculative abstraction.
+
+- **Reference:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/) — Review design, functionality, complexity, tests, and clarity. <a class="resource-details" href="/start-here/resource-catalog/#review-google" aria-label="Resource details for Google Engineering Practices: Code Review">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Identify material issues, explain their consequences, and make feedback actionab
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

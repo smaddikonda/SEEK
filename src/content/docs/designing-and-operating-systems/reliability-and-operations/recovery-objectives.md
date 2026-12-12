@@ -29,8 +29,17 @@ Clear objectives determine which protection strategy is sufficient and what a re
 
 ## Learn
 
-- **Primary:** [AWS Well-Architected: Define recovery objectives for downtime and data loss](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Study independent RPO/RTO targets and scenario-specific scope; targets need measured recovery evidence. <a class="resource-details" href="/start-here/resource-catalog/#hro-recovery-goals" aria-label="Resource details for AWS Well-Architected: Define recovery objectives for downtime and data loss">Resource details</a>
-- **Complementary:** [AWS: Disaster Recovery of Workloads on AWS](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) — Compare recovery strategies, objectives, dependencies, and exercises; AWS-specific mechanisms illustrate broader patterns. <a class="resource-details" href="/start-here/resource-catalog/#hro-dr-cloud" aria-label="Resource details for AWS: Disaster Recovery of Workloads on AWS">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
+- **Guide:** [AWS Well-Architected: Use defined recovery strategies](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp02.html) — Compare recovery strategies against objectives.
+- **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
+- **Guide:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — WAL chain, recovery point, and restore prerequisites.
+- **Guide:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Choose one backup method and perform its matching restore.
+- **Open book chapter:** [Google SRE: Data Integrity: What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Consistency checks and recovery evidence.
+- **YouTube video:** [AWS: RPO and RTO Explained](https://www.youtube.com/watch?v=rD3nBaS3OG4) — A one-minute whiteboard distinction between data loss and downtime.
+- **YouTube video:** [AWS Events: Disaster Recovery of Workloads on AWS](https://www.youtube.com/watch?v=cJZw5mrxryA) — Select recovery objectives and strategy comparison; cloud mechanisms illustrate general tradeoffs.
+- **Further reading:** [AWS: Disaster Recovery of Workloads on AWS](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) — Compare recovery strategies, objectives, dependencies, and exercises; AWS-specific mechanisms illustrate broader patterns. <a class="resource-details" href="/start-here/resource-catalog/#hro-dr-cloud" aria-label="Resource details for AWS: Disaster Recovery of Workloads on AWS">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Write scenario-specific recovery objectives and map each to a measurable, end-to
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

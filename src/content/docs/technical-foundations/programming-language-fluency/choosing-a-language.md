@@ -31,8 +31,19 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Dev.java: General Tutorials](https://dev.java/learn/) — Find language and standard-library material by your actual gaps. <a class="resource-details" href="/start-here/resource-catalog/#language-map" aria-label="Resource details for Dev.java: General Tutorials">Resource details</a>
-- **Complementary:** [Amazon: Software Development Interview Topics](https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/software-development-topics) — Identify language and environment preparation questions. <a class="resource-details" href="/start-here/resource-catalog/#interview-topics" aria-label="Resource details for Amazon: Software Development Interview Topics">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **University reading:** [MIT Software Construction: Static Checking](https://web.mit.edu/6.031/www/sp21/classes/01-static-checking/) — Compare static checks, runtime checks, and the limits of type guarantees.
+- **Tutorial:** [TypeScript Handbook: The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) — Refresh inference, explicit types, compiler options, and emitted JavaScript.
+- **Hands-on tutorial:** [Python Tutorial: An Informal Introduction](https://docs.python.org/3/tutorial/introduction.html) — Refresh numbers, strings, and lists before selecting deeper chapters.
+- **Interactive tutorial:** [A Tour of Go: Methods and Interfaces](https://go.dev/tour/methods/1) — Compare methods, interfaces, and error idioms through runnable examples.
+- **Learning guide:** [Dev.java: The Core JDK Tools](https://dev.java/learn/jvm/core-tools/) — Rehearse compilation and execution outside an IDE; check JDK/version constraints.
+- **Hands-on article:** [Go Blog: Pipelines and Cancellation](https://go.dev/blog/pipelines) — Implement channels, fan-out/fan-in, cancellation, and bounded parallel work.
+- **YouTube conference talk:** [Devoxx: Java Generics — Past, Present and Futurit](https://www.youtube.com/watch?v=LEAoMMEIUXk) — Watch the generics and erasure explanation; the future-feature discussion is historical, not a current roadmap.
+- **YouTube video:** [Let’s Get Rusty: Understanding Ownership in Rust](https://www.youtube.com/watch?v=VFIOSWy93H0) — Watch scope and allocation, then references and borrowing; Rust syntax is introduced in the lesson.
+
+- **Reference:** [Dev.java: General Tutorials](https://dev.java/learn/) — Find language and standard-library material by your actual gaps. <a class="resource-details" href="/start-here/resource-catalog/#language-map" aria-label="Resource details for Dev.java: General Tutorials">Resource details</a>
+- **Further reading:** [Amazon: Software Development Interview Topics](https://amazon.jobs/content/en-gb/how-we-hire/interview-prep/software-development-topics) — Identify language and environment preparation questions. <a class="resource-details" href="/start-here/resource-catalog/#interview-topics" aria-label="Resource details for Amazon: Software Development Interview Topics">Resource details</a>
 
 ## Practice
 
@@ -51,3 +62,4 @@ Defend a choice using concrete constraints and identify gaps to close rather tha
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._
+

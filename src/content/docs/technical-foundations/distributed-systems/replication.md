@@ -29,7 +29,17 @@ Copies improve some failure outcomes only when acknowledgement, conflict, and fa
 
 ## Learn
 
-- **Primary:** [etcd: API Guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — A concrete example of ordering, durability, and consistency scope in a replicated service; guarantees are etcd-specific. <a class="resource-details" href="/start-here/resource-catalog/#ds-replication" aria-label="Resource details for etcd: API Guarantees">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
+- **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
+- **University notes, selected sections:** [Cambridge: Replication and quorums](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=48) — Read section 5 and work through the remote-state and quorum examples.
+- **Author engineering article:** [Werner Vogels: Eventually Consistent](https://www.allthingsdistributed.com/2008/12/eventually_consistent.html) — Compare client-centric consistency guarantees, inconsistency windows, and availability tradeoffs through the original production perspective.
+- **Scoped design guide:** [Confluent: Kafka replication](https://docs.confluent.io/kafka/design/replication.html) — Read leaders, followers, ISR, high watermarks, and failure cases.
+- **Short model guide:** [Jepsen: Linearizability](https://jepsen.io/consistency/models/linearizable) — Check real-time ordering and examples of allowed and disallowed histories.
+- **Short model guide:** [Jepsen: Causal Consistency](https://jepsen.io/consistency/models/causal) — Trace causally related operations and concurrent updates.
+- **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
 
 ## Practice
 
@@ -48,3 +58,4 @@ Explain the guarantees of a replicated write through failure, promotion, and sub
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+
