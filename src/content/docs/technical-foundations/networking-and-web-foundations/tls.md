@@ -1,0 +1,55 @@
+---
+title: "TLS"
+description: "A field guide to TLS."
+sidebar:
+  order: 3
+---
+
+## Definition
+
+Transport Layer Security protects communication between endpoints by authenticating peers and providing confidentiality and integrity. In typical HTTPS, the server presents a certificate, the client validates its chain and hostname, and the handshake establishes keys for encrypted communication. Mutual TLS additionally authenticates the client with a certificate.
+
+TLS protection ends where the TLS connection terminates. If a load balancer decrypts a request and forwards plaintext, that second hop needs its own security decision. Certificate validation, private-key handling, renewal, and protocol configuration are operational responsibilities, not properties supplied by encryption alone.
+
+TLS 1.3 simplifies the handshake compared with older versions. Session resumption can reduce setup cost, while early data has replay considerations. TLS does not replace application authorization, input validation, or protection of stored data.
+
+## Why it matters
+
+Certificate outages and incorrect trust boundaries can break otherwise healthy services or expose traffic.
+
+## What to know
+
+- [ ] Certificate chains, trust stores, hostname validation, expiration, and renewal
+- [ ] Handshake, key agreement, forward secrecy, TLS 1.2 versus 1.3
+- [ ] SNI and ALPN; HTTP negotiation and shared endpoints
+- [ ] TLS termination, re-encryption, mutual TLS, and private-key custody
+- [ ] Resumption and early-data replay; why disabling validation is unsafe
+
+## Depth and priority
+
+**Depth:** Apply. **Priority:** Core for this track. **Prerequisites:** TCP and UDP; public-key cryptography at a conceptual level.
+
+Use the checklist to find gaps, then practice at the stated depth. Protocol internals beyond the checklist are optional unless your role needs them.
+
+## Learn
+
+- **Primary:** [RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/rfc/rfc8446) — TLS 1.3 handshake and security properties. <a class="resource-details" href="/start-here/resource-catalog/#net-tls-doc" aria-label="Resource details for RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3">Resource details</a>
+- **Complementary:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — A visual introduction to HTTPS and TLS. <a class="resource-details" href="/start-here/resource-catalog/#net-tls-video" aria-label="Resource details for ByteByteGo: SSL, TLS, HTTPS Explained">Resource details</a>
+
+## Practice
+
+- Inspect a public endpoint with openssl s_client or browser security tools. Identify the hostname, issuer, chain, expiration, and negotiated protocol.
+- Draw browser-to-edge-to-origin TLS boundaries. Specify which identity is checked at each hop and who renews each certificate.
+- Design a certificate rotation with overlapping validity, monitoring, and rollback. Include a client with an outdated trust store.
+
+## Readiness check
+
+Diagnose hostname mismatch, expired certificate, and untrusted issuer errors without disabling certificate validation.
+
+## Related topics
+
+[DNS](/technical-foundations/networking-and-web-foundations/dns/) · [Proxies](/technical-foundations/networking-and-web-foundations/proxies/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+
+[Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
+
+_Resources reviewed: December 12, 2026._

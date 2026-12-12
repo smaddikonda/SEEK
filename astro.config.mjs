@@ -163,7 +163,31 @@ export default defineConfig({
       "technical-foundations/cs-and-runtime-fundamentals/debugging"
     ]
   },
-  "technical-foundations/networking-and-web-foundations",
+  {
+    label: "Networking and web foundations",
+    collapsed: true,
+    items: [
+      { label: "Overview", slug: "technical-foundations/networking-and-web-foundations" },
+      "technical-foundations/networking-and-web-foundations/dns",
+      "technical-foundations/networking-and-web-foundations/tcp-and-udp",
+      "technical-foundations/networking-and-web-foundations/tls",
+      "technical-foundations/networking-and-web-foundations/http-semantics-and-versions",
+      "technical-foundations/networking-and-web-foundations/connection-management",
+      "technical-foundations/networking-and-web-foundations/proxies",
+      "technical-foundations/networking-and-web-foundations/load-balancing",
+      "technical-foundations/networking-and-web-foundations/cdns",
+      "technical-foundations/networking-and-web-foundations/caching-semantics",
+      "technical-foundations/networking-and-web-foundations/cookies-and-sessions",
+      "technical-foundations/networking-and-web-foundations/websockets",
+      "technical-foundations/networking-and-web-foundations/server-sent-events",
+      "technical-foundations/networking-and-web-foundations/rpc",
+      "technical-foundations/networking-and-web-foundations/serialization",
+      "technical-foundations/networking-and-web-foundations/timeouts",
+      "technical-foundations/networking-and-web-foundations/connection-pooling",
+      "technical-foundations/networking-and-web-foundations/network-failures",
+      "technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle",
+    ],
+  },
   "technical-foundations/databases-and-storage",
   "technical-foundations/distributed-systems"
 ]
