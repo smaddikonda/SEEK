@@ -1,11 +1,19 @@
 ---
 title: How to use this book
-description: Audience, scope, and how the seven parts fit together.
+description: What the book is, who it is for, why it exists, and how it is organized.
 sidebar:
   order: 0
 ---
 
-## Who this is for
+## What it is
+
+SEEK, Software Engineer’s Essential Knowledge, is a free and open source field guide to the concepts software engineers run into while building and running software. It is organized into tracks for exploration and self-assessment.
+
+It is a guide to resources, not a content repository. Each concept gets a short, high-level definition, a note on why it matters, and links to the best places to learn it in depth. The learning itself happens in those resources: official documentation, papers, books, and courses.
+
+Choose the areas relevant to your work and interests. Breadth of coverage does not mean every engineer needs the same depth in every topic.
+
+## Who it is for
 
 Software engineering practitioners at every level, from early-career engineers to Principal and beyond. Your seniority or years of experience don't matter; what matters is what you want from the book:
 
@@ -17,25 +25,27 @@ Software engineering practitioners at every level, from early-career engineers t
 
 Every track works at any level. Start with the topics that match your goals, and go as deep as they warrant.
 
-## What it is
+## Why I wrote this book
 
-A compendium of the concepts software engineers run into while building and running software, organized into tracks for exploration and self-assessment.
+I started this while planning my own preparation for senior-level engineering interviews. The material I needed already existed: papers, textbooks, documentation, courses, and good writing from working engineers. The hard part was knowing which concepts to cover, how they connect, and where the best explanation of each one lives.
 
-It is a guide to resources, not a content repository. Each concept gets a short, high-level definition, a note on why it matters, and links to the best places to learn it in depth. The learning itself happens in those resources: official documentation, papers, books, and courses.
+As the map grew, it turned out to be useful beyond interviews. The same list helps when you want to refresh a rusty fundamental, find the gap between where you are and the next level, or learn something new for the pleasure of it. So I wrote it as a map of concepts with the best resources attached, and made it free for anyone to use.
 
-Choose the areas relevant to your work and interests. Breadth of coverage does not mean every engineer needs the same depth in every topic.
+## The seven parts
 
-## Seven parts
+The book has seven parts. See [Tracks](/start-here/tracks/) for the complete list of tracks and for roadmaps by role and goal.
 
-| Part | Purpose |
+| Part | What it contains |
 |---|---|
-| Start Here | Understand role expectations, assess readiness, choose a path |
-| Technical Foundations | Coding, computer science, databases, data platforms, networking, concurrency |
-| Designing and Operating Systems | Architecture, reliability, security, performance, delivery |
-| Technical Leadership | Evidence of judgment, execution, influence, and impact |
-| Specialization Paths | AI engineering, frontend engineering, language refreshers, role-specific depth |
-| Practice and Job Search | Turning knowledge into interview performance, running the search |
+| Start Here | How the book works, the [Tracks](/start-here/tracks/) page, and the [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) track for choosing a target and planning your study |
+| Technical Foundations | [Coding and problem solving](/technical-foundations/coding-and-problem-solving/), [programming language fluency](/technical-foundations/programming-language-fluency/), [software construction and low-level design](/technical-foundations/software-construction-and-lld/), [computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/), [networking and web foundations](/technical-foundations/networking-and-web-foundations/), [databases, storage, and data platforms](/technical-foundations/databases-and-storage/), and [distributed systems](/technical-foundations/distributed-systems/) |
+| Designing and Operating Systems | [High-level system design](/designing-and-operating-systems/high-level-system-design/), [reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), [performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), [security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) |
+| Technical Leadership | [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/), [technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/), and [communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) |
+| Specialization Paths | [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/), [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/), and refreshers for [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), and [JavaScript](/specialization-paths/javascript-refresher/) |
+| Practice and Job Search | [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/), [job search and role selection](/practice-and-job-search/job-search-and-role-selection/), and [templates](/practice-and-job-search/templates/) for stories, project deep dives, error logs, and study plans |
 | Further Reading | [Foundational papers](/further-reading/foundational-papers/) and [engineering case studies](/further-reading/engineering-case-studies/), grouped by subject |
+
+Two reference pages sit alongside the parts. The [resource catalog](/start-here/resource-catalog/) records the format, length, and prerequisites of each learning link, and the [contributing page](/start-here/contributing/) explains how to suggest topics and resources.
 
 ## Three dimensions of understanding
 
@@ -45,4 +55,8 @@ Choose the areas relevant to your work and interests. Breadth of coverage does n
 
 Reading supports conceptual understanding. Practice and real projects help you develop ability and gather experience evidence. Assess all three separately.
 
-See [Preparation paths](/start-here/paths/) to choose a route.
+## About me
+
+I’m Sai Maddikonda, a software engineer with more than nine years of experience building across the stack, with a focus on distributed systems, cloud applications, and, more recently, AI. Outside of software, I write, follow world affairs, and explore ideas across disciplines.
+
+You can find more about me and my work at [smaddikonda.com](https://www.smaddikonda.com/).

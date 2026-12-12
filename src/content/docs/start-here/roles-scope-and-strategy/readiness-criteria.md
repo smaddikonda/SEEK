@@ -9,7 +9,7 @@ sidebar:
 
 Readiness criteria are observable results that show you can perform in the situations you will face. Reading a topic improves only your knowledge. Readiness needs evidence of independent application, timed performance, and clear communication.
 
-Write the criteria before you measure yourself, per area. For coding, that may be reaching correct, tested solutions on unfamiliar problems within the round time. For design, completing several unfamiliar designs, prioritizing the hard parts, and handling follow-ups without a memorized architecture. For leadership, giving specific stories that stay coherent when probed. For communication, explaining your work at several levels of detail. The Preparation paths page lists proposed gates of this kind.
+Write the criteria before you measure yourself, per area. For coding, that may be reaching correct, tested solutions on unfamiliar problems within the round time. For design, completing several unfamiliar designs, prioritizing the hard parts, and handling follow-ups without a memorized architecture. For leadership, giving specific stories that stay coherent when probed. For communication, explaining your work at several levels of detail. The Tracks page lists proposed gates of this kind.
 
 Use several signals together: timed practice, mock interviews with feedback, and a review of your error log for recurring weaknesses. Consistency matters more than one good result, so look for stable performance across different problems and different interviewers.
 
@@ -32,7 +32,7 @@ Deciding when to start interviewing and avoiding both premature applications and
 
 ## Learn
 
-- **Primary:** [Preparation paths](/start-here/paths/) — The readiness scorecard lists proposed evidence for each area.
+- **Primary:** [Tracks](/start-here/tracks/) — The readiness scorecard lists proposed evidence for each area.
 - **Complementary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Re-rate yourself against your criteria after a block of practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 
 ## Practice

@@ -1,0 +1,331 @@
+---
+title: Tracks
+description: Every track in the book, and step-by-step roadmaps for common roles and goals.
+sidebar:
+  order: 2
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+A track is a group of related topics on one subject. Each track has an overview that lists its topics, and each topic has a definition, resources, practice, and a readiness check. Read a track on its own, or follow a [roadmap](#role-based-roadmaps) that puts several tracks in a sensible order.
+
+## All tracks
+
+### Start here
+
+- [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/): What the level you are targeting expects, and how to plan preparation around it.
+
+### Technical foundations
+
+- [Coding and problem solving](/technical-foundations/coding-and-problem-solving/): Data structures, algorithms, and the habits that make solutions correct and explainable.
+- [Programming language fluency](/technical-foundations/programming-language-fluency/): Using a language confidently to build, reason about, and debug software.
+- [Software construction and low-level design](/technical-foundations/software-construction-and-lld/): Turning requirements into clean, testable, extensible code.
+- [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/): What happens beneath frameworks and cloud services.
+- [Networking and web foundations](/technical-foundations/networking-and-web-foundations/): Understand, measure, and troubleshoot the path from browser to backend.
+- [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/): Model, query, store, move, and govern data with explicit correctness and recovery guarantees.
+- [Distributed systems](/technical-foundations/distributed-systems/): Reason about partial failure, agreement, event-driven workflows, and messaging guarantees.
+
+### Designing and operating systems
+
+- [High-level system design](/designing-and-operating-systems/high-level-system-design/): Produce and defend a practical architecture from requirements, evidence, and explicit tradeoffs.
+- [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/): Set user-centered goals, diagnose incidents, protect capacity, and verify production recovery.
+- [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/): Measure useful performance, locate bottlenecks, and defend efficiency tradeoffs.
+- [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/): Reason about identity, authority, trust boundaries, data protection, and secure recovery.
+- [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/): Build trustworthy artifacts, test useful behavior, deliver safely, and operate developer platforms.
+
+### Technical leadership
+
+- [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/): Working with others to make sound decisions, deliver outcomes, and improve engineering practice.
+- [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/): Setting direction across systems and teams.
+- [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/): Explaining the same work at several levels of detail.
+
+### Specialization paths
+
+- [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/): Production AI engineering: quality, reliability, security, and cost.
+- [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/): Building interfaces that are accessible, reliable, responsive, and maintainable.
+- [Java refresher](/specialization-paths/java-refresher/): A language refresher for readers who work in Java.
+- [Python refresher](/specialization-paths/python-refresher/): A language refresher for readers who work in Python.
+- [JavaScript refresher](/specialization-paths/javascript-refresher/): A language refresher for readers who work in JavaScript or TypeScript.
+
+### Practice and job search
+
+- [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/): Converting knowledge into interview performance.
+- [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/): Running an effective search and choosing well.
+- [Templates](/practice-and-job-search/templates/): Story bank, project deep dive, error log, and study plan templates.
+
+### Further reading
+
+- [Further reading](/further-reading/): Foundational papers and engineering case studies, grouped by subject.
+
+## Role-based roadmaps
+
+Each roadmap is a suggested order through the tracks above. Take the one closest to your goal, skip stages you already know, and use the [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to decide where to spend time. Every stage ends with a short "done when" check so you can tell it is finished.
+
+- [Senior backend engineer](#senior-backend-engineer)
+- [Staff or Principal engineer](#staff-or-principal-engineer)
+- [Full-stack engineer](#full-stack-engineer)
+- [Frontend engineer](#frontend-engineer)
+- [AI application engineer](#ai-application-engineer)
+- [Urgent interview preparation](#urgent-interview-preparation)
+- [Maintaining readiness](#maintaining-readiness)
+
+<details class="path-accordion" id="senior-backend-engineer">
+<summary><h3 id="senior-backend-engineer-title">Senior backend engineer</h3></summary>
+
+For engineers building and running services who want a complete, well-rounded backend foundation.
+
+<Steps>
+
+1. **Orient.** Read [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) and take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
+
+   _Done when:_ you have a ranked list of gaps.
+
+2. **Core coding.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/). Use a language refresher ([Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/)) if yours needs it.
+
+   _Done when:_ you solve unseen problems from each family without looking up basic APIs.
+
+3. **Backend foundations.** Study [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/), [Networking and web foundations](/technical-foundations/networking-and-web-foundations/), [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/), and [Distributed systems](/technical-foundations/distributed-systems/).
+
+   _Done when:_ you can explain why a system behaves the way it does, not only name the component.
+
+4. **Design and operate.** Cover [Software construction and low-level design](/technical-foundations/software-construction-and-lld/), [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), and [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/).
+
+   _Done when:_ you can produce a complete design, name what fails first, and say how you would see it.
+
+5. **Secure and ship.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+
+   _Done when:_ you can describe how a change reaches production safely and how it is rolled back.
+
+6. **Show your work.** Read [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/), then write your stories and project deep dives with the [templates](/practice-and-job-search/templates/).
+
+   _Done when:_ your stories stay coherent under follow-up questions.
+
+7. **Practice.** Run mocks and timed rounds with [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/).
+
+   _Done when:_ your results meet your own [readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/) on repeated attempts.
+
+</Steps>
+
+</details>
+
+<details class="path-accordion" id="staff-or-principal-engineer">
+<summary><h3 id="staff-or-principal-engineer-title">Staff or Principal engineer</h3></summary>
+
+For experienced engineers who already hold the technical bar and want to show broader scope, direction, and influence.
+
+<Steps>
+
+1. **Orient on scope.** Read [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/), and [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+
+   _Done when:_ you can place your recent work at team or organization scope, with evidence.
+
+2. **Keep the technical bar.** Refresh [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) with [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/), then deepen [Distributed systems](/technical-foundations/distributed-systems/) and [High-level system design](/designing-and-operating-systems/high-level-system-design/).
+
+   _Done when:_ you solve unseen problems and designs within round time and defend the hardest decision.
+
+3. **Operate at scale.** Study [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+
+   _Done when:_ you can reason about failure, cost, and risk across several systems.
+
+4. **Direction and influence.** Work through [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) and [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/).
+
+   _Done when:_ you can describe a decision you shaped across teams, the alternatives, and the outcome.
+
+5. **Tell the story.** Prepare deep dives with [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and the [templates](/practice-and-job-search/templates/).
+
+   _Done when:_ you can explain one project at several levels of detail, including your own contribution and mistakes.
+
+6. **Calibrate and apply.** Use [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) and [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/).
+
+   _Done when:_ you have target roles matched to your actual scope and consistent mock results.
+
+</Steps>
+
+</details>
+
+<details class="path-accordion" id="full-stack-engineer">
+<summary><h3 id="full-stack-engineer-title">Full-stack engineer</h3></summary>
+
+For engineers who work across the browser and the backend and want depth on both sides.
+
+<Steps>
+
+1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) across front-end and back-end areas.
+
+   _Done when:_ you know which side is weaker.
+
+2. **Core coding.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/), with the [JavaScript refresher](/specialization-paths/javascript-refresher/) if relevant.
+
+   _Done when:_ you solve unseen problems in your chosen language.
+
+3. **The browser side.** Study [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/): browser behavior, application structure, accessibility, performance, and API integration.
+
+   _Done when:_ you can explain what the browser does between a request and a rendered, accessible page.
+
+4. **The request path.** Study [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) and [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/).
+
+   _Done when:_ you can trace one request from the browser to storage and back.
+
+5. **Design, secure, and ship.** Cover [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+
+   _Done when:_ you can design a complete feature across client, API, and data.
+
+6. **Show your work.** Read [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and practice with [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/).
+
+   _Done when:_ you can explain a full-stack project end to end.
+
+</Steps>
+
+</details>
+
+<details class="path-accordion" id="frontend-engineer">
+<summary><h3 id="frontend-engineer-title">Frontend engineer</h3></summary>
+
+For engineers who specialize in interfaces and want depth in the browser while keeping the fundamentals sharp.
+
+<Steps>
+
+1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
+
+   _Done when:_ you have a ranked list of gaps.
+
+2. **Frontend in depth.** Study [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) first and thoroughly.
+
+   _Done when:_ you can defend choices about structure, state, accessibility, and performance.
+
+3. **Language and coding.** Work through [Programming language fluency](/technical-foundations/programming-language-fluency/), the [JavaScript refresher](/specialization-paths/javascript-refresher/), and [Coding and problem solving](/technical-foundations/coding-and-problem-solving/).
+
+   _Done when:_ you solve unseen problems in JavaScript or TypeScript.
+
+4. **How the web works.** Study [Networking and web foundations](/technical-foundations/networking-and-web-foundations/).
+
+   _Done when:_ you can explain caching, connections, and failure from the browser's point of view.
+
+5. **Secure and ship.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+
+   _Done when:_ you can describe how a frontend change is tested, released, and rolled back.
+
+6. **Collaboration and communication.** Read [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/).
+
+   _Done when:_ you can describe how you worked with design, product, and backend teams.
+
+</Steps>
+
+</details>
+
+<details class="path-accordion" id="ai-application-engineer">
+<summary><h3 id="ai-application-engineer-title">AI application engineer</h3></summary>
+
+For engineers building products on language models who want production-grade reliability, security, and cost control.
+
+<Steps>
+
+1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
+
+   _Done when:_ you know your gaps in both general engineering and AI.
+
+2. **Core coding and language.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/), with the [Python refresher](/specialization-paths/python-refresher/) if relevant.
+
+   _Done when:_ you solve unseen problems in your chosen language.
+
+3. **Data and distributed foundations.** Study [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) and [Distributed systems](/technical-foundations/distributed-systems/).
+
+   _Done when:_ you can explain storage, search, queues, and retries that an AI workflow depends on.
+
+4. **AI engineering.** Study [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/): retrieval, tool use, evaluation, and agent workflows.
+
+   _Done when:_ you can say when an agent is appropriate and when a deterministic workflow is enough.
+
+5. **Make it safe and dependable.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), and [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/).
+
+   _Done when:_ you can defend your approach to evaluation, permissions, failure handling, latency, and cost.
+
+6. **Design and explain.** Cover [High-level system design](/designing-and-operating-systems/high-level-system-design/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/).
+
+   _Done when:_ you can present an AI system's architecture and its trade-offs.
+
+</Steps>
+
+</details>
+
+<script is:inline src="/paths-accordion.js"></script>
+
+## Urgent interview preparation
+
+For a loop that is a few weeks away. Narrow the scope, practice under realistic conditions, and postpone broad optional study. This is a planning estimate, not a promise of readiness.
+
+<Steps>
+
+1. **Week 1: Baseline and plan.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/), learn the [interview formats](/start-here/roles-scope-and-strategy/interview-formats/) for your target, and [prioritize](/start-here/roles-scope-and-strategy/preparation-prioritization/). Review language essentials in [Programming language fluency](/technical-foundations/programming-language-fluency/).
+
+   _Done when:_ you have a written plan with what you will leave out.
+
+2. **Week 2: Core coding patterns.** Work the Easy and Medium problems in [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) for arrays, hashing, two pointers, trees, graphs, and dynamic programming. Keep an error log.
+
+   _Done when:_ you solve unseen Medium problems in about 30 to 40 minutes.
+
+3. **Week 3: Design and stories.** Work six representative designs from [High-level system design](/designing-and-operating-systems/high-level-system-design/). Write eight stories and two project deep dives with [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and the [templates](/practice-and-job-search/templates/).
+
+   _Done when:_ you can deliver each design and story aloud within the time limit.
+
+4. **Week 4: Timed rounds and polish.** Run repeated [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/) and mock interviews from [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/). Re-solve what you missed.
+
+   _Done when:_ your last few mocks meet your own [readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/).
+
+</Steps>
+
+## Maintaining readiness
+
+For engineers who are not interviewing now but want to stay sharp and keep evidence of their work current.
+
+<Steps>
+
+1. **Weekly: practice.** Solve one or two problems from [Coding and problem solving](/technical-foundations/coding-and-problem-solving/), and re-solve one you missed earlier. Follow a simple [study schedule](/start-here/roles-scope-and-strategy/study-schedules/).
+
+   _Done when:_ the habit survives a busy month.
+
+2. **Monthly: one system.** Read an engineering case study or paper from [Further reading](/further-reading/), or design one system from [High-level system design](/designing-and-operating-systems/high-level-system-design/).
+
+   _Done when:_ you can explain what you learned in a few minutes.
+
+3. **Quarterly: reassess.** Repeat the [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) and update your [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+
+   _Done when:_ your gap list is current and the next quarter's focus is chosen.
+
+4. **Continuously: keep evidence.** Record accomplishments, decisions, and outcomes as they happen, using the story and deep-dive [templates](/practice-and-job-search/templates/).
+
+   _Done when:_ you could write a résumé or a promotion case from your notes in an afternoon.
+
+</Steps>
+
+## Reference 20-week interview plan
+
+At about 10-12 hours per week. This is a planning estimate, not a promise of readiness. Advance on demonstrated ability.
+
+| Phase | Weeks | Main work | Exit evidence |
+|---|---:|---|---|
+| Baseline | 1 | Coding diagnostics, design mock, behavioral mock, experience inventory | Ranked gaps, revised schedule |
+| Restore foundations | 2-4 | Language, core DSA, database and network review, first stories | Fluent basics; clear explanations of core patterns |
+| Build breadth | 5-8 | Trees, graphs, heaps, LLD, system-design fundamentals | Unseen problems solved independently; complete designs |
+| Develop depth | 9-12 | DP, concurrency, reliability, security, AI evaluation, deep dives | Defend tradeoffs under hard follow-ups |
+| Simulate interviews | 13-16 | Timed mixed rounds, unfamiliar designs, behavioral probing | Consistent performance across prompts |
+| Calibrate and apply | 17-20 | Full loops, targeted remediation, company preparation | Readiness gates met; materials aligned |
+
+A sustainable 12-hour week: coding 4, design and LLD 3, fundamentals/reliability/security/AI 2, leadership and articulation 1, mock and review 2. Start mocks in week one: early mocks diagnose, later mocks validate.
+
+## Readiness scorecard
+
+Track four dimensions per area: **knowledge, independent application, timed performance, communication.**
+
+| Area | Readiness evidence |
+|---|---|
+| Coding | On a recent set of unfamiliar problems, usually reach correct, tested solutions within round time |
+| Design | Complete several unfamiliar designs, prioritize hard parts, handle follow-ups without a memorized architecture |
+| LLD | Understandable, testable code that adapts to changed requirements |
+| Leadership | Specific stories that stay coherent under probing |
+| Reliability | Prioritized mitigation and investigation using evidence and customer impact |
+| AI | Defend evaluation, permissions, failure handling, latency, cost |
+| Communication | Explain your work clearly at multiple depths |
+| Overall | Consistent across at least two simulated loops, no recurring critical weakness |
+
+These are proposed project gates, not official company cutoffs.

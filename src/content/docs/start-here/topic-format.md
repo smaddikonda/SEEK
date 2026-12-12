@@ -23,7 +23,7 @@ How a topic page is meant to be used:
 
 > **Topic: Idempotency**
 >
-> - **Definition:** A broad explanation, at most 500 words. Other sections are outside this limit.
+> - **Definition:** A broad explanation of the concept.
 > - **Why it matters:** The engineering problems and decisions where it becomes relevant.
 > - **What to know:** A precise checklist of concepts.
 > - **Depth:** Explain, apply, implement, or defend.

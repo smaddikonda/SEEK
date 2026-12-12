@@ -9,7 +9,7 @@ Turning requirements into clean, testable, extensible code.
 
 ## How to use this track
 
-Use the topic pages to identify gaps, follow the external resources, and practice applying the concepts. Each definition stays below 500 words; checklists, learning links, and exercises sit outside that limit. Every topic includes three practice scenarios and a readiness check.
+Use the topic pages to identify gaps, follow the external resources, and practice applying the concepts. Every topic includes three practice scenarios and a readiness check.
 
 Core means foundational to this track, not expertise in every language or framework. Select a language for hands-on work and distinguish conceptual understanding, practical ability, and actual experience.
 

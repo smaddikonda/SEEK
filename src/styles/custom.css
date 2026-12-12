@@ -145,25 +145,11 @@
  .header .right-group .social-icons {
   display: none;
  }
- .mobile-preferences sf-theme-menu {
+ .mobile-preferences sf-theme-toggle {
   display: none;
  }
 }
 
-/* Space only track rows; nested topic lists keep Starlight's existing density. */
-.sidebar-content .top-level > li > details > ul > li:has(
- > details,
- > a:is(
-  [href^="/technical-foundations/"],
-  [href^="/designing-and-operating-systems/"],
-  [href^="/technical-leadership/"],
-  [href^="/specialization-paths/"],
-  [href^="/practice-and-job-search/interview-practice-and-calibration/"],
-  [href^="/practice-and-job-search/job-search-and-role-selection/"]
- )
-) {
- margin-block: 0.4rem;
-}
 
 /* Landing: outlined pill for the secondary hero action */
 .sl-link-button.minimal {
@@ -205,7 +191,7 @@
 	line-height: 1.45;
 }
 .sidebar-content .top-level > li + li {
-	margin-top: 1.25rem;
+	margin-top: 0.375rem;
 }
 
 /* Column widths: wider left navigation (20rem, was 18.75rem), narrower right "On this page" column (16.5rem). */
@@ -229,4 +215,265 @@
 			calc(var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sf-toc-width)) / 2)
 		);
 	}
+}
+
+/* Category labels in the sidebar: muted but readable, non-interactive, separated by rules */
+.sidebar-content .top-level > li:has(> a[data-sidebar-heading]),
+.sidebar-content .top-level > li:has(> .sidebar-heading) {
+	margin-top: 1.5rem;
+	border-top: 1px solid var(--sl-color-hairline);
+	padding-top: 1.25rem;
+}
+.sidebar-content a[data-sidebar-heading],
+.sidebar-content .sidebar-heading {
+	@apply pointer-events-none m-0 block cursor-default px-2 py-0 font-mono text-[0.8125rem] font-bold uppercase tracking-[0.14em];
+	color: var(--sl-color-gray-2);
+	background: none;
+}
+
+/* A rule also sets off the reference sections after the last category */
+.sidebar-content .top-level > li:has(> details a[href='/further-reading/']) {
+	margin-top: 1.5rem;
+	border-top: 1px solid var(--sl-color-hairline);
+	padding-top: 1.25rem;
+}
+
+/* Track and section names: readable sans-serif in sentence case, distinct from the mono category labels */
+.sidebar-content .top-level > li > details > summary .large,
+.sidebar-content .top-level > li > a.large:not([data-sidebar-heading]) {
+	font-family: var(--font-sans);
+	font-size: 1rem;
+	font-weight: 600;
+	letter-spacing: normal;
+	text-transform: none;
+}
+.sidebar-content .top-level > li > details > summary .large,
+.sidebar-content .top-level > li > a.large:not([data-sidebar-heading], [aria-current='page']) {
+	color: var(--sl-color-white);
+}
+
+/* Previous / next links: flat, quiet cards with a small arrow chip */
+.pagination-links {
+	gap: 0.75rem;
+}
+.pagination-links a {
+	@apply gap-4 rounded-xl border px-5 py-4 shadow-none transition-colors;
+	border-color: var(--sl-color-hairline);
+	background: transparent;
+}
+.pagination-links a:hover {
+	border-color: var(--sl-color-gray-3);
+	background: var(--sl-color-gray-6);
+}
+.pagination-links a > span {
+	@apply flex flex-col gap-1 font-mono text-xs uppercase tracking-widest;
+	color: var(--sl-color-gray-3);
+}
+.pagination-links a > span br {
+	display: none;
+}
+.pagination-links .link-title {
+	@apply text-[1.0625rem] font-semibold normal-case leading-snug tracking-normal;
+	font-family: var(--font-sans);
+	color: var(--sl-color-white);
+}
+.pagination-links svg {
+	@apply box-content size-5 rounded-full p-2 transition-all;
+	background: var(--sl-color-gray-6);
+	color: var(--sl-color-text);
+}
+.pagination-links a:hover svg {
+	background: var(--color-highlight);
+}
+:root[data-theme='light'] .pagination-links a:hover svg {
+	color: #171717;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.pagination-links a[rel='prev']:hover svg {
+		transform: translateX(-3px);
+	}
+	.pagination-links a[rel='next']:hover svg {
+		transform: translateX(3px);
+	}
+}
+
+/* Home hero: logo beside the name, and a tagline that is not squeezed into half the width */
+.hero-brand {
+	@apply inline-flex items-center gap-[0.3em];
+}
+.hero-brand img {
+	@apply m-0 size-[0.95em] rounded-[0.22em];
+}
+@media (min-width: 50rem) {
+	.hero {
+		grid-template-columns: 1fr;
+	}
+	.hero .copy > * {
+		max-width: none;
+	}
+}
+
+/* ---- Warm light theme: cream paper instead of cool gray ---- */
+:root[data-theme='light'] {
+	--sl-color-white: #1f1b14;
+	--sl-color-gray-1: #2a251c;
+	--sl-color-gray-2: #3b362c;
+	--sl-color-gray-3: #5c5546;
+	--sl-color-gray-4: #8a7f68;
+	--sl-color-gray-5: #ddd3bf;
+	--sl-color-gray-6: #f1e9da;
+	--sl-color-gray-7: #f6f0e4;
+	--sl-color-bg: #fbf7ef;
+	--sl-color-bg-nav: #f6f0e4;
+	--sl-color-bg-sidebar: #fbf7ef;
+	--sl-color-bg-inline-code: #f1e9da;
+	--sl-color-hairline: #e4dac6;
+	--sl-color-hairline-light: #ece3d1;
+	--sl-color-hairline-shade: #e4dac6;
+	--seek-card: #fffdf8;
+	--seek-ink: #1f1b14;
+}
+:root[data-theme='dark'] {
+	--seek-card: var(--sl-color-bg-nav);
+	--seek-ink: rgb(253 211 90 / 0.55);
+}
+
+/* ---- Tactile buttons: a firm border with a hard offset shadow that presses down ---- */
+.sl-link-button {
+	border: 1.5px solid var(--seek-ink);
+	box-shadow: 0 3px 0 var(--seek-ink);
+	transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.15s ease;
+}
+.sl-link-button:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 4px 0 var(--seek-ink);
+}
+.sl-link-button:active {
+	transform: translateY(2px);
+	box-shadow: 0 1px 0 var(--seek-ink);
+}
+.sl-link-button.minimal {
+	border-color: var(--seek-ink);
+}
+:root[data-theme='dark'] .sl-link-button.minimal {
+	border-color: var(--sl-color-gray-4);
+	box-shadow: 0 3px 0 var(--sl-color-gray-5);
+}
+.sl-link-button:focus-visible {
+	outline: 2px solid var(--sl-color-text-accent);
+	outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+	.sl-link-button,
+	.sl-link-button:hover,
+	.sl-link-button:active {
+		transform: none;
+		transition: none;
+	}
+}
+
+/* ---- Home page backdrop: warm glow with a faint isometric grid that fades out ---- */
+:root[data-has-hero] body::before {
+	content: '';
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	--grid: rgb(120 92 30 / 0.1);
+	background-image:
+		radial-gradient(48rem 26rem at 12% -6%, rgb(253 211 90 / 0.3), transparent 65%),
+		radial-gradient(40rem 22rem at 92% 4%, rgb(253 211 90 / 0.16), transparent 65%),
+		repeating-linear-gradient(30deg, var(--grid) 0 1px, transparent 1px 46px),
+		repeating-linear-gradient(-30deg, var(--grid) 0 1px, transparent 1px 46px);
+	-webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+	mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+}
+:root[data-has-hero][data-theme='dark'] body::before {
+	--grid: rgb(255 255 255 / 0.045);
+	background-image:
+		radial-gradient(48rem 26rem at 12% -6%, rgb(253 211 90 / 0.12), transparent 65%),
+		radial-gradient(40rem 22rem at 92% 4%, rgb(253 211 90 / 0.07), transparent 65%),
+		repeating-linear-gradient(30deg, var(--grid) 0 1px, transparent 1px 46px),
+		repeating-linear-gradient(-30deg, var(--grid) 0 1px, transparent 1px 46px);
+}
+.sl-link-button.primary,
+.sl-link-button.primary:hover {
+	border-color: var(--seek-ink);
+}
+
+/* Hero tagline: the acronym letters are larger so the expansion lines up with SEEK */
+.seek-initial {
+	@apply text-[1.55em] font-bold leading-none tracking-tight;
+	font-family: var(--font-heading);
+	color: var(--sl-color-white);
+}
+
+/* Sidebar chevrons sit before the label; single-page tracks line up with grouped ones */
+.sidebar-content summary {
+	flex-direction: row-reverse;
+	justify-content: flex-end;
+	gap: 0.25rem;
+}
+.sidebar-content summary .group-label {
+	flex: 1;
+	min-width: 0;
+}
+.sidebar-content .top-level > li > a.large:not([data-sidebar-heading]) {
+	padding-inline-start: calc(var(--sl-sidebar-item-padding-inline, 0.5rem) + 1.25rem + 0.25rem);
+}
+
+/* Topics under a track: indent so the guide line sits under the chevron and text clears the track label */
+.sidebar-content ul ul li {
+	margin-inline-start: 1.1rem;
+	padding-inline-start: 0.75rem;
+}
+
+/* Roadmap steps: highlight-colored numbers */
+.sl-steps > li::before {
+	background-color: var(--color-highlight);
+	color: #171717;
+	box-shadow: none;
+}
+:root[data-theme='dark'] .sl-steps > li::before {
+	color: #fff;
+}
+
+/* Tracks page: collapsible roadmap cards */
+.path-accordion {
+	@apply my-3 rounded-xl border bg-(--seek-card);
+	border-color: var(--sl-color-hairline);
+	scroll-margin-top: calc(var(--sl-nav-height) + 1rem);
+}
+.path-accordion[open] {
+	@apply shadow-[0_3px_0_var(--sl-color-gray-5)];
+}
+.path-accordion > summary {
+	@apply flex cursor-pointer list-none items-center gap-3 rounded-xl px-5 py-4;
+}
+.path-accordion > summary::-webkit-details-marker {
+	display: none;
+}
+.path-accordion > summary::before {
+	content: '';
+	@apply size-2 shrink-0 -rotate-45 border-b-2 border-r-2 transition-transform motion-reduce:transition-none;
+	border-color: var(--sl-color-gray-3);
+}
+.path-accordion[open] > summary::before {
+	@apply rotate-45;
+}
+.path-accordion > summary:hover {
+	background: var(--sl-color-gray-6);
+}
+.path-accordion > summary:focus-visible {
+	outline: 2px solid var(--sl-color-text-accent);
+	outline-offset: 2px;
+}
+.sl-markdown-content .path-accordion > summary > :is(h2, h3) {
+	@apply m-0 border-0 p-0 text-xl;
+}
+.path-accordion > :not(summary) {
+	@apply mx-5;
+}
+.path-accordion[open] > :last-child {
+	@apply mb-5;
 }

@@ -9,7 +9,7 @@ Data structures, algorithms, and the habits that make solutions correct and expl
 
 ## How to use this track
 
-Use the topic pages to learn a data structure or algorithm, then practice it on real problems. Each definition stays below 500 words; checklists, learning links, and exercises sit outside that limit.
+Use the topic pages to learn a data structure or algorithm, then practice it on real problems.
 
 The **Practice** section of each topic lists problems on [LeetCode](/start-here/resource-catalog/#leetcode-problems), grouped by difficulty: Easy, Medium, and Hard. Start with the Easy group to build the pattern, move to Medium to apply it, and use the Hard group to test depth. The lists total about 613 problem links across 29 topics, and some problems appear under more than one topic because they combine ideas. Problem numbers and difficulty labels follow LeetCode at the time of review and can change. The [NeetCode roadmap](/start-here/resource-catalog/#neetcode-roadmap) offers a complementary ordering of problems by pattern.
 
