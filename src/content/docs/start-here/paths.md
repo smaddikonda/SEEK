@@ -1,6 +1,6 @@
 ---
 title: Preparation paths
-description: Six routes through the same content, by role and urgency.
+description: Routes through the content by learning goal, role, and urgency.
 sidebar:
   order: 2
 ---
@@ -9,7 +9,8 @@ sidebar:
 |---|---|
 | Senior backend engineer | Coding, backend foundations, design, operations, delivery, leadership |
 | Staff/Principal engineer | Core technical bar plus strategy, cross-team influence, architecture evolution, deep dives |
-| Full-stack engineer | Core curriculum plus browser behavior, frontend architecture, accessibility, client performance, API integration |
+| Full-stack engineer | Core curriculum plus [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/): browser behavior, architecture, accessibility, performance, API integration |
+| Frontend engineer | Frontend track in depth, plus language fluency, networking, security, delivery, and technical leadership |
 | AI application engineer | Core curriculum plus retrieval, evaluation, agent workflows, security, inference economics |
 | Urgent interview preparation | Diagnostics, high-priority gaps, representative exercises, stories, mocks |
 | Maintaining readiness | Small recurring practice schedule and periodic reassessment |
@@ -20,7 +21,7 @@ Each path will list its track selection, topic priorities, and a weekly schedule
 
 Language essentials, core coding patterns, six representative designs, eight strong stories, two project deep dives, and repeated timed practice. Postpone broad optional study.
 
-## Reference 20-week plan
+## Reference 20-week interview plan
 
 At about 10-12 hours per week. This is a planning estimate, not a promise of readiness. Advance on demonstrated ability.
 
