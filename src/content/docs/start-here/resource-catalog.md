@@ -2148,7 +2148,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Remote calls and latency distributions |
 | Good for | Timeout selection, retry amplification, idempotency, and jitter. |
 | Scope | Production reasoning with AWS examples; choose values from your own latency and failure evidence. |
-| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) |
+| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-grpc-deadlines-doc"></a>
@@ -2199,7 +2199,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Remote calls and timeouts |
 | Good for | Independent failures, uncertainty, and distributed debugging. |
 | Scope | Conceptual production perspective; not a network-tool tutorial. |
-| Topics | [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) |
+| Topics | [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-lifecycle-doc"></a>
@@ -3151,7 +3151,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Events, ordering, and processing basics |
 | Good for | Batch versus streaming pipelines. |
 | Scope | Study event/processing time and watermarks; follow state and fault-tolerance guides for checkpoint and sink guarantees. |
-| Topics | [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) |
+| Topics | [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) · [Stream processing](/technical-foundations/distributed-systems/stream-processing/) · [Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-incremental-doc"></a>
@@ -3271,4 +3271,684 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Good for | Freshness, completeness, and cost. |
 | Scope | Concrete examples of scan estimates, query limits, and cost controls; pricing and billing modes are product-specific. |
 | Topics | [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-lamport"></a>
+
+## Leslie Lamport: Time, Clocks, and the Ordering of Events in a Distributed System
+
+[Open resource](https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/)
+
+| Field | Details |
+|---|---|
+| Type | Research paper |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Concurrency and message passing |
+| Good for | Clocks and ordering; Ordering guarantees. |
+| Scope | Read happens-before and logical-clock construction; distinguish causal implication from timestamp comparison. |
+| Topics | [Clocks and ordering](/technical-foundations/distributed-systems/clocks-and-ordering/) · [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-consistency"></a>
+
+## Jepsen: Consistency Models
+
+[Open resource](https://jepsen.io/consistency)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Transactions and concurrent histories |
+| Good for | Consistency models. |
+| Scope | Compare model definitions and allowed histories; use the linked model pages for precise guarantees. |
+| Topics | [Consistency models](/technical-foundations/distributed-systems/consistency-models/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-cap-video"></a>
+
+## ByteByteGo: CAP Theorem Simplified
+
+[Open resource](https://www.youtube.com/watch?v=BHqjEjzAicA)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–20 min with notes (editorial estimate) |
+| Prerequisites | Replication and partitions |
+| Good for | Consistency models. |
+| Scope | A visual introduction; pair with precise model definitions rather than treating CAP as a general choose-two product label. |
+| Topics | [Consistency models](/technical-foundations/distributed-systems/consistency-models/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-replication"></a>
+
+## etcd: API Guarantees
+
+[Open resource](https://etcd.io/docs/v3.6/learning/api_guarantees/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Consistency models and replicated state |
+| Good for | Replication. |
+| Scope | A concrete example of ordering, durability, and consistency scope in a replicated service; guarantees are etcd-specific. |
+| Topics | [Replication](/technical-foundations/distributed-systems/replication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-dynamo"></a>
+
+## Amazon: Dynamo — A Highly Available Key-value Store
+
+[Open resource](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Research paper |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Replication and consistency |
+| Good for | Quorums. |
+| Scope | Select replication, versioning, quorums, and failure handling; historical Dynamo is distinct from present-day DynamoDB. |
+| Topics | [Quorums](/technical-foundations/distributed-systems/quorums/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-raft"></a>
+
+## Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm
+
+[Open resource](https://raft.github.io/raft.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Research paper |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Quorums, replication, and failure assumptions |
+| Good for | Quorums; Consensus fundamentals; Split-brain behavior. |
+| Scope | Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. |
+| Topics | [Quorums](/technical-foundations/distributed-systems/quorums/) · [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/) · [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-raft-video"></a>
+
+## USENIX ATC '14: In Search of an Understandable Consensus Algorithm
+
+[Open resource](https://www.youtube.com/watch?v=no5Im1daS-o)
+
+| Field | Details |
+|---|---|
+| Type | Research conference video |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 30–45 min with notes (editorial estimate) |
+| Prerequisites | Replication and quorums |
+| Good for | Consensus fundamentals. |
+| Scope | Conference presentation by the original research team; pair the visual explanation with the extended paper. |
+| Topics | [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-etcd-election"></a>
+
+## etcd: Concurrency API
+
+[Open resource](https://etcd.io/docs/v3.6/dev-guide/api_concurrency_reference_v3/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | etcd leases, consensus, and ownership |
+| Good for | Leader election; Distributed coordination. |
+| Scope | Study lock and election operations, leases, and returned ownership keys; resource-side protection still needs an explicit design. |
+| Topics | [Leader election](/technical-foundations/distributed-systems/leader-election/) · [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-fencing"></a>
+
+## Martin Kleppmann: How to do distributed locking
+
+[Open resource](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Leases, timing, and external side effects |
+| Good for | Leader election; Split-brain behavior. |
+| Scope | Study paused clients, stale owners, and fencing; distinguish a safety argument from product-specific configuration advice. |
+| Topics | [Leader election](/technical-foundations/distributed-systems/leader-election/) · [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-etcd-api"></a>
+
+## etcd: Interacting with etcd
+
+[Open resource](https://etcd.io/docs/v3.6/dev-guide/interacting_v3/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Distributed coordination basics |
+| Good for | Distributed coordination. |
+| Scope | Study transactions, revisions, watches, leases, and compacted history; verify exact server/client behavior. |
+| Topics | [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-delivery"></a>
+
+## Confluent: Kafka Message Delivery Guarantees
+
+[Open resource](https://docs.confluent.io/kafka/design/delivery-semantics.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka records, offsets, and transactions |
+| Good for | Delivery semantics; Offsets, checkpointing, lag, and recovery; Duplicate processing and external side effects; Transactions and exactly-once boundaries. |
+| Scope | Study producer and consumer guarantees and Kafka transaction boundaries; external effects require separate protection. |
+| Topics | [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) · [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) · [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-rabbit-confirms"></a>
+
+## RabbitMQ: Consumer Acknowledgements and Publisher Confirms
+
+[Open resource](https://www.rabbitmq.com/docs/confirms)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Queue producers and consumers |
+| Good for | Delivery semantics. |
+| Scope | Separate publisher acceptance from consumer completion; includes redelivery, acknowledgement modes, and durability considerations. |
+| Topics | [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-idempotent"></a>
+
+## AWS Builders' Library: Making retries safe with idempotent APIs
+
+[Open resource](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Transactions and partial failure |
+| Good for | Idempotency; Deduplication; Reconciliation; Duplicate processing and external side effects. |
+| Scope | Study caller intent, stable identity, atomic outcome tracking, and duplicate requests; adapt retention to the actual replay horizon. |
+| Topics | [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-outbox"></a>
+
+## Microservices.io: Transactional Outbox
+
+[Open resource](https://microservices.io/patterns/data/transactional-outbox.html)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Local transactions and messaging |
+| Good for | Deduplication; Transactional outbox. |
+| Scope | Original pattern description covering atomic publication intent, relays, ordering, and duplicate handling. |
+| Topics | [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-postgres-2pc"></a>
+
+## PostgreSQL: Two-Phase Transactions
+
+[Open resource](https://www.postgresql.org/docs/current/two-phase.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Transactions and atomic commitment |
+| Good for | Distributed transactions. |
+| Scope | A concrete prepared-transaction mechanism for external transaction managers; not a recommendation to use prepared transactions for every workflow. |
+| Topics | [Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-spanner"></a>
+
+## Google Research: Spanner — Google's Globally-Distributed Database
+
+[Open resource](https://research.google/pubs/spanner-googles-globally-distributed-database/)
+
+| Field | Details |
+|---|---|
+| Type | Research paper |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Consensus and distributed transactions |
+| Good for | Distributed transactions. |
+| Scope | Select replication and transaction sections; distinguish this system's time and transaction assumptions from general databases. |
+| Topics | [Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-saga"></a>
+
+## Microsoft: Saga distributed transactions pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Local transactions and idempotency |
+| Good for | Sagas. |
+| Scope | Compare orchestration/choreography, compensations, and tradeoffs; adapt product examples to business semantics. |
+| Topics | [Sagas](/technical-foundations/distributed-systems/sagas/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-debezium-outbox"></a>
+
+## Debezium: Outbox Event Router
+
+[Open resource](https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | CDC and transactional outbox |
+| Good for | Transactional outbox. |
+| Scope | Study an outbox relay implementation, event IDs, routing, and schema choices; connector configuration is version-specific. |
+| Topics | [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-event-sourcing"></a>
+
+## Microsoft: Event Sourcing pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Domain modeling and event delivery |
+| Good for | Event sourcing. |
+| Scope | Study authoritative events, reconstruction, snapshots, evolution, and tradeoffs; compare with ordinary state storage. |
+| Topics | [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-cqrs"></a>
+
+## Microsoft: CQRS pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Domain models and consistency |
+| Good for | CQRS. |
+| Scope | Study separate read/write models, synchronization, and complexity; CQRS does not require physically separate stores. |
+| Topics | [CQRS](/technical-foundations/distributed-systems/cqrs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-flink-state"></a>
+
+## Apache Flink: Stateful Stream Processing
+
+[Open resource](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Streams, partitioning, and delivery semantics |
+| Good for | Stream processing. |
+| Scope | Study keyed state, recovery, checkpoints, and source/sink boundaries; exact support depends on connectors and version. |
+| Topics | [Stream processing](/technical-foundations/distributed-systems/stream-processing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-design"></a>
+
+## Apache Kafka: Design
+
+[Open resource](https://kafka.apache.org/44/design/design/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka fundamentals and replication |
+| Good for | Ordering guarantees; Kafka replication, acknowledgements, and durability; Per-partition versus global ordering. |
+| Scope | Select log, replication, partitioning, producer/consumer, and delivery sections; match documentation to the deployed version. |
+| Topics | [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/) · [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-reconcile"></a>
+
+## Google SRE: Data Integrity — What You Read Is What You Wrote
+
+[Open resource](https://sre.google/sre-book/data-integrity/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Data storage and recovery |
+| Good for | Reconciliation. |
+| Scope | Study end-to-end validation, integrity checks, and recovery; derive application-specific authority and repair rules. |
+| Topics | [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-overload"></a>
+
+## AWS Builders' Library: Using load shedding to avoid overload
+
+[Open resource](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Queues, latency, and capacity |
+| Good for | Overload and backpressure. |
+| Scope | Study admission, capacity signals, and overload recovery with bounded work; validate behavior under increasing offered load. |
+| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-load-shed"></a>
+
+## Google SRE: Handling Overload
+
+[Open resource](https://sre.google/sre-book/handling-overload/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service capacity and latency |
+| Good for | Overload and backpressure. |
+| Scope | Study resource exhaustion, load shedding, and practical capacity protection; policies depend on work priority and user impact. |
+| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-rabbit-queues"></a>
+
+## RabbitMQ: Queues
+
+[Open resource](https://www.rabbitmq.com/docs/queues)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Messaging basics |
+| Good for | Queues, publish–subscribe, and durable logs. |
+| Scope | Study queue lifecycle, consumers, acknowledgement, and message properties; queue behavior is product- and type-specific. |
+| Topics | [Queues, publish–subscribe, and durable logs](/technical-foundations/distributed-systems/messaging-patterns/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-intro"></a>
+
+## Apache Kafka: Introduction
+
+[Open resource](https://kafka.apache.org/intro)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Client/server and messaging basics |
+| Good for | Queues, publish–subscribe, and durable logs; Kafka brokers, topics, records, and partitions; Choosing a queue, log, or direct workflow. |
+| Scope | Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. |
+| Topics | [Queues, publish–subscribe, and durable logs](/technical-foundations/distributed-systems/messaging-patterns/) · [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/) · [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-video"></a>
+
+## Confluent: Apache Kafka Fundamentals
+
+[Open resource](https://www.youtube.com/watch?v=B5j3uNBH8X4)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 30–45 min with notes (editorial estimate) |
+| Prerequisites | Messaging and event basics |
+| Good for | Queues, publish–subscribe, and durable logs; Kafka brokers, topics, records, and partitions. |
+| Scope | An established Kafka educator's visual overview; this older course predates current KRaft deployments, so use current docs for architecture. |
+| Topics | [Queues, publish–subscribe, and durable logs](/technical-foundations/distributed-systems/messaging-patterns/) · [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-producer"></a>
+
+## Apache Kafka: Producer Configs
+
+[Open resource](https://kafka.apache.org/44/configuration/producer-configs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka producers and delivery semantics |
+| Good for | Kafka replication, acknowledgements, and durability; Kafka producers, batching, and idempotent writes; Per-partition versus global ordering; Hot partitions and throughput/latency tradeoffs. |
+| Scope | Study acks, idempotence, batching, compression, in-flight requests, and timeout interactions; defaults are version-specific. |
+| Topics | [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-fast-video"></a>
+
+## ByteByteGo: System Design — Why is Kafka fast?
+
+[Open resource](https://www.youtube.com/watch?v=UNUz1-msbOM)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–20 min with notes (editorial estimate) |
+| Prerequisites | Kafka log and producer basics |
+| Good for | Kafka producers, batching, and idempotent writes; Hot partitions and throughput/latency tradeoffs. |
+| Scope | A short visual explanation of batching and log-oriented I/O; performance claims require workload-specific measurement. |
+| Topics | [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-consumer"></a>
+
+## Apache Kafka: Consumer Configs
+
+[Open resource](https://kafka.apache.org/44/configuration/consumer-configs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka groups and offsets |
+| Good for | Consumer groups, assignment, and rebalancing; Offsets, checkpointing, lag, and recovery; Hot partitions and throughput/latency tradeoffs. |
+| Scope | Study group identity, commits, polling, isolation, and reset policies; protocol-specific options vary by client/version. |
+| Topics | [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/) · [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-groups"></a>
+
+## Apache Kafka: Consumer Rebalance Protocol
+
+[Open resource](https://kafka.apache.org/44/operations/consumer-rebalance-protocol/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka groups and partition ownership |
+| Good for | Consumer groups, assignment, and rebalancing. |
+| Scope | Concrete current-protocol documentation; compare with the exact server/client version rather than applying new protocol behavior to old clients. |
+| Topics | [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-transactions"></a>
+
+## Apache Kafka: KafkaProducer API
+
+[Open resource](https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/producer/KafkaProducer.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka producers, consumers, and local transactions |
+| Good for | Transactions and exactly-once boundaries. |
+| Scope | Study transactional lifecycle, sendOffsetsToTransaction, failure handling, and fencing; this link documents the 4.4 API. |
+| Topics | [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-compaction"></a>
+
+## Apache Kafka: Log Compaction
+
+[Open resource](https://kafka.apache.org/44/design/design/#log-compaction)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Partitions, offsets, and state restoration |
+| Good for | Retention, replay, compaction, and tombstones. |
+| Scope | Study keyed state, compaction guarantees, and tombstone retention within the design guide. |
+| Topics | [Retention, replay, compaction, and tombstones](/technical-foundations/distributed-systems/kafka-retention-and-compaction/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-kafka-topic-config"></a>
+
+## Apache Kafka: Topic Configs
+
+[Open resource](https://kafka.apache.org/44/configuration/topic-configs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka logs, replication, and recovery |
+| Good for | Retention, replay, compaction, and tombstones. |
+| Scope | Study retention, cleanup policies, delete retention, minimum ISR, and related limits; match settings to server version. |
+| Topics | [Retention, replay, compaction, and tombstones](/technical-foundations/distributed-systems/kafka-retention-and-compaction/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-schema-registry"></a>
+
+## Confluent: Schema Evolution and Compatibility
+
+[Open resource](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Serialization and schema evolution |
+| Good for | Event schemas and schema registries. |
+| Scope | Study compatibility modes, transitivity, subject scope, and format differences; registry acceptance does not establish business-semantic compatibility. |
+| Topics | [Event schemas and schema registries](/technical-foundations/distributed-systems/event-schemas-and-registries/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-flink-windows"></a>
+
+## Apache Flink: Windows
+
+[Open resource](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/operators/windows/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Event time and keyed state |
+| Good for | Event time, windows, watermarks, and late data. |
+| Scope | Study windows, triggers, allowed lateness, state cleanup, and side outputs using a selected example. |
+| Topics | [Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-connect-errors"></a>
+
+## Confluent: Kafka Connect Error Handling and Dead Letter Queues
+
+[Open resource](https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Kafka consumption and failure handling |
+| Good for | Dead-letter handling, poison records, and safe replay. |
+| Scope | A Kafka Connect example of error classification, tolerance, and dead letters; these settings are not a generic consumer API. |
+| Topics | [Dead-letter handling, poison records, and safe replay](/technical-foundations/distributed-systems/dead-letter-handling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-rabbit-dlx"></a>
+
+## RabbitMQ: Dead Letter Exchanges
+
+[Open resource](https://www.rabbitmq.com/docs/dlx)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Queues and acknowledgement semantics |
+| Good for | Dead-letter handling, poison records, and safe replay. |
+| Scope | Study routing, rejection/expiry, cycles, and safety limits; apply the guarantees of the actual queue type. |
+| Topics | [Dead-letter handling, poison records, and safe replay](/technical-foundations/distributed-systems/dead-letter-handling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="ds-queue-choice"></a>
+
+## AWS Compute Blog: Choosing between messaging services for serverless applications
+
+[Open resource](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free to read or watch; product hosting or optional services may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Queues, pub/sub, and application workflows |
+| Good for | Choosing a queue, log, or direct workflow. |
+| Scope | Compare messaging requirements through service examples; historical product details and limits need current verification. |
+| Topics | [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) |
 | Last reviewed | December 12, 2026 |
