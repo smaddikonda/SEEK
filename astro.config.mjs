@@ -312,10 +312,69 @@ export default defineConfig({
 ]
 			  },
 			  {
-			    "label": "Designing and Operating Systems", "items": [{ "autogenerate": {
-			      "directory": "designing-and-operating-systems"
-			    } }]
-			  },
+    label: "Designing and Operating Systems",
+    items: [
+      {
+        label: "High-level system design",
+        collapsed: true,
+        items: [
+          { label: "Overview", slug: "designing-and-operating-systems/high-level-system-design" },
+          "designing-and-operating-systems/high-level-system-design/requirements-clarification",
+          "designing-and-operating-systems/high-level-system-design/quality-attributes",
+          "designing-and-operating-systems/high-level-system-design/capacity-estimation",
+          "designing-and-operating-systems/high-level-system-design/apis",
+          "designing-and-operating-systems/high-level-system-design/data-models",
+          "designing-and-operating-systems/high-level-system-design/architecture-decomposition",
+          "designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows",
+          "designing-and-operating-systems/high-level-system-design/caching",
+          "designing-and-operating-systems/high-level-system-design/partitioning",
+          "designing-and-operating-systems/high-level-system-design/hot-spots",
+          "designing-and-operating-systems/high-level-system-design/fan-out",
+          "designing-and-operating-systems/high-level-system-design/queues-and-streams",
+          "designing-and-operating-systems/high-level-system-design/multi-tenancy",
+          "designing-and-operating-systems/high-level-system-design/geographic-distribution",
+          "designing-and-operating-systems/high-level-system-design/failure-analysis",
+          "designing-and-operating-systems/high-level-system-design/cost-analysis",
+          "designing-and-operating-systems/high-level-system-design/architecture-evolution",
+          "designing-and-operating-systems/high-level-system-design/migration-planning",
+          "designing-and-operating-systems/high-level-system-design/tradeoff-communication",
+          "designing-and-operating-systems/high-level-system-design/representative-design-exercises",
+        ],
+      },
+      {
+        label: "Reliability and production operations",
+        collapsed: true,
+        items: [
+          { label: "Overview", slug: "designing-and-operating-systems/reliability-and-operations" },
+          "designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas",
+          "designing-and-operating-systems/reliability-and-operations/error-budgets",
+          "designing-and-operating-systems/reliability-and-operations/availability-and-durability",
+          "designing-and-operating-systems/reliability-and-operations/observability",
+          "designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces",
+          "designing-and-operating-systems/reliability-and-operations/alert-quality",
+          "designing-and-operating-systems/reliability-and-operations/telemetry-cardinality",
+          "designing-and-operating-systems/reliability-and-operations/incident-response",
+          "designing-and-operating-systems/reliability-and-operations/mitigation",
+          "designing-and-operating-systems/reliability-and-operations/root-cause-analysis",
+          "designing-and-operating-systems/reliability-and-operations/postmortems",
+          "designing-and-operating-systems/reliability-and-operations/retry-policies",
+          "designing-and-operating-systems/reliability-and-operations/circuit-breakers",
+          "designing-and-operating-systems/reliability-and-operations/bulkheads",
+          "designing-and-operating-systems/reliability-and-operations/load-shedding",
+          "designing-and-operating-systems/reliability-and-operations/queue-operations",
+          "designing-and-operating-systems/reliability-and-operations/capacity-planning",
+          "designing-and-operating-systems/reliability-and-operations/disaster-recovery",
+          "designing-and-operating-systems/reliability-and-operations/recovery-objectives",
+          "designing-and-operating-systems/reliability-and-operations/restore-testing",
+          "designing-and-operating-systems/reliability-and-operations/runbooks",
+          "designing-and-operating-systems/reliability-and-operations/operational-ownership",
+        ],
+      },
+      "designing-and-operating-systems/performance-and-efficiency",
+      "designing-and-operating-systems/security-privacy-and-trust",
+      "designing-and-operating-systems/delivery-testing-and-platform",
+    ],
+  },
 			  {
 			    "label": "Technical Leadership", "items": [{ "autogenerate": {
 			      "directory": "technical-leadership"
