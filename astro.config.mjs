@@ -17,9 +17,14 @@ export default defineConfig({
 			lastUpdated: false,
 			sidebar: [
 			  {
-			    "label": "Start Here", "items": [{ "autogenerate": {
-			      "directory": "start-here"
-			    } }]
+			    label: "Start Here",
+			    items: [
+			      "start-here/how-to-use",
+			      "start-here/roles-scope-and-strategy",
+			      "start-here/topic-format",
+			      "start-here/paths",
+			      "start-here/resource-catalog",
+			    ],
 			  },
 			  {
 			    "label": "Technical Foundations", "items": [{ "autogenerate": {
@@ -45,7 +50,11 @@ export default defineConfig({
 			    "label": "Practice and Job Search", "items": [{ "autogenerate": {
 			      "directory": "practice-and-job-search"
 			    } }]
-			  }
+			  },
+			  {
+			    label: "For Contributors",
+			    items: ["start-here/contributing"],
+			  },
 			],
 		}),
 	],

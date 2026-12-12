@@ -9,7 +9,7 @@ sidebar:
 
 > **Topic: Idempotency**
 >
-> - **Why it matters:** The interview situations where it becomes relevant.
+> - **Why it matters:** The engineering problems and decisions where it becomes relevant.
 > - **What to know:** A precise checklist of concepts.
 > - **Depth:** Explain, apply, implement, or defend.
 > - **Priority:** Core, role-dependent, or advanced.
@@ -25,15 +25,15 @@ sidebar:
 | Explain | Describe the concept and why it exists |
 | Apply | Choose and use it correctly in a design or problem |
 | Implement | Write working code for it |
-| Defend | Justify the choice against alternatives under probing |
+| Defend | Justify the choice against alternatives and changing constraints |
 
 ## Priority levels
 
 | Level | Meaning |
 |---|---|
-| Core | Expected of every reader |
+| Core | A foundation for the selected learning path |
 | Role-dependent | Matters for specific paths or role types |
-| Advanced | Differentiator; study after the core |
+| Advanced | Deeper or specialist study when relevant to your work |
 
 ## Example readiness check
 
