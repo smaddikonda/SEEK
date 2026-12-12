@@ -1,0 +1,54 @@
+---
+title: "Templates, platform APIs, and policy enforcement"
+description: "A field guide to Templates, platform APIs, and policy enforcement."
+sidebar:
+  order: 35
+---
+
+## Definition
+
+Templates create an initial implementation; platform APIs provide an ongoing contract for requesting and operating capabilities. Policy enforcement evaluates actions or state against defined rules. Copying a template does not ensure that a service remains compliant or receives later platform fixes.
+
+Stable interfaces, versioning, validation, desired-state status, and migration paths help teams evolve safely. Policies need clear scope, understandable failures, ownership, and an exception process. Enforcement can occur in source checks, builds, admission, runtime, or monitoring, each with different guarantees. Test both allowed and denied requests and observe actual deployed state.
+
+## Why it matters
+
+A durable platform contract needs lifecycle and enforcement mechanisms beyond initial scaffolding.
+
+## What to know
+
+- [ ] Scaffolding versus managed lifecycle; API contracts, versions, and status
+- [ ] Declarative intent, reconciliation, idempotency, drift, and migration
+- [ ] Policy-as-code, enforcement points, trusted context, and rule tests
+- [ ] Usable errors, exceptions, ownership, audit, and emergency changes
+- [ ] Secure defaults, backward compatibility, adoption, and deprecation
+
+## Depth and priority
+
+**Depth:** Implement. **Priority:** Role-dependent. **Prerequisites:** APIs; orchestration; authorization and delivery.
+
+Explain the purpose and tradeoffs broadly; take this to the stated depth when you build or operate the relevant platform capability.
+
+## Learn
+
+- **Primary:** [Crossplane: Compositions](https://docs.crossplane.io/latest/composition/) — A concrete model for platform APIs and resource composition; production use needs version, policy, ownership, and provider review. <a class="resource-details" href="/start-here/resource-catalog/#dpe-crossplane" aria-label="Resource details for Crossplane: Compositions">Resource details</a>
+- **Complementary:** [Open Policy Agent: Policy Language](https://www.openpolicyagent.org/docs/policy-language) — Study explicit policy inputs, rules, decisions, and tests; enforcement point and trustworthy context remain separate responsibilities. <a class="resource-details" href="/start-here/resource-catalog/#dpe-opa" aria-label="Resource details for Open Policy Agent: Policy Language">Resource details</a>
+- **Complementary:** [Backstage: Documentation](https://backstage.io/docs/overview/what-is-backstage/) — Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. <a class="resource-details" href="/start-here/resource-catalog/#dpe-backstage" aria-label="Resource details for Backstage: Documentation">Resource details</a>
+
+## Practice
+
+- Define a versioned service-environment request API with validation, status, failure handling, and deletion behavior.
+- Add a tested policy for unsafe workload privilege and explain whether CI or runtime admission is authoritative.
+- Upgrade a template or API without silently abandoning existing consumers; include migration and exception paths.
+
+## Readiness check
+
+Demonstrate a stable self-service contract with verified policy, understandable failure, and lifecycle support.
+
+## Related topics
+
+[Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) · [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/)
+
+[Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
+
+_Resources reviewed: December 12, 2026._
