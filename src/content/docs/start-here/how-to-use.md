@@ -1,6 +1,6 @@
 ---
 title: How to use this book
-description: Audience, scope, and how the six parts fit together.
+description: Audience, scope, and how the seven parts fit together.
 sidebar:
   order: 0
 ---
@@ -15,16 +15,17 @@ A growing map of software engineering concepts, organized for exploration and se
 
 Choose the areas relevant to your work and interests. Breadth of coverage does not mean every engineer needs the same depth in every topic.
 
-## Six parts
+## Seven parts
 
 | Part | Purpose |
 |---|---|
 | Start Here | Understand role expectations, assess readiness, choose a path |
-| Technical Foundations | Coding, computer science, databases, networking, concurrency |
+| Technical Foundations | Coding, computer science, databases, data platforms, networking, concurrency |
 | Designing and Operating Systems | Architecture, reliability, security, performance, delivery |
 | Technical Leadership | Evidence of judgment, execution, influence, and impact |
 | Specialization Paths | AI engineering, frontend engineering, language refreshers, role-specific depth |
 | Practice and Job Search | Turning knowledge into interview performance, running the search |
+| Further Reading | [Foundational papers](/further-reading/foundational-papers/) and [engineering case studies](/further-reading/engineering-case-studies/), grouped by subject |
 
 ## Three dimensions of understanding
 
