@@ -586,7 +586,53 @@ export default defineConfig({
       ]
     }
   ]
-}, "technical-leadership/project-deep-dives-and-articulation"]
+}, {
+  "label": "Communicating technical work",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "technical-leadership/project-deep-dives-and-articulation"
+    },
+    {
+      "label": "Project stories and evidence",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/project-deep-dives-and-articulation/elevator-pitches",
+        "technical-leadership/project-deep-dives-and-articulation/career-narrative",
+        "technical-leadership/project-deep-dives-and-articulation/project-selection",
+        "technical-leadership/project-deep-dives-and-articulation/business-context",
+        "technical-leadership/project-deep-dives-and-articulation/personal-contribution",
+        "technical-leadership/project-deep-dives-and-articulation/alternatives-considered",
+        "technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics",
+        "technical-leadership/project-deep-dives-and-articulation/failures-and-learning"
+      ]
+    },
+    {
+      "label": "Explanations and conversations",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs",
+        "technical-leadership/project-deep-dives-and-articulation/explaining-complexity",
+        "technical-leadership/project-deep-dives-and-articulation/executive-communication",
+        "technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences",
+        "technical-leadership/project-deep-dives-and-articulation/handling-uncertainty",
+        "technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions"
+      ]
+    },
+    {
+      "label": "Writing and visual communication",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/project-deep-dives-and-articulation/technical-writing",
+        "technical-leadership/project-deep-dives-and-articulation/design-proposals-and-decision-records",
+        "technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer",
+        "technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations",
+        "technical-leadership/project-deep-dives-and-articulation/diagrams"
+      ]
+    }
+  ]
+}]
 			  },
 			  {
 			    "label": "Specialization Paths", "items": [{ "autogenerate": {
