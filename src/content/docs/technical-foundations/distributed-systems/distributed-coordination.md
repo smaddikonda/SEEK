@@ -29,8 +29,17 @@ Coordination is powerful when its authority and failure behavior align with the 
 
 ## Learn
 
-- **Primary:** [etcd: Interacting with etcd](https://etcd.io/docs/v3.6/dev-guide/interacting_v3/) — Study transactions, revisions, watches, leases, and compacted history; verify exact server/client behavior. <a class="resource-details" href="/start-here/resource-catalog/#ds-etcd-api" aria-label="Resource details for etcd: Interacting with etcd">Resource details</a>
-- **Complementary:** [etcd: Concurrency API](https://etcd.io/docs/v3.6/dev-guide/api_concurrency_reference_v3/) — Study lock and election operations, leases, and returned ownership keys; resource-side protection still needs an explicit design. <a class="resource-details" href="/start-here/resource-catalog/#ds-etcd-election" aria-label="Resource details for etcd: Concurrency API">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
+- **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
+- **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
+- **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
+- **Hands-on guide:** [etcd: Interacting with etcd](https://etcd.io/docs/v3.6/dev-guide/interacting_v3/) — Run local transactions, revisions, watches, leases, and compaction examples.
+- **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
+- **Scoped reference:** [etcd: Concurrency API](https://etcd.io/docs/v3.6/dev-guide/api_concurrency_reference_v3/) — Read lock/election ownership keys and leases; downstream fencing still needs enforcement.
+- **Design tutorial:** [Redis: Distributed Locks](https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/) — Compare single-node and multi-node locking assumptions with the fencing critique.
 
 ## Practice
 
@@ -49,3 +58,4 @@ Define the exact state a coordination service protects and show recovery from ow
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -35,6 +35,14 @@ Writing loops that work the first time, debugging boundary errors, and convincin
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Sort Colors](https://www.youtube.com/watch?v=4xbWSRZHqac) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Cornell: Loop Invariants](https://www.cs.cornell.edu/courses/cs2112/2012fa/lectures/lec20.html) — Practice initialization, preservation, postcondition, and termination on binary search.
+- **Read · tutorial:** [Dafny: Loop Invariants](https://dafny.org/dafny/OnlineTutorial/guide) — Read the loop-invariant and termination sections; make preconditions and postconditions explicit.
+- **Worked tutorial · NeetCode:** [Remove Duplicates From Sorted Array](https://neetcode.io/solutions/remove-duplicates-from-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Merge Two Sorted Lists](https://neetcode.io/solutions/merge-two-sorted-lists) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Loop invariant — Wikipedia](https://en.wikipedia.org/wiki/Loop_invariant) — Review the definition and a worked example of an invariant. <a class="resource-details" href="/start-here/resource-catalog/#loop-invariant" aria-label="Resource details for Loop invariant — Wikipedia">Resource details</a>
 - **Complementary:** [Algorithms (Jeff Erickson) — Introduction](https://jeffe.cs.illinois.edu/teaching/algorithms/book/00-intro.pdf) — See how algorithms are specified and argued correct in a university text. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-intro" aria-label="Resource details for Algorithms (Jeff Erickson) — Introduction">Resource details</a>
 
@@ -80,3 +88,4 @@ For any loop in your solution, state its invariant and explain why it holds at i
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

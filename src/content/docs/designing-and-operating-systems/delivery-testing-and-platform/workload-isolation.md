@@ -31,9 +31,18 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Multi-tenancy](https://kubernetes.io/docs/concepts/security/multi-tenancy/) — Study isolation models, namespace/cluster boundaries, and trust assumptions; no single namespace control establishes complete isolation. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-tenancy" aria-label="Resource details for Kubernetes: Multi-tenancy">Resource details</a>
-- **Complementary:** [Kubernetes: RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/) — Study role/binding scope, service identities, and privilege implications; test effective authority and escalation paths. <a class="resource-details" href="/start-here/resource-catalog/#dpe-rbac" aria-label="Resource details for Kubernetes: RBAC">Resource details</a>
-- **Complementary:** [Kubernetes: Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) — Study runtime security profiles and restricted capabilities; enforcement and version policy require deliberate configuration. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pod-security" aria-label="Resource details for Kubernetes: Pod Security Standards">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) — API scope and isolation limits.
+- **Guide:** [Kubernetes: RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) — Review authority and escalation risks.
+- **Guide:** [Kubernetes: Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) — Compare baseline and restricted runtime controls.
+- **Guide:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Try additive allow rules and default-deny examples.
+- **Guide:** [Kubernetes: Resource quotas](https://kubernetes.io/docs/concepts/policy/resource-quotas/) — Namespace consumption budgets and admission behavior.
+- **Guide:** [Kubernetes: Configure security context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) — Try non-root identity, capabilities, and filesystem controls.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=6376s) — Watch 1:46:16–2:01:52: Kubernetes namespace scope. Kernel namespaces and security isolation require the separate guides.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=3435s) — Watch 57:15–1:06:39: inspect and debug a running container; pair with the lifecycle guide for termination semantics.
+- **Further reading:** [Kubernetes: Multi-tenancy](https://kubernetes.io/docs/concepts/security/multi-tenancy/) — Study isolation models, namespace/cluster boundaries, and trust assumptions; no single namespace control establishes complete isolation. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-tenancy" aria-label="Resource details for Kubernetes: Multi-tenancy">Resource details</a>
+- **Further reading:** [Kubernetes: RBAC](https://kubernetes.io/docs/reference/access-authn-authz/rbac/) — Study role/binding scope, service identities, and privilege implications; test effective authority and escalation paths. <a class="resource-details" href="/start-here/resource-catalog/#dpe-rbac" aria-label="Resource details for Kubernetes: RBAC">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Demonstrate the API, runtime, data, network, and capacity boundaries appropriate
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

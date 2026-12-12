@@ -31,8 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [SPIFFE: Overview](https://spiffe.io/docs/latest/spiffe-about/overview/) — Study workload identity, trust domains, and identity documents; identity authentication still needs authorization policy. <a class="resource-details" href="/start-here/resource-catalog/#dpe-spiffe" aria-label="Resource details for SPIFFE: Overview">Resource details</a>
-- **Complementary:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Study identity, peer authentication, authorization, and certificate lifecycle; verify gateways and mixed-mode boundaries. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-security" aria-label="Resource details for Istio: Security">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [SPIFFE: Overview](https://spiffe.io/docs/latest/spiffe-about/overview/) — Trust domains and workload identity documents.
+- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
+- **Tutorial:** [Istio: Authentication policy](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/) — Test permissive and strict peer authentication.
+- **Guide:** [Kubernetes: Good practices for Secrets](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) — Least privilege, encryption, and secret exposure.
+- **Tutorial:** [Istio: Bookinfo application](https://istio.io/latest/docs/examples/bookinfo/) — Use the example to follow mesh request paths.
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
+- **Guide:** [Kubernetes: RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) — Review authority and escalation risks.
 
 ## Practice
 
@@ -51,3 +59,4 @@ Verify peer identity, permission, and certificate lifecycle separately across ev
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

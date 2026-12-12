@@ -29,7 +29,26 @@ Trustworthy audit evidence supports detection and accountability without creatin
 
 ## Learn
 
-- **Primary:** [OWASP: Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — Study security-event meaning, identity, integrity, sensitive fields, and collection failure behavior. <a class="resource-details" href="/start-here/resource-catalog/#pse-logging" aria-label="Resource details for OWASP: Logging Cheat Sheet">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [OWASP: Five philosophies for better application logs](https://www.youtube.com/watch?v=8LTpLhRJZVI) — Video · Focus on event quality, useful context, and investigation needs.
+- [OWASP: What does sufficient logging and monitoring mean?](https://www.youtube.com/watch?v=7RPh7JWaS9o) — Video · Select API evidence, sensitive fields, and monitoring examples.
+
+### Read and practice
+
+- **Start here:** [AWS CloudTrail: CloudTrail record contents](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) — Worked event reference · Select actor, action, resource, outcome, and correlation fields.
+- **Explore:** [AWS CloudTrail: Validating log file integrity](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html) — Concept guide · Distinguish integrity evidence from collection completeness.
+- **Explore:** [OpenTelemetry: Logs data model](https://opentelemetry.io/docs/specs/otel/logs/data-model/) — Focused reference · Select timestamps, severity, trace context, and attributes.
+- **Explore:** [OpenTelemetry: Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) — Practical guide · Inspect collection boundaries, redaction, and processor choices.
+- **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
+- **Explore:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Guide · Select expiration, storage transitions, and versioned-object behavior.
+- **Explore:** [Google SRE: Managing incidents](https://sre.google/sre-book/managing-incidents/) — Open book chapter · Select command roles, communication, and operational coordination.
+
+### Further reading and reference
+
+- **Reference:** [OWASP: Logging Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — Study security-event meaning, identity, integrity, sensitive fields, and collection failure behavior. <a class="resource-details" href="/start-here/resource-catalog/#pse-logging" aria-label="Resource details for OWASP: Logging Cheat Sheet">Resource details</a>
 
 ## Practice
 
@@ -48,3 +67,4 @@ Reconstruct a significant action reliably while demonstrating controlled access,
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

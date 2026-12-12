@@ -29,8 +29,21 @@ Cross-resource invariants require a real protocol or a business recovery model, 
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Two-Phase Transactions](https://www.postgresql.org/docs/current/two-phase.html) — A concrete prepared-transaction mechanism for external transaction managers; not a recommendation to use prepared transactions for every workflow. <a class="resource-details" href="/start-here/resource-catalog/#ds-postgres-2pc" aria-label="Resource details for PostgreSQL: Two-Phase Transactions">Resource details</a>
-- **Complementary:** [Google Research: Spanner — Google's Globally-Distributed Database](https://research.google/pubs/spanner-googles-globally-distributed-database/) — Select replication and transaction sections; distinguish this system's time and transaction assumptions from general databases. <a class="resource-details" href="/start-here/resource-catalog/#ds-spanner" aria-label="Resource details for Google Research: Spanner — Google's Globally-Distributed Database">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube author talk:** [Chris Richardson: Managing data consistency using Sagas (microXchg 2018)](https://www.youtube.com/watch?v=7dy5WPSv2DQ) — Follow a multi-service business transaction, compensation, and orchestration/choreography choices; examples use the author's framework.
+- **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
+- **University notes, selected section:** [Cambridge: Two-phase commit](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=67) — Read section 7.1 only; trace the durable prepare/decision records and blocking cases.
+- **Short implementation guide:** [PostgreSQL: Two-Phase Transactions](https://www.postgresql.org/docs/current/two-phase.html) — Learn prepared transaction scope and the external transaction manager's recovery duty.
+- **Short pattern article:** [Chris Richardson: Saga](https://microservices.io/patterns/data/saga.html) — Compare choreography and orchestration with local transactions and compensation.
+- **Illustrated guide:** [Microsoft: Saga distributed transactions pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) — Study compensable, pivot, and retryable transactions and recovery tradeoffs.
+- **Illustrated guide:** [Microsoft: Compensating Transaction pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction) — Design resumable, idempotent compensation that can fail or require manual repair.
+- **Example-led guide:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Trace concurrent-update anomalies and isolation boundaries with two local sessions.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Google Research: Spanner — Google's Globally-Distributed Database](https://research.google/pubs/spanner-googles-globally-distributed-database/) — Select replication and transaction sections; distinguish this system's time and transaction assumptions from general databases. <a class="resource-details" href="/start-here/resource-catalog/#ds-spanner" aria-label="Resource details for Google Research: Spanner — Google's Globally-Distributed Database">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Defend a cross-resource consistency strategy and describe the in-doubt state wit
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -36,8 +36,16 @@ A correct solution that is poorly explained scores lower than a clear one, and c
 
 ## Learn
 
-- **Primary:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — See how one company describes its interview conversations and what it assesses. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
-- **Complementary:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Read how another large employer describes its hiring process and interview preparation. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
+Use the short guides as a checklist, then apply them in one deliberate practice session. The mock interviews show concrete behavior; they do not establish a universal hiring rubric.
+
+- **Video · Life at Google:** [How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Observe clarifying questions, the brute-force baseline, and the explanation before coding. Pause to deliver your own explanation.
+- **Video · NeetCode:** [Mock Google Coding Interview with a Meta Intern](https://www.youtube.com/watch?v=46dZH7LDbf8) — Focus on clarification, hints, testing, and the debrief; a mock is an example, not a universal employer rubric.
+- **Read · Tech Interview Handbook:** [Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use the before/during/after checklist for assumptions, approach, complexity, and testing aloud.
+- **Read · Tech Interview Handbook:** [Coding interview techniques](https://www.techinterviewhandbook.org/coding-interview-techniques/) — Practice describing a baseline and then a justified optimization instead of silently searching for a memorized answer.
+- **Read · employer guidance:** [Amazon recruiters: Six SDE interview tips](https://www.aboutamazon.com/news/workplace/amazon-job-interview-software-development-engineer-recruiter-tips) — Read how recruiters recommend explaining the approach, writing code, and preparing questions; tailor the guidance to your target role.
+- **Read · employer guidance:** [Microsoft: Technical interviews](https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interview) — Focus on clarifying the question, explaining choices, and checking the implementation.
+- **Further reading:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — See how one company describes its interview conversations and what it assesses. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
+- **Further reading:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Read how another large employer describes its hiring process and interview preparation. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
 
 ## Practice
 
@@ -80,3 +88,4 @@ Explain a new problem from restatement to tested solution in about thirty minute
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

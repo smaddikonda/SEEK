@@ -29,8 +29,17 @@ Separating useful service from preserved data prevents misleading redundancy and
 
 ## Learn
 
-- **Primary:** [AWS Well-Architected: Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html) — Study foundations, change management, and failure management; AWS implementations illustrate broader reliability requirements. <a class="resource-details" href="/start-here/resource-catalog/#hro-reliable-product" aria-label="Resource details for AWS Well-Architected: Reliability Pillar">Resource details</a>
-- **Complementary:** [Google SRE: Data Integrity — What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Study integrity, validation, and end-to-end recovery; identify which failures the actual protection covers. <a class="resource-details" href="/start-here/resource-catalog/#ds-reconcile" aria-label="Resource details for Google SRE: Data Integrity — What You Read Is What You Wrote">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Practitioner article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Reserve capacity before a failure occurs.
+- **Open book chapter:** [Google SRE: Data Integrity: What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Consistency checks and recovery evidence.
+- **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
+- **Guide:** [AWS Well-Architected: Use defined recovery strategies](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp02.html) — Compare recovery strategies against objectives.
+- **Guide:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Choose one backup method and perform its matching restore.
+- **YouTube video:** [SREcon: Service Levels and Error Budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I) — Connect reliability targets with product decisions.
+- **YouTube video:** [SREcon: Error Budgets and Risks](https://www.youtube.com/watch?v=zmhjJmHD8x4) — Reason about reliability investment and acceptable risk.
+- **Further reading:** [AWS Well-Architected: Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html) — Study foundations, change management, and failure management; AWS implementations illustrate broader reliability requirements. <a class="resource-details" href="/start-here/resource-catalog/#hro-reliable-product" aria-label="Resource details for AWS Well-Architected: Reliability Pillar">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Defend availability and durability separately with operation scope, failure assu
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

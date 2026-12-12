@@ -29,8 +29,16 @@ A tested procedure reduces cognitive load and inconsistent actions when time and
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: On-Call](https://sre.google/workbook/on-call/) — Study sustainable response, preparation, and operational knowledge; adapt coverage to organization and service needs. <a class="resource-details" href="/start-here/resource-catalog/#hro-oncall" aria-label="Resource details for Google SRE Workbook: On-Call">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Incident Response](https://sre.google/workbook/incident-response/) — Study coordination, roles, communication, and learning from exercises; adapt severity and authority to the organization. <a class="resource-details" href="/start-here/resource-catalog/#hro-incident" aria-label="Resource details for Google SRE Workbook: Incident Response">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
+- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+- **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
+- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+- **YouTube video:** [SREcon: Incident Analysis — Sue Lueder](https://www.youtube.com/watch?v=3v5-IRbenHc) — Learn from operational evidence and recurring incident patterns.
+- **YouTube video:** [SREcon: Postmortem Action Items](https://www.youtube.com/watch?v=wp3JySvBknM) — Turn incident lessons into owned, verifiable work.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Enable an unfamiliar on-call engineer to diagnose and mitigate a defined conditi
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

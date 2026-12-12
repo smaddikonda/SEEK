@@ -29,8 +29,16 @@ Understanding the boundary prevents unrealistic portability and security assumpt
 
 ## Learn
 
-- **Primary:** [Docker: What is a container?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/) — Study processes, images, and VM differences; portability and isolation still depend on platform and configuration. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-containers" aria-label="Resource details for Docker: What is a container?">Resource details</a>
-- **Complementary:** [TechWorld with Nana: Docker Tutorial for Beginners](https://www.youtube.com/watch?v=3c-iBn73dDE) — Select image, container, build, networking, and storage chapters; this older course requires current documentation for commands and security defaults. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-video" aria-label="Resource details for TechWorld with Nana: Docker Tutorial for Beginners">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: What is a container?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/) — Short comparison with virtual machines.
+- **Guide:** [Docker: What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/) — Immutable image versus running process.
+- **Guide:** [Docker: Docker security](https://docs.docker.com/engine/security/) — Shared kernel, daemon authority, and capabilities.
+- **Guide:** [Docker: Rootless mode](https://docs.docker.com/engine/security/rootless/) — Differentiate runtime authority from application UID.
+- **Guide:** [Docker: Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/) — CPU and memory accounting, limits, and failure.
+- **Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=656s) — Watch 10:56–23:53: containers and the VM comparison. Current runtime details may differ.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Explain what is packaged, shared, isolated, and environment-dependent without eq
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

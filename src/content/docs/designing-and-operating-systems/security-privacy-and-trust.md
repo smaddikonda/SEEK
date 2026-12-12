@@ -57,6 +57,27 @@ Sources prioritize OWASP, NIST, IETF OAuth security guidance, OpenID Connect, an
 
 Frameworks and standards help structure engineering decisions. Applicable organizational, contractual, and legal requirements must be identified for the actual data, people, and service context; a checklist does not establish universal compliance.
 
+
+## Books for deeper study
+
+Choose a book for a connected treatment across this track; topic pages offer shorter entry points. Commercial books are optional and may be available through a library.
+
+| Book | Best for | Suggested route |
+|---|---|---|
+| [Security Engineering — Ross Anderson](https://www.cl.cam.ac.uk/archive/rja14/book.html) | Threats, usability, cryptography, access control, boundaries, privacy, and assurance | Free third-edition chapters are available from the author's university page. Start with opponents, access control, and boundaries, then select relevant domains. |
+| [Secure by Design — Dan Bergh Johnsson, Daniel Deogun, and Daniel Sawano](https://www.manning.com/books/secure-by-design) | Making domain models, invariants, and software design carry security responsibilities | Read alongside input validation, authorization, and threat-modeling exercises. Commercial book. |
+| [Real-World Cryptography — David Wong](https://www.manning.com/books/real-world-cryptography) | Cryptographic primitives, protocols, authentication, and practical application choices | Start with hashes, authenticated encryption, and key exchange; use maintained libraries for implementation. Commercial book. |
+
+## Courses and resources across the track
+
+| Resource | Format and scope | How to use it |
+|---|---|---|
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Free explanatory tutorials and interactive labs | Choose authentication, access control, injection, SSRF, and browser-security paths; practice on the supplied labs. |
+| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Free practical implementation guides | Read the relevant cheat sheet after a demonstration and turn it into concrete review questions. |
+| [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | Short original method and values | Use its questions to connect system diagrams, threats, mitigations, and verification. |
+| [LINDDUN](https://linddun.org/) | Free privacy threat-modeling method and materials | Add privacy risks and data lifecycle questions to security threat models. |
+| [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) | Free verification framework | Select requirements after learning the concepts; record the applicable version and scope. |
+
 ## Track readiness
 
 - [ ] Produce a prioritized threat model with controls, verification, owners, and residual risk.
@@ -73,3 +94,4 @@ Frameworks and standards help structure engineering decisions. Applicable organi
 ## Connected tracks
 
 [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) covers TLS, browser policy, cookies, and sessions. [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) covers governance, deletion, and recovery. [System design](/designing-and-operating-systems/high-level-system-design/) establishes architecture and tenant boundaries. [Production operations](/designing-and-operating-systems/reliability-and-operations/) supplies incident coordination and drills. [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) contains the related delivery inventory.
+

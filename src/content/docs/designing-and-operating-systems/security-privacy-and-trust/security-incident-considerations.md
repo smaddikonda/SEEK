@@ -29,8 +29,28 @@ A service can be available again while its identities, artifacts, or data remain
 
 ## Learn
 
-- **Primary:** [NIST SP 800-61 Revision 3: Incident Response Recommendations and Considerations](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — Study cybersecurity response within risk management and clean recovery; adapt roles, evidence, and notification decisions to context. <a class="resource-details" href="/start-here/resource-catalog/#pse-incident-security" aria-label="Resource details for NIST SP 800-61 Revision 3: Incident Response Recommendations and Considerations">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Incident Response](https://sre.google/workbook/incident-response/) — Study command, coordination, communication, and recovery; security incidents additionally require adversarial containment and evidence handling. <a class="resource-details" href="/start-here/resource-catalog/#hro-incident" aria-label="Resource details for Google SRE Workbook: Incident Response">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [AWS: Getting started with Security Incident Response](https://www.youtube.com/watch?v=-GfiHIbfGfI) — Video · Focus on investigation, containment, and recovery workflow; managed-service enrollment is optional.
+- [AWS: Introducing Security Incident Response](https://www.youtube.com/watch?v=t8-HzxOw42A) — Video · Compare preparation, escalation, and response roles through a managed-service example.
+
+### Read and practice
+
+- **Start here:** [Google SRE: Managing incidents](https://sre.google/sre-book/managing-incidents/) — Open book chapter · Select command roles, communication, and operational coordination.
+- **Explore:** [AWS: Incident response guide for CloudTrail investigations](https://aws.amazon.com/blogs/security/incident-response-guide-for-aws-cloudtrail-investigations-part-1/) — Original engineering walkthrough · Trace active access, affected data, blast radius, and investigation queries.
+- **Explore:** [AWS: Prepare forensic capabilities](https://docs.aws.amazon.com/wellarchitected/latest/framework/fnd05-bp10.html) — Focused guide · Prepare isolated investigation environments and preserve evidence integrity.
+- **Explore:** [AWS: Manage IAM access keys securely](https://repost.aws/en/knowledge-center/manage-iam-access-keys-securely) — Practical guide · Select the compromised-key response steps, activity review, and credential replacement.
+- **Explore:** [AWS Secrets Manager: Rotate secrets](https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html) — Tutorial · Trace rotation steps, overlapping credentials, and adoption verification.
+- **Explore:** [AWS CloudTrail: CloudTrail record contents](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) — Worked event reference · Select actor, action, resource, outcome, and correlation fields.
+- **Explore:** [AWS CloudTrail: Validating log file integrity](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html) — Concept guide · Distinguish integrity evidence from collection completeness.
+- **Explore:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+
+### Further reading and reference
+
+- **Reference:** [NIST SP 800-61 Revision 3: Incident Response Recommendations and Considerations](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — Study cybersecurity response within risk management and clean recovery; adapt roles, evidence, and notification decisions to context. <a class="resource-details" href="/start-here/resource-catalog/#pse-incident-security" aria-label="Resource details for NIST SP 800-61 Revision 3: Incident Response Recommendations and Considerations">Resource details</a>
+- **Reference:** [Google SRE Workbook: Incident Response](https://sre.google/workbook/incident-response/) — Study command, coordination, communication, and recovery; security incidents additionally require adversarial containment and evidence handling. <a class="resource-details" href="/start-here/resource-catalog/#hro-incident" aria-label="Resource details for Google SRE Workbook: Incident Response">Resource details</a>
 
 ## Practice
 
@@ -49,3 +69,4 @@ Present a coordinated containment and clean-recovery plan that addresses continu
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -31,6 +31,18 @@ Everyone should explain the tradeoffs; take this to the stated depth when region
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: 8 Tips for Designing Fault-Tolerant Systems](https://www.youtube.com/watch?v=3Lis4w4_bBc) — A short introduction to replication, failover, and graceful degradation.
+- **Video:** [ByteByteGo: Scalability Simply Explained in 10 Minutes](https://www.youtube.com/watch?v=EWS_CIxttVw) — Connect bottlenecks, workload growth, caching, and partitioning.
+
+- **Engineering article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Focus on pre-provisioned failover headroom and control-plane dependencies.
+- **Focused guide:** [Route 53: Choosing a routing policy](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html) — Compare latency, failover, geographic, and weighted routing.
+- **Focused guide:** [DynamoDB: Global tables](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html) — Review replication and consistency modes before choosing write placement.
+- **Engineering article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, and jitter.
+- **Focused guide:** [AWS: Disaster recovery options in the cloud](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html) — Compare backup/restore, pilot light, warm standby, and multi-site strategies.
+
 - **Primary:** [AWS: Disaster Recovery of Workloads on AWS](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) — Compare recovery strategies, objectives, dependencies, and exercises; AWS-specific mechanisms illustrate broader patterns. <a class="resource-details" href="/start-here/resource-catalog/#hro-dr-cloud" aria-label="Resource details for AWS: Disaster Recovery of Workloads on AWS">Resource details</a>
 - **Complementary:** [Microsoft: Geode pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/geodes) — Study geographic service deployment and local data access; active-active behavior still needs explicit consistency and conflict rules. <a class="resource-details" href="/start-here/resource-catalog/#hro-geo-pattern" aria-label="Resource details for Microsoft: Geode pattern">Resource details</a>
 
@@ -51,3 +63,4 @@ Defend regional placement and failover with consistency, recovery, capacity, sha
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

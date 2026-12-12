@@ -29,9 +29,17 @@ Safe releases depend on transition semantics and evidence, not only automated tr
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Study limited exposure and comparison signals; rollback also requires compatible state and external effects. <a class="resource-details" href="/start-here/resource-catalog/#hro-canary" aria-label="Resource details for Google SRE Workbook: Canarying Releases">Resource details</a>
-- **Complementary:** [Martin Fowler: Feature Toggles](https://martinfowler.com/articles/feature-toggles.html) — Study flag categories, lifecycle, testing, and complexity; access, defaults, propagation, and cleanup need ownership. <a class="resource-details" href="/start-here/resource-catalog/#dpe-flags" aria-label="Resource details for Martin Fowler: Feature Toggles">Resource details</a>
-- **Complementary:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Study staged schema and application change with migrations and compatibility; test actual engine lock and rewrite behavior separately. <a class="resource-details" href="/start-here/resource-catalog/#dpe-db-evolution" aria-label="Resource details for Martin Fowler: Evolutionary Database Design">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Practitioner article:** [Martin Fowler: Feature Toggles](https://martinfowler.com/articles/feature-toggles.html) — Select categories, testing, and toggle retirement.
+- **Short article:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Expand, migrate, contract across mixed versions.
+- **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
+- **Practitioner article:** [AWS Builders’ Library: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) — Mixed versions, durable state, and reversible changes.
+- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
+- **YouTube video:** [ByteByteGo: CI/CD in 5 minutes](https://www.youtube.com/watch?v=42UP1fxi2SY) — Short visual introduction to pipeline stages and release flow.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
+- **Guide:** [DORA: Continuous delivery](https://dora.dev/capabilities/continuous-delivery/) — Deployment capability, feedback, and reducing risk.
+- **Further reading:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Study staged schema and application change with migrations and compatibility; test actual engine lock and rewrite behavior separately. <a class="resource-details" href="/start-here/resource-catalog/#dpe-db-evolution" aria-label="Resource details for Martin Fowler: Evolutionary Database Design">Resource details</a>
 
 ## Practice
 
@@ -50,3 +58,4 @@ Defend a staged release and its safe recovery path through mixed code, configura
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

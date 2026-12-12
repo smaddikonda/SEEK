@@ -29,6 +29,17 @@ Migration correctness depends on transitions and failure windows rather than onl
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [Martin Fowler: Microservices](https://www.youtube.com/watch?v=2yko4TbC8cI) — Watch the component boundaries and operational tradeoffs discussion.
+- **Video:** [Martin Kleppmann: Event Sourcing and Stream Processing at Scale](https://www.youtube.com/watch?v=avi-TZI9t2I) — Focus on derived state, streams, and keeping copies synchronized.
+
+- **Short article:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Follow expand, migrate, and contract for compatible evolution.
+- **Tutorial article:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Focus on migrations, compatible application versions, and automated database change.
+- **Short article:** [Martin Fowler: Branch By Abstraction](https://martinfowler.com/bliki/BranchByAbstraction.html) — Use an abstraction boundary for incremental implementation replacement.
+- **Open-source tutorial:** [GitHub Scientist](https://github.com/github/scientist) — Read the experiment example for comparing replacement code while returning the control result.
+
 - **Primary:** [Microsoft: Strangler Fig pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig) — Study incremental replacement, routing, and transition risks; data convergence and rollback need explicit plans. <a class="resource-details" href="/start-here/resource-catalog/#hro-strangler" aria-label="Resource details for Microsoft: Strangler Fig pattern">Resource details</a>
 - **Complementary:** [Google SRE Workbook: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Study staged exposure, comparison signals, and release decisions; rollback safety also depends on state and schema compatibility. <a class="resource-details" href="/start-here/resource-catalog/#hro-canary" aria-label="Resource details for Google SRE Workbook: Canarying Releases">Resource details</a>
 
@@ -49,3 +60,4 @@ Produce a staged migration with proof of convergence, cutover gates, honest roll
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

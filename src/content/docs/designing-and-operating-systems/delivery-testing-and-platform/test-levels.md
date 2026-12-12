@@ -29,9 +29,19 @@ Explicit scope prevents false confidence from tests that never exercise the boun
 
 ## Learn
 
-- **Primary:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Study test scope, confidence, scale, determinism, and tradeoffs; focus on useful behavioral evidence rather than test-count targets. <a class="resource-details" href="/start-here/resource-catalog/#dpe-swe-testing" aria-label="Resource details for Software Engineering at Google: Testing Overview">Resource details</a>
-- **Complementary:** [Pact: Documentation](https://docs.pact.io/) — Study consumer/provider contracts and verification; schema compatibility alone does not establish business semantics. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pact" aria-label="Resource details for Pact: Documentation">Resource details</a>
-- **Complementary:** [Playwright: Best Practices](https://playwright.dev/docs/best-practices) — Study resilient browser tests, isolation, web-first assertions, and diagnostics; choose critical journeys deliberately. <a class="resource-details" href="/start-here/resource-catalog/#dpe-playwright" aria-label="Resource details for Playwright: Best Practices">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Select test size, fidelity, and confidence sections.
+- **Open book chapter:** [Software Engineering at Google: Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html) — Behavior, maintainability, and clear failures.
+- **Open book chapter:** [Software Engineering at Google: Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html) — Choose real objects, fakes, stubs, and mocks deliberately.
+- **Open book chapter:** [Software Engineering at Google: Larger Testing](https://abseil.io/resources/swe-book/html/ch14.html) — Integration scope, environments, and scale.
+- **Tutorial:** [Pact: Consumer-driven contracts](https://docs.pact.io/consumer) — Provider compatibility and contract ownership.
+- **Tutorial article:** [Martin Fowler: Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Select test scope, doubles, and integration examples.
+- **Guide:** [Playwright: Best practices](https://playwright.dev/docs/best-practices) — Use user-visible behavior, isolation, and resilient waits.
+- **Guide:** [Playwright: Isolation](https://playwright.dev/docs/browser-contexts) — Separate browser state between tests.
+- **YouTube video:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY) — A focused explanation of what to test and when.
+- **YouTube video:** [Dave Farley: Acceptance Testing webinar](https://www.youtube.com/watch?v=SuDIYk9GBpE) — Select the test-design and maintenance discussion; compare it with your critical user journeys.
+- **Further reading:** [Pact: Documentation](https://docs.pact.io/) — Study consumer/provider contracts and verification; schema compatibility alone does not establish business semantics. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pact" aria-label="Resource details for Pact: Documentation">Resource details</a>
 
 ## Practice
 
@@ -50,3 +60,4 @@ Show complementary evidence for a local invariant, an integration contract, and 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

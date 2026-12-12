@@ -35,8 +35,16 @@ These structures appear in most problems, and fluency with them removes friction
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Remove Element](https://www.youtube.com/watch?v=Pcd1ii9P9ZI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Spiral Matrix](https://www.youtube.com/watch?v=BJnMZNwUk1M) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Python tutorial: Lists](https://docs.python.org/3/tutorial/introduction.html#lists) — Indexing, slicing, mutation, and nested lists; compare the costs with dynamic-array growth.
+- **Read · tutorial:** [Go blog: Strings, bytes, runes and characters](https://go.dev/blog/strings) — Understand why character count, byte count, and indexing can disagree.
+- **Worked tutorial · NeetCode:** [Rotate Image](https://neetcode.io/solutions/rotate-image) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Encode and Decode Strings](https://neetcode.io/solutions/encode-and-decode-strings) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.1 Programming Model](https://algs4.cs.princeton.edu/11model/) — Review arrays, strings, and loops in the context of a programming model for algorithms. <a class="resource-details" href="/start-here/resource-catalog/#algs4-model" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.1 Programming Model">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — Follow the arrays-and-strings sequence and see which patterns it builds on. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+- **Reference implementation · NeetCode:** [Remove Element in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0027-remove-element.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -93,3 +101,4 @@ Solve a new array or string problem in place, state the bounds you rely on, and 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

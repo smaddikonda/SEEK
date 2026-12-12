@@ -29,8 +29,26 @@ Privacy and trust depend on how data is used and copied, not only whether the pr
 
 ## Learn
 
-- **Primary:** [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Use privacy risk, data processing, governance, and lifecycle resources; a framework does not establish legal compliance by itself. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-framework" aria-label="Resource details for NIST Privacy Framework">Resource details</a>
-- **Complementary:** [OWASP: User Privacy Protection Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html) — Study privacy-oriented protection and data-handling controls; contextual obligations need organization-specific requirements. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-cheatsheet" aria-label="Resource details for OWASP: User Privacy Protection Cheat Sheet">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [OWASP: Striding your way to LINDDUN](https://www.youtube.com/watch?v=P1mpVL1lXlM) — Video · Select privacy-threat examples covering disclosure, identifiability, and data lifecycle.
+- [OWASP: Five philosophies for better application logs](https://www.youtube.com/watch?v=8LTpLhRJZVI) — Video · Focus on event quality, useful context, and investigation needs.
+
+### Read and practice
+
+- **Start here:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
+- **Explore:** [LINDDUN: Getting started](https://linddun.org/) — Illustrated method · Add privacy threats and data subjects to security-focused diagrams.
+- **Explore:** [OpenTelemetry: Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) — Practical guide · Inspect collection boundaries, redaction, and processor choices.
+- **Explore:** [OWASP: Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — Practical guide · Select event fields, redaction, integrity, and failure behavior.
+- **Explore:** [Amazon S3: Security best practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) — Practical checklist · Focus on access boundaries, encryption, and audit.
+- **Explore:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Guide · Select expiration, storage transitions, and versioned-object behavior.
+
+### Further reading and reference
+
+- **Reference:** [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Use privacy risk, data processing, governance, and lifecycle resources; a framework does not establish legal compliance by itself. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-framework" aria-label="Resource details for NIST Privacy Framework">Resource details</a>
+- **Reference:** [OWASP: User Privacy Protection Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html) — Study privacy-oriented protection and data-handling controls; contextual obligations need organization-specific requirements. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-cheatsheet" aria-label="Resource details for OWASP: User Privacy Protection Cheat Sheet">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Trace necessary sensitive data and its copies, justify purpose and recipients, a
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,7 +30,26 @@ CDC powers replication and derived views while introducing lag, replay, and sour
 
 ## Learn
 
-- **Primary:** [Debezium: PostgreSQL connector](https://debezium.io/documentation/reference/stable/connectors/postgresql.html) — Study snapshots, replication slots, change events, offsets, schema behavior, and recovery limitations. <a class="resource-details" href="/start-here/resource-catalog/#db-cdc-doc" aria-label="Resource details for Debezium: PostgreSQL connector">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Debezium in action](https://www.youtube.com/watch?v=lkrOllX73ok) — Video · Watch inserts, updates, deletes, and replayable change events in the PostgreSQL demonstration.
+- [Confluent: Flink change data capture demo](https://www.youtube.com/watch?v=ie9JnR9GASI) — Video · Focus on the Debezium connector and snapshot-to-stream pipeline; cloud provisioning is optional.
+
+### Read and practice
+
+- **Start here:** [Debezium: Tutorial](https://debezium.io/documentation/reference/stable/kc-tutorial.html) — Hands-on tutorial · Capture inserts, updates, and deletes; inspect offsets and event envelopes.
+- **Explore:** [PostgreSQL: Logical decoding concepts](https://www.postgresql.org/docs/current/logicaldecoding-explanation.html) — Concept guide · Trace replication slots, retained WAL, and restart positions.
+- **Explore:** [PostgreSQL: Logical replication](https://www.postgresql.org/docs/current/logical-replication.html) — Guide · Focus on publications, subscriptions, and limitations.
+- **Explore:** [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) — Pattern tutorial · Trace commit, publish, duplicate delivery, and consumer idempotency.
+- **Explore:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
+- **Explore:** [Confluent: Schema evolution and compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Guide · Compare backward/forward compatibility and mixed-version consumers.
+- **Explore:** [Apache Flink: Stateful stream processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Concept tutorial · Follow checkpoints, state, and recovery boundaries.
+
+### Further reading and reference
+
+- **Reference:** [Debezium: PostgreSQL connector](https://debezium.io/documentation/reference/stable/connectors/postgresql.html) — Study snapshots, replication slots, change events, offsets, schema behavior, and recovery limitations. <a class="resource-details" href="/start-here/resource-catalog/#db-cdc-doc" aria-label="Resource details for Debezium: PostgreSQL connector">Resource details</a>
 
 ## Practice
 
@@ -49,3 +68,4 @@ Explain CDC recovery from a crash, including duplicates, deletes, source positio
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,16 @@ Useful observability shortens diagnosis by making questions answerable before th
 
 ## Learn
 
-- **Primary:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Study observability concepts and signal roles; instrumentation must still be designed around concrete questions. <a class="resource-details" href="/start-here/resource-catalog/#hro-otel-primer" aria-label="Resource details for OpenTelemetry: Observability primer">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Monitoring](https://sre.google/workbook/monitoring/) — Study monitoring goals, signals, and practical telemetry design; adapt the examples to the service's failure modes. <a class="resource-details" href="/start-here/resource-catalog/#hro-sre-monitoring" aria-label="Resource details for Google SRE Workbook: Monitoring">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Connect diagnostic questions with the right signals.
+- **Guide:** [OpenTelemetry: Signals](https://opentelemetry.io/docs/concepts/signals/) — Choose trace, metric, log, or baggage purpose.
+- **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
+- **Guide:** [OpenTelemetry: Sampling](https://opentelemetry.io/docs/concepts/sampling/) — Read head/tail sampling and evidence limitations.
+- **Tutorial:** [Prometheus: Getting started](https://prometheus.io/docs/prometheus/latest/getting_started/) — Collect and query a local metric.
+- **Open book chapter:** [Google SRE: Monitoring](https://sre.google/workbook/monitoring/) — Choose useful signals and investigate gaps.
+- **YouTube video:** [SREcon: Monitoring and Alerting with Time Series at Scale](https://www.youtube.com/watch?v=DdA-coG0DM8) — Connect time-series signals with actionable alerts.
+- **YouTube video:** [SREcon: The Many Ways Your Monitoring Is Lying to You](https://www.youtube.com/watch?v=msHtnV41Ynk) — Challenge telemetry assumptions before drawing conclusions.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Investigate an unfamiliar failure using correlated evidence while explaining sam
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

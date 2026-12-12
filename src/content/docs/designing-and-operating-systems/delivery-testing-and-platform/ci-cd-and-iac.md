@@ -29,9 +29,18 @@ Safe automation needs trusted inputs, bounded authority, and recovery behavior a
 
 ## Learn
 
-- **Primary:** [DORA: Continuous integration](https://dora.dev/capabilities/continuous-integration/) — Study small integration steps and fast reliable feedback; adapt workflow thresholds to risk and evidence. <a class="resource-details" href="/start-here/resource-catalog/#dpe-dora-ci" aria-label="Resource details for DORA: Continuous integration">Resource details</a>
-- **Complementary:** [HashiCorp: Introduction to Terraform](https://developer.hashicorp.com/terraform/intro) — A concrete IaC model for declared resources, plans, providers, and state; tool syntax does not eliminate drift or destructive transitions. <a class="resource-details" href="/start-here/resource-catalog/#dpe-iac" aria-label="Resource details for HashiCorp: Introduction to Terraform">Resource details</a>
-- **Complementary:** [ByteByteGo: CI/CD In 5 Minutes](https://www.youtube.com/watch?v=42UP1fxi2SY) — A visual introduction to integration and delivery; implementation still needs trusted artifacts, identities, tests, and safe transitions. <a class="resource-details" href="/start-here/resource-catalog/#dpe-cicd-video" aria-label="Resource details for ByteByteGo: CI/CD In 5 Minutes">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [DORA: Continuous integration](https://dora.dev/capabilities/continuous-integration/) — Small changes and fast trustworthy feedback.
+- **Guide:** [DORA: Continuous delivery](https://dora.dev/capabilities/continuous-delivery/) — Deployment capability, feedback, and reducing risk.
+- **Tutorial:** [HashiCorp: Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started) — Use a disposable tutorial; cloud resources can incur charges.
+- **Guide:** [HashiCorp: State](https://developer.hashicorp.com/terraform/language/state) — Understand remote state, locking, and sensitive data.
+- **Guide:** [GitHub: Security hardening for Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) — Workflow permissions, untrusted input, and artifact trust.
+- **YouTube video:** [ByteByteGo: CI/CD in 5 minutes](https://www.youtube.com/watch?v=42UP1fxi2SY) — Short visual introduction to pipeline stages and release flow.
+- **Practitioner article:** [AWS Builders’ Library: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) — Mixed versions, durable state, and reversible changes.
+- **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
+- **YouTube video:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY) — A focused explanation of what to test and when.
+- **Further reading:** [HashiCorp: Introduction to Terraform](https://developer.hashicorp.com/terraform/intro) — A concrete IaC model for declared resources, plans, providers, and state; tool syntax does not eliminate drift or destructive transitions. <a class="resource-details" href="/start-here/resource-catalog/#dpe-iac" aria-label="Resource details for HashiCorp: Introduction to Terraform">Resource details</a>
 
 ## Practice
 
@@ -50,3 +59,4 @@ Trace source and infrastructure changes through verified artifacts, scoped pipel
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

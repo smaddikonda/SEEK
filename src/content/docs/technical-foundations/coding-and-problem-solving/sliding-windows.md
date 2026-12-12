@@ -35,8 +35,16 @@ Substring and subarray problems with a constraint are common, and windows solve 
 
 ## Learn
 
-- **Primary:** [USACO Guide — Two Pointers](https://usaco.guide/silver/two-pointers/) — Read the sliding-window section of the two-pointers guide. <a class="resource-details" href="/start-here/resource-catalog/#usaco-two-pointers" aria-label="Resource details for USACO Guide — Two Pointers">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — Follow the sliding-window problem sequence in a curated roadmap. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Longest Substring Without Repeating Characters](https://www.youtube.com/watch?v=wiGpQwVHdE0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Minimum Window Substring](https://www.youtube.com/watch?v=jSto0O4AJbM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [USACO Guide: Two Pointers](https://usaco.guide/silver/two-pointers/) — Derive when expanding and shrinking preserve a monotonic feasibility condition.
+- **Read · tutorial:** [cp-algorithms: Minimum Queue](https://cp-algorithms.com/data_structures/stack_queue_modification.html) — Study the fixed-size sliding-window minimum as a distinct deque-based pattern.
+- **Worked tutorial · NeetCode:** [Permutation in String](https://neetcode.io/solutions/permutation-in-string) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Minimum Size Subarray Sum](https://neetcode.io/solutions/minimum-size-subarray-sum) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Reference implementation · NeetCode:** [Longest Substring Without Repeating Characters in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0003-longest-substring-without-repeating-characters.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
+- **Reference implementation · NeetCode:** [Minimum Window Substring in Java](https://github.com/neetcode-gh/leetcode/blob/main/java/0076-minimum-window-substring.java) — Compare ownership, integer, and collection behavior with the walkthrough; transfer the algorithm to your working language.
 
 ## Practice
 
@@ -84,3 +92,4 @@ For a new substring or subarray problem, define what the window holds, when it i
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

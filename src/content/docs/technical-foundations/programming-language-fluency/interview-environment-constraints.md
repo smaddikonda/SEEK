@@ -31,7 +31,19 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Amazon: Software Development Interview Topics](https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/software-development-topics) — Identify language and environment preparation questions. <a class="resource-details" href="/start-here/resource-catalog/#interview-topics" aria-label="Resource details for Amazon: Software Development Interview Topics">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Platform reference:** [HackerRank: Execution Environment](https://www.hackerrank.com/environment) — Check actual compiler versions, runtime limits, and available libraries for an assessment.
+- **Candidate guide:** [CoderPad: Interview Guide for Candidates](https://coderpad.io/resources/docs/for-candidates/interview-preparation-guide/) — Rehearse editor, execution, and collaboration behavior before the live session.
+- **Platform reference:** [CoderPad: Supported Languages and Frameworks](https://coderpad.io/languages/) — Open your chosen language entry to check its runtime, entry point, testing, and library support.
+- **Tutorial:** [Python Tutorial: Input and Output](https://docs.python.org/3/tutorial/inputoutput.html) — Practice input parsing, string formatting, and file handling for the selected environment.
+- **Worked documentation:** [Python: pdb — The Python Debugger](https://docs.python.org/3/library/pdb.html) — Use the short command-line example to rehearse breakpoints and stack inspection locally.
+- **Learning guide:** [Dev.java: The Core JDK Tools](https://dev.java/learn/jvm/core-tools/) — Rehearse compilation and execution outside an IDE; check JDK/version constraints.
+- **University reading:** [MIT Software Construction: Testing](https://web.mit.edu/6.031/www/sp21/classes/03-testing/) — Use partitions, boundary cases, and test selection; work the small examples.
+- **YouTube walkthrough:** [CoderPad: Introduction to CoderPad Interview for Candidates](https://www.youtube.com/watch?v=AtPHACCeuiw) — Rehearse joining a pad, choosing a language, running code, and viewing output.
+- **YouTube tutorial:** [Coding with John: Java Unit Testing with JUnit](https://www.youtube.com/watch?v=vZm0lHciFsQ) — Create and run a small test suite; check current JUnit setup separately from the older demo tooling.
+
+- **Reference:** [Amazon: Software Development Interview Topics](https://amazon.jobs/content/en-gb/how-we-hire/interview-prep/software-development-topics) — Identify language and environment preparation questions. <a class="resource-details" href="/start-here/resource-catalog/#interview-topics" aria-label="Resource details for Amazon: Software Development Interview Topics">Resource details</a>
 
 ## Practice
 
@@ -50,3 +62,4 @@ Confirm assumptions explicitly and produce runnable code within the known constr
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._
+

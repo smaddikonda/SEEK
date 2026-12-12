@@ -33,7 +33,22 @@ Everyone should explain the tradeoffs; implement this topic when building stream
 
 ## Learn
 
-- **Primary:** [MDN: The WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) — Browser WebSocket behavior and implementation starting points. <a class="resource-details" href="/start-here/resource-catalog/#net-ws-doc" aria-label="Resource details for MDN: The WebSocket API">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube tutorial:** [Hussein Nasser: WebSockets Crash Course](https://www.youtube.com/watch?v=2Nt-ZrNP22A) — Watch 5:40–14:30 for handshake and use cases, then 14:30–36:40 for the local code example.
+- **YouTube selected chapters:** [Hussein Nasser: Scaling and Securing WebSockets](https://www.youtube.com/watch?v=XgFzHXOk8IQ&t=7993s) — Watch Scaling WebSockets at 2:13:13 and Securing WebSockets at 2:33:30; skip the earlier HTTP introduction.
+- **Hands-on tutorial:** [MDN: Writing WebSocket client applications](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications) — Build a client with open/message/error/close handlers and inspect bufferedAmount.
+- **Implementation tutorial:** [MDN: Writing WebSocket servers](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers) — Study handshakes, origin checks, framing, ping/pong, and connection closure.
+- **Open book chapter:** [Ilya Grigorik: WebSocket](https://hpbn.co/websocket/) — Read framing, subprotocols, overhead, and performance considerations.
+- **Runnable examples:** [ws: Node.js WebSocket library examples](https://github.com/websockets/ws#readme) — Use authentication, broadcast, heartbeat, and broken-connection examples; basic Node.js required.
+- **Scoped security guide:** [OWASP: WebSocket Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet.html) — Read origin validation, session expiry, message limits, and denial-of-service defenses.
+- **Short implementation guide:** [NGINX: WebSocket proxying](https://nginx.org/en/docs/http/websocket.html) — Follow Upgrade/Connection header handling and idle timeout behavior.
+- **Short guide:** [gRPC: Flow Control](https://grpc.io/docs/guides/flow-control/) — Understand write buffering and slow receivers in streaming RPCs.
+
+For precise details after the introductions:
+
+- **Optional reference:** [MDN: The WebSocket API](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) — Browser WebSocket behavior and implementation starting points. <a class="resource-details" href="/start-here/resource-catalog/#net-ws-doc" aria-label="Resource details for MDN: The WebSocket API">Resource details</a>
 
 ## Practice
 
@@ -52,3 +67,4 @@ Choose WebSocket or SSE for a scenario and demonstrate a reconnect protocol with
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

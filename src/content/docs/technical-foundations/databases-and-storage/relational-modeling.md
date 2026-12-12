@@ -30,8 +30,25 @@ Modeling decisions determine which states are representable and how easily a sys
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Data Definition](https://www.postgresql.org/docs/current/ddl.html) — Tables, keys, relationships, and integrity in a concrete SQL engine; complement with normalization material. <a class="resource-details" href="/start-here/resource-catalog/#db-relational" aria-label="Resource details for PostgreSQL: Data Definition">Resource details</a>
-- **Complementary:** [freeCodeCamp.org: Relational Database Design — Full Course](https://www.youtube.com/watch?v=26ls5lNiijk) — Study entity relationships, functional dependencies, normalization, and design; select the relevant chapters rather than treating the full course as required. <a class="resource-details" href="/start-here/resource-catalog/#db-design-video" aria-label="Resource details for freeCodeCamp.org: Relational Database Design — Full Course">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
+- [CMU Database Group: Modern SQL](https://www.youtube.com/watch?v=MzigBKf84aY) — University video · Watch the sections matching joins, grouping, and windows; use a local SQL shell. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Guide · Work through key, check, nullability, and referential-action examples.
+- **Explore:** [Kimball Group: Grain](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/) — Short original explanation · Declare what one fact row represents before choosing measures.
+- **Explore:** [PostgreSQL: Table expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) — Guide · Focus on JOIN predicates, WHERE, grouping, and output grain.
+- **Explore:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Original article · Read the migration, transition, and automated-test sections.
+- **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Data Definition](https://www.postgresql.org/docs/current/ddl.html) — Tables, keys, relationships, and integrity in a concrete SQL engine; complement with normalization material. <a class="resource-details" href="/start-here/resource-catalog/#db-relational" aria-label="Resource details for PostgreSQL: Data Definition">Resource details</a>
+- **Reference:** [freeCodeCamp.org: Relational Database Design — Full Course](https://www.youtube.com/watch?v=26ls5lNiijk) — Study entity relationships, functional dependencies, normalization, and design; select the relevant chapters rather than treating the full course as required. <a class="resource-details" href="/start-here/resource-catalog/#db-design-video" aria-label="Resource details for freeCodeCamp.org: Relational Database Design — Full Course">Resource details</a>
 
 ## Practice
 
@@ -50,3 +67,4 @@ Defend a schema against duplicate identity, orphan records, and a new reporting 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

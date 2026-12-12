@@ -33,8 +33,21 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/rfc/rfc8446) — TLS 1.3 handshake and security properties. <a class="resource-details" href="/start-here/resource-catalog/#net-tls-doc" aria-label="Resource details for RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3">Resource details</a>
-- **Complementary:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — A visual introduction to HTTPS and TLS. <a class="resource-details" href="/start-here/resource-catalog/#net-tls-video" aria-label="Resource details for ByteByteGo: SSL, TLS, HTTPS Explained">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — Watch the certificate and key-exchange overview before the packet walkthrough.
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **Illustrated explainer:** [Cloudflare: What is TLS?](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/) — Separate encryption, authentication, and integrity.
+- **Short explainer:** [Cloudflare: Why use TLS 1.3?](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/) — Compare handshake round trips and removed legacy cryptography.
+- **Illustrated tutorial:** [Let's Encrypt: How It Works](https://letsencrypt.org/how-it-works/) — Trace domain validation, certificate issuance, renewal, and revocation.
+- **Short explainer:** [Cloudflare: What is mutual TLS?](https://www.cloudflare.com/learning/access-management/what-is-mutual-tls/) — Compare server-only and mutual certificate authentication.
+- **Interactive packet walkthrough:** [The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/) — Inspect ClientHello, key agreement, certificates, and encrypted records; follow the overview before byte details.
+- **Open book chapter:** [Ilya Grigorik: Transport Layer Security](https://hpbn.co/transport-layer-security-tls/) — Focus on trust chains, SNI, ALPN, and resumption; historical handshake examples predate TLS 1.3.
+
+For precise details after the introductions:
+
+- **Optional reference:** [RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3](https://www.rfc-editor.org/rfc/rfc8446) — TLS 1.3 handshake and security properties. <a class="resource-details" href="/start-here/resource-catalog/#net-tls-doc" aria-label="Resource details for RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3">Resource details</a>
 
 ## Practice
 
@@ -53,3 +66,4 @@ Diagnose hostname mismatch, expired certificate, and untrusted issuer errors wit
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

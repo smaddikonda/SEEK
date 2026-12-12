@@ -31,8 +31,21 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [Cloudflare DNS documentation](https://developers.cloudflare.com/dns/) — DNS concepts and record management. <a class="resource-details" href="/start-here/resource-catalog/#net-dns-doc" aria-label="Resource details for Cloudflare DNS documentation">Resource details</a>
-- **Complementary:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — A visual introduction to recursive resolution and DNS hierarchy. <a class="resource-details" href="/start-here/resource-catalog/#net-dns-video" aria-label="Resource details for ByteByteGo: Everything You Need to Know About DNS">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
+- **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
+- **Illustrated explainer:** [Cloudflare: What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/) — Follow recursive resolution and distinguish authoritative servers from resolvers.
+- **Focused explainers:** [Cloudflare: DNS records](https://www.cloudflare.com/learning/dns/dns-records/) — Read A, AAAA, CNAME, MX, TXT, NS, and SOA record examples.
+- **Hands-on tutorial:** [Julia Evans: DNS in a weekend](https://implement-dns.wizardzines.com/) — Build a small resolver to make DNS packets, delegation, and recursion concrete; basic Python helps.
+- **Short explainer:** [Cloudflare: DNS cache poisoning](https://www.cloudflare.com/learning/dns/dns-cache-poisoning/) — Understand caching trust boundaries and forged DNS answers.
+- **Open book section:** [Everything curl: Timeouts](https://everything.curl.dev/usingcurl/timeouts.html) — Compare connect timeout, total time, low-speed limits, and retry behavior with local commands.
+- **Illustrated guide:** [MDN: How browsers work](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work) — Follow navigation, DNS lookup, connection setup, response, parsing, and rendering.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Cloudflare DNS documentation](https://developers.cloudflare.com/dns/) — DNS concepts and record management. <a class="resource-details" href="/start-here/resource-catalog/#net-dns-doc" aria-label="Resource details for Cloudflare DNS documentation">Resource details</a>
 
 ## Practice
 
@@ -51,3 +64,4 @@ Explain a stale-answer incident and propose a migration plan that accounts for e
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,21 @@ Autoscaling consumers changes ownership and recovery behavior rather than simply
 
 ## Learn
 
-- **Primary:** [Apache Kafka: Consumer Configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Study group identity, commits, polling, isolation, and reset policies; protocol-specific options vary by client/version. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-consumer" aria-label="Resource details for Apache Kafka: Consumer Configs">Resource details</a>
-- **Complementary:** [Apache Kafka: Consumer Rebalance Protocol](https://kafka.apache.org/44/operations/consumer-rebalance-protocol/) — Concrete current-protocol documentation; compare with the exact server/client version rather than applying new protocol behavior to old clients. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-groups" aria-label="Resource details for Apache Kafka: Consumer Rebalance Protocol">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Consumers](https://developer.confluent.io/courses/apache-kafka/consumers/) — Read positions, polling, groups, and recovery from the last committed offset.
+- **Illustrated design guide:** [Confluent: Kafka consumer design](https://docs.confluent.io/kafka/design/consumer-design.html) — Trace group assignment, pull/fetch behavior, offsets, and failure recovery.
+- **Scoped reference:** [Apache Kafka: Consumer configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Read group.id, enable.auto.commit, max.poll.interval.ms, isolation.level, and auto.offset.reset.
+- **Illustrated guide:** [Confluent: Kafka introduction](https://docs.confluent.io/kafka/introduction.html) — Read events, topics, partitions, keys, and the producer/consumer model.
+- **Illustrated guide:** [Amazon SQS: Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html) — Trace processing leases, redelivery, extension, and in-flight limits.
+- **Engineering article:** [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Compare arrival/service rates, prioritization, backlog drain, and recovery runway.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Kafka: Consumer Rebalance Protocol](https://kafka.apache.org/44/operations/consumer-rebalance-protocol/) — Concrete current-protocol documentation; compare with the exact server/client version rather than applying new protocol behavior to old clients. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-groups" aria-label="Resource details for Apache Kafka: Consumer Rebalance Protocol">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Demonstrate a rebalance without silently skipping work and explain how stale in-
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

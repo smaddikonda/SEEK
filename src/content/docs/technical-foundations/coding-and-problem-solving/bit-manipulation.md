@@ -36,6 +36,15 @@ It appears in problems about counting, uniqueness, subsets, and low-level encodi
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Single Number](https://www.youtube.com/watch?v=qMPX1AOa83k) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Number of 1 Bits](https://www.youtube.com/watch?v=5Km3utixwZs) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Stanford: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html) — Use only counting bits, power-of-two tests, and clearing the lowest set bit; check width assumptions.
+- **Read · tutorial:** [Python: Bitwise operations on integer types](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types) — Check arithmetic shifts, unbounded integers, and the signed-number model.
+- **Read · tutorial:** [MDN: Bitwise AND](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_AND) — Compare JavaScript 32-bit number operations with BigInt behavior.
+- **Worked tutorial · NeetCode:** [Reverse Bits](https://neetcode.io/solutions/reverse-bits) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Sum of Two Integers](https://neetcode.io/solutions/sum-of-two-integers) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Bit manipulation — cp-algorithms](https://cp-algorithms.com/algebra/bit-manipulation.html) — Study bit operations, common tricks, and their uses. <a class="resource-details" href="/start-here/resource-catalog/#cp-bit-manipulation" aria-label="Resource details for Bit manipulation — cp-algorithms">Resource details</a>
 
 ## Practice
@@ -85,3 +94,4 @@ Use bitwise identities to solve a new problem in constant extra space, and state
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

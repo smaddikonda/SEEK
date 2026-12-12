@@ -30,9 +30,28 @@ Transactional metadata makes shared-file tables more dependable, but product nam
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-- **Primary:** [Apache Iceberg: Introduction](https://iceberg.apache.org/docs/latest/) — Read reliability, schema/partition evolution, and engine integrations; check the exact engine and format compatibility. <a class="resource-details" href="/start-here/resource-catalog/#db-iceberg-doc" aria-label="Resource details for Apache Iceberg: Introduction">Resource details</a>
-- **Complementary:** [Delta Lake: Introduction](https://docs.delta.io/latest/delta-intro.html) — Study transaction log, batch/streaming use, schema behavior, and table updates; verify protocol and reader/writer compatibility. <a class="resource-details" href="/start-here/resource-catalog/#db-delta-doc" aria-label="Resource details for Delta Lake: Introduction">Resource details</a>
-- **Complementary:** [Apache Hudi: Overview](https://hudi.apache.org/docs/overview/) — Study timeline, table types, indexing, incremental queries, and table services; capabilities depend on engine and version. <a class="resource-details" href="/start-here/resource-catalog/#db-hudi-doc" aria-label="Resource details for Apache Hudi: Overview">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Apache Hudi: Understanding the basics of the table format](https://www.youtube.com/watch?v=tUmQi6FKUfw) — Video · Focus on timeline, metadata, and data-file relationships.
+- [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
+
+### Read and practice
+
+- **Start here:** [Delta Lake: Introduction](https://docs.delta.io/) — Concept guide · Compare transaction-log guarantees with plain Parquet files.
+- **Explore:** [Apache Hudi: Concepts](https://hudi.apache.org/docs/concepts/) — Illustrated guide · Compare timeline, copy-on-write, merge-on-read, and table services.
+- **Explore:** [Apache Iceberg: Reliability](https://iceberg.apache.org/docs/latest/reliability/) — Concept guide · Trace optimistic commits, retries, and concurrent writers.
+- **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
+- **Explore:** [Apache Iceberg: Catalog configuration](https://github.com/apache/iceberg/blob/main/docs/docs/spark-configuration.md) — Source documentation · Select catalog configuration and identify who owns atomic table metadata commits.
+- **Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
+- **Explore:** [Apache Parquet: Overview](https://parquet.apache.org/docs/overview/) — Short guide · Connect column chunks, compression, and analytical reads.
+
+### Further reading and reference
+
+- **Reference:** [Apache Iceberg: Introduction](https://iceberg.apache.org/docs/latest/) — Read reliability, schema/partition evolution, and engine integrations; check the exact engine and format compatibility. <a class="resource-details" href="/start-here/resource-catalog/#db-iceberg-doc" aria-label="Resource details for Apache Iceberg: Introduction">Resource details</a>
+- **Reference:** [Delta Lake: Introduction](https://docs.delta.io/latest/delta-intro.html) — Study transaction log, batch/streaming use, schema behavior, and table updates; verify protocol and reader/writer compatibility. <a class="resource-details" href="/start-here/resource-catalog/#db-delta-doc" aria-label="Resource details for Delta Lake: Introduction">Resource details</a>
+- **Reference:** [Apache Hudi: Overview](https://hudi.apache.org/docs/overview/) — Study timeline, table types, indexing, incremental queries, and table services; capabilities depend on engine and version. <a class="resource-details" href="/start-here/resource-catalog/#db-hudi-doc" aria-label="Resource details for Apache Hudi: Overview">Resource details</a>
 
 ## Practice
 
@@ -51,3 +70,4 @@ Defend a table format using specific engine compatibility, transaction boundarie
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

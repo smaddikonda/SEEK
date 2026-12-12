@@ -30,8 +30,25 @@ Database choice should follow required behavior instead of slogans about scale o
 
 ## Learn
 
-- **Primary:** [AWS: Choosing an AWS database service](https://docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choose/databases-on-aws-how-to-choose.html) — Use workload and decision criteria; treat product recommendations as AWS-specific and validate service limits and costs separately. <a class="resource-details" href="/start-here/resource-catalog/#db-selection-doc" aria-label="Resource details for AWS: Choosing an AWS database service">Resource details</a>
-- **Complementary:** [Microsoft: Understand data store models](https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models) — Compare relational, key-value, document, wide-column, and graph models; conceptual criteria are broader than the Azure product examples. <a class="resource-details" href="/start-here/resource-catalog/#db-models-doc" aria-label="Resource details for Microsoft: Understand data store models">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
+- [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Martin Fowler: Polyglot Persistence](https://martinfowler.com/bliki/PolyglotPersistence.html) — Short original article · Weigh multiple storage models against synchronization cost.
+- **Explore:** [MongoDB: Embedded data models](https://www.mongodb.com/docs/manual/data-modeling/concepts/embedding-vs-references/) — Worked guide · Compare embedding and references using update and query patterns.
+- **Explore:** [DynamoDB: Data modeling building blocks](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html) — Worked examples · Select composite sort keys, sparse indexes, and multitenancy.
+- **Explore:** [Apache Cassandra: Data modeling](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html) — Concept guide · Start from queries and distinguish partition from clustering keys.
+- **Explore:** [Neo4j: Graph database concepts](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/) — Illustrated tutorial · Model nodes, relationships, properties, and traversals.
+
+### Further reading and reference
+
+- **Reference:** [AWS: Choosing an AWS database service](https://docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choose/databases-on-aws-how-to-choose.html) — Use workload and decision criteria; treat product recommendations as AWS-specific and validate service limits and costs separately. <a class="resource-details" href="/start-here/resource-catalog/#db-selection-doc" aria-label="Resource details for AWS: Choosing an AWS database service">Resource details</a>
+- **Reference:** [Microsoft: Understand data store models](https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models) — Compare relational, key-value, document, wide-column, and graph models; conceptual criteria are broader than the Azure product examples. <a class="resource-details" href="/start-here/resource-catalog/#db-models-doc" aria-label="Resource details for Microsoft: Understand data store models">Resource details</a>
 
 ## Practice
 
@@ -50,3 +67,4 @@ Choose a concrete database using access patterns and correctness requirements, a
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

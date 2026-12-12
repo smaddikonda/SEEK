@@ -29,6 +29,19 @@ Cost is a design constraint whose tradeoffs include reliability, latency, and en
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [FinOps Foundation: Making Unit Economics Actionable](https://www.youtube.com/watch?v=jNF3SP95NQo) — A short talk connecting technical unit costs to business decisions.
+- **Video:** [FinOps Foundation: A Developer’s Guide to Unit Economics](https://www.youtube.com/watch?v=uSVvDKYxo_A) — Focus on the developer checklist and cost feedback examples.
+
+- **Focused guide:** [FinOps Foundation: Unit economics](https://www.finops.org/framework/capabilities/unit-economics/) — Define business units, cost per unit, and decision context.
+- **Focused guide:** [FinOps Foundation: Allocation](https://www.finops.org/framework/capabilities/allocation/) — Assign shared and direct spend with explicit ownership.
+- **Focused guide:** [FinOps Foundation: Forecasting](https://www.finops.org/framework/capabilities/forecasting/) — Connect demand assumptions, uncertainty, and forecast revision.
+- **Focused guide:** [FinOps Foundation: Usage optimization](https://www.finops.org/framework/capabilities/usage-optimization/) — Identify waste and utilization opportunities while preserving service needs.
+- **Hands-on guide:** [AWS Pricing Calculator: Getting started](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/getting-started.html) — Build an estimate from workload assumptions; record region, date, and exclusions.
+- **Engineering article:** [AWS Builders’ Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Start with modal behavior, cold caches, and source protection.
+
 - **Primary:** [AWS Well-Architected: Cost Optimization Pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html) — Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. <a class="resource-details" href="/start-here/resource-catalog/#hro-cost-framework" aria-label="Resource details for AWS Well-Architected: Cost Optimization Pillar">Resource details</a>
 
 ## Practice
@@ -48,3 +61,4 @@ Present a cost model with stated inputs, unit costs, sensitivity, operational ef
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

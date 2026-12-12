@@ -30,8 +30,26 @@ Without maintenance, table metadata and file counts grow; unsafe cleanup can des
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-- **Primary:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Study snapshot expiry, orphan-file cleanup, and file/manifest rewrites with their safety assumptions. <a class="resource-details" href="/start-here/resource-catalog/#db-maintenance-doc" aria-label="Resource details for Apache Iceberg: Maintenance">Resource details</a>
-- **Complementary:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Study field identity, schema changes, and partition evolution; validate every reader's support. <a class="resource-details" href="/start-here/resource-catalog/#db-evolution-doc" aria-label="Resource details for Apache Iceberg: Evolution">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
+- [Confluent: Iceberg updates and deletes](https://www.youtube.com/watch?v=64NKr3kBm-8) — Video · Compare copy-on-write, merge-on-read, delete files, and rewrite cost.
+
+### Read and practice
+
+- **Start here:** [Apache Iceberg: Spark procedure examples](https://github.com/apache/iceberg/blob/main/docs/docs/spark-procedures.md) — Source documentation · Select rewrite-data-files, snapshot expiry, and orphan cleanup; align examples with the installed version.
+- **Explore:** [Apache Iceberg: Reliability](https://iceberg.apache.org/docs/latest/reliability/) — Concept guide · Trace optimistic commits, retries, and concurrent writers.
+- **Explore:** [Apache Iceberg: Performance](https://iceberg.apache.org/docs/latest/performance/) — Focused guide · Study metadata pruning and hidden partitioning.
+- **Explore:** [Delta Lake: Optimizations](https://docs.delta.io/optimizations-oss/) — Practical guide · Select compaction, data skipping, and clustering tradeoffs.
+- **Explore:** [Apache Hudi: Concepts](https://hudi.apache.org/docs/concepts/) — Illustrated guide · Compare timeline, copy-on-write, merge-on-read, and table services.
+- **Explore:** [Apache Parquet: File format](https://parquet.apache.org/docs/file-format/) — Illustrated guide · Study row groups, column chunks, pages, and metadata.
+
+### Further reading and reference
+
+- **Reference:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Study snapshot expiry, orphan-file cleanup, and file/manifest rewrites with their safety assumptions. <a class="resource-details" href="/start-here/resource-catalog/#db-maintenance-doc" aria-label="Resource details for Apache Iceberg: Maintenance">Resource details</a>
+- **Reference:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Study field identity, schema changes, and partition evolution; validate every reader's support. <a class="resource-details" href="/start-here/resource-catalog/#db-evolution-doc" aria-label="Resource details for Apache Iceberg: Evolution">Resource details</a>
 
 ## Practice
 
@@ -50,3 +68,4 @@ Define maintenance that bounds storage growth without deleting files needed by a
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

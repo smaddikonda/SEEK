@@ -29,8 +29,17 @@ Failure isolation requires real resource boundaries rather than separate names o
 
 ## Learn
 
-- **Primary:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Study resource isolation, containment, and utilization tradeoffs; verify shared downstream limits. <a class="resource-details" href="/start-here/resource-catalog/#hro-bulkhead" aria-label="Resource details for Microsoft: Bulkhead pattern">Resource details</a>
-- **Complementary:** [AWS: Reducing the Scope of Impact with Cell-Based Architecture](https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/) — Study cell boundaries, routing, blast radius, and limits; shared dependencies can undermine apparent isolation. <a class="resource-details" href="/start-here/resource-catalog/#hro-cells" aria-label="Resource details for AWS: Reducing the Scope of Impact with Cell-Based Architecture">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
+- **Tutorial:** [Resilience4j: Bulkhead](https://resilience4j.readme.io/docs/bulkhead) — Compare semaphore limits and bounded worker pools.
+- **Practitioner article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Reserve capacity before a failure occurs.
+- **Practitioner article:** [AWS Builders’ Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Protect useful throughput with admission limits.
+- **Open book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/handling-overload/) — Study feedback loops under overload.
+- **Open book chapter:** [Google SRE: Managing Load](https://sre.google/workbook/managing-load/) — Capacity, overload, and controlled degradation.
+- **YouTube video:** [SREcon: Load Shedding](https://www.youtube.com/watch?v=fEaQsWmO5j8) — Study admission policy and overload experience.
+- **YouTube video:** [SREcon: Capacity Planning at Scale](https://www.youtube.com/watch?v=nmv2FSTP470) — Forecast demand and reserve fleet capacity.
+- **Further reading:** [AWS: Reducing the Scope of Impact with Cell-Based Architecture](https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/) — Study cell boundaries, routing, blast radius, and limits; shared dependencies can undermine apparent isolation. <a class="resource-details" href="/start-here/resource-catalog/#hro-cells" aria-label="Resource details for AWS: Reducing the Scope of Impact with Cell-Based Architecture">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Demonstrate that a saturated or failing workload cannot exhaust the resources re
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

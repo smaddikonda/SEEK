@@ -29,8 +29,16 @@ Separating configuration authority from live execution clarifies failure scope a
 
 ## Learn
 
-- **Primary:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Study control and data components and configuration flow; identify what continues or becomes stale during control-plane failure. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-architecture" aria-label="Resource details for Istio: Architecture">Resource details</a>
-- **Complementary:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Study control-plane and node responsibilities; managed services and plugins change operating boundaries. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-components" aria-label="Resource details for Kubernetes: Components">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
+- **Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
+- **Guide:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Follow desired state, observed state, and reconciliation.
+- **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
+- **Guide:** [Istio: Ambient data plane](https://istio.io/latest/docs/ambient/architecture/data-plane/) — Separate node-level transport and waypoint processing.
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
+- **Practitioner article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Reserve capacity before a failure occurs.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Explain what continues, becomes stale, or fails when either plane is unavailable
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

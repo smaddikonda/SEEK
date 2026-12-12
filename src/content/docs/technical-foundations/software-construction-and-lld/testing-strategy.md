@@ -31,7 +31,17 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Choose testing boundaries and balance feedback with confidence. <a class="resource-details" href="/start-here/resource-catalog/#test-pyramid" aria-label="Resource details for The Practical Test Pyramid">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Short original article:** [Martin Fowler: Test Double](https://martinfowler.com/bliki/TestDouble.html) — Distinguish dummies, fakes, stubs, spies, and mocks before choosing a test seam.
+- **Original article:** [Martin Fowler: Mocks Aren’t Stubs](https://martinfowler.com/articles/mocksArentStubs.html) — Compare state verification with interaction verification using the order example.
+- **University reading:** [MIT Software Construction: Testing](https://web.mit.edu/6.031/www/sp21/classes/03-testing/) — Use partitions, boundary cases, and test selection; work the small examples.
+- **Hands-on guide:** [pytest: How to Use Fixtures](https://docs.pytest.org/en/stable/how-to/fixtures.html) — Study setup, teardown, scope, and safe fixture composition.
+- **Hands-on tutorial:** [Hypothesis: Quick Start Guide](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate boundary cases and express invariants; Python required.
+- **YouTube conference talk:** [Ian Cooper: TDD Revisited](https://www.youtube.com/watch?v=vOO3hulIcsY) — Focus on developer tests and test principles; compare behavior tests with tests coupled to classes.
+- **YouTube interview:** [Thoughtworks: Refactoring — A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) — Hear the author explain small behavior-preserving changes and language-independent refactoring.
+
+- **Reference:** [The Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Choose testing boundaries and balance feedback with confidence. <a class="resource-details" href="/start-here/resource-catalog/#test-pyramid" aria-label="Resource details for The Practical Test Pyramid">Resource details</a>
 
 ## Practice
 
@@ -50,3 +60,4 @@ Map major risks to tests and describe what the suite cannot establish.
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

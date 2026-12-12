@@ -33,8 +33,18 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [Protocol Buffers: Encoding](https://protobuf.dev/programming-guides/encoding/) — Wire types, field tags, and binary representation. <a class="resource-details" href="/start-here/resource-catalog/#net-serialization-doc" aria-label="Resource details for Protocol Buffers: Encoding">Resource details</a>
-- **Complementary:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Field presence, reserved tags, and message evolution. <a class="resource-details" href="/start-here/resource-catalog/#net-proto-evolution-doc" aria-label="Resource details for Protocol Buffers: Proto3 language guide">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **Scoped tutorial:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Read field numbers, defaults, reserved fields, and updating a message type.
+- **Illustrated guide:** [Protocol Buffers: Encoding](https://protobuf.dev/programming-guides/encoding/) — Trace tags, varints, lengths, and unknown fields through one small message.
+- **Hands-on tutorial:** [Protocol Buffers: Python tutorial](https://protobuf.dev/getting-started/pythontutorial/) — Define, generate, write, and read a small address-book message; basic Python helps.
+- **Focused reference:** [Protocol Buffers: ProtoJSON Format](https://protobuf.dev/programming-guides/json/) — Compare numeric representation, null values, presence, and JSON compatibility hazards.
+- **Focused guide:** [Protocol Buffers: Field Presence](https://protobuf.dev/programming-guides/field_presence/) — Distinguish absent fields, defaults, optional values, and merge behavior.
+- **Example-led reference:** [MDN: JSON.parse](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse) — Read reviver examples and large-number precision caveats.
+- **Hands-on tutorial:** [JSON Schema: Getting Started Step-By-Step](https://json-schema.org/learn/getting-started-step-by-step) — Validate required properties, types, nested structures, and constraints separately from decoding.
 
 ## Practice
 
@@ -53,3 +63,4 @@ Demonstrate a compatible schema migration and explain why parsing successfully i
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -31,9 +31,19 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Crossplane: Compositions](https://docs.crossplane.io/latest/composition/) — A concrete model for platform APIs and resource composition; production use needs version, policy, ownership, and provider review. <a class="resource-details" href="/start-here/resource-catalog/#dpe-crossplane" aria-label="Resource details for Crossplane: Compositions">Resource details</a>
-- **Complementary:** [Open Policy Agent: Policy Language](https://www.openpolicyagent.org/docs/policy-language) — Study explicit policy inputs, rules, decisions, and tests; enforcement point and trustworthy context remain separate responsibilities. <a class="resource-details" href="/start-here/resource-catalog/#dpe-opa" aria-label="Resource details for Open Policy Agent: Policy Language">Resource details</a>
-- **Complementary:** [Backstage: Documentation](https://backstage.io/docs/overview/what-is-backstage/) — Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. <a class="resource-details" href="/start-here/resource-catalog/#dpe-backstage" aria-label="Resource details for Backstage: Documentation">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Crossplane: Compositions](https://docs.crossplane.io/latest/composition/) — Declarative APIs and lifecycle reconciliation.
+- **Tutorial:** [Open Policy Agent: Policy language](https://www.openpolicyagent.org/docs/policy-language) — Work through input, rule, and decision examples.
+- **Guide:** [Backstage: Software Templates](https://backstage.io/docs/features/software-templates/) — Scaffold workflows while identifying ongoing lifecycle gaps.
+- **Guide:** [Kubernetes: Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/) — Read specification and status through a small manifest.
+- **Guide:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Follow desired state, observed state, and reconciliation.
+- **Guide:** [Kubernetes: RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) — Review authority and escalation risks.
+- **Open book chapter:** [Google SRE: Configuration Design](https://sre.google/workbook/configuration-design/) — Validation, interfaces, and change safety.
+- **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record options, context, consequences, and review triggers.
+- **YouTube video:** [CNCF: Platform Engineering, Day Zero](https://www.youtube.com/watch?v=dIgxuxdDYCs) — Start with current developer friction and iterate toward a supported platform.
+- **YouTube video:** [Christof Leng: How Google SRE and Developers Work Together](https://www.youtube.com/watch?v=DOQqOrHs3VY) — Ownership and collaboration across development and operations.
+- **Further reading:** [Backstage: Documentation](https://backstage.io/docs/overview/what-is-backstage/) — Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. <a class="resource-details" href="/start-here/resource-catalog/#dpe-backstage" aria-label="Resource details for Backstage: Documentation">Resource details</a>
 
 ## Practice
 
@@ -52,3 +62,4 @@ Demonstrate a stable self-service contract with verified policy, understandable 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

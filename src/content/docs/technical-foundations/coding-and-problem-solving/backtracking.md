@@ -36,8 +36,16 @@ Constraint and enumeration problems are common, and backtracking is the standard
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Subsets](https://www.youtube.com/watch?v=REOH22Xwdkk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Permutations](https://www.youtube.com/watch?v=s7AvT7cGdSo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Stanford CS106B: Backtracking](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1252/lectures/11-backtracking1/) — Follow the choose/explore/unchoose structure, state restoration, and search trees.
+- **Read · tutorial:** [Python itertools: permutations and combinations](https://docs.python.org/3/library/itertools.html#itertools.permutations) — Compare generated order, result copying, and output-size lower bounds.
+- **Worked tutorial · NeetCode:** [Combination Sum II](https://neetcode.io/solutions/combination-sum-ii) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Word Search](https://neetcode.io/solutions/word-search) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms (Jeff Erickson) — Backtracking](https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf) — Study backtracking, with worked examples and analysis. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-backtracking" aria-label="Resource details for Algorithms (Jeff Erickson) — Backtracking">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — See the backtracking problem sequence in a curated roadmap. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+- **Reference implementation · NeetCode:** [Subsets in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0078-subsets.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -87,3 +95,4 @@ Write the backtracking template for a new problem, add pruning and duplicate han
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

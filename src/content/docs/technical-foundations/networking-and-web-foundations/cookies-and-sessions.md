@@ -33,8 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: Using HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Cookie lifecycle, scope, attributes, and browser behavior. <a class="resource-details" href="/start-here/resource-catalog/#net-cookies-doc" aria-label="Resource details for MDN: Using HTTP cookies">Resource details</a>
-- **Complementary:** [OWASP: Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Session identifiers, rotation, expiration, and lifecycle security. <a class="resource-details" href="/start-here/resource-catalog/#net-session-doc" aria-label="Resource details for OWASP: Session Management Cheat Sheet">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube tutorial:** [Hussein Nasser: HTTP Cookies Crash Course](https://www.youtube.com/watch?v=sovAIX4doOE) — Follow cookie attributes and session security; use the current MDN guide for newer browser restrictions.
+- **YouTube video:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — Watch the certificate and key-exchange overview before the packet walkthrough.
+- **Guide:** [MDN: Using HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Work through scope, expiry, Secure, HttpOnly, and SameSite.
+- **Scoped security guide:** [OWASP: Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Read session ID generation, rotation, expiry, and logout; skip unrelated platform details.
+- **Scoped security guide:** [OWASP: Cross-Site Request Forgery Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) — Compare synchronizer tokens, double-submit cookies, and SameSite as defense in depth.
+- **Illustrated article:** [web.dev: SameSite cookies explained](https://web.dev/articles/samesite-cookies-explained) — Distinguish same-site from same-origin and test cross-site cookie behavior.
+- **Short explainer:** [OWASP: Session fixation](https://owasp.org/www-community/attacks/Session_fixation) — Understand why login must rotate the session identifier.
+- **Guide with examples:** [MDN: Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) — Work through simple requests, preflights, and credentialed requests.
 
 ## Practice
 
@@ -53,3 +62,4 @@ Defend a session strategy with clear revocation, CSRF protection, and scaling be
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

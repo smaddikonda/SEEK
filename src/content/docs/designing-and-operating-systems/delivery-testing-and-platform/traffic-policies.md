@@ -29,8 +29,16 @@ Transport automation must respect end-to-end semantics and shared dependency cap
 
 ## Learn
 
-- **Primary:** [Istio: Traffic Management](https://istio.io/latest/docs/concepts/traffic-management/) — Study routes, traffic splitting, retries, and timeouts; coordinate end-to-end budgets and business semantics. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-traffic" aria-label="Resource details for Istio: Traffic Management">Resource details</a>
-- **Complementary:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Study bounded retry load, deadlines, and jitter; one transport layer cannot infer all business-side effects. <a class="resource-details" href="/start-here/resource-catalog/#net-timeouts-doc" aria-label="Resource details for AWS Builders' Library: Timeouts, retries, and backoff with jitter">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
+- **Tutorial:** [Istio: Request routing](https://istio.io/latest/docs/tasks/traffic-management/request-routing/) — Apply a route rule and observe selected versions.
+- **Tutorial:** [Istio: Request timeouts](https://istio.io/latest/docs/tasks/traffic-management/request-timeouts/) — Experiment with delays and request deadlines.
+- **Practitioner article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Bound retries with deadlines and a retry budget.
+- **Practitioner article:** [AWS Builders’ Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Stable intent and unknown-result handling.
+- **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Defend routing and recovery policy end to end, including business effects, deadl
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -33,8 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [Cloudflare: What is a CDN?](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/) — Edge delivery, caching benefits, and origin traffic. <a class="resource-details" href="/start-here/resource-catalog/#net-cdn-doc" aria-label="Resource details for Cloudflare: What is a CDN?">Resource details</a>
-- **Complementary:** [ByteByteGo: What Is A CDN? How Does It Work?](https://www.youtube.com/watch?v=RI9np1LWzqw) — A visual explanation of edge delivery and origins. <a class="resource-details" href="/start-here/resource-catalog/#net-cdn-video" aria-label="Resource details for ByteByteGo: What Is A CDN? How Does It Work?">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: What Is A CDN? How Does It Work?](https://www.youtube.com/watch?v=RI9np1LWzqw) — Trace edge hits, misses, and origin requests.
+- **YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
+- **Illustrated explainer:** [Cloudflare: What is a CDN?](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/) — Understand edge locations, cached objects, and origin fetches.
+- **Short explainer:** [Cloudflare: How does CDN caching work?](https://www.cloudflare.com/learning/cdn/what-is-caching/) — Trace a cache hit/miss and compare browser versus edge caching.
+- **Scoped documentation:** [Cloudflare: Cache keys](https://developers.cloudflare.com/cache/how-to/cache-keys/) — Read how query parameters, headers, and cookies change cache identity.
+- **Implementation example:** [Cloudflare: Cache Reserve](https://developers.cloudflare.com/cache/advanced-configuration/cache-reserve/) — Study an additional cache tier and origin egress tradeoffs; product details are Cloudflare-specific.
+- **Tutorial and labs:** [PortSwigger: Web cache poisoning](https://portswigger.net/web-security/web-cache-poisoning) — Study unkeyed inputs and cache-key mistakes; use only the supplied training labs.
+- **Author tutorial:** [Mark Nottingham: Caching Tutorial](https://www.mnot.net/cache_docs/) — Read validators, shared caches, freshness, and practical cache-control pitfalls.
 
 ## Practice
 
@@ -53,3 +62,4 @@ Design an edge strategy for a global application and explain freshness, cache-ke
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

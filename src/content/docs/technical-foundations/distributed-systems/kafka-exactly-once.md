@@ -29,8 +29,21 @@ Exactly-once claims must name participating resources, visibility rules, and the
 
 ## Learn
 
-- **Primary:** [Confluent: Kafka Message Delivery Guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Study producer and consumer guarantees and Kafka transaction boundaries; external effects require separate protection. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-delivery" aria-label="Resource details for Confluent: Kafka Message Delivery Guarantees">Resource details</a>
-- **Complementary:** [Apache Kafka: KafkaProducer API](https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/producer/KafkaProducer.html) — Study transactional lifecycle, sendOffsetsToTransaction, failure handling, and fencing; this link documents the 4.4 API. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-transactions" aria-label="Resource details for Apache Kafka: KafkaProducer API">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Engineering article:** [Confluent: Exactly-Once Semantics Are Possible](https://www.confluent.io/blog/simplified-robust-exactly-one-semantics-in-kafka-2-5/) — Study transactions, idempotent producers, fencing, and read-process-write boundaries; historical release context is labeled.
+- **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
+- **Scoped implementation guide:** [Confluent: Kafka Streams processing guarantees](https://docs.confluent.io/platform/current/streams/developer-guide/config-streams.html#processing-guarantee) — Read processing.guarantee and related commit settings; separate Kafka transactions from external effects.
+- **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
+- **Scoped reference:** [Apache Kafka: Consumer configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Read group.id, enable.auto.commit, max.poll.interval.ms, isolation.level, and auto.offset.reset.
+- **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Kafka: KafkaProducer API](https://kafka.apache.org/44/javadoc/org/apache/kafka/clients/producer/KafkaProducer.html) — Study transactional lifecycle, sendOffsetsToTransaction, failure handling, and fencing; this link documents the 4.4 API. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-transactions" aria-label="Resource details for Apache Kafka: KafkaProducer API">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ State a precise exactly-once claim and demonstrate its abort, restart, consumer-
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

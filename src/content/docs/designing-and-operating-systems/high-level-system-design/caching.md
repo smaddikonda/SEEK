@@ -29,6 +29,17 @@ Caching trades repeated work for consistency and recovery responsibilities at a 
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: Caching Pitfalls Every Developer Should Know](https://www.youtube.com/watch?v=wh98s0XhMmQ) — Start with stampedes, misses, and freshness pitfalls.
+- **Video:** [ByteByteGo: Cache Systems Every Developer Should Know](https://www.youtube.com/watch?v=dGAgxozNWFE) — Compare cache locations before selecting a strategy.
+
+- **Focused documentation:** [Redis: Key eviction](https://redis.io/docs/latest/develop/reference/eviction/) — Compare eviction policies and memory limits.
+- **Tutorial:** [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) — Study private/shared caches, validation, and cache-control directives.
+- **Engineering article:** [Cloudflare: Sometimes I cache](https://blog.cloudflare.com/sometimes-i-cache/) — Follow request coalescing and probabilistic cache revalidation examples.
+- **API example:** [Go: singleflight](https://pkg.go.dev/golang.org/x/sync/singleflight) — Read the example for suppressing duplicate in-flight loads.
+
 - **Primary:** [Microsoft: Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) — Study cache population, invalidation, lifetime, and consistency; test concurrency and source load on misses. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-aside" aria-label="Resource details for Microsoft: Cache-Aside pattern">Resource details</a>
 - **Complementary:** [AWS Builders' Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Study cache failure, freshness, cold starts, and dependency protection from production examples. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-challenges" aria-label="Resource details for AWS Builders' Library: Caching challenges and strategies">Resource details</a>
 
@@ -49,3 +60,4 @@ Defend cache keys, freshness, write behavior, and a safe miss path during expiry
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

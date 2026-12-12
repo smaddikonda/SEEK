@@ -35,6 +35,17 @@ Choosing what to study, avoiding wasted effort, and showing progress to yourself
 - **Primary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Rate yourself, then check the ratings against timed practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 - **Complementary:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Compare your work with the expectations at your target level. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Watch the clarification, approach, implementation, and explanation stages; pause to score them.
+- **Short video:** [The Learning Scientists: Retrieval Practice — A video for Students](https://www.youtube.com/watch?v=jfREWvtd_DM) — Test what you can recall before rereading; use missed recall to diagnose learning gaps.
+- **Practice rubric:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, problem solving, implementation, and verification separately; an editorial rubric, not company policy.
+- **Illustrated study guide:** [The Learning Scientists: Retrieval Practice](https://www.learningscientists.org/retrieval-practice) — Try independent recall, check errors, and use feedback to choose the next study block.
+- **Planning tutorial:** [Tech Interview Handbook: Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Use the time-budget alternatives to build a realistic coding practice schedule.
+- **Practical article:** [Julia Evans: Get your work recognized — write a brag document](https://jvns.ca/blog/brag-documents/) — Collect outcomes, feedback, collaboration, and evidence that memory alone misses.
+
 ## Practice
 
 - Complete the matrix and mark the three areas where your rating is least certain.
@@ -52,3 +63,4 @@ Show a dated assessment with ratings by area, evidence behind each rating, and a
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

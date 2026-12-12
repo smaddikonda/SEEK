@@ -29,8 +29,22 @@ A simpler workflow often meets the need, while missing replay or recovery requir
 
 ## Learn
 
-- **Primary:** [AWS Compute Blog: Choosing between messaging services for serverless applications](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/) — Compare messaging requirements through service examples; historical product details and limits need current verification. <a class="resource-details" href="/start-here/resource-catalog/#ds-queue-choice" aria-label="Resource details for AWS Compute Blog: Choosing between messaging services for serverless applications">Resource details</a>
-- **Complementary:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube author talk:** [Chris Richardson: Not Just Events, Developing Asynchronous Microservices](https://www.youtube.com/watch?v=kyNL7yCvQQc) — Focus on the saga and CQRS case studies, separating transaction steps from query projections.
+- **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
+- **Hands-on tutorial:** [RabbitMQ: Work Queues](https://www.rabbitmq.com/tutorials/tutorial-two-python) — Run competing consumers and test acknowledgements, durable queues, and prefetch.
+- **Hands-on tutorial:** [RabbitMQ: Publish/Subscribe](https://www.rabbitmq.com/tutorials/tutorial-three-python) — Build fan-out and distinguish exchanges, bindings, and per-subscriber queues.
+- **Short author article:** [Martin Fowler: What do you mean by Event-Driven?](https://martinfowler.com/articles/201701-event-driven.html) — Separate notification, event-carried state transfer, event sourcing, and CQRS.
+- **Short author article:** [Martin Fowler: CQRS](https://martinfowler.com/bliki/CQRS.html) — Compare separate read/write models with simpler CRUD and examine the complexity warning.
+- **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
+- **Engineering article:** [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Compare arrival/service rates, prioritization, backlog drain, and recovery runway.
+
+For precise details after the introductions:
+
+- **Optional reference:** [AWS Compute Blog: Choosing between messaging services for serverless applications](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/) — Compare messaging requirements through service examples; historical product details and limits need current verification. <a class="resource-details" href="/start-here/resource-catalog/#ds-queue-choice" aria-label="Resource details for AWS Compute Blog: Choosing between messaging services for serverless applications">Resource details</a>
+- **Optional reference:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
 
 ## Practice
 
@@ -49,3 +63,4 @@ Defend a mechanism from observable requirements, failure behavior, and operation
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

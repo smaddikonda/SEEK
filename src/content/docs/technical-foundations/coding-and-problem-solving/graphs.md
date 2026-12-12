@@ -36,9 +36,16 @@ Many problems that do not look like graphs, such as dependencies, networks, and 
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Clone Graph](https://www.youtube.com/watch?v=mQeF6bN8hMk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Is Graph Bipartite?](https://www.youtube.com/watch?v=mev55LTubBY) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [cp-algorithms: Bipartite Graph Check](https://cp-algorithms.com/graph/bipartite-check.html) — Model two-color constraints and detect conflicts across disconnected components.
+- **Read · tutorial:** [cp-algorithms: Connected Components](https://cp-algorithms.com/graph/search-for-connected-components.html) — See why one traversal is insufficient for disconnected inputs.
+- **Worked tutorial · NeetCode:** [Graph Valid Tree](https://neetcode.io/solutions/graph-valid-tree) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Number of Connected Components in an Undirected Graph](https://neetcode.io/solutions/number-of-connected-components-in-an-undirected-graph) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 4.1 Undirected Graphs](https://algs4.cs.princeton.edu/41graph/) — Study undirected graphs, their representations, and basic search. <a class="resource-details" href="/start-here/resource-catalog/#algs4-graph" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 4.1 Undirected Graphs">Resource details</a>
 - **Complementary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 4.2 Directed Graphs](https://algs4.cs.princeton.edu/42digraph/) — Study directed graphs, reachability, and DAGs. <a class="resource-details" href="/start-here/resource-catalog/#algs4-digraph" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 4.2 Directed Graphs">Resource details</a>
-- **Complementary:** [VisuAlgo](https://visualgo.net/en) — Explore graph algorithms visually. <a class="resource-details" href="/start-here/resource-catalog/#visualgo" aria-label="Resource details for VisuAlgo">Resource details</a>
 
 ## Practice
 
@@ -86,3 +93,4 @@ Model a new problem as a graph by naming its nodes, edges, and direction, and ch
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

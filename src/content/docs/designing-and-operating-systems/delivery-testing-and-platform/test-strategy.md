@@ -29,8 +29,19 @@ A useful portfolio catches consequential regressions quickly without becoming an
 
 ## Learn
 
-- **Primary:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Study test scope, confidence, scale, determinism, and tradeoffs; focus on useful behavioral evidence rather than test-count targets. <a class="resource-details" href="/start-here/resource-catalog/#dpe-swe-testing" aria-label="Resource details for Software Engineering at Google: Testing Overview">Resource details</a>
-- **Complementary:** [Martin Fowler: Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html) — Original heuristic for balancing test cost and feedback; the shape is guidance rather than a universal numeric ratio. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pyramid" aria-label="Resource details for Martin Fowler: Test Pyramid">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Tutorial article:** [Martin Fowler: Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Select test scope, doubles, and integration examples.
+- **Open book chapter:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Select test size, fidelity, and confidence sections.
+- **Open book chapter:** [Software Engineering at Google: Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html) — Behavior, maintainability, and clear failures.
+- **Open book chapter:** [Software Engineering at Google: Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html) — Choose real objects, fakes, stubs, and mocks deliberately.
+- **Open book chapter:** [Software Engineering at Google: Larger Testing](https://abseil.io/resources/swe-book/html/ch14.html) — Integration scope, environments, and scale.
+- **Tutorial:** [Pact: Consumer-driven contracts](https://docs.pact.io/consumer) — Provider compatibility and contract ownership.
+- **Practitioner article:** [Google Testing Blog: Flaky Tests at Google](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html) — Recognize unreliable evidence and remediation tradeoffs.
+- **Tutorial:** [Hypothesis: Quickstart](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate inputs, shrink failures, and reproduce examples.
+- **YouTube video:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY) — A focused explanation of what to test and when.
+- **YouTube video:** [Dave Farley: Acceptance Testing webinar](https://www.youtube.com/watch?v=SuDIYk9GBpE) — Select the test-design and maintenance discussion; compare it with your critical user journeys.
+- **Further reading:** [Martin Fowler: Test Pyramid](https://martinfowler.com/bliki/TestPyramid.html) — Original heuristic for balancing test cost and feedback; the shape is guidance rather than a universal numeric ratio. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pyramid" aria-label="Resource details for Martin Fowler: Test Pyramid">Resource details</a>
 
 ## Practice
 
@@ -49,3 +60,4 @@ Defend a test portfolio by the faults it detects and the confidence gaps it deli
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,8 +29,16 @@ Learning becomes operational improvement only when evidence leads to owned, vali
 
 ## Learn
 
-- **Primary:** [Google SRE: Postmortem Culture — Learning from Failure](https://sre.google/sre-book/postmortem-culture/) — Study incident learning, evidence, and owned actions; investigate contributing conditions rather than assigning personal blame. <a class="resource-details" href="/start-here/resource-catalog/#hro-postmortem" aria-label="Resource details for Google SRE: Postmortem Culture — Learning from Failure">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Postmortem Culture — Learning from Failure](https://sre.google/workbook/postmortem-culture/) — Study practical postmortem adoption and follow-through; success requires validated actions rather than document count. <a class="resource-details" href="/start-here/resource-catalog/#hro-postmortem-culture" aria-label="Resource details for Google SRE Workbook: Postmortem Culture — Learning from Failure">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
+- **Open book chapter:** [Google SRE: Postmortem Culture in Practice](https://sre.google/workbook/postmortem-culture/) — Action quality, review, and organizational adoption.
+- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **Open book chapter:** [Google SRE: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Identify recurring work and choose safe automation.
+- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+- **YouTube video:** [SREcon: Incident Analysis — Sue Lueder](https://www.youtube.com/watch?v=3v5-IRbenHc) — Learn from operational evidence and recurring incident patterns.
+- **YouTube video:** [SREcon: Postmortem Action Items](https://www.youtube.com/watch?v=wp3JySvBknM) — Turn incident lessons into owned, verifiable work.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Deliver a concise incident account and prioritized actions whose completion can 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,9 +29,19 @@ A secure image and a constrained runtime are complementary parts of the trust bo
 
 ## Learn
 
-- **Primary:** [Docker Engine: Security](https://docs.docker.com/engine/security/) — Study kernel isolation, capabilities, daemon authority, and security profiles; verify effective deployed settings. <a class="resource-details" href="/start-here/resource-catalog/#dpe-docker-security" aria-label="Resource details for Docker Engine: Security">Resource details</a>
-- **Complementary:** [Docker: Rootless mode](https://docs.docker.com/engine/security/rootless/) — Study rootless runtime operation, prerequisites, and limitations; distinguish it from merely setting a non-root application user. <a class="resource-details" href="/start-here/resource-catalog/#dpe-rootless" aria-label="Resource details for Docker: Rootless mode">Resource details</a>
-- **Complementary:** [SLSA: Specification](https://slsa.dev/spec/) — Study provenance, builder trust, and verification policy; an attestation must match an expected origin and threat model. <a class="resource-details" href="/start-here/resource-catalog/#pse-slsa" aria-label="Resource details for SLSA: Specification">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Docker: Docker security](https://docs.docker.com/engine/security/) — Shared kernel, daemon authority, and capabilities.
+- **Guide:** [Docker: Rootless mode](https://docs.docker.com/engine/security/rootless/) — Differentiate runtime authority from application UID.
+- **Guide:** [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — Secret mounts rather than ARG or copied secret files.
+- **Guide:** [Docker: Docker Scout quickstart](https://docs.docker.com/scout/quickstart/) — Inspect vulnerability evidence and remediation workflow.
+- **Guide:** [Docker: Build attestations](https://docs.docker.com/build/metadata/attestations/) — Provenance and SBOM attachment to artifacts.
+- **Project tutorial:** [SLSA: Container provenance with GitHub Actions](https://slsa.dev/blog/2023/02/slsa-github-workflows-container-ga) — Follow the generation and verification flow; use current generator releases for commands.
+- **Guide:** [Sigstore: Cosign overview](https://docs.sigstore.dev/cosign/signing/overview/) — Signing artifacts and choosing trusted identities.
+- **Guide:** [Kubernetes: Configure security context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) — Try non-root identity, capabilities, and filesystem controls.
+- **YouTube video:** [Holger Levsen: Reproducible Builds, the first eleven years](https://www.youtube.com/watch?v=afJEjSf1m2Q) — A project-level overview of reproducibility, verification, and remaining gaps.
+- **YouTube video:** [Liz Rice: Containers from scratch](https://www.youtube.com/watch?v=8fi7uSYlOdc) — A live coding explanation of kernel isolation; prerequisites: basic Go and Linux.
+- **Further reading:** [SLSA: Specification](https://slsa.dev/spec/) — Study provenance, builder trust, and verification policy; an attestation must match an expected origin and threat model. <a class="resource-details" href="/start-here/resource-catalog/#pse-slsa" aria-label="Resource details for SLSA: Specification">Resource details</a>
 
 ## Practice
 
@@ -50,3 +60,4 @@ Defend both artifact trust and effective runtime authority with verified control
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

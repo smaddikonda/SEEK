@@ -31,7 +31,19 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Martin Fowler: Domain Model](https://martinfowler.com/eaaCatalog/domainModel.html) — Connect business behavior with domain concepts. <a class="resource-details" href="/start-here/resource-catalog/#domain-fowler" aria-label="Resource details for Martin Fowler: Domain Model">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
+- **Short original article:** [Martin Fowler: Bounded Context](https://martinfowler.com/bliki/BoundedContext.html) — Separate models when the same term carries different meanings.
+- **Short original article:** [Martin Fowler: Value Object](https://martinfowler.com/bliki/ValueObject.html) — Connect value equality, identity, and immutability in domain objects.
+- **Short original article:** [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) — Choose an aggregate boundary around invariants and controlled access.
+- **Original article:** [Martin Fowler: Anemic Domain Model](https://martinfowler.com/bliki/AnemicDomainModel.html) — Examine where business behavior belongs and compare domain models with procedural alternatives.
+- **Open book chapter:** [Cosmic Python: Aggregates and Consistency Boundaries](https://www.cosmicpython.com/book/chapter_07_aggregate.html) — Derive consistency boundaries from invariants, concurrency, and performance requirements.
+- **Open book chapter:** [Rust Book: Defining an Enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html) — Represent alternatives and optional values while avoiding contradictory fields.
+- **YouTube conference talk:** [Richard Feldman: Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) — Replace contradictory flags with explicit alternatives; Elm examples illuminate domain invariants.
+- **YouTube conference talk:** [Sandi Metz: Nothing Is Something](https://www.youtube.com/watch?v=OMPfEXIlTVE) — Name hidden concepts and compare delegation, null objects, and inheritance; Ruby examples.
+
+- **Reference:** [Martin Fowler: Domain Model](https://martinfowler.com/eaaCatalog/domainModel.html) — Connect business behavior with domain concepts. <a class="resource-details" href="/start-here/resource-catalog/#domain-fowler" aria-label="Resource details for Martin Fowler: Domain Model">Resource details</a>
 
 ## Practice
 
@@ -50,3 +62,4 @@ Explain the model through business scenarios and show where its rules are enforc
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

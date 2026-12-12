@@ -29,8 +29,22 @@ Quorum arithmetic is useful only alongside the protocol and failure assumptions 
 
 ## Learn
 
-- **Primary:** [Amazon: Dynamo — A Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) — Select replication, versioning, quorums, and failure handling; historical Dynamo is distinct from present-day DynamoDB. <a class="resource-details" href="/start-here/resource-catalog/#ds-dynamo" aria-label="Resource details for Amazon: Dynamo — A Highly Available Key-value Store">Resource details</a>
-- **Complementary:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
+- **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
+- **University notes, selected sections:** [Cambridge: Replication and quorums](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=48) — Read section 5 and work through the remote-state and quorum examples.
+- **Illustrated model guide:** [Jepsen: Consistency Models](https://jepsen.io/consistency) — Compare the hierarchy and follow only the models required by your invariant.
+- **Short model guide:** [Jepsen: Linearizability](https://jepsen.io/consistency/models/linearizable) — Check real-time ordering and examples of allowed and disallowed histories.
+- **Scoped design guide:** [Confluent: Kafka replication](https://docs.confluent.io/kafka/design/replication.html) — Read leaders, followers, ISR, high watermarks, and failure cases.
+- **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
+- **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Amazon: Dynamo — A Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) — Select replication, versioning, quorums, and failure handling; historical Dynamo is distinct from present-day DynamoDB. <a class="resource-details" href="/start-here/resource-catalog/#ds-dynamo" aria-label="Resource details for Amazon: Dynamo — A Highly Available Key-value Store">Resource details</a>
+- **Optional reference:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
 
 ## Practice
 
@@ -49,3 +63,4 @@ Defend quorum choices with membership, durability, concurrency, and read-selecti
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

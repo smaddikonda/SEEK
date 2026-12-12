@@ -7,7 +7,7 @@ sidebar:
 
 Programming language fluency, Software construction and low-level design, Computer science and runtime fundamentals, Roles, scope, and preparation strategy, and Coding and problem solving have curated resources below. All listed resources are free to read online. PDF chapters are linked from the authors' [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) site. Suggested times are editorial estimates, excluding substantial exercises. Use the documentation matching your installed runtime when following commands.
 
-Each entry records its source, format, scope, prerequisites, use, related topics, and review date. Prefer one primary resource per topic, with complementary resources where they add a distinct perspective.
+Each entry records its source, format, scope, prerequisites, use, related topics, and review date. Topic Learn sections offer at least eight focused resources, including videos, articles, tutorials, selected documentation, and book chapters. Start with the accessible introduction, then choose resources that address your checklist gaps; completing every link is optional. Older catalogued entries retain their Resource details badges. Newly curated resources describe their format and suggested scope directly on the topic page; the catalog is not an exhaustive index of those additions. Track overviews hold books and broader courses, with paid books labelled separately from free online material.
 
 <a id="processes"></a>
 
@@ -574,7 +574,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 
 ## Amazon: Software Development Interview Topics
 
-[Open resource](https://atoz.amazon/en-us/jobs/hiring-process/interview-prep/software-development-topics)
+[Open resource](https://amazon.jobs/content/en-gb/how-we-hire/interview-prep/software-development-topics)
 
 | Field | Details |
 |---|---|
@@ -6740,3 +6740,4 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Scope | Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. |
 | Topics | [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) |
 | Last reviewed | December 12, 2026 |
+

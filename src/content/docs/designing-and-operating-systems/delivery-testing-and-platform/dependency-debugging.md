@@ -29,9 +29,17 @@ Added connectivity infrastructure helps only if engineers can localize its failu
 
 ## Learn
 
-- **Primary:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Study evidence across signals and boundaries; sampling and instrumentation gaps limit inference. <a class="resource-details" href="/start-here/resource-catalog/#hro-otel-primer" aria-label="Resource details for OpenTelemetry: Observability primer">Resource details</a>
-- **Complementary:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Study hypothesis-driven diagnosis and separating evidence from guesses; apply it to application and infrastructure hops. <a class="resource-details" href="/start-here/resource-catalog/#hro-troubleshooting" aria-label="Resource details for Google SRE: Effective Troubleshooting">Resource details</a>
-- **Complementary:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Study real resource isolation and containment; separate names do not eliminate shared downstream limits. <a class="resource-details" href="/start-here/resource-catalog/#hro-bulkhead" aria-label="Resource details for Microsoft: Bulkhead pattern">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+- **Guide:** [Kubernetes: Debugging DNS resolution](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) — Use the step-by-step investigation rather than guessing at DNS.
+- **Guide:** [Kubernetes: Debug Services](https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/) — Trace selectors, endpoints, ports, and reachability.
+- **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
+- **Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
+- **Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
+- **YouTube video:** [SREcon: Monitoring and Alerting with Time Series at Scale](https://www.youtube.com/watch?v=DdA-coG0DM8) — Connect time-series signals with actionable alerts.
+- **YouTube video:** [SREcon: The Many Ways Your Monitoring Is Lying to You](https://www.youtube.com/watch?v=msHtnV41Ynk) — Challenge telemetry assumptions before drawing conclusions.
+- **Further reading:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Study evidence across signals and boundaries; sampling and instrumentation gaps limit inference. <a class="resource-details" href="/start-here/resource-catalog/#hro-otel-primer" aria-label="Resource details for OpenTelemetry: Observability primer">Resource details</a>
 
 ## Practice
 
@@ -50,3 +58,4 @@ Localize a cross-service failure with evidence and demonstrate containment witho
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

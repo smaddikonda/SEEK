@@ -29,6 +29,17 @@ Evidence-driven diagnosis avoids tuning an irrelevant component or shifting cost
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [Brendan Gregg: Linux Systems Performance](https://www.youtube.com/watch?v=fhBHvsi0Ql0) — Use the resource-analysis and tooling segments; a long tutorial to consult selectively.
+- **Video:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Focus on interpreting stack widths, symbols, and off-CPU variants.
+
+- **Short article:** [Brendan Gregg: CPU Utilization is Wrong](https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html) — Separate busy time from instruction progress and memory stalls.
+- **Practical tutorial:** [Brendan Gregg: Off-CPU Analysis](https://www.brendangregg.com/offcpuanalysis.html) — Attribute blocking time to stacks and distinguish it from CPU work.
+- **Worked tutorial:** [PostgreSQL: Using EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html) — Compare estimated versus actual rows and buffer/I/O evidence.
+- **Practical tutorial:** [Node.js: Don’t Block the Event Loop](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) — Identify expensive callbacks, worker-pool contention, and partitioning CPU work.
+
 - **Primary:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Apply utilization, saturation, and errors to a resource inventory; interpret each counter's units and denominator. <a class="resource-details" href="/start-here/resource-catalog/#pse-use" aria-label="Resource details for Brendan Gregg: The USE Method">Resource details</a>
 - **Complementary:** [Brendan Gregg: Performance Analysis Methodology](https://www.brendangregg.com/methodology.html) — Compare systematic analysis methods and anti-methods; use a specific symptom, boundary, and falsifiable hypothesis. <a class="resource-details" href="/start-here/resource-catalog/#pse-methodology" aria-label="Resource details for Brendan Gregg: Performance Analysis Methodology">Resource details</a>
 
@@ -49,3 +60,4 @@ Produce an evidence-backed bottleneck hypothesis, a bounded change, and a repres
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
 
 _Resources reviewed: December 12, 2026._
+

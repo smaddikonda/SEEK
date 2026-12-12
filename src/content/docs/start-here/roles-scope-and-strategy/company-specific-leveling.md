@@ -35,6 +35,17 @@ Comparing offers, avoiding down-leveling surprises, and deciding whether a role 
 - **Primary:** [Levels.fyi](https://www.levels.fyi/) — Look up two companies you are considering and compare their level structures. <a class="resource-details" href="/start-here/resource-catalog/#levels-fyi" aria-label="Resource details for Levels.fyi">Resource details</a>
 - **Complementary:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Read one full ladder to see how expectations scale by level. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
+- **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
+- **Essay:** [Will Larson: Does the title even matter?](https://staffeng.com/guides/does-the-title-even-matter/) — Separate formal titles, organizational access, accountability, and the work you want.
+- **Guide:** [Will Larson: Staff archetypes](https://staffeng.com/guides/staff-archetypes/) — Compare technical-lead, architect, solver, and right-hand responsibilities.
+- **Guide:** [Will Larson: What do Staff engineers actually do?](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Concrete activities that distinguish Staff work from simply writing more code.
+- **Annotated ladder collection:** [Staff-plus career ladders](https://staffeng.com/guides/staff-career-ladders/) — Choose two published ladders and compare scope dimensions rather than equating titles.
+
 ## Practice
 
 - Map your current level to two other companies and note where the mapping is uncertain.
@@ -52,3 +63,4 @@ Take a posting or offer and state its likely internal level, the evidence for th
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+
