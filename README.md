@@ -1,4 +1,10 @@
-# The Software Engineer’s Field Guide
+# SEEK
+
+**Software Engineer’s Essential Knowledge**
+
+A field guide to understanding, building, and reasoning about software.
+
+Website: [seek.smaddikonda.com](https://seek.smaddikonda.com)
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
