@@ -2148,7 +2148,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Remote calls and latency distributions |
 | Good for | Timeout selection, retry amplification, idempotency, and jitter. |
 | Scope | Production reasoning with AWS examples; choose values from your own latency and failure evidence. |
-| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) |
+| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-grpc-deadlines-doc"></a>
@@ -2641,7 +2641,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Data models and transaction requirements |
 | Good for | SQL versus NoSQL. |
 | Scope | Use workload and decision criteria; treat product recommendations as AWS-specific and validate service limits and costs separately. |
-| Topics | [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) |
+| Topics | [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) · [Data models](/designing-and-operating-systems/high-level-system-design/data-models/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-models-doc"></a>
@@ -2794,7 +2794,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Transactions, logs, and replication |
 | Good for | Backups. |
 | Scope | Compare logical dumps, filesystem backups, continuous archiving, and point-in-time recovery; test full restoration. |
-| Topics | [Backups](/technical-foundations/databases-and-storage/backups/) |
+| Topics | [Backups](/technical-foundations/databases-and-storage/backups/) · [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-lifecycle-doc"></a>
@@ -3474,7 +3474,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Queue producers and consumers |
 | Good for | Delivery semantics. |
 | Scope | Separate publisher acceptance from consumer completion; includes redelivery, acknowledgement modes, and durability considerations. |
-| Topics | [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) |
+| Topics | [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) · [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-idempotent"></a>
@@ -3491,7 +3491,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Transactions and partial failure |
 | Good for | Idempotency; Deduplication; Reconciliation; Duplicate processing and external side effects. |
 | Scope | Study caller intent, stable identity, atomic outcome tracking, and duplicate requests; adapt retention to the actual replay horizon. |
-| Topics | [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) |
+| Topics | [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-outbox"></a>
@@ -3508,7 +3508,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Local transactions and messaging |
 | Good for | Deduplication; Transactional outbox. |
 | Scope | Original pattern description covering atomic publication intent, relays, ordering, and duplicate handling. |
-| Topics | [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) |
+| Topics | [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) · [Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-postgres-2pc"></a>
@@ -3661,7 +3661,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Data storage and recovery |
 | Good for | Reconciliation. |
 | Scope | Study end-to-end validation, integrity checks, and recovery; derive application-specific authority and repair rules. |
-| Topics | [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) |
+| Topics | [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-overload"></a>
@@ -3678,7 +3678,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Queues, latency, and capacity |
 | Good for | Overload and backpressure. |
 | Scope | Study admission, capacity signals, and overload recovery with bounded work; validate behavior under increasing offered load. |
-| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) |
+| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-load-shed"></a>
@@ -3729,7 +3729,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Client/server and messaging basics |
 | Good for | Queues, publish–subscribe, and durable logs; Kafka brokers, topics, records, and partitions; Choosing a queue, log, or direct workflow. |
 | Scope | Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. |
-| Topics | [Queues, publish–subscribe, and durable logs](/technical-foundations/distributed-systems/messaging-patterns/) · [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/) · [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) |
+| Topics | [Queues, publish–subscribe, and durable logs](/technical-foundations/distributed-systems/messaging-patterns/) · [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/) · [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) · [Queues and streams](/designing-and-operating-systems/high-level-system-design/queues-and-streams/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-kafka-video"></a>
@@ -3950,5 +3950,872 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Queues, pub/sub, and application workflows |
 | Good for | Choosing a queue, log, or direct workflow. |
 | Scope | Compare messaging requirements through service examples; historical product details and limits need current verification. |
-| Topics | [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) |
+| Topics | [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) · [Queues and streams](/designing-and-operating-systems/high-level-system-design/queues-and-streams/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-nalsd"></a>
+
+## Google SRE Workbook: Non-Abstract Large System Design
+
+[Open resource](https://sre.google/workbook/non-abstract-design/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Basic services, storage, and arithmetic |
+| Good for | Requirements clarification; Capacity estimation; Representative design exercises; Capacity planning. |
+| Scope | Use quantitative design, concrete requirements, and failure-domain reasoning; adapt the worked example rather than memorizing it. |
+| Topics | [Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/) · [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/) · [Representative design exercises](/designing-and-operating-systems/high-level-system-design/representative-design-exercises/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-quality"></a>
+
+## SEI: Reasoning About Software Quality Attributes
+
+[Open resource](https://www.sei.cmu.edu/library/reasoning-about-software-quality-attributes/)
+
+| Field | Details |
+|---|---|
+| Type | Research report or paper |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Requirements and basic architecture |
+| Good for | Requirements clarification; Quality attributes. |
+| Scope | Study scenario-based quality requirements and architectural reasoning through the freely available report; detailed tactics are optional. |
+| Topics | [Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/) · [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-well-architected"></a>
+
+## AWS Well-Architected Framework
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Application architecture |
+| Good for | Quality attributes. |
+| Scope | Use the pillars as a review framework; AWS product choices and implementation examples are not universal architecture requirements. |
+| Topics | [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-estimation-video"></a>
+
+## ByteByteGo: Back-Of-The-Envelope Estimation / Capacity Planning
+
+[Open resource](https://www.youtube.com/watch?v=UC5xf8FbdJc)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | Arithmetic, requests, latency, and storage |
+| Good for | Capacity estimation. |
+| Scope | A visual guide to workload estimation; validate production assumptions with measurements and include burst and failure cases. |
+| Topics | [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-api-design"></a>
+
+## Microsoft: Web API design best practices
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | HTTP and data contracts |
+| Good for | APIs. |
+| Scope | Study semantics, resources, errors, pagination, versioning, and long-running work; distinguish HTTP conventions from business invariants. |
+| Topics | [APIs](/designing-and-operating-systems/high-level-system-design/apis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-domain"></a>
+
+## Microsoft: Domain analysis for microservices
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/domain-analysis)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Business entities and application responsibilities |
+| Good for | Data models; Architecture decomposition. |
+| Scope | Study domains, bounded contexts, and responsibility boundaries; these modeling ideas can also inform a modular monolith. |
+| Topics | [Data models](/designing-and-operating-systems/high-level-system-design/data-models/) · [Architecture decomposition](/designing-and-operating-systems/high-level-system-design/architecture-decomposition/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-microservice-boundaries"></a>
+
+## Microsoft: Identify microservice boundaries
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/microservices/model/microservice-boundaries)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Domain analysis and local invariants |
+| Good for | Architecture decomposition. |
+| Scope | Study cohesion, coupling, domain boundaries, and deployment tradeoffs; independent services are not a mandatory starting point. |
+| Topics | [Architecture decomposition](/designing-and-operating-systems/high-level-system-design/architecture-decomposition/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-async-request"></a>
+
+## Microsoft: Asynchronous Request-Reply pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | HTTP and asynchronous work |
+| Good for | Synchronous versus asynchronous workflows; Fan-out. |
+| Scope | Study acceptance, status, completion, errors, and client behavior; define cancellation and idempotency separately. |
+| Topics | [Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/) · [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-cache-aside"></a>
+
+## Microsoft: Cache-Aside pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Data access and caching basics |
+| Good for | Caching. |
+| Scope | Study cache population, invalidation, lifetime, and consistency; test concurrency and source load on misses. |
+| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-cache-challenges"></a>
+
+## AWS Builders' Library: Caching challenges and strategies
+
+[Open resource](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Cache keys and distributed requests |
+| Good for | Caching. |
+| Scope | Study cache failure, freshness, cold starts, and dependency protection from production examples. |
+| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-sharding-pattern"></a>
+
+## Microsoft: Sharding pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Data models and partitioning |
+| Good for | Partitioning; Hot spots. |
+| Scope | Study shard keys, routing, skew, movement, and query boundaries; partitioning scope depends on the store. |
+| Topics | [Partitioning](/designing-and-operating-systems/high-level-system-design/partitioning/) · [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-load-management"></a>
+
+## Google SRE Workbook: Managing Load
+
+[Open resource](https://sre.google/workbook/managing-load/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Capacity, latency, and dependency graphs |
+| Good for | Hot spots; Load shedding; Capacity planning. |
+| Scope | Study capacity, load balancing, overload, and handling constrained resources; verify safe limits under a realistic workload. |
+| Topics | [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-tail-scale"></a>
+
+## Google Research: The Tail at Scale
+
+[Open resource](https://research.google/pubs/the-tail-at-scale/)
+
+| Field | Details |
+|---|---|
+| Type | Research report or paper |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Latency distributions and parallel requests |
+| Good for | Fan-out. |
+| Scope | Study latency variability and fan-out; techniques such as redundant requests have extra load and side-effect constraints. |
+| Topics | [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-multitenant"></a>
+
+## Microsoft: Architectural approaches for multitenant solutions
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/overview)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Tenant identity, data models, and resource boundaries |
+| Good for | Multi-tenancy. |
+| Scope | Study isolation, resource sharing, identity, data, and operations; adapt vendor examples to your platform. |
+| Topics | [Multi-tenancy](/designing-and-operating-systems/high-level-system-design/multi-tenancy/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-dr-cloud"></a>
+
+## AWS: Disaster Recovery of Workloads on AWS
+
+[Open resource](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Replication, backups, and recovery objectives |
+| Good for | Geographic distribution; Disaster recovery; Recovery objectives. |
+| Scope | Compare recovery strategies, objectives, dependencies, and exercises; AWS-specific mechanisms illustrate broader patterns. |
+| Topics | [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/) · [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) · [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-geo-pattern"></a>
+
+## Microsoft: Geode pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/geodes)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Regional routing and replication |
+| Good for | Geographic distribution. |
+| Scope | Study geographic service deployment and local data access; active-active behavior still needs explicit consistency and conflict rules. |
+| Topics | [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-risk-analysis"></a>
+
+## Microsoft: Failure mode analysis
+
+[Open resource](https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Dependency graphs and critical user journeys |
+| Good for | Failure analysis. |
+| Scope | Study structured failure discovery, impact, mitigations, and review; validate the most consequential assumptions with controlled tests. |
+| Topics | [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-reliable-product"></a>
+
+## AWS Well-Architected: Reliability Pillar
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service objectives and application architecture |
+| Good for | Failure analysis; Availability and durability; Disaster recovery. |
+| Scope | Study foundations, change management, and failure management; AWS implementations illustrate broader reliability requirements. |
+| Topics | [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) · [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/) · [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-cost-framework"></a>
+
+## AWS Well-Architected: Cost Optimization Pillar
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Workload capacity and cloud resource types |
+| Good for | Cost analysis. |
+| Scope | Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. |
+| Topics | [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-evolution"></a>
+
+## Martin Fowler: Monolith First
+
+[Open resource](https://martinfowler.com/bliki/MonolithFirst.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Modularity and deployment boundaries |
+| Good for | Architecture evolution. |
+| Scope | An architectural perspective on starting simple and learning boundaries; evaluate its assumptions rather than treating it as a universal rule. |
+| Topics | [Architecture evolution](/designing-and-operating-systems/high-level-system-design/architecture-evolution/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-strangler"></a>
+
+## Microsoft: Strangler Fig pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Interfaces, data ownership, and migration |
+| Good for | Architecture evolution; Migration planning. |
+| Scope | Study incremental replacement, routing, and transition risks; data convergence and rollback need explicit plans. |
+| Topics | [Architecture evolution](/designing-and-operating-systems/high-level-system-design/architecture-evolution/) · [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-canary"></a>
+
+## Google SRE Workbook: Canarying Releases
+
+[Open resource](https://sre.google/workbook/canarying-releases/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service metrics and deployment behavior |
+| Good for | Migration planning; Mitigation. |
+| Scope | Study staged exposure, comparison signals, and release decisions; rollback safety also depends on state and schema compatibility. |
+| Topics | [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-adr"></a>
+
+## Michael Nygard: Documenting Architecture Decisions
+
+[Open resource](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Architecture tradeoffs |
+| Good for | Tradeoff communication. |
+| Scope | Original short decision-record guidance; capture context, alternatives, consequences, and evolving status. |
+| Topics | [Tradeoff communication](/designing-and-operating-systems/high-level-system-design/tradeoff-communication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-c4"></a>
+
+## C4 model: Diagrams
+
+[Open resource](https://c4model.com/diagrams)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Components, interfaces, and system boundaries |
+| Good for | Tradeoff communication. |
+| Scope | Choose context/container/component views for the audience; do not confuse a C4 container with an operating-system container. |
+| Topics | [Tradeoff communication](/designing-and-operating-systems/high-level-system-design/tradeoff-communication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-design-video"></a>
+
+## ByteByteGo: 8 Most Important System Design Concepts You Should Know
+
+[Open resource](https://www.youtube.com/watch?v=BTjxUS_PylA)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | Networking, storage, and architecture basics |
+| Good for | Representative design exercises. |
+| Scope | A compact visual refresher on common design building blocks; practice requirements and failure reasoning beyond the component overview. |
+| Topics | [Representative design exercises](/designing-and-operating-systems/high-level-system-design/representative-design-exercises/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-slos"></a>
+
+## Google SRE Workbook: Implementing SLOs
+
+[Open resource](https://sre.google/workbook/implementing-slos/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service behavior and basic measurement |
+| Good for | SLIs, SLOs, and SLAs. |
+| Scope | Study user-centered indicators, objectives, windows, and adoption; specify eligible events and measurement implementation clearly. |
+| Topics | [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-slo-video"></a>
+
+## Google Cloud Tech: SLIs, SLOs, SLAs, oh my!
+
+[Open resource](https://www.youtube.com/watch?v=tEylFyxbDLE)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | Service availability and ratios |
+| Good for | SLIs, SLOs, and SLAs. |
+| Scope | A visual introduction from SRE practitioners; use the workbook to write precise indicator and objective definitions. |
+| Topics | [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-budget-policy"></a>
+
+## Google SRE Workbook: Example Error Budget Policy
+
+[Open resource](https://sre.google/workbook/error-budget-policy/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | SLIs, SLOs, and release ownership |
+| Good for | Error budgets. |
+| Scope | Study a concrete reliability decision policy; adapt thresholds, ownership, exceptions, and reset behavior to the service. |
+| Topics | [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-slo-alerts"></a>
+
+## Google SRE Workbook: Alerting on SLOs
+
+[Open resource](https://sre.google/workbook/alerting-on-slos/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | SLIs, budgets, and monitoring |
+| Good for | Error budgets; Alert quality. |
+| Scope | Study burn rates, precision, detection time, and multiwindow alerting; account for low traffic and missing data. |
+| Topics | [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/) · [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-otel-primer"></a>
+
+## OpenTelemetry: Observability primer
+
+[Open resource](https://opentelemetry.io/docs/concepts/observability-primer/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Application requests and diagnostic evidence |
+| Good for | Observability. |
+| Scope | Study observability concepts and signal roles; instrumentation must still be designed around concrete questions. |
+| Topics | [Observability](/designing-and-operating-systems/reliability-and-operations/observability/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-sre-monitoring"></a>
+
+## Google SRE Workbook: Monitoring
+
+[Open resource](https://sre.google/workbook/monitoring/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metrics and service objectives |
+| Good for | Observability. |
+| Scope | Study monitoring goals, signals, and practical telemetry design; adapt the examples to the service's failure modes. |
+| Topics | [Observability](/designing-and-operating-systems/reliability-and-operations/observability/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-otel-signals"></a>
+
+## OpenTelemetry: Signals
+
+[Open resource](https://opentelemetry.io/docs/concepts/signals/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Requests, events, and asynchronous work |
+| Good for | Metrics, logs, and traces. |
+| Scope | Study traces, metrics, logs, context, and links to signal-specific concepts; SDK support and defaults vary. |
+| Topics | [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-prom-histograms"></a>
+
+## Prometheus: Histograms and summaries
+
+[Open resource](https://prometheus.io/docs/practices/histograms/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metrics, rates, and percentiles |
+| Good for | Metrics, logs, and traces. |
+| Scope | Study latency distributions, aggregation, and quantile limits; distinguish classic and native histogram behavior where applicable. |
+| Topics | [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-prom-alerting"></a>
+
+## Prometheus: Alerting overview
+
+[Open resource](https://prometheus.io/docs/alerting/latest/overview/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metric queries and alert conditions |
+| Good for | Alert quality. |
+| Scope | Study alert rules, routing, grouping, and notification behavior; test delivery and no-data conditions end to end. |
+| Topics | [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-prom-practices"></a>
+
+## Prometheus: Instrumentation best practices
+
+[Open resource](https://prometheus.io/docs/practices/instrumentation/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metrics and labeled time series |
+| Good for | Telemetry cardinality. |
+| Scope | Study metric choice, naming, labels, and cardinality; retain needed detail through appropriate other signals. |
+| Topics | [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-otel-limits"></a>
+
+## OpenTelemetry: Metrics SDK cardinality limits
+
+[Open resource](https://opentelemetry.io/docs/specs/otel/metrics/sdk/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metric labels and SDK aggregation |
+| Good for | Telemetry cardinality. |
+| Scope | Read cardinality limits and aggregation behavior selectively; implementation support depends on the SDK and version. |
+| Topics | [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-incident"></a>
+
+## Google SRE Workbook: Incident Response
+
+[Open resource](https://sre.google/workbook/incident-response/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Production symptoms and on-call response |
+| Good for | Incident response; Runbooks. |
+| Scope | Study coordination, roles, communication, and learning from exercises; adapt severity and authority to the organization. |
+| Topics | [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-sre-emergencies"></a>
+
+## Google SRE: Emergency Response
+
+[Open resource](https://sre.google/sre-book/emergency-response/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service architecture and incident roles |
+| Good for | Incident response; Mitigation. |
+| Scope | Study mitigating impact, preparing for emergencies, and recovery; verify procedures in an isolated drill. |
+| Topics | [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-postmortem"></a>
+
+## Google SRE: Postmortem Culture — Learning from Failure
+
+[Open resource](https://sre.google/sre-book/postmortem-culture/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Incident timelines and causal reasoning |
+| Good for | Root-cause analysis; Postmortems. |
+| Scope | Study incident learning, evidence, and owned actions; investigate contributing conditions rather than assigning personal blame. |
+| Topics | [Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/) · [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-troubleshooting"></a>
+
+## Google SRE: Effective Troubleshooting
+
+[Open resource](https://sre.google/sre-book/effective-troubleshooting/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | System behavior, telemetry, and debugging |
+| Good for | Root-cause analysis. |
+| Scope | Study hypothesis-driven diagnosis and evidence; distinguish correlated changes from established causes. |
+| Topics | [Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-postmortem-culture"></a>
+
+## Google SRE Workbook: Postmortem Culture — Learning from Failure
+
+[Open resource](https://sre.google/workbook/postmortem-culture/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Incident response and improvement ownership |
+| Good for | Postmortems. |
+| Scope | Study practical postmortem adoption and follow-through; success requires validated actions rather than document count. |
+| Topics | [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-breaker"></a>
+
+## Microsoft: Circuit Breaker pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Timeouts, retries, and dependency calls |
+| Good for | Circuit breakers. |
+| Scope | Study states, thresholds, probes, and fallback risks; choose scope and recovery behavior from failure evidence. |
+| Topics | [Circuit breakers](/designing-and-operating-systems/reliability-and-operations/circuit-breakers/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-fallback"></a>
+
+## AWS Builders' Library: Avoiding fallback in distributed systems
+
+[Open resource](https://aws.amazon.com/builders-library/avoiding-fallback-in-distributed-systems/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Dependencies, capacity, and partial failure |
+| Good for | Circuit breakers. |
+| Scope | Study how fallback can amplify load and introduce new failure paths; evaluate semantic safety and tested alternatives. |
+| Topics | [Circuit breakers](/designing-and-operating-systems/reliability-and-operations/circuit-breakers/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-bulkhead"></a>
+
+## Microsoft: Bulkhead pattern
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Resource pools and service dependencies |
+| Good for | Bulkheads. |
+| Scope | Study resource isolation, containment, and utilization tradeoffs; verify shared downstream limits. |
+| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-cells"></a>
+
+## AWS: Reducing the Scope of Impact with Cell-Based Architecture
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Partitioning and operational ownership |
+| Good for | Bulkheads. |
+| Scope | Study cell boundaries, routing, blast radius, and limits; shared dependencies can undermine apparent isolation. |
+| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-queue-backlog"></a>
+
+## AWS Builders' Library: Avoiding insurmountable queue backlogs
+
+[Open resource](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Queues, task duration, and downstream capacity |
+| Good for | Queue operations. |
+| Scope | Study backlog growth, recovery rates, work age, and protective limits; queue depth alone is insufficient. |
+| Topics | [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-recovery-goals"></a>
+
+## AWS Well-Architected: Define recovery objectives for downtime and data loss
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Backups, replication, and business criticality |
+| Good for | Recovery objectives. |
+| Scope | Study independent RPO/RTO targets and scenario-specific scope; targets need measured recovery evidence. |
+| Topics | [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-dr-test"></a>
+
+## AWS Well-Architected: Test disaster recovery implementation
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or original technical article |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Recovery objectives and restore procedures |
+| Good for | Restore testing. |
+| Scope | Study recovery exercises, validation, and documentation; test dependencies and business state rather than only infrastructure. |
+| Topics | [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-oncall"></a>
+
+## Google SRE Workbook: On-Call
+
+[Open resource](https://sre.google/workbook/on-call/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service ownership and incident response |
+| Good for | Runbooks. |
+| Scope | Study sustainable response, preparation, and operational knowledge; adapt coverage to organization and service needs. |
+| Topics | [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-engagement"></a>
+
+## Google SRE Workbook: SRE Engagement Model
+
+[Open resource](https://sre.google/workbook/engagement-model/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service ownership and production readiness |
+| Good for | Operational ownership. |
+| Scope | Study responsibility, readiness, collaboration, and engagement boundaries; no specific organization structure is required. |
+| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="hro-toil"></a>
+
+## Google SRE Workbook: Eliminating Toil
+
+[Open resource](https://sre.google/workbook/eliminating-toil/)
+
+| Field | Details |
+|---|---|
+| Type | Free online book chapter |
+| Cost | Free to read or watch; optional products or hosting can have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Operational workflows and on-call work |
+| Good for | Operational ownership. |
+| Scope | Study identifying recurring operational work and removing it safely; automation needs bounds, evidence, and ownership. |
+| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) |
 | Last reviewed | December 12, 2026 |
