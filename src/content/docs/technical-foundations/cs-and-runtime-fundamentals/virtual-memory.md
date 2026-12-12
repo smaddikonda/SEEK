@@ -33,12 +33,14 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: The Abstraction — Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) — Virtual address spaces and isolation. See [resource details](/start-here/resource-catalog/#address-spaces) for format, prerequisites, and suggested time.
-- **Complementary:** [OSTEP: Paging — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) — Page tables and paging tradeoffs. See [resource details](/start-here/resource-catalog/#paging) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: The Abstraction — Address Spaces](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) — Virtual address spaces and isolation. <a class="resource-details" href="/start-here/resource-catalog/#address-spaces" aria-label="Resource details for OSTEP: The Abstraction — Address Spaces">Resource details</a>
+- **Complementary:** [OSTEP: Paging — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) — Page tables and paging tradeoffs. <a class="resource-details" href="/start-here/resource-catalog/#paging" aria-label="Resource details for OSTEP: Paging — Introduction">Resource details</a>
 
 ## Practice
 
-On a local test process, compare reserved memory with resident memory before and after touching a large allocation. Explain why readings may differ across runtimes and operating systems.
+- On a local test process, compare reserved memory with resident memory before and after touching a large allocation. Explain why readings may differ across runtimes and operating systems.
+- Compare heap usage, virtual size, and resident memory for a managed process and explain why they diverge.
+- Investigate a page-fault increase without assuming every fault reads from disk; list evidence needed to distinguish causes.
 
 ## Readiness check
 

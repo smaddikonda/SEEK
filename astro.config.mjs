@@ -29,8 +29,59 @@ export default defineConfig({
 			  {
 			    label: "Technical Foundations", items: [
   "technical-foundations/coding-and-problem-solving",
-  "technical-foundations/programming-language-fluency",
-  "technical-foundations/software-construction-and-lld",
+  {
+  "label": "03. Programming language fluency",
+  "collapsed": true,
+  "items": [
+    {
+      "slug": "technical-foundations/programming-language-fluency",
+      "label": "Overview"
+    },
+    "technical-foundations/programming-language-fluency/choosing-a-language",
+    "technical-foundations/programming-language-fluency/standard-collections",
+    "technical-foundations/programming-language-fluency/equality-and-hashing",
+    "technical-foundations/programming-language-fluency/mutability",
+    "technical-foundations/programming-language-fluency/value-and-reference-semantics",
+    "technical-foundations/programming-language-fluency/generics-and-types",
+    "technical-foundations/programming-language-fluency/error-handling",
+    "technical-foundations/programming-language-fluency/numeric-behavior-and-overflow",
+    "technical-foundations/programming-language-fluency/sorting-and-comparators",
+    "technical-foundations/programming-language-fluency/memory-management",
+    "technical-foundations/programming-language-fluency/concurrency-apis",
+    "technical-foundations/programming-language-fluency/testing-tools",
+    "technical-foundations/programming-language-fluency/interview-environment-constraints",
+    "technical-foundations/programming-language-fluency/optional-language-specific-refreshers"
+  ]
+},
+  {
+  "label": "04. Software construction and low-level design",
+  "collapsed": true,
+  "items": [
+    {
+      "slug": "technical-foundations/software-construction-and-lld",
+      "label": "Overview"
+    },
+    "technical-foundations/software-construction-and-lld/requirements-decomposition",
+    "technical-foundations/software-construction-and-lld/domain-modeling",
+    "technical-foundations/software-construction-and-lld/interfaces-and-contracts",
+    "technical-foundations/software-construction-and-lld/encapsulation",
+    "technical-foundations/software-construction-and-lld/composition-and-inheritance",
+    "technical-foundations/software-construction-and-lld/cohesion-and-coupling",
+    "technical-foundations/software-construction-and-lld/dependency-management",
+    "technical-foundations/software-construction-and-lld/invariants",
+    "technical-foundations/software-construction-and-lld/state-machines",
+    "technical-foundations/software-construction-and-lld/api-design",
+    "technical-foundations/software-construction-and-lld/extensibility",
+    "technical-foundations/software-construction-and-lld/error-models",
+    "technical-foundations/software-construction-and-lld/resource-ownership",
+    "technical-foundations/software-construction-and-lld/thread-safety",
+    "technical-foundations/software-construction-and-lld/design-patterns-and-their-tradeoffs",
+    "technical-foundations/software-construction-and-lld/refactoring",
+    "technical-foundations/software-construction-and-lld/code-review",
+    "technical-foundations/software-construction-and-lld/testing-strategy",
+    "technical-foundations/software-construction-and-lld/practical-implementation-exercises"
+  ]
+},
   {
     "label": "05. Computer science and runtime fundamentals",
     "collapsed": true,

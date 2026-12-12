@@ -34,11 +34,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Common Concurrency Problems](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) — Deadlock conditions and concurrency failure patterns. See [resource details](/start-here/resource-catalog/#concurrency-bugs) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: Common Concurrency Problems](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) — Deadlock conditions and concurrency failure patterns. <a class="resource-details" href="/start-here/resource-catalog/#concurrency-bugs" aria-label="Resource details for OSTEP: Common Concurrency Problems">Resource details</a>
 
 ## Practice
 
-In a local program, deliberately acquire two locks in opposite order and capture thread stacks. Draw the dependency cycle, then fix the acquisition order.
+- In a local program, deliberately acquire two locks in opposite order and capture thread stacks. Draw the dependency cycle, then fix the acquisition order.
+- Create an executor scenario in which workers wait for tasks queued to the same exhausted pool. Propose a safer dependency structure.
+- Compare a deadlock, livelock, and starvation scenario, including what repeated observations would reveal.
 
 ## Readiness check
 

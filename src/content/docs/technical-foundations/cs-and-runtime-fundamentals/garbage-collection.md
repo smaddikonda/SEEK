@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [HotSpot Garbage Collection Tuning Guide](https://docs.oracle.com/en/java/javase/25/gctuning/index.html) — Collector goals and the evidence needed before tuning. See [resource details](/start-here/resource-catalog/#gc) for format, prerequisites, and suggested time.
+- **Primary:** [HotSpot Garbage Collection Tuning Guide](https://docs.oracle.com/en/java/javase/25/gctuning/index.html) — Collector goals and the evidence needed before tuning. <a class="resource-details" href="/start-here/resource-catalog/#gc" aria-label="Resource details for HotSpot Garbage Collection Tuning Guide">Resource details</a>
 
 ## Practice
 
-Compare a local workload that creates short-lived objects with one that retains objects in an unbounded collection. Observe heap behavior and collection activity without treating the tool’s sampling as exact.
+- Compare a local workload that creates short-lived objects with one that retains objects in an unbounded collection. Observe heap behavior and collection activity without treating the tool’s sampling as exact.
+- Inspect growing retained data and identify the reference path that keeps it reachable.
+- Compare two heap configurations under equivalent load and explain changes in latency, throughput, and memory use.
 
 ## Readiness check
 

@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Scheduling — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) — Comparing scheduling policies and metrics. See [resource details](/start-here/resource-catalog/#scheduling) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: Scheduling — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) — Comparing scheduling policies and metrics. <a class="resource-details" href="/start-here/resource-catalog/#scheduling" aria-label="Resource details for OSTEP: Scheduling — Introduction">Resource details</a>
 
 ## Practice
 
-Compare a pool with fewer, equal, and more workers than available cores on a CPU-heavy task. Measure throughput and latency rather than assuming more workers is better.
+- Compare a pool with fewer, equal, and more workers than available cores on a CPU-heavy task. Measure throughput and latency rather than assuming more workers is better.
+- Investigate a latency increase caused by CPU quotas despite low whole-machine utilization. Specify useful measurements.
+- Explain how a high-priority task can wait behind lower-priority work holding a shared resource.
 
 ## Readiness check
 

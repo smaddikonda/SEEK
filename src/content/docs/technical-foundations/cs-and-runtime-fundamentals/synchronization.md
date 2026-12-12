@@ -33,12 +33,14 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) — Mutual exclusion and lock implementation tradeoffs. See [resource details](/start-here/resource-catalog/#locks) for format, prerequisites, and suggested time.
-- **Complementary:** [OSTEP: Condition Variables](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf) — Waiting predicates and producer–consumer coordination. See [resource details](/start-here/resource-catalog/#conditions) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: Locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) — Mutual exclusion and lock implementation tradeoffs. <a class="resource-details" href="/start-here/resource-catalog/#locks" aria-label="Resource details for OSTEP: Locks">Resource details</a>
+- **Complementary:** [OSTEP: Condition Variables](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf) — Waiting predicates and producer–consumer coordination. <a class="resource-details" href="/start-here/resource-catalog/#conditions" aria-label="Resource details for OSTEP: Condition Variables">Resource details</a>
 
 ## Practice
 
-Implement a bounded producer–consumer queue using a lock and condition variables. Handle full and empty states, multiple producers, and shutdown; explain each waiting predicate.
+- Implement a bounded producer–consumer queue using a lock and condition variables. Handle full and empty states, multiple producers, and shutdown; explain each waiting predicate.
+- Implement a shared counter with a lock, then extend it to a multi-field invariant and review the lock scope.
+- Review a callback invoked while holding a lock and redesign it to avoid unbounded waiting or reentrant surprises.
 
 ## Readiness check
 

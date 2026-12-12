@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: Overview of Blocking vs Non-Blocking](https://nodejs.org/learn/asynchronous-work/overview-of-blocking-vs-non-blocking) — Relating asynchronous APIs to runtime execution. See [resource details](/start-here/resource-catalog/#blocking-io) for format, prerequisites, and suggested time.
+- **Primary:** [Node.js: Overview of Blocking vs Non-Blocking](https://nodejs.org/learn/asynchronous-work/overview-of-blocking-vs-non-blocking) — Relating asynchronous APIs to runtime execution. <a class="resource-details" href="/start-here/resource-catalog/#blocking-io" aria-label="Resource details for Node.js: Overview of Blocking vs Non-Blocking">Resource details</a>
 
 ## Practice
 
-Compare sequential I/O with bounded concurrent I/O against a local delayed test service. Measure latency and maximum outstanding work; include timeout and failure cases.
+- Compare sequential I/O with bounded concurrent I/O against a local delayed test service. Measure latency and maximum outstanding work; include timeout and failure cases.
+- Design a bounded fan-out request flow and define timeout, cancellation, partial success, and cleanup behavior.
+- Trace an asynchronous file read through your runtime; identify any underlying worker threads or completion facilities.
 
 ## Readiness check
 

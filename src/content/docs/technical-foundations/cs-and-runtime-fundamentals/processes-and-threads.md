@@ -33,12 +33,14 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: The Abstraction — The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) — Process state and OS abstractions. See [resource details](/start-here/resource-catalog/#processes) for format, prerequisites, and suggested time.
-- **Complementary:** [OSTEP: Concurrency — An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) — Thread state, shared memory, and races. See [resource details](/start-here/resource-catalog/#threads) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: The Abstraction — The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) — Process state and OS abstractions. <a class="resource-details" href="/start-here/resource-catalog/#processes" aria-label="Resource details for OSTEP: The Abstraction — The Process">Resource details</a>
+- **Complementary:** [OSTEP: Concurrency — An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) — Thread state, shared memory, and races. <a class="resource-details" href="/start-here/resource-catalog/#threads" aria-label="Resource details for OSTEP: Concurrency — An Introduction">Resource details</a>
 
 ## Practice
 
-Run a small CPU-heavy workload with one worker, several threads, and several processes. Record wall time, CPU time, and worker count. Explain which results depend on the language runtime and available cores.
+- Run a small CPU-heavy workload with one worker, several threads, and several processes. Record wall time, CPU time, and worker count. Explain which results depend on the language runtime and available cores.
+- Choose process or thread isolation for a plugin that may crash. Explain communication and failure boundaries.
+- Draw the execution model of a runtime you use, distinguishing application tasks, OS threads, and available CPU cores.
 
 ## Readiness check
 

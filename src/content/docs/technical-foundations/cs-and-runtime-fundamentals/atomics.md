@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Java atomic package specification](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html) — Atomic update APIs and their guarantees. See [resource details](/start-here/resource-catalog/#atomics) for format, prerequisites, and suggested time.
+- **Primary:** [Java atomic package specification](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html) — Atomic update APIs and their guarantees. <a class="resource-details" href="/start-here/resource-catalog/#atomics" aria-label="Resource details for Java atomic package specification">Resource details</a>
 
 ## Practice
 
-Build a concurrent sequence generator with an atomic increment. Then consider transferring a balance between two accounts: explain why two atomic updates alone do not preserve the transfer invariant.
+- Build a concurrent sequence generator with an atomic increment. Then consider transferring a balance between two accounts: explain why two atomic updates alone do not preserve the transfer invariant.
+- Write a CAS-based update with bounded or observable retry behavior; consider how contention changes performance.
+- Review a check-then-act sequence composed of atomic operations and identify the missing compound guarantee.
 
 ## Readiness check
 

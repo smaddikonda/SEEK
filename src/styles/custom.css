@@ -112,3 +112,25 @@
 :root[data-theme='dark'] .site-title {
 	@apply text-white;
 }
+
+
+/* Compact links to the shared learning-resource catalog. */
+.sl-markdown-content a.resource-details {
+ display: inline-block;
+ padding: 0.1em 0.55em;
+ margin-inline-start: 0.3em;
+ border: 1px solid currentColor;
+ border-radius: 999px;
+ font-size: 0.75em;
+ font-weight: 500;
+ line-height: 1.6;
+ text-decoration: none;
+ vertical-align: baseline;
+}
+.sl-markdown-content a.resource-details:hover {
+ text-decoration: underline;
+}
+.sl-markdown-content a.resource-details:focus-visible {
+ outline: 2px solid currentColor;
+ outline-offset: 3px;
+}

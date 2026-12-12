@@ -9,12 +9,13 @@ sidebar:
 
 > **Topic: Idempotency**
 >
+> - **Definition:** A broad explanation, at most 500 words. Other sections are outside this limit.
 > - **Why it matters:** The engineering problems and decisions where it becomes relevant.
 > - **What to know:** A precise checklist of concepts.
 > - **Depth:** Explain, apply, implement, or defend.
 > - **Priority:** Core, role-dependent, or advanced.
 > - **Learn:** One primary resource and up to two complementary resources.
-> - **Practice:** A question or small exercise.
+> - **Practice:** Two to four bullet points with concrete problems or scenarios.
 > - **Readiness check:** An observable demonstration of understanding.
 > - **Related topics:** Retries, deduplication, delivery semantics, reconciliation.
 
@@ -48,3 +49,7 @@ Design an idempotent payment request API. Explain concurrent retries, key expira
 - One primary link plus at most two complementary; no stacks of interchangeable links.
 - Record the last-reviewed date. Attribute sources and write original summaries.
 - Keep one [resource catalog](/start-here/resource-catalog/) and reference it from topics.
+
+## Resource details badges
+
+Use a clickable **Resource details** badge beside each learning resource to link to its catalog entry. Keep format, prerequisites, and suggested reading time in the catalog instead of repeating a sentence beside every link. Give the badge an accessible label identifying the resource.

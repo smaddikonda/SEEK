@@ -34,12 +34,14 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: Debugging](https://nodejs.org/learn/getting-started/debugging) — Inspector-based debugging and access considerations. See [resource details](/start-here/resource-catalog/#node-debug) for format, prerequisites, and suggested time.
-- **Complementary:** [GDB: A Sample Session](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Sample-Session.html) — Following a failure using breakpoints and inspection. See [resource details](/start-here/resource-catalog/#gdb-session) for format, prerequisites, and suggested time.
+- **Primary:** [Node.js: Debugging](https://nodejs.org/learn/getting-started/debugging) — Inspector-based debugging and access considerations. <a class="resource-details" href="/start-here/resource-catalog/#node-debug" aria-label="Resource details for Node.js: Debugging">Resource details</a>
+- **Complementary:** [GDB: A Sample Session](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Sample-Session.html) — Following a failure using breakpoints and inspection. <a class="resource-details" href="/start-here/resource-catalog/#gdb-session" aria-label="Resource details for GDB: A Sample Session">Resource details</a>
 
 ## Practice
 
-Choose a failing local program. Write two plausible causes, select observations to distinguish them, and use a debugger or targeted logs. Produce a minimal reproduction and regression check.
+- Choose a failing local program. Write two plausible causes, select observations to distinguish them, and use a debugger or targeted logs. Produce a minimal reproduction and regression check.
+- Investigate an intermittent failure that disappears under a breakpoint; choose less intrusive evidence to narrow the cause.
+- Use a thread dump or asynchronous stack trace to distinguish waiting from active computation before changing code.
 
 ## Readiness check
 
