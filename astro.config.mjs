@@ -9,11 +9,12 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: "SEEK",
+			logo: { src: './src/assets/seek-icon.png', alt: '', replacesTitle: false },
 			description: 'Software Engineer’s Essential Knowledge. A field guide to understanding, building, and reasoning about software.',
 			customCss: ['./src/styles/custom.css'],
 			components: { ThemeSelect: './src/components/ThemeSelect.astro' },
-			favicon: '/favicon.png',
-			head: [{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' } }],
+			favicon: '/seek-favicon.png',
+			head: [{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/seek-apple-touch-icon.png' } }],
 			lastUpdated: false,
 			sidebar: [
 			  {
