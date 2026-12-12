@@ -31,8 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Persistent Volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) — Study claims, binding, access modes, reclaim, and lifecycle; persistent storage does not provide application-consistent backup. <a class="resource-details" href="/start-here/resource-catalog/#dpe-persistent-volumes" aria-label="Resource details for Kubernetes: Persistent Volumes">Resource details</a>
-- **Complementary:** [Kubernetes: Storage Classes](https://kubernetes.io/docs/concepts/storage/storage-classes/) — Study provisioners, binding, reclaim, and topology options; behavior is provider-specific. <a class="resource-details" href="/start-here/resource-catalog/#dpe-storage-classes" aria-label="Resource details for Kubernetes: Storage Classes">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Persistent volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) — PVC binding, access modes, reclaim policies, and lifecycle.
+- **Guide:** [Kubernetes: Volumes](https://kubernetes.io/docs/concepts/storage/volumes/) — Select ephemeral versus persistent storage and mount behavior.
+- **Guide:** [Kubernetes: Storage classes](https://kubernetes.io/docs/concepts/storage/storage-classes/) — Provisioning, topology, and binding mode.
+- **Guide:** [Kubernetes: StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) — Stable identity, ordering, storage association, and update limits.
+- **Guide:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Choose one backup method and perform its matching restore.
+- **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=9487s) — Watch 2:38:07–3:13:43: volumes and StatefulSets. Current API behavior is documented below.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=8846s) — Watch 2:27:26–2:45:13: volume types and a persistence demo; then compare the Kubernetes storage model.
 
 ## Practice
 
@@ -51,3 +59,4 @@ Explain data survival and recovery under process, node, and zone failure without
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

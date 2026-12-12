@@ -29,9 +29,27 @@ Correct protocol boundaries prevent treating an arbitrary token or redirect resu
 
 ## Learn
 
-- **Primary:** [RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700) — Study current threat mitigations, secure flows, PKCE, redirect protection, and token handling; pair with OIDC for authentication. <a class="resource-details" href="/start-here/resource-catalog/#pse-oauth-bcp" aria-label="Resource details for RFC 9700: Best Current Practice for OAuth 2.0 Security">Resource details</a>
-- **Complementary:** [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html) — Read roles, code flow, token validation, claims, and security considerations selectively; use maintained protocol libraries. <a class="resource-details" href="/start-here/resource-catalog/#pse-oidc" aria-label="Resource details for OpenID Connect Core 1.0">Resource details</a>
-- **Complementary:** [ByteByteGo: OAuth 2 Explained In Simple Terms](https://www.youtube.com/watch?v=ZV5yTm4pT8g) — A visual introduction to delegated access; the older overview is not complete current flow guidance, so use RFC 9700 and OIDC for implementation. <a class="resource-details" href="/start-here/resource-catalog/#pse-oauth-video" aria-label="Resource details for ByteByteGo: OAuth 2 Explained In Simple Terms">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Okta: An illustrated guide to OAuth and OpenID Connect](https://www.youtube.com/watch?v=t18YB3xDfXI) — Video · Start with roles and code flow; compare historical flow advice with current PKCE guidance.
+- [Okta: OAuth 2.0 and OpenID Connect in plain English](https://www.youtube.com/watch?v=996OiexHze0) — Video · Select the distinction between delegated authorization and identity authentication.
+
+### Read and practice
+
+- **Start here:** [Aaron Parecki: OAuth 2 simplified](https://aaronparecki.com/oauth-2-simplified/#roles) — Original article · Read roles and authorization-code sections; use current PKCE guidance rather than legacy password grants.
+- **Explore:** [Aaron Parecki: PKCE](https://www.oauth.com/oauth2-servers/pkce/) — Open book section · Follow verifier/challenge binding for authorization codes.
+- **Explore:** [Okta: OAuth 2.0 and OpenID Connect overview](https://developer.okta.com/docs/concepts/oauth-openid/) — Illustrated guide · Compare access tokens, ID tokens, scopes, and code flow.
+- **Explore:** [PortSwigger Academy: OAuth authentication](https://portswigger.net/web-security/oauth) — Tutorial and labs · Follow flows, account linking, redirect validation, and token misuse. Read the explanation, then try one relevant lab.
+- **Explore:** [PortSwigger Academy: JWT attacks](https://portswigger.net/web-security/jwt) — Tutorial and labs · Trace verification, algorithm, issuer, and key-selection assumptions. Read the explanation, then try one relevant lab.
+- **Explore:** [OWASP: Session management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Practical guide · Follow creation, rotation, expiry, revocation, and cookie controls.
+
+### Further reading and reference
+
+- **Reference:** [RFC 9700: Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700) — Study current threat mitigations, secure flows, PKCE, redirect protection, and token handling; pair with OIDC for authentication. <a class="resource-details" href="/start-here/resource-catalog/#pse-oauth-bcp" aria-label="Resource details for RFC 9700: Best Current Practice for OAuth 2.0 Security">Resource details</a>
+- **Reference:** [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0.html) — Read roles, code flow, token validation, claims, and security considerations selectively; use maintained protocol libraries. <a class="resource-details" href="/start-here/resource-catalog/#pse-oidc" aria-label="Resource details for OpenID Connect Core 1.0">Resource details</a>
+- **Reference:** [ByteByteGo: OAuth 2 Explained In Simple Terms](https://www.youtube.com/watch?v=ZV5yTm4pT8g) — A visual introduction to delegated access; the older overview is not complete current flow guidance, so use RFC 9700 and OIDC for implementation. <a class="resource-details" href="/start-here/resource-catalog/#pse-oauth-video" aria-label="Resource details for ByteByteGo: OAuth 2 Explained In Simple Terms">Resource details</a>
 
 ## Practice
 
@@ -50,3 +68,4 @@ Explain and validate a standards-based integration without substituting access t
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

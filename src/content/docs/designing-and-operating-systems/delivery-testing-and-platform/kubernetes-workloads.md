@@ -31,8 +31,17 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Workloads](https://kubernetes.io/docs/concepts/workloads/) — Compare controllers for replaceable, stateful, node-wide, and finite work; application guarantees remain explicit. <a class="resource-details" href="/start-here/resource-catalog/#dpe-workloads" aria-label="Resource details for Kubernetes: Workloads">Resource details</a>
-- **Complementary:** [Kubernetes: Jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) — Study completion, parallelism, retries, and related CronJob scheduling; business effects must tolerate repeats and delays. <a class="resource-details" href="/start-here/resource-catalog/#dpe-jobs" aria-label="Resource details for Kubernetes: Jobs">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
+- **Guide:** [Kubernetes: StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) — Stable identity, ordering, storage association, and update limits.
+- **Guide:** [Kubernetes: DaemonSet](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) — Node-level agents and placement behavior.
+- **Guide:** [Kubernetes: Jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) — Retries, completion, cleanup, and idempotent work.
+- **Guide:** [Kubernetes: CronJob](https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/) — Scheduling, concurrency policy, and duplicate execution.
+- **Guide:** [Kubernetes: Pods](https://kubernetes.io/docs/concepts/workloads/pods/) — Shared network and storage context; replacement rather than repair.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=9487s) — Watch 2:38:07–3:13:43: volumes and StatefulSets. Current API behavior is documented below.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=3435s) — Watch 57:15–1:06:39: inspect and debug a running container; pair with the lifecycle guide for termination semantics.
+- **Further reading:** [Kubernetes: Workloads](https://kubernetes.io/docs/concepts/workloads/) — Compare controllers for replaceable, stateful, node-wide, and finite work; application guarantees remain explicit. <a class="resource-details" href="/start-here/resource-catalog/#dpe-workloads" aria-label="Resource details for Kubernetes: Workloads">Resource details</a>
 
 ## Practice
 
@@ -51,3 +60,4 @@ Defend controller choices and state the business guarantees each controller does
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

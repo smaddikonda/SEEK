@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Java atomic package specification](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html) — Atomic update APIs and their guarantees. <a class="resource-details" href="/start-here/resource-catalog/#atomics" aria-label="Resource details for Java atomic package specification">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Computerphile: Atomic Operations](https://www.youtube.com/watch?v=BHOw09O3ZsI) — Trace atomic increments and ticket locks; consider fairness and contention costs.
+- **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model Pragmatics (English)](https://www.youtube.com/watch?v=TxqsKzxyySo) — Advanced talk: choose the happens-before, volatile, and publication sections; stop between sections and trace each example.
+- **Read · guide:** [Oracle Java tutorial: Atomic Variables](https://docs.oracle.com/javase/tutorial/essential/concurrency/atomicvars.html) — Compare a synchronized counter with an AtomicInteger; observe the boundary of the single-variable guarantee.
+- **Read · guide:** [Go: sync/atomic package overview](https://pkg.go.dev/sync/atomic) — Read the overview and swap/CAS descriptions; compare Go guarantees with Java rather than assuming identical models.
+- **Read · original experiments:** [Linux kernel guide: False Sharing](https://www.kernel.org/doc/html/latest/kernel-hacking/false-sharing.html) — Read the opening cache-line example and mitigation section; distinguish atomic correctness from scalability.
+- **Explore · runnable experiments:** [OpenJDK: jcstress samples](https://github.com/openjdk/jcstress/tree/master/jcstress-samples/src/main/java/org/openjdk/jcstress/samples) — Choose a basic atomicity or happens-before sample and predict the outcomes; stress results are evidence, not a proof.
+- **Read · guide:** [Oracle Java tutorial: Memory Consistency Errors](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Start with the short happens-before example before formal ordering rules.
+- **Optional reference:** [Java atomic package specification](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html) — Atomic update APIs and their guarantees. <a class="resource-details" href="/start-here/resource-catalog/#atomics" aria-label="Resource details for Java atomic package specification">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Identify the operation’s linearization point and its limits. Explain when you 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

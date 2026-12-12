@@ -33,8 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Persistence, setup costs, and connection lifecycle. <a class="resource-details" href="/start-here/resource-catalog/#net-connections-doc" aria-label="Resource details for MDN: Connection management in HTTP/1.x">Resource details</a>
-- **Complementary:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — A compact visual comparison of HTTP transports. <a class="resource-details" href="/start-here/resource-catalog/#net-http-video" aria-label="Resource details for ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **YouTube video:** [PowerCert: TCP vs UDP comparison](https://www.youtube.com/watch?v=uwoD5YsGACg) — Use the animation for transport intuition, then read framing and congestion details.
+- **Guide:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Compare short-lived, persistent, and pipelined connections.
+- **Open book chapter:** [Ilya Grigorik: HTTP/1.X](https://hpbn.co/http1x/) — Study persistence, connection limits, and the costs of connection churn.
+- **Open book chapter:** [Ilya Grigorik: HTTP/2](https://hpbn.co/http2/) — Focus on binary framing, multiplexing, flow control, and connection reuse.
+- **Engineering article:** [Cloudflare: How to stop running out of ephemeral ports](https://blog.cloudflare.com/how-to-stop-running-out-of-ephemeral-ports-and-start-to-love-long-lived-connections/) — Focus on the connection four-tuple, port exhaustion, and long-lived connections.
+- **Scoped documentation:** [Envoy: Draining](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/operations/draining) — Read graceful draining and shutdown behavior for HTTP connections.
+- **Open book section:** [Everything curl: Timeouts](https://everything.curl.dev/usingcurl/timeouts.html) — Compare connect timeout, total time, low-speed limits, and retry behavior with local commands.
 
 ## Practice
 
@@ -53,3 +62,4 @@ Explain a burst of connection resets after an idle period and propose a measured
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

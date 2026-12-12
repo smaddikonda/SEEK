@@ -29,8 +29,16 @@ Reliability work persists only when an accountable team can make changes and sus
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Study responsibility, readiness, collaboration, and engagement boundaries; no specific organization structure is required. <a class="resource-details" href="/start-here/resource-catalog/#hro-engagement" aria-label="Resource details for Google SRE Workbook: SRE Engagement Model">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Study identifying recurring operational work and removing it safely; automation needs bounds, evidence, and ownership. <a class="resource-details" href="/start-here/resource-catalog/#hro-toil" aria-label="Resource details for Google SRE Workbook: Eliminating Toil">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+- **Open book chapter:** [Google SRE: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Identify recurring work and choose safe automation.
+- **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **YouTube video:** [SREcon: Service Levels and Error Budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I) — Connect reliability targets with product decisions.
+- **YouTube video:** [SREcon: Postmortem Action Items](https://www.youtube.com/watch?v=wp3JySvBknM) — Turn incident lessons into owned, verifiable work.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Show that a named team can detect, mitigate, recover, improve, and eventually re
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

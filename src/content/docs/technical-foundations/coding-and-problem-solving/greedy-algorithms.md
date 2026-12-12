@@ -36,8 +36,16 @@ Greedy solutions are the shortest and fastest when valid, and recognizing where 
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Jump Game](https://www.youtube.com/watch?v=Yan0cv2cLy8) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Non Overlapping Intervals](https://www.youtube.com/watch?v=nONCGxWoUfM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Princeton: Minimum Spanning Trees](https://algs4.cs.princeton.edu/43mst/) — Read the cut property as a concrete proof that a greedy edge choice is safe.
+- **Read · tutorial:** [USACO Guide: Greedy Algorithms with Sorting](https://usaco.guide/silver/greedy-sorting/) — Use exchange arguments for sorted choices and test tempting alternatives.
+- **Worked tutorial · NeetCode:** [Gas Station](https://neetcode.io/solutions/gas-station) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Partition Labels](https://neetcode.io/solutions/partition-labels) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Algorithms (Jeff Erickson) — Greedy Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf) — Study greedy algorithms and the proofs that justify them. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-greedy" aria-label="Resource details for Algorithms (Jeff Erickson) — Greedy Algorithms">Resource details</a>
-- **Complementary:** [NeetCode roadmap](https://neetcode.io/roadmap) — See the greedy problem sequence in a curated roadmap. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+- **Reference implementation · NeetCode:** [Jump Game in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0055-jump-game.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
 
@@ -88,3 +96,4 @@ For a new problem, state a greedy rule, argue why it is safe with an exchange or
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

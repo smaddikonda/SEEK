@@ -30,9 +30,24 @@ Understanding model families helps engineers predict access-path limitations bef
 
 ## Learn
 
-- **Primary:** [Microsoft: Understand data store models](https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models) — Compare relational, key-value, document, wide-column, and graph models; conceptual criteria are broader than the Azure product examples. <a class="resource-details" href="/start-here/resource-catalog/#db-models-doc" aria-label="Resource details for Microsoft: Understand data store models">Resource details</a>
-- **Complementary:** [Apache Cassandra: Data Modeling Introduction](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html) — Study query-first modeling, denormalization, partitions, and clustering; wide-column is different from analytical columnar files. <a class="resource-details" href="/start-here/resource-catalog/#db-wide-column-doc" aria-label="Resource details for Apache Cassandra: Data Modeling Introduction">Resource details</a>
-- **Complementary:** [Neo4j: Graph Database Concepts](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/) — Learn nodes, relationships, labels, and properties; product query and transaction details need separate verification. <a class="resource-details" href="/start-here/resource-catalog/#db-graph-doc" aria-label="Resource details for Neo4j: Graph Database Concepts">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
+- [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [DynamoDB: Data modeling building blocks](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html) — Worked examples · Select composite sort keys, sparse indexes, and multitenancy.
+- **Explore:** [DynamoDB: Best practices for partition keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html) — Worked guide · Identify uneven access and hot-key risks.
+- **Explore:** [MongoDB: Embedded data models](https://www.mongodb.com/docs/manual/data-modeling/concepts/embedding-vs-references/) — Worked guide · Compare embedding and references using update and query patterns.
+
+### Further reading and reference
+
+- **Reference:** [Microsoft: Understand data store models](https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models) — Compare relational, key-value, document, wide-column, and graph models; conceptual criteria are broader than the Azure product examples. <a class="resource-details" href="/start-here/resource-catalog/#db-models-doc" aria-label="Resource details for Microsoft: Understand data store models">Resource details</a>
+- **Reference:** [Apache Cassandra: Data Modeling Introduction](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html) — Study query-first modeling, denormalization, partitions, and clustering; wide-column is different from analytical columnar files. <a class="resource-details" href="/start-here/resource-catalog/#db-wide-column-doc" aria-label="Resource details for Apache Cassandra: Data Modeling Introduction">Resource details</a>
+- **Reference:** [Neo4j: Graph Database Concepts](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/) — Learn nodes, relationships, labels, and properties; product query and transaction details need separate verification. <a class="resource-details" href="/start-here/resource-catalog/#db-graph-doc" aria-label="Resource details for Neo4j: Graph Database Concepts">Resource details</a>
 
 ## Practice
 
@@ -51,3 +66,4 @@ Match each model family to a workload and identify one query or invariant it han
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

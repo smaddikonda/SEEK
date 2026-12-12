@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Google AIP-180: Backwards Compatibility](https://google.aip.dev/180) — Examine behavioral as well as structural compatibility. <a class="resource-details" href="/start-here/resource-catalog/#contracts-aip" aria-label="Resource details for Google AIP-180: Backwards Compatibility">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
+- **University reading:** [MIT Software Construction: Interfaces, Generics, and Enums](https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/) — Connect subtyping, generic abstractions, and enum-based domain models.
+- **University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
+- **Guide:** [TypeScript Handbook: Type Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html) — Study structural assignability and the documented unsoundness boundaries.
+- **Focused design guide:** [Google AIP-121: Resource-Oriented Design](https://google.aip.dev/121) — Choose resources and operations from user tasks rather than storage tables.
+- **Short original article:** [Martin Fowler: Test Double](https://martinfowler.com/bliki/TestDouble.html) — Distinguish dummies, fakes, stubs, spies, and mocks before choosing a test seam.
+- **YouTube conference talk:** [Joshua Bloch: A Brief, Opinionated History of the API](https://www.youtube.com/watch?v=LzMp6uQbmns) — Compare API examples and their user-facing contracts; historical context complements the practical guides.
+- **YouTube conference talk:** [Richard Feldman: Making Impossible States Impossible](https://www.youtube.com/watch?v=IcgmSRJHu_8) — Replace contradictory flags with explicit alternatives; Elm examples illuminate domain invariants.
+
+- **Reference:** [Google AIP-180: Backwards Compatibility](https://google.aip.dev/180) — Examine behavioral as well as structural compatibility. <a class="resource-details" href="/start-here/resource-catalog/#contracts-aip" aria-label="Resource details for Google AIP-180: Backwards Compatibility">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Identify which behavior callers rely on and demonstrate that an alternative impl
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

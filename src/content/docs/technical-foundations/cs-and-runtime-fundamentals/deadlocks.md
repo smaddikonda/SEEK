@@ -34,7 +34,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Common Concurrency Problems](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) — Deadlock conditions and concurrency failure patterns. <a class="resource-details" href="/start-here/resource-catalog/#concurrency-bugs" aria-label="Resource details for OSTEP: Common Concurrency Problems">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Neso Academy: The Dining Philosophers Problem](https://www.youtube.com/watch?v=FYUi-u7UWgw) — Draw the resource cycle and compare semaphore-based and asymmetric remedies.
+- **Watch · YouTube:** [Computerphile: Race Conditions on a Human Scale](https://www.youtube.com/watch?v=W0jPTqIo5oE) — Use the human-scale examples to distinguish shared-state races from progress failures such as deadlock.
+- **Read · guide:** [Oracle Java tutorial: Deadlock](https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html) — Draw the lock acquisition graph for the short Alphonse/Gaston example.
+- **Read · guide:** [Oracle Java tutorial: Starvation and Livelock](https://docs.oracle.com/javase/tutorial/essential/concurrency/starvelive.html) — Distinguish lack of progress caused by unfair access from threads repeatedly reacting to one another.
+- **Read · guide:** [Python: concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) — Read Executor objects and ThreadPoolExecutor examples, especially the examples of futures waiting on one another.
+- **Reference · diagnostic API:** [Java ThreadMXBean: findDeadlockedThreads](https://docs.oracle.com/en/java/javase/25/docs/api/java.management/java/lang/management/ThreadMXBean.html#findDeadlockedThreads()) — Read the specific method contract and its limits; contrast monitor/synchronizer cycles with executor starvation.
+- **Read · guide:** [Oracle Java tutorial: Guarded Blocks](https://docs.oracle.com/javase/tutorial/essential/concurrency/guardmeth.html) — Read the while-loop predicate and wait/notify example; reason about spurious wake-ups and missed conditions.
+- **Further reading:** [OSTEP: Common Concurrency Problems](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) — Deadlock conditions and concurrency failure patterns. <a class="resource-details" href="/start-here/resource-catalog/#concurrency-bugs" aria-label="Resource details for OSTEP: Common Concurrency Problems">Resource details</a>
 
 ## Practice
 
@@ -53,3 +62,4 @@ Use evidence to distinguish a deadlock from slow work. Explain why your fix brea
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

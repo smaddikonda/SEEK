@@ -90,6 +90,28 @@ Primary links favor original documentation and engineering sources. PostgreSQL p
 
 Use disposable environments for mutation, concurrency, deletion, and recovery exercises. No paid service is required to complete the core database exercises.
 
+
+## Books for deeper study
+
+Books provide a continuous treatment across this track. Choose one by your goal; they are optional companions to the short topic resources. Commercial books may be available through a library; a linked author or publisher page does not imply the full book is free.
+
+| Book | Best for | Suggested route |
+|---|---|---|
+| [Designing Data-Intensive Applications — Martin Kleppmann](https://dataintensive.net/) | Comparing storage models, replication, partitioning, transactions, and batch/stream processing | Read the chapters matching your current cluster; return to the broader architecture after the exercises. |
+| [Database Internals — Alex Petrov](https://www.databass.dev/) | Storage engines, B-trees, log-structured storage, logs, and distributed data systems | Start with the storage-engine chapters; implementation details are a deeper pass. |
+| [Database System Concepts — Silberschatz, Korth, and Sudarshan](https://www.db-book.com/) | Relational theory, SQL, query processing, transactions, and recovery | Use the SQL, indexing, concurrency, and recovery chapters with the authors' slides and labs. Textbook is commercial; selected online material is free. |
+| [The Data Warehouse Toolkit — Ralph Kimball and Margy Ross](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/) | Fact grain, dimensions, slowly changing dimensions, and dimensional modeling | Start with basic techniques, then choose a worked business-domain example. |
+
+## Courses and resources across the track
+
+| Resource | Format and scope | How to use it |
+|---|---|---|
+| [CMU 15-445/645: Introduction to Database Systems](https://15445.courses.cs.cmu.edu/fall2024/schedule.html) | Free university lectures, notes, and projects | The archived 2024 schedule links each lecture directly. Select SQL, indexes, execution, concurrency, and recovery; a full semester is optional. |
+| [Use The Index, Luke](https://use-the-index-luke.com/) | Free online book | Work through index anatomy, WHERE, joins, sorting, and pagination with your own queries. |
+| [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html) | Free hands-on documentation | Use one disposable database to connect modeling, SQL, constraints, and transactions. |
+| [Kimball dimensional modeling techniques](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/) | Free original concept explanations | Look up grain, fact types, dimensions, and history alongside warehouse exercises. |
+| [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) | Free open book chapter | Connect pipeline correctness with freshness, observability, capacity, and recovery. |
+
 ## Track readiness
 
 - [ ] Model a business domain with explicit keys, relationships, grain, constraints, and history.
@@ -102,3 +124,4 @@ Use disposable environments for mutation, concurrency, deletion, and recovery ex
 - [ ] Show how freshness, completeness, lineage, permissions, deletion, and cost are governed across derived copies.
 
 Keep a schema, query/plan analysis, concurrency experiment, restore record, and pipeline design as evidence. For broker ordering, replay, and event-time processing foundations, continue with [Distributed systems](/technical-foundations/distributed-systems/#messaging-and-streaming-platforms). The [further reading lists](/further-reading/) include storage and data-processing papers and case studies.
+

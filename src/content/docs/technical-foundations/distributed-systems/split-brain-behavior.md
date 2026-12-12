@@ -29,8 +29,21 @@ Incorrect ownership can cause corruption that survives after connectivity is res
 
 ## Learn
 
-- **Primary:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Study paused clients, stale owners, and fencing; distinguish a safety argument from product-specific configuration advice. <a class="resource-details" href="/start-here/resource-catalog/#ds-fencing" aria-label="Resource details for Martin Kleppmann: How to do distributed locking">Resource details</a>
-- **Complementary:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
+- **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
+- **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
+- **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
+- **Design tutorial:** [Redis: Distributed Locks](https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/) — Compare single-node and multi-node locking assumptions with the fencing critique.
+- **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
+- **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
+- **University notes, selected sections:** [Cambridge: Replication and quorums](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=48) — Read section 5 and work through the remote-state and quorum examples.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Show how conflicting writers are prevented at the effect boundary and explain re
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

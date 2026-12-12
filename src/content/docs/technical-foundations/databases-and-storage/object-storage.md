@@ -30,7 +30,26 @@ Many data platforms depend on object semantics, request costs, and security rath
 
 ## Learn
 
-- **Primary:** [Amazon S3: Working with objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingObjects.html) — Study keys, metadata, uploads, consistency, and object operations; S3 guarantees do not automatically apply to other object stores. <a class="resource-details" href="/start-here/resource-catalog/#db-object-doc" aria-label="Resource details for Amazon S3: Working with objects">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [AWS: Upload a large file in multiple parts to S3](https://www.youtube.com/watch?v=y9wdBwUmRaM) — Video · Follow part upload, completion, and cleanup in a disposable test bucket.
+- [AWS: Optimize large file uploads to S3](https://www.youtube.com/watch?v=xuiEBO8pkck) — Video · Focus on multipart thresholds, part size, and parallel upload behavior.
+
+### Read and practice
+
+- **Start here:** [Amazon S3: Multipart upload overview](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html) — Tutorial · Trace parts, checksums, completion, and abandoned-upload cleanup.
+- **Explore:** [Amazon S3: Conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html) — Worked guide · Use preconditions to prevent accidental object overwrites.
+- **Explore:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
+- **Explore:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Guide · Select expiration, storage transitions, and versioned-object behavior.
+- **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
+- **Explore:** [Amazon S3: Security best practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) — Practical checklist · Focus on access boundaries, encryption, and audit.
+- **Explore:** [Amazon S3: Data consistency model](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel) — Focused section · Identify the object-level consistency boundary.
+
+### Further reading and reference
+
+- **Reference:** [Amazon S3: Working with objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingObjects.html) — Study keys, metadata, uploads, consistency, and object operations; S3 guarantees do not automatically apply to other object stores. <a class="resource-details" href="/start-here/resource-catalog/#db-object-doc" aria-label="Resource details for Amazon S3: Working with objects">Resource details</a>
 
 ## Practice
 
@@ -49,3 +68,4 @@ Defend a safe publication and read protocol without assuming atomic rename or mu
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

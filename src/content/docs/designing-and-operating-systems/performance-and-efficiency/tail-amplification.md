@@ -29,7 +29,20 @@ A component's good-looking p99 does not establish the tail behavior of a compose
 
 ## Learn
 
-- **Primary:** [Google Research: The Tail at Scale](https://research.google/pubs/the-tail-at-scale/) — Study fan-out and latency variability; redundant work requires capacity, cancellation, and side-effect safety. <a class="resource-details" href="/start-here/resource-catalog/#hro-tail-scale" aria-label="Resource details for Google Research: The Tail at Scale">Resource details</a>
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **University video:** [Lindsey Kuper: CSE138 L14 — tail latency](https://www.youtube.com/watch?v=9KX2wvAgVSo) — Watch the tail-latency section near the end, after the Dynamo and quorum material.
+- **Video:** [Jeff Dean: Taming Latency Variability](https://www.youtube.com/watch?v=S9twUcX1Zp0) — Watch the latency-variability and redundant-request sections; skip the separate deep-learning segment.
+
+- **Focused guide:** [gRPC: Request Hedging](https://grpc.io/docs/guides/request-hedging/) — Trace hedging delays, budgets, cancellation, and extra load.
+- **Focused guide:** [gRPC: Deadlines](https://grpc.io/docs/guides/deadlines/) — Propagate end-to-end deadlines and cancel work that is no longer useful.
+- **Illustrated pattern:** [Enterprise Integration Patterns: Scatter-Gather](https://www.enterpriseintegrationpatterns.com/patterns/messaging/BroadcastAggregate.html) — Follow concurrent requests, reply correlation, and completion policy.
+- **Book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — Read the overload cascade and recovery examples.
+- **Focused tutorial:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Compare quantile aggregation, bucket choice, and estimation error.
+- **Open-source guide:** [HdrHistogram](https://github.com/HdrHistogram/HdrHistogram) — Read percentile recording, interval histograms, and coordinated-omission correction.
+
+- **Optional deeper reference:** [Google Research: The Tail at Scale](https://research.google/pubs/the-tail-at-scale/) — Study fan-out and latency variability; redundant work requires capacity, cancellation, and side-effect safety. <a class="resource-details" href="/start-here/resource-catalog/#hro-tail-scale" aria-label="Resource details for Google Research: The Tail at Scale">Resource details</a>
 
 ## Practice
 
@@ -48,3 +61,4 @@ Identify the critical tail path and defend an intervention that preserves semant
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
 
 _Resources reviewed: December 12, 2026._
+

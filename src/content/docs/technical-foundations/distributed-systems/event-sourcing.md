@@ -31,7 +31,17 @@ Understand the tradeoffs broadly; go to the stated depth when your application u
 
 ## Learn
 
-- **Primary:** [Microsoft: Event Sourcing pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing) — Study authoritative events, reconstruction, snapshots, evolution, and tradeoffs; compare with ordinary state storage. <a class="resource-details" href="/start-here/resource-catalog/#ds-event-sourcing" aria-label="Resource details for Microsoft: Event Sourcing pattern">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube author talk:** [Martin Fowler: Event Sourcing](https://www.youtube.com/watch?v=ck7t592bvBg) — Follow reconstruction, branching history, and handling external systems; examples illustrate the pattern rather than a current framework.
+- **YouTube author talk:** [Greg Young: CQRS and Event Sourcing](https://www.youtube.com/watch?v=JHGkaShoyNs) — Compare command/query models and event history; watch the CQRS introduction before implementation detail.
+- **Author tutorial:** [Martin Fowler: Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) — Read reconstruction, temporal queries, external queries, and replay side effects.
+- **Illustrated guide:** [Microsoft: Event Sourcing pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing) — Study snapshots, schema changes, eventual consistency, and storage tradeoffs.
+- **Short author article:** [Martin Fowler: What do you mean by Event-Driven?](https://martinfowler.com/articles/201701-event-driven.html) — Separate notification, event-carried state transfer, event sourcing, and CQRS.
+- **Illustrated guide:** [Microsoft: CQRS pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) — Study independent read/write models, synchronization, lag, and access control.
+- **Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
+- **Example-led guide:** [Confluent: Schema Evolution and Compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Compare backward/forward/full and transitive compatibility with field changes.
 
 ## Practice
 
@@ -50,3 +60,4 @@ Defend event sourcing against a simpler state model and demonstrate safe, versio
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

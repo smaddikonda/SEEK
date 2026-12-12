@@ -29,8 +29,16 @@ Recovery promises remain assumptions until a complete restore produces verified 
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Compare logical/physical backups and continuous recovery using a concrete engine; practice a complete restore. <a class="resource-details" href="/start-here/resource-catalog/#db-backups-doc" aria-label="Resource details for PostgreSQL: Backup and Restore">Resource details</a>
-- **Complementary:** [AWS Well-Architected: Test disaster recovery implementation](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Study recovery exercises, validation, and documentation; test dependencies and business state rather than only infrastructure. <a class="resource-details" href="/start-here/resource-catalog/#hro-dr-test" aria-label="Resource details for AWS Well-Architected: Test disaster recovery implementation">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Choose one backup method and perform its matching restore.
+- **Guide:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — WAL chain, recovery point, and restore prerequisites.
+- **Guide:** [AWS Backup: Restore testing](https://docs.aws.amazon.com/aws-backup/latest/devguide/restore-testing.html) — Scheduled restore validation as an implementation example.
+- **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
+- **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
+- **Open book chapter:** [Google SRE: Data Integrity: What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Consistency checks and recovery evidence.
+- **YouTube video:** [AWS: RPO and RTO Explained](https://www.youtube.com/watch?v=rD3nBaS3OG4) — A one-minute whiteboard distinction between data loss and downtime.
+- **YouTube video:** [AWS Events: Disaster Recovery of Workloads on AWS](https://www.youtube.com/watch?v=cJZw5mrxryA) — Select recovery objectives and strategy comparison; cloud mechanisms illustrate general tradeoffs.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Produce a restore record with measured timings, validated integrity, isolated si
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

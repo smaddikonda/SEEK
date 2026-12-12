@@ -33,8 +33,18 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [Node.js: HTTP Agent documentation](https://nodejs.org/api/http.html#class-httpagent) — Connection reuse, socket limits, queueing, and resource cleanup. <a class="resource-details" href="/start-here/resource-catalog/#net-pool-doc" aria-label="Resource details for Node.js: HTTP Agent documentation">Resource details</a>
-- **Complementary:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Persistence, setup costs, and connection lifecycle. <a class="resource-details" href="/start-here/resource-catalog/#net-connections-doc" aria-label="Resource details for MDN: Connection management in HTTP/1.x">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube selected chapter:** [Hussein Nasser: Optimizing Communication and Networking in Database Systems](https://www.youtube.com/watch?v=ixuSv0k-jWU&t=890s) — Start at Connection Pooling, 14:50; compare setup costs, bounded concurrency, and multiplexing with HTTP pools.
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **Guide:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Compare short-lived, persistent, and pipelined connections.
+- **Scoped API documentation:** [Node.js: HTTP Agent](https://nodejs.org/api/http.html#class-httpagent) — Read keepAlive, maxSockets, free sockets, queued requests, and destroy; requires basic Node.js.
+- **Scoped API documentation:** [Undici: Pool](https://undici.nodejs.org/#/docs/api/Pool) — Examine connections, pipelining, dispatch, and pool lifecycle for one origin.
+- **Hands-on guide:** [Requests: Advanced Usage](https://requests.readthedocs.io/en/latest/user/advanced/) — Read Session Objects, Keep-Alive, Body Content Workflow, and Timeouts; basic Python required.
+- **Short tutorial:** [HTTPX: Resource Limits](https://www.python-httpx.org/advanced/resource-limits/) — Set maximum connections, idle connections, and keepalive expiry.
+- **Short tutorial:** [HTTPX: Timeouts](https://www.python-httpx.org/advanced/timeouts/) — Distinguish connect, read, write, and pool-acquisition timeouts.
+- **Engineering article:** [Cloudflare: How to stop running out of ephemeral ports](https://blog.cloudflare.com/how-to-stop-running-out-of-ephemeral-ports-and-start-to-love-long-lived-connections/) — Focus on the connection four-tuple, port exhaustion, and long-lived connections.
 
 ## Practice
 
@@ -53,3 +63,4 @@ Diagnose whether rising latency comes from pool acquisition, connection setup, o
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

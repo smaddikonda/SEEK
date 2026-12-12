@@ -29,8 +29,17 @@ Good alerts protect users while preserving the attention required to respond eff
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Study burn rates, precision, detection time, and multiwindow alerting; account for low traffic and missing data. <a class="resource-details" href="/start-here/resource-catalog/#hro-slo-alerts" aria-label="Resource details for Google SRE Workbook: Alerting on SLOs">Resource details</a>
-- **Complementary:** [Prometheus: Alerting overview](https://prometheus.io/docs/alerting/latest/overview/) — Study alert rules, routing, grouping, and notification behavior; test delivery and no-data conditions end to end. <a class="resource-details" href="/start-here/resource-catalog/#hro-prom-alerting" aria-label="Resource details for Prometheus: Alerting overview">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
+- **Guide:** [Prometheus: Alerting rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) — Try a rule with a pending period and useful annotations.
+- **Guide:** [Alertmanager: Concepts](https://prometheus.io/docs/alerting/latest/alertmanager/) — Grouping, inhibition, routing, and silencing.
+- **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
+- **Open book chapter:** [Google SRE: Monitoring](https://sre.google/workbook/monitoring/) — Choose useful signals and investigate gaps.
+- **YouTube video:** [SREcon: Monitoring and Alerting with Time Series at Scale](https://www.youtube.com/watch?v=DdA-coG0DM8) — Connect time-series signals with actionable alerts.
+- **YouTube video:** [SREcon: The Many Ways Your Monitoring Is Lying to You](https://www.youtube.com/watch?v=msHtnV41Ynk) — Challenge telemetry assumptions before drawing conclusions.
+- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+- **Further reading:** [Prometheus: Alerting overview](https://prometheus.io/docs/alerting/latest/overview/) — Study alert rules, routing, grouping, and notification behavior; test delivery and no-data conditions end to end. <a class="resource-details" href="/start-here/resource-catalog/#hro-prom-alerting" aria-label="Resource details for Prometheus: Alerting overview">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Show that an alert detects a consequential condition in time, reaches an owner, 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

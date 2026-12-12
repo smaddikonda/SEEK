@@ -56,6 +56,26 @@ Then change one constraint: increase a hot tenant, require stricter durability, 
 
 Resources favor original engineering guidance, research, and official architecture documentation, with selected ByteByteGo videos for visual refreshers. Vendor examples illustrate choices; they are not universal prescriptions. The [resource catalog](/start-here/resource-catalog/) records format, prerequisites, scope, and suggested study time.
 
+## Books for deeper study
+
+Choose one broad book and use the others for the decisions you need to practice. These are commercial books; publisher previews, author material, and library access vary.
+
+| Book | Where it helps in this track | Suggested starting point |
+|---|---|---|
+| [Fundamentals of Software Architecture — Mark Richards and Neal Ford](https://www.oreilly.com/library/view/fundamentals-of-software/9781492043447/) | Quality attributes, architecture styles, boundaries, and decision making | Architecture characteristics and the tradeoffs between styles |
+| [Software Architecture: The Hard Parts — Neal Ford, Mark Richards, Pramod Sadalage, and Zhamak Dehghani](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/) | Decomposition, data ownership, distributed workflows, and difficult tradeoffs | Service granularity and distributed data decisions |
+| [Designing Data-Intensive Applications](https://dataintensive.net/) | Data models, partitioning, replication, streams, and consistency | Data models first; partitioning and stream processing when those topics arise |
+| [Monolith to Microservices — Sam Newman](https://samnewman.io/books/monolith-to-microservices/) | Architecture evolution and safe incremental migration | Decomposition patterns, database change, and coexistence |
+
+## Overarching courses and resources
+
+- **Worked open book chapter:** [Google SRE Workbook: Non-Abstract Large System Design](https://sre.google/workbook/non-abstract-design/) — Work through one quantitative design from requirements to resource estimates, failure domains, and iteration.
+- **Open architecture template:** [arc42 documentation](https://docs.arc42.org/) — Use the goals, constraints, quality scenarios, decisions, and risks sections as the structure for a design review.
+- **Visual communication guide:** [The C4 model](https://c4model.com/) — Start with context and container diagrams; add component detail only when it clarifies a decision.
+- **Pattern reference:** [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/) — Read individual illustrated patterns for messaging, fan-out, correlation, and workflow composition.
+- **Architecture review framework:** [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) — Use the pillar questions as review prompts, then adapt vendor implementations to your constraints.
+- **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Select the models, options, and decision-communication segments to practice explaining architecture choices.
+
 ## Track readiness
 
 - [ ] Clarify an unfamiliar problem into prioritized, measurable requirements and explicit exclusions.
@@ -71,3 +91,4 @@ Resources favor original engineering guidance, research, and official architectu
 ## Connected tracks
 
 [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) turns design assumptions into measured service goals, incident procedures, capacity protection, and verified recovery. Continue to [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for those inventories. [Further reading](/further-reading/) contains papers and engineering case studies.
+

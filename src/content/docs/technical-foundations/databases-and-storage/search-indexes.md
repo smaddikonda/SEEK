@@ -30,7 +30,24 @@ Search quality and correctness depend on indexing choices and synchronization, n
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-- **Primary:** [Elasticsearch: Mapping](https://www.elastic.co/docs/manage-data/data-store/mapping) — Study field types, mappings, dynamic behavior, and their query implications; follow linked analysis and indexing guides. <a class="resource-details" href="/start-here/resource-catalog/#db-search-doc" aria-label="Resource details for Elasticsearch: Mapping">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Indexes & Filters I](https://www.youtube.com/watch?v=scUtG_6M_lU) — University video · Select B+ tree operations and access-pattern examples. Full lecture is optional.
+- [CMU Database Group: Indexes & Filters II](https://www.youtube.com/watch?v=foMMYyycRgk) — University video · Select index tradeoffs and filters; detailed implementation is optional. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [PostgreSQL: Index types](https://www.postgresql.org/docs/current/indexes-types.html) — Short guide · Compare B-tree, hash, GiST, GIN, and BRIN by workload.
+- **Explore:** [Elasticsearch: Text analysis](https://www.elastic.co/docs/manage-data/data-store/text-analysis) — Illustrated guide · Trace tokenization and analyzer choice.
+- **Explore:** [Elasticsearch: Near real-time search](https://www.elastic.co/docs/manage-data/data-store/near-real-time-search) — Short guide · Distinguish refresh visibility from durability.
+- **Explore:** [Elasticsearch: Reindex documents](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reindex-indices) — Tutorial · Rebuild into a new index and plan alias cutover.
+- **Explore:** [Elasticsearch: Paginate search results](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/paginate-search-results) — Tutorial · Compare search_after, point-in-time, and result-window costs.
+
+### Further reading and reference
+
+- **Reference:** [Elasticsearch: Mapping](https://www.elastic.co/docs/manage-data/data-store/mapping) — Study field types, mappings, dynamic behavior, and their query implications; follow linked analysis and indexing guides. <a class="resource-details" href="/start-here/resource-catalog/#db-search-doc" aria-label="Resource details for Elasticsearch: Mapping">Resource details</a>
 
 ## Practice
 
@@ -49,3 +66,4 @@ Explain relevance and freshness separately and design a rebuildable search view 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

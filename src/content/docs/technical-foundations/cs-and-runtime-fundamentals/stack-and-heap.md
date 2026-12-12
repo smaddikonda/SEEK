@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Interlude — Memory API](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf) — Allocation lifetime and common memory errors. <a class="resource-details" href="/start-here/resource-catalog/#memory-api" aria-label="Resource details for OSTEP: Interlude — Memory API">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Computerphile: What’s Virtual Memory?](https://www.youtube.com/watch?v=5lFnKYCZT5o) — Build intuition for process address spaces and translation before reading page-table details.
+- **Watch · YouTube:** [Computerphile: Garbage Collection — Mark & Sweep](https://www.youtube.com/watch?v=c32zXYAK7CI) — Trace reachability and reclamation; distinguish unreachable objects from objects merely out of local scope.
+- **Read · illustrated book chapter:** [The Rust Book: What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) — Read the stack/heap diagrams and move examples; Rust ownership rules are one implementation, not a universal runtime law.
+- **Read · guide:** [Go FAQ: How do I know whether a variable is allocated on the heap or the stack?](https://go.dev/doc/faq#stack_or_heap) — Use escape analysis to challenge the idea that allocation location follows source syntax alone.
+- **Read · book chapter:** [The Rust Book: References and Borrowing](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html) — Trace borrowed references and lifetimes as a contrast with GC-managed object lifetime.
+- **Read · guide:** [Node.js: Understanding and Tuning Memory](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory) — Compare heap usage with RSS and external allocations before changing memory flags.
+- **Read · diagnostic reference:** [Linux man-pages: proc_pid_status(5)](https://man7.org/linux/man-pages/man5/proc_pid_status.5.html) — Compare VmSize, VmRSS, and memory component fields; explain why virtual size is not resident memory.
+- **Further reading:** [OSTEP: Interlude — Memory API](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf) — Allocation lifetime and common memory errors. <a class="resource-details" href="/start-here/resource-catalog/#memory-api" aria-label="Resource details for OSTEP: Interlude — Memory API">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Explain why returning from a function may leave its objects alive, distinguish s
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

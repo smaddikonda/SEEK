@@ -29,6 +29,18 @@ A defensible design explains how it changes under growth or new requirements wit
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [Martin Fowler: Microservices](https://www.youtube.com/watch?v=2yko4TbC8cI) — Watch the component boundaries and operational tradeoffs discussion.
+- **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Start with models, options, and explaining decisions; use the chapters relevant to your gap.
+
+- **Short article:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Follow expand, migrate, and contract for compatible evolution.
+- **Short article:** [Martin Fowler: Sacrificial Architecture](https://martinfowler.com/bliki/SacrificialArchitecture.html) — Separate deliberate replacement from accidental architectural debt.
+- **Short article:** [Martin Fowler: Branch By Abstraction](https://martinfowler.com/bliki/BranchByAbstraction.html) — Use an abstraction boundary for incremental implementation replacement.
+- **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use context, decision, status, and consequences to record a tradeoff.
+- **Visual guide:** [Simon Brown: The C4 model](https://c4model.com/) — Use context and container views to communicate scope and responsibilities.
+
 - **Primary:** [Martin Fowler: Monolith First](https://martinfowler.com/bliki/MonolithFirst.html) — An architectural perspective on starting simple and learning boundaries; evaluate its assumptions rather than treating it as a universal rule. <a class="resource-details" href="/start-here/resource-catalog/#hro-evolution" aria-label="Resource details for Martin Fowler: Monolith First">Resource details</a>
 - **Complementary:** [Microsoft: Strangler Fig pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig) — Study incremental replacement, routing, and transition risks; data convergence and rollback need explicit plans. <a class="resource-details" href="/start-here/resource-catalog/#hro-strangler" aria-label="Resource details for Microsoft: Strangler Fig pattern">Resource details</a>
 
@@ -49,3 +61,4 @@ Show a simple current design, explicit limits, and a staged next step with measu
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

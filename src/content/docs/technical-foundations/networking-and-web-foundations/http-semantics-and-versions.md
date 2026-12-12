@@ -33,8 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Requests, responses, intermediaries, and HTTP properties. <a class="resource-details" href="/start-here/resource-catalog/#net-http-doc" aria-label="Resource details for MDN: Overview of HTTP">Resource details</a>
-- **Complementary:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — A compact visual comparison of HTTP transports. <a class="resource-details" href="/start-here/resource-catalog/#net-http-video" aria-label="Resource details for ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
+- **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
+- **Guide:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Trace requests, responses, intermediaries, and HTTP's extensibility.
+- **Focused reference:** [MDN: HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods) — Compare safe and idempotent methods, especially POST, PUT, and PATCH.
+- **Focused reference:** [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) — Read 304, 401/403, 429, and 502/503/504; distinguish origin and intermediary failures.
+- **Guide with examples:** [MDN: Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) — Work through simple requests, preflights, and credentialed requests.
+- **Open book chapter:** [Ilya Grigorik: HTTP/1.X](https://hpbn.co/http1x/) — Study persistence, connection limits, and the costs of connection churn.
+- **Open book chapter:** [Ilya Grigorik: HTTP/2](https://hpbn.co/http2/) — Focus on binary framing, multiplexing, flow control, and connection reuse.
 
 ## Practice
 
@@ -53,3 +62,4 @@ Explain an API request from method selection through error handling, including w
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

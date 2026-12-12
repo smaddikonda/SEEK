@@ -29,9 +29,26 @@ Protecting a feature includes constraining economically or operationally harmful
 
 ## Learn
 
-- **Primary:** [OWASP Automated Threats to Web Applications](https://owasp.org/www-project-automated-threats-to-web-applications/) — Use the threat taxonomy to model harmful use of legitimate functions; adapt controls and false-positive analysis to users. <a class="resource-details" href="/start-here/resource-catalog/#pse-automated-threats" aria-label="Resource details for OWASP Automated Threats to Web Applications">Resource details</a>
-- **Complementary:** [OWASP: Credential Stuffing Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html) — Study layered detection and prevention, identity signals, and legitimate-user impact. <a class="resource-details" href="/start-here/resource-catalog/#pse-credential-stuffing" aria-label="Resource details for OWASP: Credential Stuffing Prevention Cheat Sheet">Resource details</a>
-- **Complementary:** [OWASP API4: Unrestricted Resource Consumption](https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/) — A specific risk example covering workload bounds and resource abuse; the 2023 taxonomy is not an exhaustive current assessment. <a class="resource-details" href="/start-here/resource-catalog/#pse-resource-consumption" aria-label="Resource details for OWASP API4: Unrestricted Resource Consumption">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [AWS: Control bots and prevent account fraud with AWS WAF](https://www.youtube.com/watch?v=AD2PBzhzIv8) — Video · Select bot controls, credential stuffing, risk signals, and legitimate-user impact.
+- [OWASP: Threat modeling for developers](https://www.youtube.com/watch?v=ekwOAPlkf9c) — Video · Select the four-question method and examples connecting threats to engineering decisions.
+
+### Read and practice
+
+- **Start here:** [PortSwigger Academy: Business logic vulnerabilities](https://portswigger.net/web-security/logic-flaws) — Tutorial and labs · Trace trusted workflow assumptions and invalid state transitions. Read the explanation, then try one relevant lab.
+- **Explore:** [PortSwigger Academy: Race conditions](https://portswigger.net/web-security/race-conditions) — Tutorial and labs · Reproduce check-then-act failures in provided labs. Read the explanation, then try one relevant lab.
+- **Explore:** [OWASP: Transaction authorization](https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html) — Practical guide · Bind approval to the actual operation and protect workflow integrity.
+- **Explore:** [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) — Practical guide · Read enumeration defenses, MFA, recovery, and reauthentication.
+- **Explore:** [OWASP: User privacy protection](https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html) — Practical guide · Apply minimization, user data protection, and lifecycle controls.
+
+### Further reading and reference
+
+- **Reference:** [OWASP Automated Threats to Web Applications](https://owasp.org/www-project-automated-threats-to-web-applications/) — Use the threat taxonomy to model harmful use of legitimate functions; adapt controls and false-positive analysis to users. <a class="resource-details" href="/start-here/resource-catalog/#pse-automated-threats" aria-label="Resource details for OWASP Automated Threats to Web Applications">Resource details</a>
+- **Reference:** [OWASP: Credential Stuffing Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html) — Study layered detection and prevention, identity signals, and legitimate-user impact. <a class="resource-details" href="/start-here/resource-catalog/#pse-credential-stuffing" aria-label="Resource details for OWASP: Credential Stuffing Prevention Cheat Sheet">Resource details</a>
+- **Reference:** [OWASP API4: Unrestricted Resource Consumption](https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/) — A specific risk example covering workload bounds and resource abuse; the 2023 taxonomy is not an exhaustive current assessment. <a class="resource-details" href="/start-here/resource-catalog/#pse-resource-consumption" aria-label="Resource details for OWASP API4: Unrestricted Resource Consumption">Resource details</a>
 
 ## Practice
 
@@ -50,3 +67,4 @@ Defend an abuse policy using harm, resource cost, signal limitations, legitimate
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

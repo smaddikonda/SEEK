@@ -29,8 +29,17 @@ Failure isolation is useful only when operators can explain and recover the skip
 
 ## Learn
 
-- **Primary:** [Confluent: Kafka Connect Error Handling and Dead Letter Queues](https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/) — A Kafka Connect example of error classification, tolerance, and dead letters; these settings are not a generic consumer API. <a class="resource-details" href="/start-here/resource-catalog/#ds-connect-errors" aria-label="Resource details for Confluent: Kafka Connect Error Handling and Dead Letter Queues">Resource details</a>
-- **Complementary:** [RabbitMQ: Dead Letter Exchanges](https://www.rabbitmq.com/docs/dlx) — Study routing, rejection/expiry, cycles, and safety limits; apply the guarantees of the actual queue type. <a class="resource-details" href="/start-here/resource-catalog/#ds-rabbit-dlx" aria-label="Resource details for RabbitMQ: Dead Letter Exchanges">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Hands-on engineering article:** [Confluent: Kafka Connect Error Handling and Dead Letter Queues](https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/) — Follow bad records, classification, error context, and repair; settings are Kafka Connect-specific.
+- **Hands-on guide:** [RabbitMQ: Dead Letter Exchanges](https://www.rabbitmq.com/docs/dlx) — Study rejection/expiry routes, dead-letter cycles, and queue-type safety limits.
+- **Scoped guide:** [Amazon SQS: Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) — Set maxReceiveCount, retention, and alerts; examine ordering implications.
+- **Hands-on guide:** [Amazon SQS: Configuring a dead-letter queue redrive](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html) — Plan bounded replay velocity, destination permissions, and monitoring after repair.
+- **Scoped guide:** [RabbitMQ: Consumer Acknowledgements and Publisher Confirms](https://www.rabbitmq.com/docs/confirms) — Separate broker acceptance from consumer completion and examine redelivery.
+- **Engineering article:** [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Compare arrival/service rates, prioritization, backlog drain, and recovery runway.
 
 ## Practice
 
@@ -49,3 +58,4 @@ Recover poison records without silent loss, uncontrolled duplication, or unexami
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

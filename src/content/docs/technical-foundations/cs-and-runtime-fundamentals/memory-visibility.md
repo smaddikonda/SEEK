@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Java Language Specification: Threads and Locks](https://docs.oracle.com/javase/specs/jls/se25/html/jls-17.html) — Happens-before, visibility, and safe publication. <a class="resource-details" href="/start-here/resource-catalog/#memory-model" aria-label="Resource details for Java Language Specification: Threads and Locks">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model Pragmatics (English)](https://www.youtube.com/watch?v=TxqsKzxyySo) — Advanced talk: choose the happens-before, volatile, and publication sections; stop between sections and trace each example.
+- **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model — Unlearning Experience](https://www.youtube.com/watch?v=TK-7GCCDF_I) — Advanced follow-up: examine counterexamples to intuitive ordering assumptions; use after the short written introduction.
+- **Read · guide:** [Oracle Java tutorial: Memory Consistency Errors](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Start with the short happens-before example before formal ordering rules.
+- **Read · original technical article:** [Aleksey Shipilëv: Safe Publication and Safe Initialization](https://shipilev.net/blog/2014/safe-public-construction/) — Read the safe-publication overview and compare volatile, synchronization, and final-field initialization.
+- **Read · expert FAQ:** [JSR-133 FAQ: volatile, synchronization, and final fields](https://www.cs.umd.edu/~pugh/java/memoryModel/jsr-133-faq.html) — Choose the questions on the memory model, volatile, and final fields; leave the historical discussion optional.
+- **Read · guide:** [Oracle Java tutorial: Synchronized Methods](https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html) — Follow mutual exclusion and visibility guarantees with a minimal Java class.
+- **Explore · runnable experiments:** [OpenJDK: jcstress samples](https://github.com/openjdk/jcstress/tree/master/jcstress-samples/src/main/java/org/openjdk/jcstress/samples) — Choose a basic atomicity or happens-before sample and predict the outcomes; stress results are evidence, not a proof.
+- **Optional reference:** [Java Language Specification: Threads and Locks](https://docs.oracle.com/javase/specs/jls/se25/html/jls-17.html) — Happens-before, visibility, and safe publication. <a class="resource-details" href="/start-here/resource-catalog/#memory-model" aria-label="Resource details for Java Language Specification: Threads and Locks">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Explain why the consumer can trust the payload after publication, why a volatile
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

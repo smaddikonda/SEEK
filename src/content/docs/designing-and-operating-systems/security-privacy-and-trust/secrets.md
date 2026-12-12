@@ -29,7 +29,26 @@ Credential lifecycle failures can bypass otherwise correct application controls 
 
 ## Learn
 
-- **Primary:** [OWASP: Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Study creation, delivery, access, rotation, revocation, and detection of exposed secrets. <a class="resource-details" href="/start-here/resource-catalog/#pse-secrets" aria-label="Resource details for OWASP: Secrets Management Cheat Sheet">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [HashiCorp: Introduction to Vault](https://www.youtube.com/watch?v=eA_9WwYwXp0) — Video · Focus on centralized secret custody, controlled access, rotation, and dynamic credentials.
+- [HashiCorp: Introduction to HashiCorp Vault](https://www.youtube.com/watch?v=yslvvApj8LA) — Video · Follow the secrets-management architecture and credential-delivery model.
+
+### Read and practice
+
+- **Start here:** [AWS Secrets Manager: Rotate secrets](https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html) — Tutorial · Trace rotation steps, overlapping credentials, and adoption verification.
+- **Explore:** [AWS Secrets Manager: Best practices](https://docs.aws.amazon.com/secretsmanager/latest/userguide/best-practices.html) — Practical guide · Select access scope, caching, rotation, and monitoring.
+- **Explore:** [GitHub: About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning) — Concept guide · Connect detection with revocation and remediation.
+- **Explore:** [HashiCorp Vault: Lease, renew, and revoke](https://developer.hashicorp.com/vault/docs/concepts/lease) — Illustrated guide · Trace dynamic secret lifetimes and revocation.
+- **Explore:** [SPIFFE: Overview](https://spiffe.io/docs/latest/spiffe-about/overview/) — Illustrated guide · Trace workload identity, trust domains, and short-lived credentials.
+- **Explore:** [AWS IAM: Temporary security credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html) — Concept guide · Trace lifetime, delegation, and session scope.
+- **Explore:** [OpenTelemetry: Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) — Practical guide · Inspect collection boundaries, redaction, and processor choices.
+
+### Further reading and reference
+
+- **Reference:** [OWASP: Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Study creation, delivery, access, rotation, revocation, and detection of exposed secrets. <a class="resource-details" href="/start-here/resource-catalog/#pse-secrets" aria-label="Resource details for OWASP: Secrets Management Cheat Sheet">Resource details</a>
 
 ## Practice
 
@@ -48,3 +67,4 @@ Show how a secret is delivered, rotated, revoked, and recovered without uncontro
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

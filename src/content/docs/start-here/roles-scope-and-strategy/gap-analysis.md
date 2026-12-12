@@ -35,6 +35,17 @@ Turning an assessment into a plan, and deciding when you are ready to apply.
 - **Primary:** [Get your work recognized: write a brag document (Julia Evans)](https://jvns.ca/blog/brag-documents/) — Write down your last year of work and see what evidence you have for each target skill. <a class="resource-details" href="/start-here/resource-catalog/#brag-doc" aria-label="Resource details for Get your work recognized: write a brag document (Julia Evans)">Resource details</a>
 - **Complementary:** [On Being A Senior Engineer (John Allspaw)](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) — Use the described traits to check for gaps in judgment and habits. <a class="resource-details" href="/start-here/resource-catalog/#senior-engineer" aria-label="Resource details for On Being A Senior Engineer (John Allspaw)">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Watch the clarification, approach, implementation, and explanation stages; pause to score them.
+- **Short video:** [The Learning Scientists: Retrieval Practice — A video for Students](https://www.youtube.com/watch?v=jfREWvtd_DM) — Test what you can recall before rereading; use missed recall to diagnose learning gaps.
+- **Assessment rubric:** [Sijin Joseph: Programmer Competency Matrix](https://sijinjoseph.com/programmer-competency-matrix/) — Sample areas of breadth, then validate self-ratings with actual work; not a hiring cutoff.
+- **Practical template:** [Will Larson: Promotion packets](https://staffeng.com/guides/promo-packets/) — Write impact evidence and missing capabilities before planning development work.
+- **Practice rubric:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, problem solving, implementation, and verification separately; an editorial rubric, not company policy.
+- **Planning tutorial:** [Tech Interview Handbook: Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Use the time-budget alternatives to build a realistic coding practice schedule.
+
 ## Practice
 
 - Write a brag document covering the last 12 months.
@@ -52,3 +63,4 @@ Present a ranked gap list for a specific target role, with the type of each gap 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

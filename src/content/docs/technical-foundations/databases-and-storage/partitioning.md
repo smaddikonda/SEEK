@@ -30,7 +30,24 @@ Partition design affects query cost, ingest balance, retention, and maintenance 
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Table Partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html) — Study declarative partitioning, pruning, maintenance, and limitations; distinguish table partitions from independently routed shards. <a class="resource-details" href="/start-here/resource-catalog/#db-partition-doc" aria-label="Resource details for PostgreSQL: Table Partitioning">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
+- [Confluent: Partitioning and partition evolution](https://www.youtube.com/watch?v=KPI3YsmNzzg) — Video · Trace changed partition specifications and pruning; Tableflow provisioning is optional.
+
+### Read and practice
+
+- **Start here:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Illustrated pattern · Compare routing choices, hot partitions, and cross-shard work.
+- **Explore:** [MongoDB: Shard keys](https://www.mongodb.com/docs/manual/core/sharding-shard-key/) — Focused guide · Evaluate cardinality, frequency, monotonicity, and routing.
+- **Explore:** [Use The Index, Luke: The WHERE clause](https://use-the-index-luke.com/sql/where-clause) — Open book chapter · Study equality, ranges, and multicolumn index order.
+- **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
+- **Explore:** [DuckDB: File formats performance guide](https://duckdb.org/docs/stable/guides/performance/file_formats) — Practical guide · Test file sizes, row groups, parallelism, and compression.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Table Partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html) — Study declarative partitioning, pruning, maintenance, and limitations; distinguish table partitions from independently routed shards. <a class="resource-details" href="/start-here/resource-catalog/#db-partition-doc" aria-label="Resource details for PostgreSQL: Table Partitioning">Resource details</a>
 
 ## Practice
 
@@ -49,3 +66,4 @@ Choose a partition key from access and lifecycle requirements, and verify which 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -74,6 +74,28 @@ Resources combine original research, official documentation, production engineer
 
 The [resource catalog](/start-here/resource-catalog/) records scope, prerequisites, format, and suggested study time. Build a small local test harness or disposable cluster for failure exercises. Record the workload, fault, expected invariant, observed history, and recovery outcome.
 
+## Books for deeper study
+
+Start with a broad conceptual book, then choose a messaging or workflow specialist text for the systems you build. These are extended study options; the topic pages retain shorter entry points.
+
+| Book | Best fit and suggested reading | Access |
+|---|---|---|
+| [Designing Data-Intensive Applications — Martin Kleppmann](https://dataintensive.net/) | Replication, partitioning, transactions, distributed failures, consistency, and stream processing. Use the chapter titles in your edition to follow the matching topic group. | Paid book; author site provides supporting material. |
+| [Distributed Systems, 4th edition — Maarten van Steen and Andrew Tanenbaum](https://www.distributed-systems.net/index.php/books/ds4/) | A systematic treatment of coordination, naming, replication, fault tolerance, and security. Good for filling theoretical gaps alongside practical experiments. | Free personalized digital copy from the authors; print available. |
+| [Kafka: The Definitive Guide, 2nd edition — Gwen Shapira, Todd Palino, Rajini Sivaram, and Krit Petty](https://www.oreilly.com/library/view/kafka-the-definitive/9781492043072/) | Producers, consumers, internals, reliability, delivery, and operating clusters. Compare release-specific configuration and historical ZooKeeper material with your Kafka version. | Paid book/subscription; publisher preview available. |
+| [Streaming Systems — Tyler Akidau, Slava Chernyak, and Reuven Lax](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) | Event time, watermarks, windows, triggers, state, and correctness. Read after basic Kafka and stream-processing concepts. | Paid book/subscription; publisher preview available. |
+| [Microservices Patterns — Chris Richardson](https://www.manning.com/books/microservices-patterns) | Transactional outbox, idempotent consumers, sagas, CQRS, and service data boundaries. Work through a single business workflow while reading. | Paid book; publisher samples available. |
+
+## Overarching courses and practical resources
+
+- [Cambridge: Concurrent and Distributed Systems](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/) — Martin Kleppmann's university course with lecture videos, notes, and exercises. Use the time/causality, replication/quorum, consensus, and consistency sections in that order.
+- [MIT 6.5840: Distributed Systems](https://pdos.csail.mit.edu/6.824/) — A deeper course built around papers and implementation labs; do the replication and fault-tolerance exercises after learning the topic-page basics.
+- [Confluent: Apache Kafka 101](https://developer.confluent.io/courses/apache-kafka/) — Short video lessons and transcripts on topics, producers, consumers, and surrounding tools; local exercises avoid depending on a hosted service.
+- [Confluent: Apache Flink 101](https://developer.confluent.io/courses/apache-flink/intro/) — An introduction to stateful streams, time, windows, and recovery before moving into the Apache Flink exercises.
+- [Jepsen: Consistency Models](https://jepsen.io/consistency) — An illustrated map for checking exactly which histories your application permits.
+- [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Interactive election, replication, and partition walkthroughs before the longer consensus papers.
+- [AWS Builders' Library](https://aws.amazon.com/builders-library/) — Production design articles on retries, idempotency, leader election, overload, and recovery; use the focused article links on topic pages.
+
 ## Track readiness
 
 - [ ] Explain safety and progress separately, and identify what a timeout cannot prove.
@@ -91,3 +113,4 @@ Keep a concurrent history, a failure matrix, an idempotency or inbox implementat
 ## Connected tracks
 
 [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) covers transport failures and deadline budgets. [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) covers local isolation, CDC, analytical destinations, and governance. Apply these tradeoffs in [System design](/designing-and-operating-systems/high-level-system-design/) and use [Further reading](/further-reading/) for the larger papers and case-study lists.
+

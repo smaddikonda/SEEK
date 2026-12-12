@@ -29,8 +29,21 @@ Consensus underpins metadata, coordination, and replicated state whose conflicti
 
 ## Learn
 
-- **Primary:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
-- **Complementary:** [USENIX ATC '14: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Conference presentation by the original research team; pair the visual explanation with the extended paper. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft-video" aria-label="Resource details for USENIX ATC '14: In Search of an Understandable Consensus Algorithm">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
+- **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
+- **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
+- **Implementation tutorial:** [Jon Gjengset: Students' Guide to Raft](https://thesquareplanet.com/blog/students-guide-to-raft/) — Read recurring election, replication, and persistence mistakes after the animation.
+- **University notes, selected sections:** [Cambridge: Consensus and Raft](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=57) — Read section 6; draw terms, votes, committed entries, and crash recovery.
+- **Interactive tutorial:** [Raft: Interactive visualization and learning materials](https://raft.github.io/) — Use RaftScope to inspect elections and logs; follow the paper only for protocol details.
+- **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
+- **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm](https://raft.github.io/raft.pdf) — Read terms, election, replication, safety, and membership changes; implementing the full protocol is optional. <a class="resource-details" href="/start-here/resource-catalog/#ds-raft" aria-label="Resource details for Diego Ongaro and John Ousterhout: In Search of an Understandable Consensus Algorithm">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Explain how a consensus log preserves committed history through a leader change 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

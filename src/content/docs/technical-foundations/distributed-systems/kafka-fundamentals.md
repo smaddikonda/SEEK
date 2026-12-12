@@ -29,8 +29,22 @@ Kafka's unit of ordering, storage, parallelism, and recovery is the partition ra
 
 ## Learn
 
-- **Primary:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
-- **Complementary:** [Confluent: Apache Kafka Fundamentals](https://www.youtube.com/watch?v=B5j3uNBH8X4) — An established Kafka educator's visual overview; this older course predates current KRaft deployments, so use current docs for architecture. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-video" aria-label="Resource details for Confluent: Apache Kafka Fundamentals">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Illustrated guide:** [Confluent: Kafka introduction](https://docs.confluent.io/kafka/introduction.html) — Read events, topics, partitions, keys, and the producer/consumer model.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Producers](https://developer.confluent.io/courses/apache-kafka/producers/) — Follow record creation, keys, batching, acknowledgements, and producer settings.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Consumers](https://developer.confluent.io/courses/apache-kafka/consumers/) — Read positions, polling, groups, and recovery from the last committed offset.
+- **Hands-on tutorial:** [Apache Kafka: Quickstart](https://kafka.apache.org/quickstart/) — Create a local topic, publish keyed records, consume them, and inspect metadata.
+- **Scoped design guide:** [Confluent: Kafka replication](https://docs.confluent.io/kafka/design/replication.html) — Read leaders, followers, ISR, high watermarks, and failure cases.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, topics, partitions, consumers, and core APIs; separate the retained-log model from particular deployment settings. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
+- **Optional reference:** [Confluent: Apache Kafka Fundamentals](https://www.youtube.com/watch?v=B5j3uNBH8X4) — An established Kafka educator's visual overview; this older course predates current KRaft deployments, so use current docs for architecture. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-video" aria-label="Resource details for Confluent: Apache Kafka Fundamentals">Resource details</a>
 
 ## Practice
 
@@ -49,3 +63,4 @@ Trace one record from producer through partition storage to consumption and stat
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

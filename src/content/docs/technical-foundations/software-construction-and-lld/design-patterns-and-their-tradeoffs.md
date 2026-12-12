@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Study an operation represented as an object. <a class="resource-details" href="/start-here/resource-catalog/#patterns-command" aria-label="Resource details for Game Programming Patterns: Command">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
+- **Open book chapter:** [Game Programming Patterns: Observer](https://gameprogrammingpatterns.com/observer.html) — Study event subscribers, lifetime, synchronous notification, and hidden coupling.
+- **Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
+- **Open book chapter:** [Game Programming Patterns: Subclass Sandbox](https://gameprogrammingpatterns.com/subclass-sandbox.html) — Inspect the benefits and coupling costs of a deliberately limited inheritance interface.
+- **Worked catalog entry:** [Refactoring: Replace Conditional with Polymorphism](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html) — Compare branching with behavior delegation; evaluate whether the extra types help.
+- **Short original article:** [Martin Fowler: Yagni](https://martinfowler.com/bliki/Yagni.html) — Weigh speculative extensions against the carrying cost of unused flexibility.
+- **YouTube conference talk:** [Mark Seemann: From Dependency Injection to Dependency Rejection](https://www.youtube.com/watch?v=cxs7oLGrxQ4) — Follow the reservation example and functional core; intermediate C#/F# examples.
+- **YouTube conference talk:** [Sandi Metz: Nothing Is Something](https://www.youtube.com/watch?v=OMPfEXIlTVE) — Name hidden concepts and compare delegation, null objects, and inheritance; Ruby examples.
+
+- **Reference:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Study an operation represented as an object. <a class="resource-details" href="/start-here/resource-catalog/#patterns-command" aria-label="Resource details for Game Programming Patterns: Command">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Explain the concrete problem solved and the new costs introduced by the pattern.
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

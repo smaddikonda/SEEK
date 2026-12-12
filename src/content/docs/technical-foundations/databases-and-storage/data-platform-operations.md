@@ -30,8 +30,27 @@ Reliable data products need observable output guarantees and cost controls, not 
 
 ## Learn
 
-- **Primary:** [Google SRE Workbook: Data Processing Pipelines](https://sre.google/workbook/data-processing/) — Study correctness, freshness, monitoring, and operational tradeoffs for data pipelines; adapt objectives to consumers. <a class="resource-details" href="/start-here/resource-catalog/#db-data-slo-doc" aria-label="Resource details for Google SRE Workbook: Data Processing Pipelines">Resource details</a>
-- **Complementary:** [BigQuery: Estimate and control query costs](https://cloud.google.com/bigquery/docs/best-practices-costs) — Concrete examples of scan estimates, query limits, and cost controls; pricing and billing modes are product-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-cost-doc" aria-label="Resource details for BigQuery: Estimate and control query costs">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Confluent: Checkpoints and recovery](https://www.youtube.com/watch?v=zkWa2ZDjwb4) — Video · Trace state snapshots, restart, and sink/source recovery boundaries.
+- [DataHub: Investigating data quality issues](https://www.youtube.com/watch?v=i1HqnMmXzBQ) — Video · Watch the ownership, context, and investigation workflow; this is a product-specific operational example.
+
+### Read and practice
+
+- **Start here:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
+- **Explore:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
+- **Explore:** [Apache Airflow: Best practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) — Practical guide · Select transaction-like tasks, partitions, and repeatable output.
+- **Explore:** [Apache Airflow: DAG runs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html) — Focused guide · Trace data intervals, catchup, and reprocessing.
+- **Explore:** [Snowflake: Understanding compute cost](https://docs.snowflake.com/en/user-guide/cost-understanding-compute) — Practical guide · Trace warehouse billing and attribution.
+- **Explore:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+- **Explore:** [Apache Flink: Stateful stream processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Concept tutorial · Follow checkpoints, state, and recovery boundaries.
+
+### Further reading and reference
+
+- **Reference:** [Google SRE Workbook: Data Processing Pipelines](https://sre.google/workbook/data-processing/) — Study correctness, freshness, monitoring, and operational tradeoffs for data pipelines; adapt objectives to consumers. <a class="resource-details" href="/start-here/resource-catalog/#db-data-slo-doc" aria-label="Resource details for Google SRE Workbook: Data Processing Pipelines">Resource details</a>
+- **Reference:** [BigQuery: Estimate and control query costs](https://cloud.google.com/bigquery/docs/best-practices-costs) — Concrete examples of scan estimates, query limits, and cost controls; pricing and billing modes are product-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-cost-doc" aria-label="Resource details for BigQuery: Estimate and control query costs">Resource details</a>
 
 ## Practice
 
@@ -50,3 +69,4 @@ Present dataset-level objectives, actionable alerts, a recovery runbook, and a c
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

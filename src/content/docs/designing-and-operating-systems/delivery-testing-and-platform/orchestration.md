@@ -29,8 +29,17 @@ Understanding reconciliation explains both automated recovery and why an apparen
 
 ## Learn
 
-- **Primary:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Study desired state, observed state, control loops, and ownership; convergence can fail or be delayed. <a class="resource-details" href="/start-here/resource-catalog/#dpe-controllers" aria-label="Resource details for Kubernetes: Controllers">Resource details</a>
-- **Complementary:** [ByteByteGo: Kubernetes Explained in 6 Minutes](https://www.youtube.com/watch?v=TlHvYWVUZyc) — A visual architecture refresher; use current official docs for APIs, runtime integration, and supported features. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-video" aria-label="Resource details for ByteByteGo: Kubernetes Explained in 6 Minutes">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Follow desired state, observed state, and reconciliation.
+- **Guide:** [Kubernetes: Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/) — Read specification and status through a small manifest.
+- **Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
+- **Guide:** [Kubernetes: Pods](https://kubernetes.io/docs/concepts/workloads/pods/) — Shared network and storage context; replacement rather than repair.
+- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
+- **Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=1349s) — Watch 22:29–34:47: control-plane and node architecture; distinguish configuration from live execution.
+- **YouTube video:** [TechWorld with Nana: Docker tutorial](https://www.youtube.com/watch?v=3c-iBn73dDE&t=3435s) — Watch 57:15–1:06:39: inspect and debug a running container; pair with the lifecycle guide for termination semantics.
+- **Further reading:** [ByteByteGo: Kubernetes Explained in 6 Minutes](https://www.youtube.com/watch?v=TlHvYWVUZyc) — A visual architecture refresher; use current official docs for APIs, runtime integration, and supported features. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-video" aria-label="Resource details for ByteByteGo: Kubernetes Explained in 6 Minutes">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Explain the reconciliation path, its authority, and why process recovery is not 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

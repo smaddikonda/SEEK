@@ -31,8 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/) — Review design, functionality, complexity, tests, and clarity. <a class="resource-details" href="/start-here/resource-catalog/#review-google" aria-label="Resource details for Google Engineering Practices: Code Review">Resource details</a>
-- **Complementary:** [Martin Fowler: Catalog of Refactorings](https://refactoring.com/catalog/) — Choose small behavior-preserving changes. <a class="resource-details" href="/start-here/resource-catalog/#refactoring-catalog" aria-label="Resource details for Martin Fowler: Catalog of Refactorings">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
+- **Open book chapter:** [Cosmic Python: Repository Pattern](https://www.cosmicpython.com/book/chapter_02_repository.html) — Separate domain behavior from storage through a focused interface.
+- **Open book chapter:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Represent operations as values; compare callbacks, undo, and queueing.
+- **Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
+- **Hands-on tutorial:** [Hypothesis: Quick Start Guide](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate boundary cases and express invariants; Python required.
+- **YouTube conference talk:** [Ian Cooper: TDD Revisited](https://www.youtube.com/watch?v=vOO3hulIcsY) — Focus on developer tests and test principles; compare behavior tests with tests coupled to classes.
+- **YouTube interview:** [Thoughtworks: Refactoring — A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) — Hear the author explain small behavior-preserving changes and language-independent refactoring.
+
+- **Reference:** [Google Engineering Practices: Code Review](https://google.github.io/eng-practices/review/) — Review design, functionality, complexity, tests, and clarity. <a class="resource-details" href="/start-here/resource-catalog/#review-google" aria-label="Resource details for Google Engineering Practices: Code Review">Resource details</a>
+- **Further reading:** [Martin Fowler: Catalog of Refactorings](https://refactoring.com/catalog/) — Choose small behavior-preserving changes. <a class="resource-details" href="/start-here/resource-catalog/#refactoring-catalog" aria-label="Resource details for Martin Fowler: Catalog of Refactorings">Resource details</a>
 
 ## Practice
 
@@ -51,3 +61,4 @@ Demonstrate working behavior and explain how a changed requirement affected cont
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

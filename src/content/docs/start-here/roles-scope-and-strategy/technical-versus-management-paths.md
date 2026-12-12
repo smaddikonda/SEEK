@@ -35,6 +35,17 @@ Planning a career, answering “where do you want to be?” in interviews, and c
 - **Primary:** [The Engineer/Manager Pendulum (Charity Majors)](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/) — Think about which phase you are in and what you would try next. <a class="resource-details" href="/start-here/resource-catalog/#pendulum" aria-label="Resource details for The Engineer/Manager Pendulum (Charity Majors)">Resource details</a>
 - **Complementary:** [What do Staff engineers actually do? — Staff Engineer](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — See what senior IC work looks like in practice. <a class="resource-details" href="/start-here/resource-catalog/#what-staff-do" aria-label="Resource details for What do Staff engineers actually do? — Staff Engineer">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
+- **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
+- **Guide:** [Will Larson: Staff archetypes](https://staffeng.com/guides/staff-archetypes/) — Compare technical-lead, architect, solver, and right-hand responsibilities.
+- **Essay:** [Will Larson: Does the title even matter?](https://staffeng.com/guides/does-the-title-even-matter/) — Separate formal titles, organizational access, accountability, and the work you want.
+- **Guide:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Understand how technical influence depends on shared context and trust.
+- **Article:** [Gergely Orosz: The Product-Minded Software Engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — Use product and user awareness as a concrete dimension of engineering breadth.
+
 ## Practice
 
 - List what you would do in a typical week in each track and mark which parts you want.
@@ -52,3 +63,4 @@ Explain your current preference and your reasons, name what would change your mi
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

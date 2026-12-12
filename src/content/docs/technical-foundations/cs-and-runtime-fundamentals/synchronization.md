@@ -33,8 +33,17 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) — Mutual exclusion and lock implementation tradeoffs. <a class="resource-details" href="/start-here/resource-catalog/#locks" aria-label="Resource details for OSTEP: Locks">Resource details</a>
-- **Complementary:** [OSTEP: Condition Variables](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf) — Waiting predicates and producer–consumer coordination. <a class="resource-details" href="/start-here/resource-catalog/#conditions" aria-label="Resource details for OSTEP: Condition Variables">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Computerphile: Race Conditions on a Human Scale](https://www.youtube.com/watch?v=W0jPTqIo5oE) — Use the human-scale examples to distinguish shared-state races from progress failures such as deadlock.
+- **Watch · YouTube:** [Computerphile: Atomic Operations](https://www.youtube.com/watch?v=BHOw09O3ZsI) — Trace atomic increments and ticket locks; consider fairness and contention costs.
+- **Read · guide:** [Oracle Java tutorial: Synchronized Methods](https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html) — Follow mutual exclusion and visibility guarantees with a minimal Java class.
+- **Read · guide:** [Oracle Java tutorial: Guarded Blocks](https://docs.oracle.com/javase/tutorial/essential/concurrency/guardmeth.html) — Read the while-loop predicate and wait/notify example; reason about spurious wake-ups and missed conditions.
+- **Read · book chapter:** [OSTEP: Semaphores](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf) — Select binary semaphores and bounded-buffer examples; compare signaling with ownership-based locks.
+- **Read · guide:** [Oracle Java tutorial: Immutable Objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/immutable.html) — Study why immutability reduces shared-state coordination; publication still needs a valid guarantee.
+- **Read · guide:** [Clang: ThreadSanitizer](https://clang.llvm.org/docs/ThreadSanitizer.html) — Run the short data-race example and understand overhead and coverage limits; timing-sensitive bugs may change under instrumentation.
+- **Further reading:** [OSTEP: Locks](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) — Mutual exclusion and lock implementation tradeoffs. <a class="resource-details" href="/start-here/resource-catalog/#locks" aria-label="Resource details for OSTEP: Locks">Resource details</a>
+- **Further reading:** [OSTEP: Condition Variables](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf) — Waiting predicates and producer–consumer coordination. <a class="resource-details" href="/start-here/resource-catalog/#conditions" aria-label="Resource details for OSTEP: Condition Variables">Resource details</a>
 
 ## Practice
 
@@ -53,3 +62,4 @@ State the queue invariant, identify its synchronization boundary, and explain wh
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

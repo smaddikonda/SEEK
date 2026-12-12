@@ -31,7 +31,17 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Martin Fowler: Catalog of Refactorings](https://refactoring.com/catalog/) — Choose small behavior-preserving changes. <a class="resource-details" href="/start-here/resource-catalog/#refactoring-catalog" aria-label="Resource details for Martin Fowler: Catalog of Refactorings">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Original article:** [Martin Fowler: Workflows of Refactoring](https://martinfowler.com/articles/workflowsOfRefactoring/) — Read preparatory and comprehension refactoring; connect structural work to the next change.
+- **Worked catalog entry:** [Refactoring: Extract Function](https://refactoring.com/catalog/extractFunction.html) — Practice a small named transformation and its reverse.
+- **Worked catalog entry:** [Refactoring: Replace Conditional with Polymorphism](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html) — Compare branching with behavior delegation; evaluate whether the extra types help.
+- **Worked catalog entry:** [Refactoring: Introduce Parameter Object](https://refactoring.com/catalog/introduceParameterObject.html) — Make related data explicit and examine the new responsibility boundary.
+- **Original article:** [Martin Fowler: Branch by Abstraction](https://martinfowler.com/bliki/BranchByAbstraction.html) — Plan an incremental replacement while preserving a usable system.
+- **YouTube interview:** [Thoughtworks: Refactoring — A Conversation with Martin Fowler](https://www.youtube.com/watch?v=gcSh-yXaXVs) — Hear the author explain small behavior-preserving changes and language-independent refactoring.
+- **YouTube conference talk:** [Ian Cooper: TDD Revisited](https://www.youtube.com/watch?v=vOO3hulIcsY) — Focus on developer tests and test principles; compare behavior tests with tests coupled to classes.
+
+- **Reference:** [Martin Fowler: Catalog of Refactorings](https://refactoring.com/catalog/) — Choose small behavior-preserving changes. <a class="resource-details" href="/start-here/resource-catalog/#refactoring-catalog" aria-label="Resource details for Martin Fowler: Catalog of Refactorings">Resource details</a>
 
 ## Practice
 
@@ -50,3 +60,4 @@ Explain the preserved behavior and the evidence that makes each step safe.
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

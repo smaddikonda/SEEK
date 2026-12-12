@@ -31,9 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) — Study control-loop signals, metrics, scaling behavior, and limits; scaling delay and shared destinations still constrain recovery. <a class="resource-details" href="/start-here/resource-catalog/#dpe-hpa" aria-label="Resource details for Kubernetes: Horizontal Pod Autoscaling">Resource details</a>
-- **Complementary:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Study rollout and rollback, revisions, surge, and availability; database and external effects remain outside workload rollback. <a class="resource-details" href="/start-here/resource-catalog/#dpe-deployments" aria-label="Resource details for Kubernetes: Deployments">Resource details</a>
-- **Complementary:** [Kubernetes: Pod Lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Study phases, conditions, restart, termination, and grace behavior; application durability remains a separate concern. <a class="resource-details" href="/start-here/resource-catalog/#dpe-pod-lifecycle" aria-label="Resource details for Kubernetes: Pod Lifecycle">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) — Focus on scaling signals, stabilization, and limits.
+- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
+- **Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
+- **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
+- **Guide:** [Kubernetes: Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) — Voluntary disruption versus involuntary loss and budget limitations.
+- **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
+- **YouTube video:** [SREcon: Capacity Planning at Scale](https://www.youtube.com/watch?v=nmv2FSTP470) — Forecast demand and reserve fleet capacity.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
 
 ## Practice
 
@@ -52,3 +59,4 @@ Defend scaling and rollout policy through delays, resource constraints, mixed st
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

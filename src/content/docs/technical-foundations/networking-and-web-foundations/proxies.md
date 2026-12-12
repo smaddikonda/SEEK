@@ -33,7 +33,17 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-- **Primary:** [MDN: Proxy servers and tunneling](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling) — Proxy roles, forwarding metadata, and tunneling. <a class="resource-details" href="/start-here/resource-catalog/#net-proxy-doc" aria-label="Resource details for MDN: Proxy servers and tunneling">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube video:** [ByteByteGo: Proxy vs Reverse Proxy](https://www.youtube.com/watch?v=4NB0NDtOwIQ) — Compare forwarding roles and concrete proxy examples.
+- **YouTube video:** [ByteByteGo: Reverse Proxy vs API Gateway vs Load Balancer](https://www.youtube.com/watch?v=RqfaTIWc3LQ) — Separate routing, traffic distribution, and API policy responsibilities.
+- **Guide:** [MDN: Proxy servers and tunneling](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling) — Compare forward/reverse proxies, CONNECT, and forwarding metadata.
+- **Hands-on guide:** [NGINX: Reverse Proxy](https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/) — Configure proxy_pass, request headers, and response buffering on a local server.
+- **Short reference:** [MDN: Forwarded](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Forwarded) — Understand client IP metadata and why trusted proxy boundaries matter.
+- **Scoped reference:** [NGINX: ngx_http_proxy_module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html) — Read proxy_buffering, proxy_read_timeout, proxy_connect_timeout, and proxy_next_upstream only.
+- **Short implementation guide:** [NGINX: WebSocket proxying](https://nginx.org/en/docs/http/websocket.html) — Follow Upgrade/Connection header handling and idle timeout behavior.
+- **Illustrated explainer:** [Cloudflare: What is TLS?](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/) — Separate encryption, authentication, and integrity.
 
 ## Practice
 
@@ -52,3 +62,4 @@ Draw a multi-proxy request path and explain identity, encryption, timeout, and t
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Microsoft: Designing for Extensibility](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/designing-for-extensibility) — Balance extension mechanisms against their long-term cost. <a class="resource-details" href="/start-here/resource-catalog/#extensibility-ms" aria-label="Resource details for Microsoft: Designing for Extensibility">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Short original article:** [Martin Fowler: Yagni](https://martinfowler.com/bliki/Yagni.html) — Weigh speculative extensions against the carrying cost of unused flexibility.
+- **Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
+- **Open book chapter:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Represent operations as values; compare callbacks, undo, and queueing.
+- **Open book chapter:** [Game Programming Patterns: Observer](https://gameprogrammingpatterns.com/observer.html) — Study event subscribers, lifetime, synchronous notification, and hidden coupling.
+- **Open book chapter:** [Game Programming Patterns: Subclass Sandbox](https://gameprogrammingpatterns.com/subclass-sandbox.html) — Inspect the benefits and coupling costs of a deliberately limited inheritance interface.
+- **Focused design guide:** [Google AIP-180: Backwards Compatibility](https://google.aip.dev/180) — Compare structural and semantic compatibility for public contracts.
+- **YouTube conference talk:** [Mark Seemann: From Dependency Injection to Dependency Rejection](https://www.youtube.com/watch?v=cxs7oLGrxQ4) — Follow the reservation example and functional core; intermediate C#/F# examples.
+- **YouTube conference talk:** [Sandi Metz: All the Little Things](https://www.youtube.com/watch?v=8bZh5LMaSmE) — Follow the Gilded Rose refactoring and examine the cost of conditional logic and speculative abstraction.
+
+- **Reference:** [Microsoft: Designing for Extensibility](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/designing-for-extensibility) — Balance extension mechanisms against their long-term cost. <a class="resource-details" href="/start-here/resource-catalog/#extensibility-ms" aria-label="Resource details for Microsoft: Designing for Extensibility">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Name the changes the design supports and explain why the extension seam is worth
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._
+

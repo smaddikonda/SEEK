@@ -9,7 +9,7 @@ sidebar:
 
 SEEK, Software Engineer’s Essential Knowledge, is a free and open source field guide to the concepts software engineers run into while building and running software. It is organized into tracks for exploration and self-assessment.
 
-It is a guide to resources, not a content repository. Each concept gets a short, high-level definition, a note on why it matters, and links to the best places to learn it in depth. The learning itself happens in those resources: official documentation, papers, books, and courses.
+It is a guide to resources, not a content repository. Each concept gets a short, high-level definition, a note on why it matters, and links to the best places to learn it in depth. The learning itself happens in those resources: focused videos, articles, tutorials, selected documentation, book chapters, and courses. Each implemented topic offers at least eight choices; start with an accessible explanation and use the rest to close specific checklist gaps. Track overviews recommend books and broader resources for deeper study.
 
 Choose the areas relevant to your work and interests. Breadth of coverage does not mean every engineer needs the same depth in every topic.
 
@@ -45,7 +45,7 @@ The book has seven parts. See [Tracks](/start-here/tracks/) for the complete lis
 | Practice and Job Search | [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/), [job search and role selection](/practice-and-job-search/job-search-and-role-selection/), and [templates](/practice-and-job-search/templates/) for stories, project deep dives, error logs, and study plans |
 | Further Reading | [Foundational papers](/further-reading/foundational-papers/) and [engineering case studies](/further-reading/engineering-case-studies/), grouped by subject |
 
-Two reference pages sit alongside the parts. The [resource catalog](/start-here/resource-catalog/) records the format, length, and prerequisites of each learning link, and the [contributing page](/start-here/contributing/) explains how to suggest topics and resources.
+Two reference pages sit alongside the parts. The [resource catalog](/start-here/resource-catalog/) records detailed metadata for catalogued resources; newer additions state their format and useful scope on the topic page, and the [contributing page](/start-here/contributing/) explains how to suggest topics and resources.
 
 ## Three dimensions of understanding
 
@@ -60,3 +60,4 @@ Reading supports conceptual understanding. Practice and real projects help you d
 I’m Sai Maddikonda, a software engineer with more than nine years of experience building across the stack, with a focus on distributed systems, cloud applications, and, more recently, AI. Outside of software, I write, follow world affairs, and explore ideas across disciplines.
 
 You can find more about me and my work at [smaddikonda.com](https://www.smaddikonda.com/).
+

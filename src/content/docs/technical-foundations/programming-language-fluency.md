@@ -41,3 +41,26 @@ Start with language choice and collections, then equality, mutability, reference
 - **Conceptual understanding:** Explain the model, its limits, and the assumptions in your chosen language or design.
 - **Hands-on ability:** Implement and test a small solution, including boundary and failure cases, then adapt it to a changed requirement.
 - **Experience evidence:** Discuss a real decision with alternatives, outcomes, and limitations. Label practice projects separately from production experience.
+
+
+## Books for deeper study
+
+Choose the book for the language you actually use; reading all of these is unnecessary. Book purchase or subscription may be required unless marked free online.
+
+| Book | Why read it / suggested scope | Access |
+|---|---|---|
+| [Effective Java, 3rd edition — Joshua Bloch](https://www.informit.com/store/effective-java-9780134685991) | Work the items on object contracts, generics, methods, exceptions, and concurrency alongside the topic checklists. Requires working Java knowledge. | Paid book |
+| [Fluent Python, 2nd edition — Luciano Ramalho](https://www.fluentpython.com/) | Data model, collections, functions, type hints, and concurrency. Read selectively after the Python tutorial. | Paid book; companion material online |
+| [Effective TypeScript — Dan Vanderkam](https://effectivetypescript.com/) | Type design, inference, generics, and the boundary between compile-time types and runtime values. | Paid book; author articles online |
+| [The Rust Programming Language — Steve Klabnik, Carol Nichols, and Chris Krycho](https://doc.rust-lang.org/book/) | Ownership, borrowing, enums, generics, error handling, and concurrency; useful even when comparing runtime models across languages. | Free online |
+| [Crafting Interpreters — Robert Nystrom](https://craftinginterpreters.com/) | A longer implementation route to scope, values, memory, and runtime behavior. Use the Lox language chapters as a project rather than a quick refresher. | Free online; print available |
+
+## Overarching resources
+
+- [MIT Software Construction](https://web.mit.edu/6.031/www/sp21/) — Free university course. Follow readings on static checking, mutability, equality, specifications, and concurrency; use the small exercises to compare your language's guarantees.
+- [Dev.java learning paths](https://dev.java/learn/) — Free official Java tutorials. Choose collections, generics, exceptions, concurrency, and JVM tools based on your gaps.
+- [Python tutorial](https://docs.python.org/3/tutorial/) — Free official introduction and refresher; complete examples in a local interpreter.
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html) — Free official progression from JavaScript knowledge through types, narrowing, generics, and modules.
+- [A Tour of Go](https://go.dev/tour/) — Free interactive lessons; use methods, interfaces, and concurrency to compare models with your primary language.
+
+Topic Learn sections provide the shorter, scoped entry points; these track resources are longer learning paths.

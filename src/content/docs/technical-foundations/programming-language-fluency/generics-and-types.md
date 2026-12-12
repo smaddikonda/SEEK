@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [TypeScript Handbook: Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html) — Express reusable relationships without discarding type information. <a class="resource-details" href="/start-here/resource-catalog/#generic-ts" aria-label="Resource details for TypeScript Handbook: Generics">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **YouTube tutorial:** [Coding with John: Generics in Java](https://www.youtube.com/watch?v=K1iu1kXkVoA) — Build a generic class and method before tackling wildcards and erasure.
+- **Tutorial:** [Dev.java: Generics](https://dev.java/learn/generics/) — Work bounded types, wildcards, inference, and erasure examples.
+- **Tutorial:** [TypeScript Handbook: Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) — Read discriminated unions, exhaustive checks, and nullability examples.
+- **Guide:** [TypeScript Handbook: Type Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html) — Study structural assignability and the documented unsoundness boundaries.
+- **University reading:** [MIT Software Construction: Static Checking](https://web.mit.edu/6.031/www/sp21/classes/01-static-checking/) — Compare static checks, runtime checks, and the limits of type guarantees.
+- **University reading:** [MIT Software Construction: Interfaces, Generics, and Enums](https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/) — Connect subtyping, generic abstractions, and enum-based domain models.
+- **YouTube conference talk:** [Devoxx: Java Generics — Past, Present and Futurit](https://www.youtube.com/watch?v=LEAoMMEIUXk) — Watch the generics and erasure explanation; the future-feature discussion is historical, not a current roadmap.
+- **Open book chapter:** [Rust Book: Defining an Enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html) — Represent alternatives and optional values while avoiding contradictory fields.
+
+- **Reference:** [TypeScript Handbook: Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html) — Express reusable relationships without discarding type information. <a class="resource-details" href="/start-here/resource-catalog/#generic-ts" aria-label="Resource details for TypeScript Handbook: Generics">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ Explain which errors the compiler prevents, which remain at runtime, and why a g
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._
+

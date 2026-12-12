@@ -49,3 +49,25 @@ Java, Node.js, Linux, and C resources illustrate specific implementations. Pick 
 - **Experience evidence:** Describe an actual diagnosis or runtime decision, including alternatives, measurements, outcome, and limits. Label practice work honestly when production experience is missing.
 
 For senior engineers, aim to apply these foundations independently. Broader technical ownership adds the ability to guide investigations and defend resource and runtime decisions across systems; terminology alone does not establish that scope.
+
+## Books for deeper study
+
+Choose an operating-systems foundation first, then a runtime or diagnosis book that matches your work. Read selected chapters; no single language or implementation represents all runtimes.
+
+| Book | Best use | Access |
+|---|---|---|
+| [Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau](https://pages.cs.wisc.edu/~remzi/OSTEP/) | The main foundation for processes, scheduling, virtual memory, concurrency, and I/O. Pair short chapters with their simulators and exercises. | Free author-provided chapters; print edition is paid. |
+| [Computer Systems: A Programmer’s Perspective — Bryant and O’Hallaron](https://csapp.cs.cmu.edu/) | Connect machine code, memory hierarchy, linking, exceptional control flow, and concurrency to application behavior. | Paid book; companion labs and materials are free. |
+| [Java Concurrency in Practice — Goetz and colleagues](https://jcip.net/) | Shared-state safety, publication, task execution, cancellation, and liveness. Core reasoning remains useful; check current Java documentation for newer APIs. | Paid book; author companion resources are free. |
+| [Systems Performance — Brendan Gregg](https://www.brendangregg.com/systems-performance-2nd-edition-book.html) | Learn an evidence-based approach to CPU, memory, scheduling, I/O, and performance-tool output; use as the track’s diagnosis companion. | Paid book; extensive author tutorials are free. |
+| [The Garbage Collection Handbook — Jones, Hosking, and Moss](https://gchandbook.org/) | Optional advanced depth on tracing, generational collectors, compaction, and concurrent reclamation after the introductory GC topic. | Paid book; companion material is free. |
+
+## Overarching courses and practical resources
+
+- [MIT 6.S081: Operating System Engineering](https://pdos.csail.mit.edu/6.S081/2021/) — Free lectures, xv6 text, and labs. Start with processes, page tables, locking, and scheduling; the full lab sequence assumes C and systems tooling.
+- [OSTEP homework and projects](https://pages.cs.wisc.edu/~remzi/OSTEP/) — Use the author-linked simulators to test scheduling and memory predictions before attempting a full kernel project.
+- [MIT Missing Semester](https://missing.csail.mit.edu/2020/) — Free practical tooling course; the debugging/profiling lecture is the most direct complement to this track.
+- [Brendan Gregg: Linux Performance](https://www.brendangregg.com/linuxperf.html) — A free toolbox and methodology map; begin with the USE method and one workload rather than reading every tool reference.
+- [Dev.java: JVM tools](https://dev.java/learn/jvm/) — Free runtime-specific guides for inspection, monitoring, troubleshooting, and JDK tools.
+- [Node.js: Understanding and Tuning Memory](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory) — Free practical memory-diagnosis guide; pair it with the topic-level CPU profiling and debugger resources for a second runtime perspective.
+

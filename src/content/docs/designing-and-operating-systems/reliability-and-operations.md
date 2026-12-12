@@ -58,6 +58,27 @@ Use a local or disposable environment for fault injection, load tests, mutation,
 
 Sources include the Google SRE books, OpenTelemetry, Prometheus, original production articles, and official pattern documentation. A Google Cloud Tech video introduces service-level terminology. Product examples have their scope recorded in the [resource catalog](/start-here/resource-catalog/); the practices apply across platforms.
 
+## Books for deeper study
+
+Begin with the Workbook for concrete practice, then use a second book for the failure modes or operating questions you face. Topic pages provide shorter entry points; reading these books cover to cover is optional.
+
+| Book | Best use in this track | Access |
+|---|---|---|
+| [Site Reliability Engineering — Betsy Beyer, Chris Jones, Jennifer Petoff, and Niall Richard Murphy, editors](https://sre.google/sre-book/table-of-contents/) | Foundations: service objectives, overload, incidents, data integrity, and sustainable operations; this link is the original free online edition | Free online original edition; print editions paid |
+| [The Site Reliability Workbook — Betsy Beyer, Niall Richard Murphy, David K. Rensin, Kent Kawahara, and Stephen Thorne, editors](https://sre.google/workbook/table-of-contents/) | Implement SLOs, alerts, incident response, canaries, and toil reduction through worked examples | Free online |
+| [Release It! — Michael Nygard](https://pragprog.com/titles/mnee2/release-it-second-edition/) | Failure containment, connection pools, circuit breakers, capacity, and production stability patterns | Paid book; publisher excerpt |
+| [Observability Engineering — Charity Majors, Liz Fong-Jones, and George Miranda](https://www.oreilly.com/library/view/observability-engineering/9781492076438/) | Diagnostic questions, instrumentation, high-cardinality evidence, and production feedback | Paid book or subscription; publisher preview |
+| [Building Secure and Reliable Systems — Heather Adkins and coauthors](https://google.github.io/building-secure-and-reliable-systems/) | Design, recovery, incidents, and operating practices where security and reliability meet | Free online |
+
+## Overarching courses and resources
+
+- **Practitioner video collection:** [Google SRE video gallery](https://sre.google/resources/videos/). Choose a talk on capacity, incident analysis, service levels, or monitoring to complement the matching topic exercise.
+- **Short terminology introduction:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE). Follow it by writing a user-centered SLI and SLO using the Workbook.
+- **Production experience:** [AWS Builders’ Library](https://aws.amazon.com/builders-library/). Read the focused articles on retries, load shedding, queue backlogs, and rollback safety as your service exercises expose those issues.
+- **Instrumentation practice:** [OpenTelemetry demo](https://opentelemetry.io/docs/demo/). Trace a request through a small distributed application, inspect instrumentation and sampling, and compare the signals.
+- **Metrics practice:** [Prometheus getting started](https://prometheus.io/docs/prometheus/latest/getting_started/). Collect local measurements, then add a histogram and a bounded-label alert.
+- **Response practice:** [Google SRE Workbook: Incident Response](https://sre.google/workbook/incident-response/). Use its coordination model for a tabletop incident and retain a timeline, mitigation decision, and recovery evidence.
+
 ## Track readiness
 
 - [ ] Specify SLIs, SLOs, and budgets from user outcomes and explain how an SLA differs.
@@ -74,3 +95,4 @@ Sources include the Google SRE books, OpenTelemetry, Prometheus, original produc
 ## Connected tracks
 
 [High-level system design](/designing-and-operating-systems/high-level-system-design/) explains architectural choices. [Distributed systems](/technical-foundations/distributed-systems/) covers the guarantees behind retries, ownership, and delivery. [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) covers integrity, backups, CDC, and data-pipeline operations. Continue to [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for their inventories.
+

@@ -29,8 +29,22 @@ A statement that messages are ordered is incomplete without scope, concurrency, 
 
 ## Learn
 
-- **Primary:** [Apache Kafka: Design](https://kafka.apache.org/44/design/design/) — Select log, replication, partitioning, producer/consumer, and delivery sections; match documentation to the deployed version. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-design" aria-label="Resource details for Apache Kafka: Design">Resource details</a>
-- **Complementary:** [Leslie Lamport: Time, Clocks, and the Ordering of Events in a Distributed System](https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/) — Read happens-before and logical-clock construction; distinguish causal implication from timestamp comparison. <a class="resource-details" href="/start-here/resource-catalog/#ds-lamport" aria-label="Resource details for Leslie Lamport: Time, Clocks, and the Ordering of Events in a Distributed System">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Logical time](https://www.youtube.com/watch?v=x-D8iFU1d-o) — Compute Lamport timestamps and vector clocks on a small event diagram.
+- **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
+- **University notes, selected sections:** [Cambridge: Clocks and logical time](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=25) — Read sections 3–4 on physical clocks, monotonic time, causality, and logical timestamps; skip other chapters.
+- **Short model guide:** [Jepsen: Causal Consistency](https://jepsen.io/consistency/models/causal) — Trace causally related operations and concurrent updates.
+- **Example-led guide:** [Amazon SQS: FIFO queue delivery logic](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-understanding-logic.html) — Study message groups, send order, deduplication IDs, and retry behavior.
+- **Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
+- **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
+- **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Kafka: Design](https://kafka.apache.org/44/design/design/) — Select log, replication, partitioning, producer/consumer, and delivery sections; match documentation to the deployed version. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-design" aria-label="Resource details for Apache Kafka: Design">Resource details</a>
+- **Optional reference:** [Leslie Lamport: Time, Clocks, and the Ordering of Events in a Distributed System](https://www.microsoft.com/en-us/research/publication/time-clocks-ordering-events-distributed-system/) — Read happens-before and logical-clock construction; distinguish causal implication from timestamp comparison. <a class="resource-details" href="/start-here/resource-catalog/#ds-lamport" aria-label="Resource details for Leslie Lamport: Time, Clocks, and the Ordering of Events in a Distributed System">Resource details</a>
 
 ## Practice
 
@@ -49,3 +63,4 @@ State an ordering contract precisely and show that producer, broker, consumer, a
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,9 +29,17 @@ The simplest adequate boundary is often easier to reason about, secure, and reco
 
 ## Learn
 
-- **Primary:** [Istio: What is a service mesh?](https://istio.io/latest/about/service-mesh/) — Study communication capabilities and operating responsibilities through one implementation; evaluate applicability against simpler alternatives. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-concepts" aria-label="Resource details for Istio: What is a service mesh?">Resource details</a>
-- **Complementary:** [Microsoft: API gateways](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway) — Study entry-point responsibilities and tradeoffs; gateways do not replace every east-west or application control. <a class="resource-details" href="/start-here/resource-catalog/#dpe-api-gateway" aria-label="Resource details for Microsoft: API gateways">Resource details</a>
-- **Complementary:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record context, decision, alternatives, and consequences with explicit change triggers. <a class="resource-details" href="/start-here/resource-catalog/#hro-adr" aria-label="Resource details for Michael Nygard: Documenting Architecture Decisions">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
+- **Guide:** [Microsoft: API gateways](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway) — North-south aggregation and gateway tradeoffs.
+- **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
+- **Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
+- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
+- **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record options, context, consequences, and review triggers.
+- **Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
+- **Further reading:** [Istio: What is a service mesh?](https://istio.io/latest/about/service-mesh/) — Study communication capabilities and operating responsibilities through one implementation; evaluate applicability against simpler alternatives. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-concepts" aria-label="Resource details for Istio: What is a service mesh?">Resource details</a>
 
 ## Practice
 
@@ -50,3 +58,4 @@ Defend a connectivity approach against simpler alternatives using semantics, req
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

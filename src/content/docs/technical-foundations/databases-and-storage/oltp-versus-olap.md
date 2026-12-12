@@ -30,7 +30,25 @@ Workload classification helps choose layouts, freshness targets, and isolation w
 
 ## Learn
 
-- **Primary:** [Microsoft: OLAP in Azure](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing) — Compare analytical workload traits and architecture; service choices and product guidance are Azure-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-olap-doc" aria-label="Resource details for Microsoft: OLAP in Azure">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Distributed OLTP Database Systems](https://www.youtube.com/watch?v=3wNmpE6DsSs) — University video · Select transactions, replication, and coordination tradeoffs. Full lecture is optional.
+- [CMU Database Group: Distributed OLAP Database Systems](https://www.youtube.com/watch?v=L6E75IyBgpk) — University video · Select distributed scans, shuffles, and analytical execution. Full lecture is optional.
+
+- [CMU Database Group: Storage Models & Compression](https://www.youtube.com/watch?v=nhlpwmOBEiE) — University video · Select row/column layout and compression sections. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Microsoft: Dimensional modeling in a data warehouse](https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-overview) — Concept guide · Trace facts, dimensions, history, and warehouse design decisions.
+- **Explore:** [Snowflake: Virtual warehouses](https://docs.snowflake.com/en/user-guide/warehouses) — Guide · Select workload isolation, sizing, and lifecycle behavior.
+- **Explore:** [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) — Pattern tutorial · Trace commit, publish, duplicate delivery, and consumer idempotency.
+- **Explore:** [Tyler Akidau: The world beyond batch: Streaming 101](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/) — Original illustrated article · Work through bounded/unbounded data and processing-time diagrams.
+
+### Further reading and reference
+
+- **Reference:** [Microsoft: OLAP in Azure](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing) — Compare analytical workload traits and architecture; service choices and product guidance are Azure-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-olap-doc" aria-label="Resource details for Microsoft: OLAP in Azure">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Choose a workload boundary and justify its latency, freshness, correctness, and 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

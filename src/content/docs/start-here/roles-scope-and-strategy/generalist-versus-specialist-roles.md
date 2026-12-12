@@ -35,6 +35,17 @@ Positioning yourself for roles, choosing what to learn next, and answering quest
 - **Primary:** [The Product-Minded Software Engineer (The Pragmatic Engineer)](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — See what an engineer’s range beyond implementation includes. <a class="resource-details" href="/start-here/resource-catalog/#product-minded" aria-label="Resource details for The Product-Minded Software Engineer (The Pragmatic Engineer)">Resource details</a>
 - **Complementary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Notice which archetypes lean toward depth and which toward breadth. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
+- **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
+- **Guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Evaluate whether a role values your strengths and supports the scope you want.
+- **Guide:** [Will Larson: What do Staff engineers actually do?](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Concrete activities that distinguish Staff work from simply writing more code.
+- **Guide with career examples:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Compare project scope, complexity, and impact; a single capstone is not universal.
+- **Essay:** [John Allspaw: On Being A Senior Engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) — Judgment, responsibility, and collaboration as evidence beyond technical knowledge.
+
 ## Practice
 
 - Draw your own skill profile: areas of depth, areas of competence, and areas you avoid.
@@ -52,3 +63,4 @@ Describe your profile with specific examples of depth and breadth, and explain h
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -36,8 +36,16 @@ Performance under time pressure is a skill of its own, and early signs of weakne
 
 ## Learn
 
-- **Primary:** [NeetCode roadmap](https://neetcode.io/roadmap) — Use the curated sequence to choose problems and track coverage across topics. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
-- **Complementary:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Check what a large employer says about its interview process before you plan practice. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
+Use the short guides as a checklist, then apply them in one deliberate practice session. The mock interviews show concrete behavior; they do not establish a universal hiring rubric.
+
+- **Video · Life at Google:** [How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Time the clarification, approach, and implementation phases; compare the allocation with your own practice.
+- **Video · NeetCode:** [Mock Google Coding Interview with a Meta Intern](https://www.youtube.com/watch?v=46dZH7LDbf8) — Watch the time-pressure decisions and debrief, then try an unseen problem under a similar constraint.
+- **Read · Tech Interview Handbook:** [Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Build a repeatable schedule and alternate topic practice with mixed sets.
+- **Read · Tech Interview Handbook:** [Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Reserve time for test cases and use a short, repeatable round checklist.
+- **Read · employer guidance:** [Amazon: Online assessment](https://www.amazon.jobs/content/en/how-we-hire/university-roles/sde) — Read the current assessment format for this hiring route; tailor practice duration to your actual invitation.
+- **Explore · timed practice:** [CSES Problem Set](https://cses.fi/problemset/) — Choose an unseen task from a different topic each session; log the cause of errors and re-solve without notes. Submissions require an account.
+- **Further reading:** [NeetCode roadmap](https://neetcode.io/roadmap) — Use the curated sequence to choose problems and track coverage across topics. <a class="resource-details" href="/start-here/resource-catalog/#neetcode-roadmap" aria-label="Resource details for NeetCode roadmap">Resource details</a>
+- **Further reading:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Check what a large employer says about its interview process before you plan practice. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
 
 ## Practice
 
@@ -88,3 +96,4 @@ Complete a set of unseen problems under a real time limit, with tested code, on 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

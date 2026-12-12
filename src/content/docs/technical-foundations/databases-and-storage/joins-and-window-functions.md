@@ -30,8 +30,24 @@ Many reporting mistakes come from duplicated joins, lost unmatched rows, or wind
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Table Expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) — Study joins, filtering, grouping, and derived tables; reason about cardinality and outer-join semantics. <a class="resource-details" href="/start-here/resource-catalog/#db-joins-doc" aria-label="Resource details for PostgreSQL: Table Expressions">Resource details</a>
-- **Complementary:** [PostgreSQL: Window Functions tutorial](https://www.postgresql.org/docs/current/tutorial-window.html) — Study partitioning, ordering, and frames; follow links to window-function syntax and functions. <a class="resource-details" href="/start-here/resource-catalog/#db-windows-doc" aria-label="Resource details for PostgreSQL: Window Functions tutorial">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Modern SQL](https://www.youtube.com/watch?v=MzigBKf84aY) — University video · Watch the sections matching joins, grouping, and windows; use a local SQL shell. Full lecture is optional.
+- [CMU Database Group: Join Algorithms](https://www.youtube.com/watch?v=MFazkaZKs1s) — University video · Select nested-loop, hash, and sort-merge examples. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
+- **Explore:** [PostgreSQL: Joins between tables](https://www.postgresql.org/docs/current/tutorial-join.html) — Short tutorial · Work through inner and outer joins before optimizer internals.
+- **Explore:** [Use The Index, Luke: Join operations](https://use-the-index-luke.com/sql/join) — Open book chapter · Relate SQL joins to index access and execution.
+- **Explore:** [Use The Index, Luke: Sorting and grouping](https://use-the-index-luke.com/sql/sorting-grouping) — Open book chapter · Connect index order, ORDER BY, and GROUP BY.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Table Expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) — Study joins, filtering, grouping, and derived tables; reason about cardinality and outer-join semantics. <a class="resource-details" href="/start-here/resource-catalog/#db-joins-doc" aria-label="Resource details for PostgreSQL: Table Expressions">Resource details</a>
+- **Reference:** [PostgreSQL: Window Functions tutorial](https://www.postgresql.org/docs/current/tutorial-window.html) — Study partitioning, ordering, and frames; follow links to window-function syntax and functions. <a class="resource-details" href="/start-here/resource-catalog/#db-windows-doc" aria-label="Resource details for PostgreSQL: Window Functions tutorial">Resource details</a>
 
 ## Practice
 
@@ -70,3 +86,4 @@ Explain the output grain and expected row count of a multi-table query, then def
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

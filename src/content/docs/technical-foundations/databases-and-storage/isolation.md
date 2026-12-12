@@ -30,7 +30,25 @@ Concurrency bugs can pass sequential tests while violating inventory, quota, or 
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Compare actual isolation guarantees and reproduce anomalies with two sessions; other databases can interpret level names differently. <a class="resource-details" href="/start-here/resource-catalog/#db-isolation-doc" aria-label="Resource details for PostgreSQL: Transaction Isolation">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Concurrency Control Theory](https://www.youtube.com/watch?v=4y656idl8ZU) — University video · Select anomalies, schedules, and serializability. Full lecture is optional.
+- [CMU Database Group: Multi-Version Concurrency Control](https://www.youtube.com/watch?v=niLwbfE3V9Q) — University video · Select version visibility, snapshots, and garbage collection. Full lecture is optional.
+
+- [CMU Database Group: Two-Phase Locking](https://www.youtube.com/watch?v=bXpkEt5P_Js) — University video · Select lock modes, deadlocks, and transaction scheduling. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
+- **Explore:** [PostgreSQL: Explicit locking](https://www.postgresql.org/docs/current/explicit-locking.html) — Guide · Focus on row locks, deadlocks, and SELECT FOR UPDATE.
+- **Explore:** [PostgreSQL: Transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Short tutorial · Try BEGIN, COMMIT, ROLLBACK, and savepoints.
+- **Explore:** [PostgreSQL: Multiversion concurrency control](https://www.postgresql.org/docs/current/mvcc-intro.html) — Short guide · Start with snapshot visibility before studying implementation details.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Compare actual isolation guarantees and reproduce anomalies with two sessions; other databases can interpret level names differently. <a class="resource-details" href="/start-here/resource-catalog/#db-isolation-doc" aria-label="Resource details for PostgreSQL: Transaction Isolation">Resource details</a>
 
 ## Practice
 
@@ -49,3 +67,4 @@ Choose an isolation policy from an explicit invariant and demonstrate the anomal
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

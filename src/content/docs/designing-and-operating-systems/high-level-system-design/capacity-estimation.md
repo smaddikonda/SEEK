@@ -29,6 +29,17 @@ A small quantitative model exposes bottlenecks and unrealistic assumptions early
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: Scalability Simply Explained in 10 Minutes](https://www.youtube.com/watch?v=EWS_CIxttVw) — Connect bottlenecks, workload growth, caching, and partitioning.
+
+- **Book chapter:** [Google SRE Workbook: Managing Load](https://sre.google/workbook/managing-load/) — Study overload protection and load balancing for constrained resources.
+- **Book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and percentile discussion.
+- **Practical guide:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Inventory utilization, saturation, and errors per resource.
+- **Engineering article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, and jitter.
+- **Focused guide:** [FinOps Foundation: Unit economics](https://www.finops.org/framework/capabilities/unit-economics/) — Define business units, cost per unit, and decision context.
+
 - **Primary:** [Google SRE Workbook: Non-Abstract Large System Design](https://sre.google/workbook/non-abstract-design/) — Use quantitative design, concrete requirements, and failure-domain reasoning; adapt the worked example rather than memorizing it. <a class="resource-details" href="/start-here/resource-catalog/#hro-nalsd" aria-label="Resource details for Google SRE Workbook: Non-Abstract Large System Design">Resource details</a>
 - **Complementary:** [ByteByteGo: Back-Of-The-Envelope Estimation / Capacity Planning](https://www.youtube.com/watch?v=UC5xf8FbdJc) — A visual guide to workload estimation; validate production assumptions with measurements and include burst and failure cases. <a class="resource-details" href="/start-here/resource-catalog/#hro-estimation-video" aria-label="Resource details for ByteByteGo: Back-Of-The-Envelope Estimation / Capacity Planning">Resource details</a>
 
@@ -49,3 +60,4 @@ Present an estimate with units, peak and failure cases, uncertainty, and an expe
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,8 +30,27 @@ Reliable lineage supports incident impact analysis, metric explanations, schema 
 
 ## Learn
 
-- **Primary:** [OpenLineage: Object Model](https://openlineage.io/docs/spec/object-model/) — Study job, run, dataset, and facet relationships; capture does not guarantee complete dependency discovery. <a class="resource-details" href="/start-here/resource-catalog/#db-lineage-doc" aria-label="Resource details for OpenLineage: Object Model">Resource details</a>
-- **Complementary:** [OpenMetadata: Documentation](https://docs.open-metadata.org/) — Select discovery, ownership, data contracts, and lineage guides; a discovery system is distinct from an engine's transactional table catalog. <a class="resource-details" href="/start-here/resource-catalog/#db-openmetadata-doc" aria-label="Resource details for OpenMetadata: Documentation">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
+- [DataHub: Ingestion transformers](https://www.youtube.com/watch?v=V3Oz8SoK5hU) — Video · Watch the metadata enrichment demonstration: tags, browse paths, and transformation ownership.
+
+### Read and practice
+
+- **Start here:** [OpenLineage: About](https://openlineage.io/docs/) — Concept guide · Start with run/job/dataset events and linked examples.
+- **Explore:** [OpenLineage: Facets](https://openlineage.io/docs/spec/facets/) — Focused guide · Select schema, ownership, quality, and version metadata.
+- **Explore:** [DataHub: Lineage](https://docs.datahub.com/docs/features/feature-guides/lineage/) — Practical guide · Explore upstream/downstream impact and column-level lineage.
+- **Explore:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
+- **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
+- **Explore:** [dbt: Snapshots](https://docs.getdbt.com/docs/build/snapshots) — Tutorial · Trace historical versions and slowly changing dimensions.
+- **Explore:** [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) — Open book chapter · Select pipeline SLOs, freshness, validation, and operational examples.
+
+### Further reading and reference
+
+- **Reference:** [OpenLineage: Object Model](https://openlineage.io/docs/spec/object-model/) — Study job, run, dataset, and facet relationships; capture does not guarantee complete dependency discovery. <a class="resource-details" href="/start-here/resource-catalog/#db-lineage-doc" aria-label="Resource details for OpenLineage: Object Model">Resource details</a>
+- **Reference:** [OpenMetadata: Documentation](https://docs.open-metadata.org/) — Select discovery, ownership, data contracts, and lineage guides; a discovery system is distinct from an engine's transactional table catalog. <a class="resource-details" href="/start-here/resource-catalog/#db-openmetadata-doc" aria-label="Resource details for OpenMetadata: Documentation">Resource details</a>
 
 ## Practice
 
@@ -50,3 +69,4 @@ Explain where a result came from and identify affected consumers of a change wit
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

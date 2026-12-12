@@ -30,8 +30,24 @@ Correct transaction boundaries protect invariants while avoiding long-held resou
 
 ## Learn
 
-- **Primary:** [PostgreSQL: Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Study commit, rollback, and savepoints; use concurrency chapters for isolation guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-transactions-doc" aria-label="Resource details for PostgreSQL: Transactions tutorial">Resource details</a>
-- **Complementary:** [PostgreSQL: Write-Ahead Logging](https://www.postgresql.org/docs/current/wal.html) — Understand crash-recovery and durability principles; engine settings affect the guarantee. <a class="resource-details" href="/start-here/resource-catalog/#db-wal-doc" aria-label="Resource details for PostgreSQL: Write-Ahead Logging">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [CMU Database Group: Concurrency Control Theory](https://www.youtube.com/watch?v=4y656idl8ZU) — University video · Select anomalies, schedules, and serializability. Full lecture is optional.
+- [CMU Database Group: Database Logging](https://www.youtube.com/watch?v=mbelzgz-97s) — University video · Select write-ahead logging and commit durability. Full lecture is optional.
+
+### Read and practice
+
+- **Start here:** [PostgreSQL: Write-ahead logging introduction](https://www.postgresql.org/docs/current/wal-intro.html) — Short guide · Connect log durability to crash recovery.
+- **Explore:** [PostgreSQL: Transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Guide · Compare anomalies and retry behavior using two concurrent sessions.
+- **Explore:** [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) — Pattern tutorial · Trace commit, publish, duplicate delivery, and consumer idempotency.
+- **Explore:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
+
+### Further reading and reference
+
+- **Reference:** [PostgreSQL: Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Study commit, rollback, and savepoints; use concurrency chapters for isolation guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-transactions-doc" aria-label="Resource details for PostgreSQL: Transactions tutorial">Resource details</a>
+- **Reference:** [PostgreSQL: Write-Ahead Logging](https://www.postgresql.org/docs/current/wal.html) — Understand crash-recovery and durability principles; engine settings affect the guarantee. <a class="resource-details" href="/start-here/resource-catalog/#db-wal-doc" aria-label="Resource details for PostgreSQL: Write-Ahead Logging">Resource details</a>
 
 ## Practice
 
@@ -50,3 +66,4 @@ Demonstrate an invariant-preserving transaction and explain which effects remain
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

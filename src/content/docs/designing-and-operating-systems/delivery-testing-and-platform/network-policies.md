@@ -31,8 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Study additive ingress/egress policy, selectors, and implementation requirements; transport reachability is not application authorization. <a class="resource-details" href="/start-here/resource-catalog/#dpe-network-policy" aria-label="Resource details for Kubernetes: Network Policies">Resource details</a>
-- **Complementary:** [Kubernetes: Service](https://kubernetes.io/docs/concepts/services-networking/service/) — Study logical endpoints, types, selectors, and routing responsibilities; implementation and connection reuse affect observed behavior. <a class="resource-details" href="/start-here/resource-catalog/#dpe-services" aria-label="Resource details for Kubernetes: Service">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Try additive allow rules and default-deny examples.
+- **Guide:** [Kubernetes: Service](https://kubernetes.io/docs/concepts/services-networking/service/) — Ports, selectors, endpoint changes, and Service types.
+- **Guide:** [Kubernetes: Debug Services](https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/) — Trace selectors, endpoints, ports, and reachability.
+- **Guide:** [Kubernetes: Debugging DNS resolution](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) — Use the step-by-step investigation rather than guessing at DNS.
+- **Guide:** [Kubernetes: RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) — Review authority and escalation risks.
+- **Guide:** [Kubernetes: Configure security context](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/) — Try non-root identity, capabilities, and filesystem controls.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=11623s) — Watch 3:13:43 onward: Service types and network entry paths. Pair with current Gateway and NetworkPolicy guides.
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
 
 ## Practice
 
@@ -51,3 +59,4 @@ Demonstrate intended reachability and denied paths with the actual network imple
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -33,7 +33,16 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Scheduling — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) — Comparing scheduling policies and metrics. <a class="resource-details" href="/start-here/resource-catalog/#scheduling" aria-label="Resource details for OSTEP: Scheduling — Introduction">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Neso Academy: Introduction to CPU Scheduling](https://www.youtube.com/watch?v=EWkQl0n0w5M) — Build the ready-queue model and distinguish CPU bursts from I/O waits.
+- **Watch · YouTube:** [Neso Academy: Round Robin Scheduling — worked timing example](https://www.youtube.com/watch?v=7TpxxTNrcTg) — Trace preemption and calculate waiting and turnaround times.
+- **Read · book chapter:** [OSTEP: Multi-level Feedback Queue](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf) — Work through the rules, starvation, and priority boosting; advanced tuning is optional.
+- **Read · book chapter:** [OSTEP: Proportional Share Scheduling](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf) — Compare proportional-share fairness with turnaround and responsiveness goals.
+- **Read · guide:** [Kubernetes: CPU resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/#meaning-of-cpu) — Read CPU requests versus limits and throttling to connect scheduler theory with container latency.
+- **Read · book chapter:** [OSTEP: Limited Direct Execution](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf) — Focus on user/kernel mode, traps, timer interrupts, and context switches.
+- **Reference · Linux:** [Linux man-pages: sched(7)](https://man7.org/linux/man-pages/man7/sched.7.html) — Optional reference: policy overview and priority inversion, after the introductory scheduling material.
+- **Further reading:** [OSTEP: Scheduling — Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) — Comparing scheduling policies and metrics. <a class="resource-details" href="/start-here/resource-catalog/#scheduling" aria-label="Resource details for OSTEP: Scheduling — Introduction">Resource details</a>
 
 ## Practice
 
@@ -52,3 +61,4 @@ Explain why a runnable task may wait and why a blocked task is different. Defend
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

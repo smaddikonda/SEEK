@@ -31,9 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Kubernetes: Resource Management for Pods and Containers](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Study requests, limits, scheduling, and enforcement; behavior depends on resource type and runtime. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-resources" aria-label="Resource details for Kubernetes: Resource Management for Pods and Containers">Resource details</a>
-- **Complementary:** [Kubernetes: Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) — Study voluntary/involuntary disruption and budget limits; a budget cannot supply spare capacity or prevent every outage. <a class="resource-details" href="/start-here/resource-catalog/#dpe-disruptions" aria-label="Resource details for Kubernetes: Disruptions">Resource details</a>
-- **Complementary:** [Kubernetes: Assigning Pods to Nodes](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/) — Study selectors, affinity, topology, and related scheduling constraints; verify recovery remains schedulable. <a class="resource-details" href="/start-here/resource-catalog/#dpe-placement" aria-label="Resource details for Kubernetes: Assigning Pods to Nodes">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
+- **Guide:** [Kubernetes: Assigning Pods to nodes](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/) — Select node affinity and topology sections.
+- **Guide:** [Kubernetes: Taints and tolerations](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/) — Work through the scheduling examples.
+- **Guide:** [Kubernetes: Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) — Voluntary disruption versus involuntary loss and budget limitations.
+- **Guide:** [Kubernetes: Resource quotas](https://kubernetes.io/docs/concepts/policy/resource-quotas/) — Namespace consumption budgets and admission behavior.
+- **Guide:** [Kubernetes: Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) — Focus on scaling signals, stabilization, and limits.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
+- **YouTube video:** [SREcon: Capacity Planning at Scale](https://www.youtube.com/watch?v=nmv2FSTP470) — Forecast demand and reserve fleet capacity.
 
 ## Practice
 
@@ -52,3 +59,4 @@ Defend resource and disruption policy using measured demand, maintenance behavio
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

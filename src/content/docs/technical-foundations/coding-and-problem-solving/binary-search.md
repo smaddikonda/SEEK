@@ -36,6 +36,14 @@ Logarithmic search appears in direct lookups and in optimization problems that a
 
 ## Learn
 
+Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
+
+- **Video · NeetCode:** [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Video · NeetCode:** [Koko Eating Bananas](https://www.youtube.com/watch?v=U2SozAs9RzA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+- **Read · tutorial:** [Python bisect: Bisection Algorithm](https://docs.python.org/3/library/bisect.html) — Study left/right insertion points and the distinction between searching and inserting.
+- **Read · tutorial:** [Google Research: Nearly All Binary Searches and Mergesorts are Broken](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) — See how an overflowing midpoint invalidates a seemingly correct search.
+- **Worked tutorial · NeetCode:** [Search in Rotated Sorted Array](https://neetcode.io/solutions/search-in-rotated-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
+- **Worked tutorial · NeetCode:** [Find First and Last Position of Element in Sorted Array](https://neetcode.io/solutions/find-first-and-last-position-of-element-in-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Primary:** [Binary Search — cp-algorithms](https://cp-algorithms.com/num_methods/binary_search.html) — Study binary search on arrays and on monotonic functions. <a class="resource-details" href="/start-here/resource-catalog/#cp-binary-search" aria-label="Resource details for Binary Search — cp-algorithms">Resource details</a>
 - **Complementary:** [USACO Guide — Binary Search](https://usaco.guide/silver/binary-search/) — Practice binary searching on the answer with worked examples. <a class="resource-details" href="/start-here/resource-catalog/#usaco-binary-search" aria-label="Resource details for USACO Guide — Binary Search">Resource details</a>
 
@@ -91,3 +99,4 @@ Implement binary search for the first true value without an infinite loop, and c
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
 
 _Resources reviewed: December 12, 2026._
+

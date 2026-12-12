@@ -29,9 +29,17 @@ Configuration is a production change surface and an authority boundary, not mere
 
 ## Learn
 
-- **Primary:** [Kubernetes: ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/) — Study configuration delivery and update behavior; environment and mounted data do not refresh identically. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-config" aria-label="Resource details for Kubernetes: ConfigMaps">Resource details</a>
-- **Complementary:** [Kubernetes: Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) — Study delivery, access, and protection; encoding is not encryption and effective protection depends on cluster configuration. <a class="resource-details" href="/start-here/resource-catalog/#dpe-k8s-secrets" aria-label="Resource details for Kubernetes: Secrets">Resource details</a>
-- **Complementary:** [Google SRE Workbook: Configuration Design and Best Practices](https://sre.google/workbook/configuration-design/) — Study configuration interfaces, validation, change safety, and ownership; treat configuration as a release surface. <a class="resource-details" href="/start-here/resource-catalog/#dpe-config-design" aria-label="Resource details for Google SRE Workbook: Configuration Design and Best Practices">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Kubernetes: ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/) — Compare environment variables and mounted-file refresh.
+- **Guide:** [Kubernetes: Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) — Delivery and access; base64 is not encryption.
+- **Guide:** [Kubernetes: Good practices for Secrets](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) — Least privilege, encryption, and secret exposure.
+- **Guide:** [OWASP: Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Rotation, lifecycle, logging, and exposure handling.
+- **Open book chapter:** [Google SRE: Configuration Design](https://sre.google/workbook/configuration-design/) — Validation, interfaces, and change safety.
+- **YouTube video:** [TechWorld with Nana: Kubernetes tutorial](https://www.youtube.com/watch?v=X48VuDVv0do&t=320s) — Watch 5:20–22:29: Pod, Service, configuration, and workload components as a visual foundation for this topic.
+- **Guide:** [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — Secret mounts rather than ARG or copied secret files.
+- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
 
 ## Practice
 
@@ -50,3 +58,4 @@ Explain configuration identity, propagation, access, validation, and recovery, i
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

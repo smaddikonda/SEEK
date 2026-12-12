@@ -29,9 +29,28 @@ The system's trust boundary extends through its build and delivery inputs, not o
 
 ## Learn
 
-- **Primary:** [SLSA: Specification](https://slsa.dev/spec/) — Study source/build tracks, provenance, assurance levels, and verification policy in the current specification; provenance alone is not a safety verdict. <a class="resource-details" href="/start-here/resource-catalog/#pse-slsa" aria-label="Resource details for SLSA: Specification">Resource details</a>
-- **Complementary:** [NIST: Secure Software Development Framework](https://csrc.nist.gov/projects/ssdf) — Use the published framework and implementation resources for development and supply-chain practices; distinguish final publications from drafts. <a class="resource-details" href="/start-here/resource-catalog/#pse-ssdf" aria-label="Resource details for NIST: Secure Software Development Framework">Resource details</a>
-- **Complementary:** [OWASP: Vulnerable Dependency Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html) — Study inventory, advisory response, prioritization, and update processes; scanners do not prove the absence of risk. <a class="resource-details" href="/start-here/resource-catalog/#pse-dependency-security" aria-label="Resource details for OWASP: Vulnerable Dependency Management Cheat Sheet">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [OWASP: Practical software supply chain security solutions](https://www.youtube.com/watch?v=GHJWTLJmf6I) — Video · Select inventory, build authority, provenance, and verification examples.
+- [Securing the software supply chain with Tekton and Sigstore](https://www.youtube.com/watch?v=XiYxxywdUbg) — Video · Focus on signed provenance and verification in a concrete build pipeline.
+
+### Read and practice
+
+- **Start here:** [SLSA: About](https://slsa.dev/) — Illustrated overview · Identify provenance, build trust, and verification responsibilities.
+- **Explore:** [GitHub: About supply chain security](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-supply-chain-security) — Concept guide · Compare dependency inventory, advisories, updates, and SBOMs.
+- **Explore:** [GitHub: Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) — Practical guide · Select token scope, untrusted input, pinned dependencies, and build secrets.
+- **Explore:** [SLSA: Verifying artifacts](https://slsa.dev/spec/v1.0/verifying-artifacts) — Worked guide · Check provenance against expected source and builder rather than only signature presence.
+- **Explore:** [Sigstore: Keyless signing overview](https://docs.sigstore.dev/cosign/signing/overview/) — Tutorial · Trace identity, certificates, signatures, and verification.
+- **Explore:** [GitHub: About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning) — Concept guide · Connect detection with revocation and remediation.
+- **Explore:** [OWASP: Secrets management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Practical guide · Trace ownership, delivery, rotation, audit, and emergency revocation.
+
+### Further reading and reference
+
+- **Reference:** [SLSA: Specification](https://slsa.dev/spec/) — Study source/build tracks, provenance, assurance levels, and verification policy in the current specification; provenance alone is not a safety verdict. <a class="resource-details" href="/start-here/resource-catalog/#pse-slsa" aria-label="Resource details for SLSA: Specification">Resource details</a>
+- **Reference:** [NIST: Secure Software Development Framework](https://csrc.nist.gov/projects/ssdf) — Use the published framework and implementation resources for development and supply-chain practices; distinguish final publications from drafts. <a class="resource-details" href="/start-here/resource-catalog/#pse-ssdf" aria-label="Resource details for NIST: Secure Software Development Framework">Resource details</a>
+- **Reference:** [OWASP: Vulnerable Dependency Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html) — Study inventory, advisory response, prioritization, and update processes; scanners do not prove the absence of risk. <a class="resource-details" href="/start-here/resource-catalog/#pse-dependency-security" aria-label="Resource details for OWASP: Vulnerable Dependency Management Cheat Sheet">Resource details</a>
 
 ## Practice
 
@@ -50,3 +69,4 @@ Demonstrate artifact and dependency traceability with verified trust policy, bou
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

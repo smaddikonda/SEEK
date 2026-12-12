@@ -33,8 +33,17 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Dev.java: The Core JDK Tools](https://dev.java/learn/jvm/core-tools/) — Compilation and execution tools, including javac and javap. <a class="resource-details" href="/start-here/resource-catalog/#jdk-tools" aria-label="Resource details for Dev.java: The Core JDK Tools">Resource details</a>
-- **Complementary:** [V8: TurboFan](https://v8.dev/docs/turbofan) — A concrete optimizing compiler and further design material. <a class="resource-details" href="/start-here/resource-catalog/#turbofan" aria-label="Resource details for V8: TurboFan">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Computerphile: Just In Time Compilers](https://www.youtube.com/watch?v=d7KHAVaX_Rs) — Understand why specializing hot code can help and why a warm-up period matters.
+- **Watch · YouTube:** [Franziska Hinkelmann: JavaScript engines — how do they even?](https://www.youtube.com/watch?v=p-iiEDtpy6I) — Follow bytecode, optimizing compilation, and deoptimization; treat the 2017 V8 pipeline as a historical example.
+- **Read · illustrated article:** [Mozilla: A crash course in just-in-time compilers](https://hacks.mozilla.org/2017/02/a-crash-course-in-just-in-time-jit-compilers/) — Use the cartoons for hot code, specialization, and deoptimization; engine details are historical.
+- **Read · guide:** [Dev.java: Using javap to Disassemble a Class File](https://dev.java/learn/jvm/tools/core/javap/) — Compare source with bytecode for a small class and inspect method calls.
+- **Explore · benchmark tutorial:** [OpenJDK JMH: Dead-code elimination sample](https://github.com/openjdk/jmh/blob/master/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_08_DeadCode.java) — Read and run one sample showing why unused benchmark results can disappear.
+- **Explore · benchmark tutorial:** [OpenJDK JMH: Constant folding sample](https://github.com/openjdk/jmh/blob/master/jmh-samples/src/main/java/org/openjdk/jmh/samples/JMHSample_10_ConstantFold.java) — Compare constant inputs with mutable benchmark state; warm-up alone does not prevent invalid measurements.
+- **Read · guide:** [Go FAQ: How do I know whether a variable is allocated on the heap or the stack?](https://go.dev/doc/faq#stack_or_heap) — Use escape analysis to challenge the idea that allocation location follows source syntax alone.
+- **Further reading:** [Dev.java: The Core JDK Tools](https://dev.java/learn/jvm/core-tools/) — Compilation and execution tools, including javac and javap. <a class="resource-details" href="/start-here/resource-catalog/#jdk-tools" aria-label="Resource details for Dev.java: The Core JDK Tools">Resource details</a>
+- **Further reading:** [V8: TurboFan](https://v8.dev/docs/turbofan) — A concrete optimizing compiler and further design material. <a class="resource-details" href="/start-here/resource-catalog/#turbofan" aria-label="Resource details for V8: TurboFan">Resource details</a>
 
 ## Practice
 
@@ -53,3 +62,4 @@ Describe the execution pipeline of one runtime you use. Explain why one microben
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

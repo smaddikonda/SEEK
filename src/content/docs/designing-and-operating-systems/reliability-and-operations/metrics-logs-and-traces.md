@@ -29,8 +29,17 @@ Correct instrumentation and aggregation prevent dashboards from creating false e
 
 ## Learn
 
-- **Primary:** [OpenTelemetry: Signals](https://opentelemetry.io/docs/concepts/signals/) — Study traces, metrics, logs, context, and links to signal-specific concepts; SDK support and defaults vary. <a class="resource-details" href="/start-here/resource-catalog/#hro-otel-signals" aria-label="Resource details for OpenTelemetry: Signals">Resource details</a>
-- **Complementary:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Study latency distributions, aggregation, and quantile limits; distinguish classic and native histogram behavior where applicable. <a class="resource-details" href="/start-here/resource-catalog/#hro-prom-histograms" aria-label="Resource details for Prometheus: Histograms and summaries">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [OpenTelemetry: Traces](https://opentelemetry.io/docs/concepts/signals/traces/) — Spans, parent relationships, and asynchronous links.
+- **Guide:** [OpenTelemetry: Metrics](https://opentelemetry.io/docs/concepts/signals/metrics/) — Counters, gauges, and histograms.
+- **Guide:** [OpenTelemetry: Logs](https://opentelemetry.io/docs/concepts/signals/logs/) — Structured event context and correlation.
+- **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
+- **Guide:** [OpenTelemetry: Sampling](https://opentelemetry.io/docs/concepts/sampling/) — Read head/tail sampling and evidence limitations.
+- **Guide:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Compare quantiles, aggregation, and bucket cost.
+- **YouTube video:** [SREcon: Monitoring and Alerting with Time Series at Scale](https://www.youtube.com/watch?v=DdA-coG0DM8) — Connect time-series signals with actionable alerts.
+- **YouTube video:** [SREcon: The Many Ways Your Monitoring Is Lying to You](https://www.youtube.com/watch?v=msHtnV41Ynk) — Challenge telemetry assumptions before drawing conclusions.
+- **Further reading:** [OpenTelemetry: Signals](https://opentelemetry.io/docs/concepts/signals/) — Study traces, metrics, logs, context, and links to signal-specific concepts; SDK support and defaults vary. <a class="resource-details" href="/start-here/resource-catalog/#hro-otel-signals" aria-label="Resource details for OpenTelemetry: Signals">Resource details</a>
 
 ## Practice
 
@@ -49,3 +58,4 @@ Instrument and correlate a multi-step operation and explain the aggregation, con
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -31,7 +31,18 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-- **Primary:** [Java Comparator API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Comparator.html) — Specify consistent ordering and tie-breakers. <a class="resource-details" href="/start-here/resource-catalog/#comparator-java" aria-label="Resource details for Java Comparator API">Resource details</a>
+Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
+
+- **Hands-on guide:** [Python: Sorting Techniques](https://docs.python.org/3/howto/sorting.html) — Work key functions, stable sorting, multi-field order, and comparator conversion.
+- **Worked reference:** [MDN: Array.prototype.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — Read comparator constraints, stability, in-place mutation, and numeric-sort examples.
+- **Guide:** [MDN: Equality Comparisons and Sameness](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness) — Compare strict equality, Object.is, SameValueZero, and collection behavior.
+- **University reading:** [MIT Software Construction: Equality](https://web.mit.edu/6.031/www/sp21/classes/15-equality/) — Compare identity, observational equality, hashing, and mutable-key hazards.
+- **Tutorial:** [Python Tutorial: Floating-Point Arithmetic](https://docs.python.org/3/tutorial/floatingpoint.html) — Observe representation error, rounding, and why display precision is not exactness.
+- **YouTube conference talk:** [Devoxx: Java Collections Puzzlers](https://www.youtube.com/watch?v=w6hhjg_gt_M) — Use concrete collection edge cases to challenge assumptions about equality, ordering, and mutation.
+- **University reading:** [MIT Software Construction: Testing](https://web.mit.edu/6.031/www/sp21/classes/03-testing/) — Use partitions, boundary cases, and test selection; work the small examples.
+- **YouTube tutorial:** [Java: Write Efficient, Bug-free and Simple Comparators — JEP Café 17](https://www.youtube.com/watch?v=lFbBI85oTnY) — Build chained comparisons and avoid subtle comparator and arithmetic mistakes.
+
+- **Reference:** [Java Comparator API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Comparator.html) — Specify consistent ordering and tie-breakers. <a class="resource-details" href="/start-here/resource-catalog/#comparator-java" aria-label="Resource details for Java Comparator API">Resource details</a>
 
 ## Practice
 
@@ -50,3 +61,4 @@ State the ordering contract and verify it across ties, extreme values, and colle
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._
+

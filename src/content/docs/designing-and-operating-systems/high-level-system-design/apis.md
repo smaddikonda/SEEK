@@ -29,6 +29,19 @@ API decisions shape correctness, coupling, abuse resistance, and the ability to 
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: Good APIs Vs Bad APIs](https://www.youtube.com/watch?v=_gQaygjm_hg) — A short visual introduction to contract design choices.
+- **Video:** [ByteByteGo: APIs Explained in 6 Minutes](https://www.youtube.com/watch?v=hltLrjabkiY) — Review operations, callers, and API interaction styles.
+
+- **Engineering article:** [Stripe: Designing robust and predictable APIs with idempotency](https://stripe.com/blog/idempotency) — Trace an ambiguous failure and a retry with the same idempotency key.
+- **Focused guide:** [Google API design: Pagination](https://google.aip.dev/158) — Read the pagination request/response example and token semantics.
+- **Focused guide:** [Google API design: Backwards compatibility](https://google.aip.dev/180) — Work through source, wire, and semantic compatibility changes.
+- **Focused guide:** [Google API design: Errors](https://google.aip.dev/193) — Compare structured status details and error behavior.
+- **Pattern tutorial:** [Microsoft: Asynchronous Request-Reply](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply) — Follow acceptance, polling, status, and completion semantics.
+- **Short guide:** [OWASP: Broken Object Level Authorization](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) — Trace object identity and per-request authorization checks.
+
 - **Primary:** [Microsoft: Web API design best practices](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design) — Study semantics, resources, errors, pagination, versioning, and long-running work; distinguish HTTP conventions from business invariants. <a class="resource-details" href="/start-here/resource-catalog/#hro-api-design" aria-label="Resource details for Microsoft: Web API design best practices">Resource details</a>
 
 ## Practice
@@ -48,3 +61,4 @@ Defend an API contract that handles authorization, concurrency, retries, partial
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

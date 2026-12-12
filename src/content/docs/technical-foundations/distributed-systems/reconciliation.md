@@ -29,8 +29,22 @@ Some failure windows are best handled by discovering and resolving uncertain out
 
 ## Learn
 
-- **Primary:** [Google SRE: Data Integrity — What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Study end-to-end validation, integrity checks, and recovery; derive application-specific authority and repair rules. <a class="resource-details" href="/start-here/resource-catalog/#ds-reconcile" aria-label="Resource details for Google SRE: Data Integrity — What You Read Is What You Wrote">Resource details</a>
-- **Complementary:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study caller intent, stable identity, atomic outcome tracking, and duplicate requests; adapt retention to the actual replay horizon. <a class="resource-details" href="/start-here/resource-catalog/#ds-idempotent" aria-label="Resource details for AWS Builders' Library: Making retries safe with idempotent APIs">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
+- **Scoped implementation tutorial:** [Stripe: Webhooks](https://docs.stripe.com/webhooks) — Read duplicate events, event ordering, retries, signature verification, and local testing.
+- **Short API guide:** [Stripe: Idempotent requests](https://docs.stripe.com/api/idempotent_requests) — Read key reuse, parameter matching, replayed results, and retention in a real payment API.
+- **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
+- **Illustrated guide:** [Microsoft: Compensating Transaction pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction) — Design resumable, idempotent compensation that can fail or require manual repair.
+- **Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
+- **Scoped tutorial:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Read unique, primary-key, and exclusion constraints as durable duplicate guards.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Google SRE: Data Integrity — What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Study end-to-end validation, integrity checks, and recovery; derive application-specific authority and repair rules. <a class="resource-details" href="/start-here/resource-catalog/#ds-reconcile" aria-label="Resource details for Google SRE: Data Integrity — What You Read Is What You Wrote">Resource details</a>
 
 ## Practice
 
@@ -49,3 +63,4 @@ Produce a bounded, auditable repair plan with a defined authority and safe behav
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

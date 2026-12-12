@@ -31,8 +31,16 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-- **Primary:** [Istio: Data Plane Modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare sidecar and ambient placement and capabilities; verify support and behavior for the selected version. <a class="resource-details" href="/start-here/resource-catalog/#dpe-mesh-modes" aria-label="Resource details for Istio: Data Plane Modes">Resource details</a>
-- **Complementary:** [Istio: Ambient data plane](https://istio.io/latest/docs/ambient/architecture/data-plane/) — Study node-level transport and waypoint processing boundaries; sidecarless does not mean proxyless or universally equivalent. <a class="resource-details" href="/start-here/resource-catalog/#dpe-ambient" aria-label="Resource details for Istio: Ambient data plane">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
+- **Guide:** [Istio: Ambient data plane](https://istio.io/latest/docs/ambient/architecture/data-plane/) — Separate node-level transport and waypoint processing.
+- **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
+- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
+- **Tutorial:** [Istio: Bookinfo application](https://istio.io/latest/docs/examples/bookinfo/) — Use the example to follow mesh request paths.
+- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+- **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
+- **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
 
 ## Practice
 
@@ -51,3 +59,4 @@ Defend a deployment mode using verified capabilities, trust boundaries, failure 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -58,3 +58,24 @@ Start with complexity analysis and correctness, then arrays, strings, hashing, t
 - **Conceptual understanding:** Explain each structure and algorithm, its cost, and when it applies.
 - **Hands-on ability:** Solve unseen problems in each family within a time limit, with tested code and stated complexity.
 - **Experience evidence:** Keep a log of problems with dates, patterns, and the cause of each failure. Label practice problems separately from production experience.
+
+## Books for deeper study
+
+Choose one main text and use the others for gaps; these are sustained learning resources rather than extra requirements for each topic.
+
+| Book | Best use | Access |
+|---|---|---|
+| [Algorithms, 4th edition — Robert Sedgewick and Kevin Wayne](https://algs4.cs.princeton.edu/home/) | A practical first text for sorting, searching, graphs, strings, and analysis, with Java implementations and visual examples. | Book is paid; substantial companion explanations and code are free. |
+| [Algorithms — Jeff Erickson](https://jeffe.cs.illinois.edu/teaching/algorithms/) | Develop proofs, recurrences, backtracking, greedy arguments, dynamic programming, and graph reasoning after basic data structures. | Free author-provided text and chapters. |
+| [Open Data Structures — Pat Morin](https://opendatastructures.org/) | Understand why list, hash table, heap, tree, and graph implementations achieve their bounds; choose the Java, C++, or pseudocode version. | Free online. |
+| [Competitive Programmer’s Handbook — Antti Laaksonen](https://cses.fi/book/book.pdf) | A concise second pass through algorithm patterns and analysis, with C++ examples; advanced contest topics are optional. | Free author-provided PDF. |
+| [Introduction to Algorithms — Cormen, Leiserson, Rivest, and Stein](https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/) | A rigorous reference for correctness and asymptotic analysis; select relevant chapters after building intuition. | Paid book; check library access. |
+
+## Overarching courses and practice
+
+- [MIT 6.006: Introduction to Algorithms](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/) — Free lectures, notes, assignments, and solutions; follow the data-structures, graphs, and dynamic-programming sequence for a structured course.
+- [Princeton Algorithms companion](https://algs4.cs.princeton.edu/home/) — Free topic explanations, visualizations, source code, and exercises paired with the Sedgewick/Wayne book.
+- [USACO Guide](https://usaco.guide/) — Free explanations and progressively harder exercises. Begin with Bronze/Silver fundamentals; contest-specific advanced topics are optional.
+- [NeetCode roadmap](https://neetcode.io/roadmap) — A pattern-organized practice menu with free video walkthroughs; some courses and features are paid. Re-solve without the walkthrough to measure learning.
+- [CSES Problem Set](https://cses.fi/problemset/) — Free mixed-topic problems for deliberate and timed practice; an account is needed to submit.
+

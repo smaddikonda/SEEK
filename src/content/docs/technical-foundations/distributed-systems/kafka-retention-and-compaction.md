@@ -29,8 +29,21 @@ Retention is part of the recovery contract, and compaction changes what a replay
 
 ## Learn
 
-- **Primary:** [Apache Kafka: Log Compaction](https://kafka.apache.org/44/design/design/#log-compaction) — Study keyed state, compaction guarantees, and tombstone retention within the design guide. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-compaction" aria-label="Resource details for Apache Kafka: Log Compaction">Resource details</a>
-- **Complementary:** [Apache Kafka: Topic Configs](https://kafka.apache.org/44/configuration/topic-configs/) — Study retention, cleanup policies, delete retention, minimum ISR, and related limits; match settings to server version. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-topic-config" aria-label="Resource details for Apache Kafka: Topic Configs">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
+- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+- **Illustrated design guide:** [Confluent: Kafka log compaction](https://docs.confluent.io/kafka/design/log_compaction.html) — Trace keyed updates, tombstones, dirty segments, and state reconstruction.
+- **Scoped reference:** [Apache Kafka: Topic configs](https://kafka.apache.org/44/configuration/topic-configs/) — Read cleanup.policy, retention, min.insync.replicas, and delete.retention.ms for the chosen topic.
+- **Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
+- **Scoped reference:** [Apache Kafka: Consumer configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Read group.id, enable.auto.commit, max.poll.interval.ms, isolation.level, and auto.offset.reset.
+- **Hands-on tutorial:** [Apache Flink: Working with State](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/state/) — Compare keyed/operator state and inspect state TTL and checkpoint assumptions.
+- **Illustrated design guide:** [Confluent: Kafka consumer design](https://docs.confluent.io/kafka/design/consumer-design.html) — Trace group assignment, pull/fetch behavior, offsets, and failure recovery.
+
+For precise details after the introductions:
+
+- **Optional reference:** [Apache Kafka: Log Compaction](https://kafka.apache.org/44/design/design/#log-compaction) — Study keyed state, compaction guarantees, and tombstone retention within the design guide. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-compaction" aria-label="Resource details for Apache Kafka: Log Compaction">Resource details</a>
 
 ## Practice
 
@@ -49,3 +62,4 @@ Explain exactly which state and history remain recoverable after deletion or com
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -33,8 +33,17 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: The Abstraction — The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) — Process state and OS abstractions. <a class="resource-details" href="/start-here/resource-catalog/#processes" aria-label="Resource details for OSTEP: The Abstraction — The Process">Resource details</a>
-- **Complementary:** [OSTEP: Concurrency — An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) — Thread state, shared memory, and races. <a class="resource-details" href="/start-here/resource-catalog/#threads" aria-label="Resource details for OSTEP: Concurrency — An Introduction">Resource details</a>
+Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
+
+- **Watch · YouTube:** [Neso Academy: Process Management](https://www.youtube.com/watch?v=OrM7nZcxXZU) — Start with the process/thread distinction and the resources a process owns.
+- **Watch · YouTube:** [Neso Academy: Introduction to Threads](https://www.youtube.com/watch?v=LOfGJcVnvAk) — Compare single-threaded and multithreaded execution, shared state, and benefits.
+- **Read · book chapter:** [OSTEP: Process API](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) — Read fork, exec, and wait examples; predict child/parent output before running them.
+- **Read · book chapter:** [OSTEP: Limited Direct Execution](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf) — Focus on user/kernel mode, traps, timer interrupts, and context switches.
+- **Read · guide:** [Oracle Java tutorial: Defining and Starting a Thread](https://docs.oracle.com/javase/tutorial/essential/concurrency/runthread.html) — Use the short Thread/Runnable examples; the tutorial is JDK 8-era, so separate the model from current API choices.
+- **Read · guide:** [Oracle Java tutorial: Executors](https://docs.oracle.com/javase/tutorial/essential/concurrency/executors.html) — Read the task/executor distinction and bounded pool responsibilities; use current APIs for implementation.
+- **Read · guide:** [Python: concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) — Read Executor objects and ThreadPoolExecutor examples, especially the examples of futures waiting on one another.
+- **Further reading:** [OSTEP: The Abstraction — The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) — Process state and OS abstractions. <a class="resource-details" href="/start-here/resource-catalog/#processes" aria-label="Resource details for OSTEP: The Abstraction — The Process">Resource details</a>
+- **Further reading:** [OSTEP: Concurrency — An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) — Thread state, shared memory, and races. <a class="resource-details" href="/start-here/resource-catalog/#threads" aria-label="Resource details for OSTEP: Concurrency — An Introduction">Resource details</a>
 
 ## Practice
 
@@ -53,3 +62,4 @@ Draw two processes with two threads each. Identify what can be shared, what is i
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -29,6 +29,17 @@ Messaging is an architectural contract with recovery obligations rather than a b
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [ByteByteGo: Why is Kafka fast?](https://www.youtube.com/watch?v=UNUz1-msbOM) — A brief illustration of sequential I/O and batching.
+- **Video:** [Martin Kleppmann: Event Sourcing and Stream Processing at Scale](https://www.youtube.com/watch?v=avi-TZI9t2I) — Focus on derived state, streams, and keeping copies synchronized.
+
+- **Hands-on tutorial:** [RabbitMQ tutorial: Work queues](https://www.rabbitmq.com/tutorials/tutorial-two-python) — Run acknowledgements, durable messages, and fair dispatch examples.
+- **Hands-on tutorial:** [RabbitMQ tutorial: Publish/Subscribe](https://www.rabbitmq.com/tutorials/tutorial-three-python) — Compare one queue per subscriber with competing workers.
+- **Pattern article:** [Microservices.io: Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace atomic business updates and subsequent message publication.
+- **Engineering article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Read backlog age, drain time, and workload isolation examples.
+
 - **Primary:** [AWS Compute Blog: Choosing between messaging services for serverless applications](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/) — Compare messaging needs through product examples; historical product details require current verification. <a class="resource-details" href="/start-here/resource-catalog/#ds-queue-choice" aria-label="Resource details for AWS Compute Blog: Choosing between messaging services for serverless applications">Resource details</a>
 - **Complementary:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, partitions, subscriptions, and replay; use version-matched docs for deployment details. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
 
@@ -49,3 +60,4 @@ Defend a messaging boundary with explicit order, delivery, retention, recovery, 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -33,7 +33,17 @@ Everyone should explain the tradeoffs; implement this topic when building stream
 
 ## Learn
 
-- **Primary:** [MDN: Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — EventSource, stream format, IDs, reconnection, and server output. <a class="resource-details" href="/start-here/resource-catalog/#net-sse-doc" aria-label="Resource details for MDN: Using server-sent events">Resource details</a>
+
+Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
+
+- **YouTube tutorial:** [Hussein Nasser: Server-Sent Events Crash Course](https://www.youtube.com/watch?v=4HlNv1qpZFY) — Follow the protocol and local client/server demonstration; basic HTTP and JavaScript help.
+- **YouTube demonstration:** [Hussein Nasser: Wiresharking Server-Sent Events](https://www.youtube.com/watch?v=FUL_Buud7jY) — Inspect event-stream responses on the wire and connect framing to browser behavior.
+- **Hands-on guide:** [MDN: Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — Implement data/event/id/retry framing and inspect reconnection behavior.
+- **Open book chapter:** [Ilya Grigorik: Server-Sent Events](https://hpbn.co/server-sent-events-sse/) — Study EventSource reconnects, IDs, and event-stream framing.
+- **Author tutorial:** [Martin Fowler: Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) — Read reconstruction, temporal queries, external queries, and replay side effects.
+- **Hands-on tutorial:** [MDN: Using readable streams](https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams) — Read fetch response bodies incrementally and cancel a reader.
+- **Scoped reference:** [NGINX: ngx_http_proxy_module](https://nginx.org/en/docs/http/ngx_http_proxy_module.html) — Read proxy_buffering, proxy_read_timeout, proxy_connect_timeout, and proxy_next_upstream only.
+- **Optional precise reference:** [WHATWG: Server-sent events](https://html.spec.whatwg.org/multipage/server-sent-events.html) — Consult event-stream parsing and Last-Event-ID only after the MDN example.
 
 ## Practice
 
@@ -52,3 +62,4 @@ Demonstrate a resumable stream and explain why automatic reconnection alone cann
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
 
 _Resources reviewed: December 12, 2026._
+

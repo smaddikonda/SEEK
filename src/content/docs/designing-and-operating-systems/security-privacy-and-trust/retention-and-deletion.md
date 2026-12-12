@@ -29,8 +29,27 @@ Lifecycle controls protect privacy while preserving justified recovery and audit
 
 ## Learn
 
-- **Primary:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Study object transition, expiration, and version behavior; application copies, backups, and policy obligations need separate handling. <a class="resource-details" href="/start-here/resource-catalog/#db-lifecycle-doc" aria-label="Resource details for Amazon S3: Managing your storage lifecycle">Resource details</a>
-- **Complementary:** [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Use privacy risk, data processing, governance, and lifecycle resources; a framework does not establish legal compliance by itself. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-framework" aria-label="Resource details for NIST Privacy Framework">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
+- [OWASP: Striding your way to LINDDUN](https://www.youtube.com/watch?v=P1mpVL1lXlM) — Video · Select privacy-threat examples covering disclosure, identifiability, and data lifecycle.
+
+### Read and practice
+
+- **Start here:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
+- **Explore:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
+- **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
+- **Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
+- **Explore:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+- **Explore:** [OWASP: User privacy protection](https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html) — Practical guide · Apply minimization, user data protection, and lifecycle controls.
+- **Explore:** [OpenLineage: Object model](https://openlineage.io/docs/spec/object-model/) — Illustrated guide · Trace identifiers, facets, runs, and input/output datasets.
+
+### Further reading and reference
+
+- **Reference:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Study object transition, expiration, and version behavior; application copies, backups, and policy obligations need separate handling. <a class="resource-details" href="/start-here/resource-catalog/#db-lifecycle-doc" aria-label="Resource details for Amazon S3: Managing your storage lifecycle">Resource details</a>
+- **Reference:** [NIST Privacy Framework](https://www.nist.gov/privacy-framework) — Use privacy risk, data processing, governance, and lifecycle resources; a framework does not establish legal compliance by itself. <a class="resource-details" href="/start-here/resource-catalog/#pse-privacy-framework" aria-label="Resource details for NIST Privacy Framework">Resource details</a>
 
 ## Practice
 
@@ -49,3 +68,4 @@ Explain when each copy becomes inaccessible or removed and demonstrate how failu
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
 
 _Resources reviewed: December 12, 2026._
+

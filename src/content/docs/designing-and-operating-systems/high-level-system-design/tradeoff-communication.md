@@ -29,6 +29,17 @@ Senior design work includes aligning people around explicit priorities and makin
 
 ## Learn
 
+
+Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
+
+- **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Start with models, options, and explaining decisions; use the chapters relevant to your gap.
+- **Video:** [Martin Fowler: Microservices](https://www.youtube.com/watch?v=2yko4TbC8cI) — Watch the component boundaries and operational tradeoffs discussion.
+
+- **Short guide:** [arc42: Architecture Decisions](https://docs.arc42.org/section-9/) — Connect alternatives, criteria, and consequences.
+- **Article:** [Martin Fowler: Microservice Trade-Offs](https://martinfowler.com/articles/microservice-trade-offs.html) — Compare deployment autonomy with distributed-system and operating costs.
+- **Focused guide:** [FinOps Foundation: Unit economics](https://www.finops.org/framework/capabilities/unit-economics/) — Define business units, cost per unit, and decision context.
+- **Guide with examples:** [arc42: Quality Requirements](https://docs.arc42.org/section-10/) — Write concrete quality scenarios rather than adjectives.
+
 - **Primary:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Original short decision-record guidance; capture context, alternatives, consequences, and evolving status. <a class="resource-details" href="/start-here/resource-catalog/#hro-adr" aria-label="Resource details for Michael Nygard: Documenting Architecture Decisions">Resource details</a>
 - **Complementary:** [C4 model: Diagrams](https://c4model.com/diagrams) — Choose context/container/component views for the audience; do not confuse a C4 container with an operating-system container. <a class="resource-details" href="/start-here/resource-catalog/#hro-c4" aria-label="Resource details for C4 model: Diagrams">Resource details</a>
 
@@ -49,3 +60,4 @@ Explain a design choice, its strongest alternative, evidence, uncertainty, and t
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
 
 _Resources reviewed: December 12, 2026._
+

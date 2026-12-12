@@ -33,6 +33,17 @@ Describing your impact accurately, qualifying for roles at the next level, and r
 - **Primary:** [What do Staff engineers actually do? — Staff Engineer](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Compare the described work with your last year. <a class="resource-details" href="/start-here/resource-catalog/#what-staff-do" aria-label="Resource details for What do Staff engineers actually do? — Staff Engineer">Resource details</a>
 - **Complementary:** [Being Glue (Tanya Reilly)](https://noidea.dog/glue) — Identify the cross-team work you do and whether it is recognized. <a class="resource-details" href="/start-here/resource-catalog/#being-glue" aria-label="Resource details for Being Glue (Tanya Reilly)">Resource details</a>
 
+### More ways to learn
+
+Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
+
+- **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
+- **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
+- **Guide:** [Will Larson: Staff archetypes](https://staffeng.com/guides/staff-archetypes/) — Compare technical-lead, architect, solver, and right-hand responsibilities.
+- **Guide:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Understand how technical influence depends on shared context and trust.
+- **Guide with career examples:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Compare project scope, complexity, and impact; a single capstone is not universal.
+- **Guide:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Identify high-value work and avoid substituting visible activity for impact.
+
 ## Practice
 
 - Take one project and list every team and system it touched, then label its scope.
@@ -50,3 +61,4 @@ Describe a piece of your work at team scope and at organization scope, and expla
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
 
 _Resources reviewed: December 12, 2026._
+

@@ -30,8 +30,26 @@ Dependable scheduling requires interval-aware, repeatable work and protection fo
 
 ## Learn
 
-- **Primary:** [Apache Airflow: Best Practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) — Study repeatable tasks, partitioned inputs/outputs, dependencies, and execution boundaries; adapt examples to the installed version. <a class="resource-details" href="/start-here/resource-catalog/#db-orchestration-doc" aria-label="Resource details for Apache Airflow: Best Practices">Resource details</a>
-- **Complementary:** [Apache Airflow: Backfill](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/backfill.html) — Study historical intervals, reprocessing behavior, concurrency, and dry-run support; commands differ across Airflow versions. <a class="resource-details" href="/start-here/resource-catalog/#db-backfill-doc" aria-label="Resource details for Apache Airflow: Backfill">Resource details</a>
+Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
+
+### Watch
+
+- [Astronomer: Introduction to Apache Airflow](https://www.youtube.com/watch?v=GIztRAHc3as) — Video · Watch DAGs, tasks, dependencies, and scheduling sections; check newer commands against current docs.
+- [AWS and Astronomer: Building a personalized newsletter with Airflow 3](https://www.youtube.com/watch?v=DUR8THjxxJg) — Video · Select the DAG, assets, versioning, and backfill demonstrations; application deployment is optional.
+
+### Read and practice
+
+- **Start here:** [Apache Airflow: DAGs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html) — Tutorial · Focus on dependencies, scheduling, and logical dates.
+- **Explore:** [Apache Airflow: Tasks](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/tasks.html) — Concept guide · Trace task states, retries, and timeouts.
+- **Explore:** [Apache Airflow: DAG runs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html) — Focused guide · Trace data intervals, catchup, and reprocessing.
+- **Explore:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
+- **Explore:** [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) — Open book chapter · Select pipeline SLOs, freshness, validation, and operational examples.
+- **Explore:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
+
+### Further reading and reference
+
+- **Reference:** [Apache Airflow: Best Practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) — Study repeatable tasks, partitioned inputs/outputs, dependencies, and execution boundaries; adapt examples to the installed version. <a class="resource-details" href="/start-here/resource-catalog/#db-orchestration-doc" aria-label="Resource details for Apache Airflow: Best Practices">Resource details</a>
+- **Reference:** [Apache Airflow: Backfill](https://github.com/apache/airflow/blob/main/airflow-core/docs/core-concepts/backfill.rst) — Study historical intervals, reprocessing behavior, concurrency, and dry-run support; commands differ across Airflow versions. <a class="resource-details" href="/start-here/resource-catalog/#db-backfill-doc" aria-label="Resource details for Apache Airflow: Backfill">Resource details</a>
 
 ## Practice
 
@@ -50,3 +68,4 @@ Present a rerunnable, interval-aware DAG with a bounded backfill plan and data-l
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
 
 _Resources reviewed: December 12, 2026._
+

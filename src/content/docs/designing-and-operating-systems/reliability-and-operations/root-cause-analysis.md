@@ -29,8 +29,16 @@ Accurate causal reasoning targets durable improvements rather than convenient bl
 
 ## Learn
 
-- **Primary:** [Google SRE: Postmortem Culture — Learning from Failure](https://sre.google/sre-book/postmortem-culture/) — Study incident learning, evidence, and owned actions; investigate contributing conditions rather than assigning personal blame. <a class="resource-details" href="/start-here/resource-catalog/#hro-postmortem" aria-label="Resource details for Google SRE: Postmortem Culture — Learning from Failure">Resource details</a>
-- **Complementary:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Study hypothesis-driven diagnosis and evidence; distinguish correlated changes from established causes. <a class="resource-details" href="/start-here/resource-catalog/#hro-troubleshooting" aria-label="Resource details for Google SRE: Effective Troubleshooting">Resource details</a>
+Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
+
+- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
+- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+- **Open book chapter:** [Google SRE: Postmortem Culture in Practice](https://sre.google/workbook/postmortem-culture/) — Action quality, review, and organizational adoption.
+- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+- **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
+- **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
+- **YouTube video:** [SREcon: Incident Analysis — Sue Lueder](https://www.youtube.com/watch?v=3v5-IRbenHc) — Learn from operational evidence and recurring incident patterns.
+- **YouTube video:** [SREcon: Postmortem Action Items](https://www.youtube.com/watch?v=wp3JySvBknM) — Turn incident lessons into owned, verifiable work.
 
 ## Practice
 
@@ -49,3 +57,4 @@ Produce an evidence-backed causal account with uncertainty and improvements tied
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
 
 _Resources reviewed: December 12, 2026._
+
