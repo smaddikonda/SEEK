@@ -1,0 +1,54 @@
+---
+title: "Debugging"
+description: "A field guide to debugging."
+sidebar:
+  order: 15
+---
+
+## Definition
+
+Debugging is the process of identifying why observed behavior differs from expected behavior. It combines reproduction, hypotheses, targeted observations, and experiments that distinguish competing explanations.
+
+A debugger can inspect execution state using breakpoints, stepping, variable inspection, and stack traces. Logs, dumps, traces, and reduced test cases complement interactive inspection when a failure is intermittent or cannot be reproduced locally.
+
+Observation can change timing, especially in concurrent programs. A successful run after adding a log or breakpoint is evidence about the experiment, not proof that the defect is fixed. A strong diagnosis connects the triggering conditions to a mechanism, explains the symptoms, and produces a regression check that fails before the correction.
+
+## Why it matters
+
+Resolving unfamiliar failures systematically and communicating the limits of a diagnosis.
+
+## What to know
+
+- [ ] Expected versus actual behavior; minimal reproductions
+- [ ] Hypotheses and experiments that can disprove them
+- [ ] Breakpoints, conditional breakpoints, stepping, and stack inspection
+- [ ] Thread dumps, crash dumps, and asynchronous stacks
+- [ ] Timing-sensitive bugs and observer effects
+- [ ] Regression tests; sensitive data and controlled debugger access
+
+## Depth and priority
+
+**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** Language fluency; processes and threads.
+
+Explain the general model first; implementation details depend on the language, runtime, and operating system. Specialist internals are optional unless relevant to your work.
+
+## Learn
+
+- **Primary:** [Node.js: Debugging](https://nodejs.org/learn/getting-started/debugging) — Inspector-based debugging and access considerations. See [resource details](/start-here/resource-catalog/#node-debug) for format, prerequisites, and suggested time.
+- **Complementary:** [GDB: A Sample Session](https://sourceware.org/gdb/current/onlinedocs/gdb.html/Sample-Session.html) — Following a failure using breakpoints and inspection. See [resource details](/start-here/resource-catalog/#gdb-session) for format, prerequisites, and suggested time.
+
+## Practice
+
+Choose a failing local program. Write two plausible causes, select observations to distinguish them, and use a debugger or targeted logs. Produce a minimal reproduction and regression check.
+
+## Readiness check
+
+Explain the causal mechanism, rejected hypotheses, and why the fix addresses the trigger. Distinguish local evidence from conclusions about production behavior.
+
+## Related topics
+
+[Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
+
+[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+
+_Resources reviewed: December 12, 2026._

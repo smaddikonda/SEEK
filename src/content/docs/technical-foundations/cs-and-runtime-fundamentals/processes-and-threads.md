@@ -1,0 +1,53 @@
+---
+title: "Processes and threads"
+description: "A field guide to processes and threads."
+sidebar:
+  order: 1
+---
+
+## Definition
+
+A process is an operating-system abstraction for a running program, with an address space and resources such as open files. A thread is an execution flow within a process. Threads generally share process memory and resources while maintaining their own execution state, including registers and a stack.
+
+Concurrency means work can make progress during overlapping periods; parallelism means work executes simultaneously. Multiple threads can be concurrent on one CPU core without being parallel. Isolation between processes and sharing between threads create different communication, coordination, and failure tradeoffs.
+
+Language runtimes may schedule lightweight tasks or virtual threads onto operating-system threads. Keep these layers distinct when reasoning about capacity: a large number of application tasks does not imply an equally large number of CPU cores or runnable OS threads.
+
+## Why it matters
+
+Choosing worker models, containing failures, and understanding why shared state needs coordination.
+
+## What to know
+
+- [ ] Process lifecycle; address spaces; user mode, kernel mode, and system calls
+- [ ] Thread lifecycle; shared resources versus per-thread state
+- [ ] Context switching; concurrency versus parallelism
+- [ ] Process communication versus shared-memory coordination
+- [ ] OS threads versus runtime-managed tasks; pools and bounded concurrency
+
+## Depth and priority
+
+**Depth:** Apply. **Priority:** Core for this track. **Prerequisites:** Basic program execution.
+
+Explain the general model first; implementation details depend on the language, runtime, and operating system. Specialist internals are optional unless relevant to your work.
+
+## Learn
+
+- **Primary:** [OSTEP: The Abstraction — The Process](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) — Process state and OS abstractions. See [resource details](/start-here/resource-catalog/#processes) for format, prerequisites, and suggested time.
+- **Complementary:** [OSTEP: Concurrency — An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) — Thread state, shared memory, and races. See [resource details](/start-here/resource-catalog/#threads) for format, prerequisites, and suggested time.
+
+## Practice
+
+Run a small CPU-heavy workload with one worker, several threads, and several processes. Record wall time, CPU time, and worker count. Explain which results depend on the language runtime and available cores.
+
+## Readiness check
+
+Draw two processes with two threads each. Identify what can be shared, what is isolated, and what evidence you would collect before increasing worker count.
+
+## Related topics
+
+[Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
+
+[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+
+_Resources reviewed: December 12, 2026._
