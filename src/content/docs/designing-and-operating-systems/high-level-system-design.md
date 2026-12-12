@@ -1,5 +1,5 @@
 ---
-title: "09. High-level system design"
+title: "High-level system design"
 description: "Producing and defending a practical architecture."
 sidebar:
   order: 1

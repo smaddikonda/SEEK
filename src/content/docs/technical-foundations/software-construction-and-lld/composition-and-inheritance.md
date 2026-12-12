@@ -48,6 +48,6 @@ Defend the relationship using substitutability and expected changes rather than 
 
 [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

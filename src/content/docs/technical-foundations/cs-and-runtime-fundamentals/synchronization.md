@@ -50,6 +50,6 @@ State the queue invariant, identify its synchronization boundary, and explain wh
 
 [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/) · [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

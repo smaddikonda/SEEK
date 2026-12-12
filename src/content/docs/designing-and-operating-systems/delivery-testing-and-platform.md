@@ -1,5 +1,5 @@
 ---
-title: "13. Delivery, testing, and platform engineering"
+title: "Delivery, testing, and platform engineering"
 description: "Shipping changes safely and building the platform others build on."
 sidebar:
   order: 5

@@ -49,6 +49,6 @@ Distinguish high allocation from growing retained data. Explain why a larger hea
 
 [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/) · [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

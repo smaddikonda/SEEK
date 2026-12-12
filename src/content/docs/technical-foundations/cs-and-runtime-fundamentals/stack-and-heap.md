@@ -49,6 +49,6 @@ Explain why returning from a function may leave its objects alive, distinguish s
 
 [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

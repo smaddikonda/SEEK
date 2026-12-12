@@ -50,6 +50,6 @@ Draw two processes with two threads each. Identify what can be shared, what is i
 
 [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

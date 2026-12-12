@@ -1,5 +1,5 @@
 ---
-title: "03. Programming language fluency"
+title: "Programming language fluency"
 description: "Using a language confidently to build, reason about, and debug software."
 sidebar:
   order: 0

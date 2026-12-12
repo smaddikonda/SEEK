@@ -25,7 +25,7 @@ Building concurrent workflows with controlled resource use and clear completion 
 
 ## Depth and priority
 
-**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** Track 05 concurrency foundations.
+**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** the Computer science and runtime fundamentals track (concurrency foundations).
 
 Apply the concept in a language you use. Language-specific references illustrate a model; verify the guarantees of your actual runtime and version.
 
@@ -47,6 +47,6 @@ Trace task lifecycle and failure propagation without leaking workers or assuming
 
 [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Synchronous and asynchronous io](/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/) · [Thread safety](/technical-foundations/software-construction-and-lld/thread-safety/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

@@ -47,6 +47,6 @@ Show that callers cannot bypass the intended rules and explain why each public o
 
 [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

@@ -1,8 +1,8 @@
 ---
-title: Java refresher (optional)
+title: Java refresher
 description: An optional language path for readers who choose Java as their interview language.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 For readers who choose Java. Pair it with [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) instead of studying the language separately first.

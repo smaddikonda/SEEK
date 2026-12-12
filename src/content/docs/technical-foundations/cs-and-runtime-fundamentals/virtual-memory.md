@@ -50,6 +50,6 @@ Explain how virtual size can grow without equal resident growth, why a page faul
 
 [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/) · [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/) · [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

@@ -49,6 +49,6 @@ Explain why an async function can still block the loop and why a timer fires lat
 
 [Synchronous and asynchronous I/O](/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

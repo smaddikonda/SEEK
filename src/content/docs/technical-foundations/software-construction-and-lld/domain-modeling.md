@@ -47,6 +47,6 @@ Explain the model through business scenarios and show where its rules are enforc
 
 [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

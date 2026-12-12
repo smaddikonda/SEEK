@@ -49,6 +49,6 @@ Trace what executes on the caller, a worker, and the operating system. Explain h
 
 [Event loops](/technical-foundations/cs-and-runtime-fundamentals/event-loops/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

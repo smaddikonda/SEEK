@@ -1,5 +1,5 @@
 ---
-title: "20. Frontend engineering and user experience"
+title: "Frontend engineering and user experience"
 description: "Building interfaces that are accessible, reliable, responsive, and maintainable."
 sidebar:
   order: 2

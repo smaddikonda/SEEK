@@ -47,6 +47,6 @@ Explain every transition and what happens when an event repeats, arrives late, o
 
 [Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

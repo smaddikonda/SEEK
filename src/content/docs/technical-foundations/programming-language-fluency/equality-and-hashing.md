@@ -47,6 +47,6 @@ Explain the contract and defend key design, including why hash equality alone is
 
 [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/) · [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

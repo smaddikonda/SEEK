@@ -25,7 +25,7 @@ Protecting compound behavior while keeping concurrent use understandable.
 
 ## Depth and priority
 
-**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** Track 05 synchronization and visibility.
+**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** the Computer science and runtime fundamentals track (synchronization and visibility).
 
 Apply the concept in a language you use. Language-specific references illustrate a model; verify the guarantees of your actual runtime and version.
 
@@ -47,6 +47,6 @@ Identify the protected invariant and synchronization boundary, and explain remai
 
 [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

@@ -49,6 +49,6 @@ Explain why a runnable task may wait and why a blocked task is different. Defend
 
 [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/) · [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

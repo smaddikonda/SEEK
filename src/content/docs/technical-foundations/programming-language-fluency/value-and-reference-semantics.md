@@ -47,6 +47,6 @@ Trace state changes through calls and diagrams without equating reference sharin
 
 [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Memory management](/technical-foundations/programming-language-fluency/memory-management/) · [Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

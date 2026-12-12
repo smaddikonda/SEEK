@@ -25,7 +25,7 @@ Checking whether design concepts survive implementation and realistic requiremen
 
 ## Depth and priority
 
-**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** Track 04 design and testing topics.
+**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** the Software construction and low-level design track (design and testing topics).
 
 Apply the concept in a language you use. Language-specific references illustrate a model; verify the guarantees of your actual runtime and version.
 
@@ -48,6 +48,6 @@ Demonstrate working behavior and explain how a changed requirement affected cont
 
 [Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

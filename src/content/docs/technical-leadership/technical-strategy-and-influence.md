@@ -1,5 +1,5 @@
 ---
-title: "15. Technical strategy and organizational influence"
+title: "Technical strategy and organizational influence"
 description: "Setting direction across systems and teams."
 sidebar:
   order: 2
