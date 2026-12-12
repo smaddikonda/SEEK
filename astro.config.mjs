@@ -4,12 +4,12 @@ import starlight from '@astrojs/starlight';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
+	site: 'https://seek.smaddikonda.com',
 	vite: { plugins: [tailwindcss()] },
 	integrations: [
 		starlight({
-			title: "The Software Engineer's Field Guide",
-			description: 'A map of what experienced software engineers know, for leveling up, refreshing, self-checking, and staying market-ready.',
-			logo: { src: './src/assets/logo.png', alt: 'SM' },
+			title: "SEEK",
+			description: 'Software Engineer’s Essential Knowledge. A field guide to understanding, building, and reasoning about software.',
 			customCss: ['./src/styles/custom.css'],
 			components: { ThemeSelect: './src/components/ThemeSelect.astro' },
 			favicon: '/favicon.png',
