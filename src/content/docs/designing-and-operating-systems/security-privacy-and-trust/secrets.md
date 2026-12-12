@@ -1,0 +1,50 @@
+---
+title: "Secrets"
+description: "A field guide to Secrets."
+sidebar:
+  order: 8
+---
+
+## Definition
+
+Secrets are values whose disclosure enables unauthorized access or action, such as credentials, tokens, signing material, and private keys. They need controlled creation, distribution, use, rotation, revocation, and retirement. A secret manager centralizes some controls but does not prevent exposure in source, build artifacts, logs, memory, or client code.
+
+Prefer workload identity and short-lived credentials where appropriate. Secret delivery must preserve availability without broadening access or caching indefinitely. Rotation needs overlapping validity or another compatible transition and evidence that consumers adopted the new value. After exposure, removing a file is not equivalent to revoking the authority it contained.
+
+## Why it matters
+
+Credential lifecycle failures can bypass otherwise correct application controls and prolong incident exposure.
+
+## What to know
+
+- [ ] Secret identification, ownership, storage, delivery, and access scope
+- [ ] Workload identity, short-lived credentials, bootstrap, and environment boundaries
+- [ ] Rotation, overlap, adoption verification, revocation, and recovery
+- [ ] Source/build/log/client exposure, scanning, redaction, and local development
+- [ ] Secret-manager outages, caching bounds, audit, deletion, and incident handling
+
+## Depth and priority
+
+**Depth:** Implement. **Priority:** Core for this track. **Prerequisites:** Least privilege; deployment and workload identity.
+
+## Learn
+
+- **Primary:** [OWASP: Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Study creation, delivery, access, rotation, revocation, and detection of exposed secrets. <a class="resource-details" href="/start-here/resource-catalog/#pse-secrets" aria-label="Resource details for OWASP: Secrets Management Cheat Sheet">Resource details</a>
+
+## Practice
+
+- Replace a long-lived application credential with scoped workload identity or an appropriate short-lived mechanism.
+- Rotate a shared secret with old and new consumers active, then prove the old value is no longer accepted.
+- Rehearse an exposed-token response: contain use, revoke authority, inspect access, remove copies, and verify recovery.
+
+## Readiness check
+
+Show how a secret is delivered, rotated, revoked, and recovered without uncontrolled distribution or hidden stale copies.
+
+## Related topics
+
+[Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+
+[Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
+
+_Resources reviewed: December 12, 2026._

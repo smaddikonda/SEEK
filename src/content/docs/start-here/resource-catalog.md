@@ -1944,7 +1944,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | TCP and HTTP basics |
 | Good for | Persistence, setup costs, and connection lifecycle. |
 | Scope | HTTP/1.x focus; pair with HTTP/2 and HTTP/3 material before generalizing. |
-| Topics | [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) |
+| Topics | [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) · [Connection pools](/designing-and-operating-systems/performance-and-efficiency/connection-pools/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-proxy-doc"></a>
@@ -2182,7 +2182,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | HTTP and connection management |
 | Good for | Connection reuse, socket limits, queueing, and resource cleanup. |
 | Scope | Concrete HTTP/1.x client example; defaults are version-specific and do not describe every client's pool. |
-| Topics | [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) |
+| Topics | [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) · [Connection pools](/designing-and-operating-systems/performance-and-efficiency/connection-pools/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-failures-doc"></a>
@@ -2811,7 +2811,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Object storage and retention goals |
 | Good for | Retention; Data lifecycle; Access control, privacy, retention, and deletion. |
 | Scope | Study transition and expiration rules, object versions, and operational limitations; general retention also needs application and backup policies. |
-| Topics | [Retention](/technical-foundations/databases-and-storage/retention/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) |
+| Topics | [Retention](/technical-foundations/databases-and-storage/retention/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) · [Storage efficiency](/designing-and-operating-systems/performance-and-efficiency/storage-efficiency/) · [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-governance-doc"></a>
@@ -2947,7 +2947,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Serialization and columnar layouts |
 | Good for | File formats: Parquet, ORC, and Avro; Partition pruning, file sizing, and compaction. |
 | Scope | Study columnar representation, row groups, metadata, and encoding through linked format documentation. |
-| Topics | [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) · [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) |
+| Topics | [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) · [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) · [Storage efficiency](/designing-and-operating-systems/performance-and-efficiency/storage-efficiency/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-orc-doc"></a>
@@ -2998,7 +2998,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Partitioning and columnar files |
 | Good for | Partition pruning, file sizing, and compaction. |
 | Scope | Study pruning, metadata planning, and layout benefits; verify behavior in the query engine actually used. |
-| Topics | [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) |
+| Topics | [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) · [Storage efficiency](/designing-and-operating-systems/performance-and-efficiency/storage-efficiency/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="db-catalog-doc"></a>
@@ -3678,7 +3678,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Queues, latency, and capacity |
 | Good for | Overload and backpressure. |
 | Scope | Study admission, capacity signals, and overload recovery with bounded work; validate behavior under increasing offered load. |
-| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) |
+| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-load-shed"></a>
@@ -3695,7 +3695,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Service capacity and latency |
 | Good for | Overload and backpressure. |
 | Scope | Study resource exhaustion, load shedding, and practical capacity protection; policies depend on work priority and user impact. |
-| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) |
+| Topics | [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-rabbit-queues"></a>
@@ -3763,7 +3763,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Kafka producers and delivery semantics |
 | Good for | Kafka replication, acknowledgements, and durability; Kafka producers, batching, and idempotent writes; Per-partition versus global ordering; Hot partitions and throughput/latency tradeoffs. |
 | Scope | Study acks, idempotence, batching, compression, in-flight requests, and timeout interactions; defaults are version-specific. |
-| Topics | [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/) |
+| Topics | [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/) · [Batching](/designing-and-operating-systems/performance-and-efficiency/batching/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="ds-kafka-fast-video"></a>
@@ -4103,7 +4103,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Data access and caching basics |
 | Good for | Caching. |
 | Scope | Study cache population, invalidation, lifetime, and consistency; test concurrency and source load on misses. |
-| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) |
+| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) · [Caching](/designing-and-operating-systems/performance-and-efficiency/caching/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-cache-challenges"></a>
@@ -4120,7 +4120,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Cache keys and distributed requests |
 | Good for | Caching. |
 | Scope | Study cache failure, freshness, cold starts, and dependency protection from production examples. |
-| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) |
+| Topics | [Caching](/designing-and-operating-systems/high-level-system-design/caching/) · [Caching](/designing-and-operating-systems/performance-and-efficiency/caching/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-sharding-pattern"></a>
@@ -4154,7 +4154,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Capacity, latency, and dependency graphs |
 | Good for | Hot spots; Load shedding; Capacity planning. |
 | Scope | Study capacity, load balancing, overload, and handling constrained resources; verify safe limits under a realistic workload. |
-| Topics | [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/) |
+| Topics | [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/) · [Latency and throughput](/designing-and-operating-systems/performance-and-efficiency/latency-and-throughput/) · [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-tail-scale"></a>
@@ -4171,7 +4171,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Latency distributions and parallel requests |
 | Good for | Fan-out. |
 | Scope | Study latency variability and fan-out; techniques such as redundant requests have extra load and side-effect constraints. |
-| Topics | [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/) |
+| Topics | [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/) · [Tail amplification](/designing-and-operating-systems/performance-and-efficiency/tail-amplification/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-multitenant"></a>
@@ -4273,7 +4273,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Workload capacity and cloud resource types |
 | Good for | Cost analysis. |
 | Scope | Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. |
-| Topics | [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/) |
+| Topics | [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/) · [Cost attribution](/designing-and-operating-systems/performance-and-efficiency/cost-attribution/) · [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-evolution"></a>
@@ -4511,7 +4511,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Metrics, rates, and percentiles |
 | Good for | Metrics, logs, and traces. |
 | Scope | Study latency distributions, aggregation, and quantile limits; distinguish classic and native histogram behavior where applicable. |
-| Topics | [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) |
+| Topics | [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) · [Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-prom-alerting"></a>
@@ -4579,7 +4579,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Production symptoms and on-call response |
 | Good for | Incident response; Runbooks. |
 | Scope | Study coordination, roles, communication, and learning from exercises; adapt severity and authority to the organization. |
-| Topics | [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) |
+| Topics | [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-sre-emergencies"></a>
@@ -4698,7 +4698,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Resource pools and service dependencies |
 | Good for | Bulkheads. |
 | Scope | Study resource isolation, containment, and utilization tradeoffs; verify shared downstream limits. |
-| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) |
+| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-cells"></a>
@@ -4818,4 +4818,837 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Good for | Operational ownership. |
 | Scope | Study identifying recurring operational work and removing it safely; automation needs bounds, evidence, and ownership. |
 | Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-latency-video"></a>
+
+## ByteByteGo: Latency Numbers Programmer Should Know
+
+[Open resource](https://www.youtube.com/watch?v=FqR5vESuKe0)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | Basic CPU, memory, network, and storage |
+| Good for | Latency and throughput. |
+| Scope | A visual introduction to latency scales; historical example numbers are orders of magnitude, not universal current measurements. |
+| Topics | [Latency and throughput](/designing-and-operating-systems/performance-and-efficiency/latency-and-throughput/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-hdr"></a>
+
+## HdrHistogram: High Dynamic Range Histogram
+
+[Open resource](https://github.com/HdrHistogram/HdrHistogram)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Latency samples and load-generation models |
+| Good for | Percentiles. |
+| Scope | Study latency recording, distribution precision, and coordinated-omission discussion; measurement design still determines what is observed. |
+| Topics | [Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-use"></a>
+
+## Brendan Gregg: The USE Method
+
+[Open resource](https://www.brendangregg.com/usemethod.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Operating-system resources |
+| Good for | Utilization and saturation; Bottleneck analysis. |
+| Scope | Apply utilization, saturation, and errors to a resource inventory; interpret each counter's units and denominator. |
+| Topics | [Utilization and saturation](/designing-and-operating-systems/performance-and-efficiency/utilization-and-saturation/) · [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-systems-video"></a>
+
+## USENIX LISA 2019: Linux Systems Performance — Brendan Gregg
+
+[Open resource](https://www.youtube.com/watch?v=fhBHvsi0Ql0)
+
+| Field | Details |
+|---|---|
+| Type | Conference tutorial video |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 30–60 min for selected segments (editorial estimate) |
+| Prerequisites | Linux processes, CPU, memory, and I/O |
+| Good for | Utilization and saturation. |
+| Scope | Original conference tutorial on methods, tools, profiling, and tuning; commands and kernel/tool details may have changed. |
+| Topics | [Utilization and saturation](/designing-and-operating-systems/performance-and-efficiency/utilization-and-saturation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-methodology"></a>
+
+## Brendan Gregg: Performance Analysis Methodology
+
+[Open resource](https://www.brendangregg.com/methodology.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Resource measurements and profiling |
+| Good for | Bottleneck analysis. |
+| Scope | Compare systematic analysis methods and anti-methods; use a specific symptom, boundary, and falsifiable hypothesis. |
+| Topics | [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-k6-workloads"></a>
+
+## Grafana k6: Open and closed models
+
+[Open resource](https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Concurrency and latency |
+| Good for | Load and stress testing. |
+| Scope | Study arrival-rate versus virtual-user workload behavior and coordinated omission; verify generator capacity separately. |
+| Topics | [Load and stress testing](/designing-and-operating-systems/performance-and-efficiency/load-and-stress-testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-k6-testing"></a>
+
+## Grafana k6: Load testing
+
+[Open resource](https://grafana.com/docs/k6/latest/testing-guides/test-types/load-testing/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service objectives and traffic models |
+| Good for | Load and stress testing. |
+| Scope | Study test goals, workload, and expected-load measurement; use related stress/spike/soak guides for failure scenarios. |
+| Topics | [Load and stress testing](/designing-and-operating-systems/performance-and-efficiency/load-and-stress-testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-jmh"></a>
+
+## OpenJDK: Java Microbenchmark Harness
+
+[Open resource](https://openjdk.org/projects/code-tools/jmh/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Java runtime behavior and basic benchmarking |
+| Good for | Benchmarking. |
+| Scope | Use the maintained harness and linked samples for warmup, compiler effects, and parameters; end-to-end validation remains necessary. |
+| Topics | [Benchmarking](/designing-and-operating-systems/performance-and-efficiency/benchmarking/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-benchmark-method"></a>
+
+## Brendan Gregg: Active Benchmarking
+
+[Open resource](https://www.brendangregg.com/activebenchmarking.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Benchmark workloads and system metrics |
+| Good for | Benchmarking. |
+| Scope | Study observing a benchmark while it runs to identify its actual bottleneck and limitations. |
+| Topics | [Benchmarking](/designing-and-operating-systems/performance-and-efficiency/benchmarking/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-flamegraphs"></a>
+
+## Brendan Gregg: Flame Graphs
+
+[Open resource](https://www.brendangregg.com/flamegraphs.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Sampling profiles and call stacks |
+| Good for | Profiling. |
+| Scope | Study stack aggregation and event-dependent interpretation; widths are not a timeline. |
+| Topics | [Profiling](/designing-and-operating-systems/performance-and-efficiency/profiling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-jfr"></a>
+
+## OpenJDK: JDK Flight Recorder
+
+[Open resource](https://openjdk.org/jeps/328)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Java runtime events, threads, and allocation |
+| Good for | Profiling; Memory efficiency. |
+| Scope | Read the design and event-recording model; use the installed JDK's tooling documentation for current commands and event support. |
+| Topics | [Profiling](/designing-and-operating-systems/performance-and-efficiency/profiling/) · [Memory efficiency](/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-batch-pattern"></a>
+
+## Amazon DynamoDB: BatchWriteItem API
+
+[Open resource](https://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_BatchWriteItem.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Batching and idempotent writes |
+| Good for | Batching. |
+| Scope | A concrete batch-write contract with limits and unprocessed items; a batch is not a transaction and API behavior is product-specific. |
+| Topics | [Batching](/designing-and-operating-systems/performance-and-efficiency/batching/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-memory-doc"></a>
+
+## Node.js: Understanding and Tuning Memory
+
+[Open resource](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Virtual memory, processes, and allocation |
+| Good for | Memory efficiency. |
+| Scope | A concrete runtime example of heap, resident memory, allocation, garbage collection, and diagnostics; configuration and collection behavior depend on Node.js/V8 version. |
+| Topics | [Memory efficiency](/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-allocation"></a>
+
+## FinOps Foundation: Allocation
+
+[Open resource](https://framework.finops.org/framework/capabilities/allocation/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Cloud resource usage and billing |
+| Good for | Cost attribution. |
+| Scope | Study direct/shared costs, attribution rules, and accountability; allocation is partly policy rather than direct measurement. |
+| Topics | [Cost attribution](/designing-and-operating-systems/performance-and-efficiency/cost-attribution/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-perf-pillar"></a>
+
+## AWS Well-Architected: Performance Efficiency Pillar
+
+[Open resource](https://docs.aws.amazon.com/wellarchitected/latest/performance-efficiency-pillar/welcome.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Performance measurement and system architecture |
+| Good for | Performance-versus-cost tradeoffs. |
+| Scope | Study selecting, measuring, and evolving resources for a workload; product examples are not universal prescriptions. |
+| Topics | [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-threat"></a>
+
+## OWASP: Threat Modeling Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Threat_Modeling_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | System boundaries and data flows |
+| Good for | Threat modeling. |
+| Scope | Study assets, data flows, threats, controls, and continuous review; tailor the method to the workload. |
+| Topics | [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-threat-manifesto"></a>
+
+## Threat Modeling Manifesto
+
+[Open resource](https://www.threatmodelingmanifesto.org/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Design review and security risks |
+| Good for | Threat modeling. |
+| Scope | A concise set of values and principles for useful, collaborative threat modeling; not a complete assessment checklist. |
+| Topics | [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-authentication"></a>
+
+## NIST SP 800-63B-4: Authentication and Authenticator Management
+
+[Open resource](https://pages.nist.gov/800-63-4/sp800-63b.html)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Identity, TLS, and sessions |
+| Good for | Authentication. |
+| Scope | Study authenticator lifecycle, phishing resistance, recovery, and assurance; normative applicability depends on the organization's requirements. |
+| Topics | [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-password-storage"></a>
+
+## OWASP: Password Storage Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Password verification and credential lifecycle |
+| Good for | Authentication. |
+| Scope | Use current password-hashing guidance and migration considerations; choose parameters using the security and performance context. |
+| Topics | [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-authorization"></a>
+
+## OWASP: Authorization Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Identity and resource ownership |
+| Good for | Authorization; Tenant isolation. |
+| Scope | Study deny-by-default enforcement, object checks, policy models, and testing across every entry point. |
+| Topics | [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-api-security"></a>
+
+## OWASP API Security Top 10
+
+[Open resource](https://owasp.org/www-project-api-security/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | APIs, authentication, and authorization |
+| Good for | Authorization. |
+| Scope | Use the current project guidance to identify API risk classes; a top-ten list is not a complete verification standard. |
+| Topics | [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-federation"></a>
+
+## NIST SP 800-63C-4: Federation and Assertions
+
+[Open resource](https://pages.nist.gov/800-63-4/sp800-63c.html)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Authentication and identity providers |
+| Good for | Identity federation. |
+| Scope | Study relying-party trust, assertions, identity mapping, and lifecycle; apply relevant assurance requirements deliberately. |
+| Topics | [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-oidc"></a>
+
+## OpenID Connect Core 1.0
+
+[Open resource](https://openid.net/specs/openid-connect-core-1_0.html)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | OAuth roles, redirects, and token concepts |
+| Good for | Identity federation; OAuth and OIDC concepts. |
+| Scope | Read roles, code flow, token validation, claims, and security considerations selectively; use maintained protocol libraries. |
+| Topics | [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/) · [OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-oauth-bcp"></a>
+
+## RFC 9700: Best Current Practice for OAuth 2.0 Security
+
+[Open resource](https://www.rfc-editor.org/rfc/rfc9700)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | OAuth authorization roles and HTTP redirects |
+| Good for | OAuth and OIDC concepts. |
+| Scope | Study current threat mitigations, secure flows, PKCE, redirect protection, and token handling; pair with OIDC for authentication. |
+| Topics | [OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-oauth-video"></a>
+
+## ByteByteGo: OAuth 2 Explained In Simple Terms
+
+[Open resource](https://www.youtube.com/watch?v=ZV5yTm4pT8g)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | Client/server requests and identity |
+| Good for | OAuth and OIDC concepts. |
+| Scope | A visual introduction to delegated access; the older overview is not complete current flow guidance, so use RFC 9700 and OIDC for implementation. |
+| Topics | [OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-least-privilege"></a>
+
+## AWS IAM: Security best practices
+
+[Open resource](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Identity, policies, and resource access |
+| Good for | Least privilege. |
+| Scope | Study least privilege, temporary credentials, roles, and permission review in a concrete identity platform. |
+| Topics | [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-zero-trust"></a>
+
+## NIST SP 800-207: Zero Trust Architecture
+
+[Open resource](https://csrc.nist.gov/pubs/sp/800/207/final)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Identity, network boundaries, and policy enforcement |
+| Good for | Least privilege. |
+| Scope | Study explicit trust evaluation and resource-focused access; a product label does not establish zero-trust properties. |
+| Topics | [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-multitenant-security"></a>
+
+## OWASP: Multi-Tenant Application Security Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Multi_Tenant_Security_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Authorization and multitenant architecture |
+| Good for | Tenant isolation. |
+| Scope | Study tenant context, data boundaries, shared infrastructure, and test coverage across indirect paths. |
+| Topics | [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-secrets"></a>
+
+## OWASP: Secrets Management Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Workload identity and deployment lifecycle |
+| Good for | Secrets. |
+| Scope | Study creation, delivery, access, rotation, revocation, and detection of exposed secrets. |
+| Topics | [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-crypto-storage"></a>
+
+## OWASP: Cryptographic Storage Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Confidentiality, integrity, and key access |
+| Good for | Encryption and key management. |
+| Scope | Study threat-driven storage protection and library/service selection; do not implement custom cryptographic primitives. |
+| Topics | [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-key-management"></a>
+
+## OWASP: Key Management Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Key_Management_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Encryption and identity boundaries |
+| Good for | Encryption and key management. |
+| Scope | Study generation, custody, use, rotation, destruction, and recovery as a lifecycle. |
+| Topics | [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-validation"></a>
+
+## OWASP: Input Validation Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Input formats and application invariants |
+| Good for | Input validation. |
+| Scope | Study syntactic/semantic rules, canonicalization, and bounds; validation complements authorization and context-specific safe APIs. |
+| Topics | [Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-sql-injection"></a>
+
+## OWASP: SQL Injection Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | SQL and trusted/untrusted data |
+| Good for | Injection. |
+| Scope | Study bound parameters, safe dynamic structure, and least privilege; verify actual use of ORM and query APIs. |
+| Topics | [Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-injection-prevention"></a>
+
+## OWASP: Injection Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Injection_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Commands, templates, and input processing |
+| Good for | Injection. |
+| Scope | Study interpretation boundaries and context-specific defenses across interpreters; escaping is not universally portable. |
+| Topics | [Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-injection-video"></a>
+
+## Computerphile: Hacking Websites with SQL Injection
+
+[Open resource](https://www.youtube.com/watch?v=_jKylhJtPmI)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min with notes (editorial estimate) |
+| Prerequisites | SQL and web input |
+| Good for | Injection. |
+| Scope | A historical educational demonstration of instruction/data confusion; use only an authorized local lab and current prevention guidance. |
+| Topics | [Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-ssrf"></a>
+
+## OWASP: Server Side Request Forgery Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | HTTP, DNS, and server network access |
+| Good for | Server-side request forgery (SSRF). |
+| Scope | Study destination validation, redirects, DNS behavior, egress boundaries, and constrained fetch designs. |
+| Topics | [Server-side request forgery (SSRF)](/designing-and-operating-systems/security-privacy-and-trust/ssrf/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-asvs"></a>
+
+## OWASP Application Security Verification Standard
+
+[Open resource](https://owasp.org/www-project-application-security-verification-standard/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Web architecture and security controls |
+| Good for | Common web vulnerabilities. |
+| Scope | Select applicable verification requirements for the actual application; version and applicability need explicit recording. |
+| Topics | [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-xss"></a>
+
+## OWASP: Cross Site Scripting Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Browser origins and HTML/JavaScript contexts |
+| Good for | Common web vulnerabilities. |
+| Scope | Study output contexts, encoding, sanitization, framework behavior, and defense-in-depth limits. |
+| Topics | [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-csrf"></a>
+
+## OWASP: Cross-Site Request Forgery Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Cookies, browser requests, and sessions |
+| Good for | Common web vulnerabilities. |
+| Scope | Study credential attachment, tokens, origin checks, and SameSite behavior; CORS and authentication are distinct concerns. |
+| Topics | [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-slsa"></a>
+
+## SLSA: Specification
+
+[Open resource](https://slsa.dev/spec/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Build pipelines and artifact promotion |
+| Good for | Dependency and supply-chain risks. |
+| Scope | Study source/build tracks, provenance, assurance levels, and verification policy in the current specification; provenance alone is not a safety verdict. |
+| Topics | [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-ssdf"></a>
+
+## NIST: Secure Software Development Framework
+
+[Open resource](https://csrc.nist.gov/projects/ssdf)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Software delivery and security ownership |
+| Good for | Dependency and supply-chain risks. |
+| Scope | Use the published framework and implementation resources for development and supply-chain practices; distinguish final publications from drafts. |
+| Topics | [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-dependency-security"></a>
+
+## OWASP: Vulnerable Dependency Management Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Dependencies, builds, and deployment inventory |
+| Good for | Dependency and supply-chain risks. |
+| Scope | Study inventory, advisory response, prioritization, and update processes; scanners do not prove the absence of risk. |
+| Topics | [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-logging"></a>
+
+## OWASP: Logging Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Structured logs and access control |
+| Good for | Audit logging. |
+| Scope | Study security-event meaning, identity, integrity, sensitive fields, and collection failure behavior. |
+| Topics | [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-automated-threats"></a>
+
+## OWASP Automated Threats to Web Applications
+
+[Open resource](https://owasp.org/www-project-automated-threats-to-web-applications/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Threat modeling and application workflows |
+| Good for | Abuse prevention. |
+| Scope | Use the threat taxonomy to model harmful use of legitimate functions; adapt controls and false-positive analysis to users. |
+| Topics | [Abuse prevention](/designing-and-operating-systems/security-privacy-and-trust/abuse-prevention/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-credential-stuffing"></a>
+
+## OWASP: Credential Stuffing Prevention Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Credential_Stuffing_Prevention_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Authentication and abuse scenarios |
+| Good for | Abuse prevention. |
+| Scope | Study layered detection and prevention, identity signals, and legitimate-user impact. |
+| Topics | [Abuse prevention](/designing-and-operating-systems/security-privacy-and-trust/abuse-prevention/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-resource-consumption"></a>
+
+## OWASP API4: Unrestricted Resource Consumption
+
+[Open resource](https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | API workload, quotas, and resource costs |
+| Good for | Abuse prevention. |
+| Scope | A specific risk example covering workload bounds and resource abuse; the 2023 taxonomy is not an exhaustive current assessment. |
+| Topics | [Abuse prevention](/designing-and-operating-systems/security-privacy-and-trust/abuse-prevention/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-privacy-framework"></a>
+
+## NIST Privacy Framework
+
+[Open resource](https://www.nist.gov/privacy-framework)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Data flows, purpose, and ownership |
+| Good for | Sensitive-data handling; Retention and deletion. |
+| Scope | Use privacy risk, data processing, governance, and lifecycle resources; a framework does not establish legal compliance by itself. |
+| Topics | [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-privacy-cheatsheet"></a>
+
+## OWASP: User Privacy Protection Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/User_Privacy_Protection_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Sensitive data and trust boundaries |
+| Good for | Sensitive-data handling. |
+| Scope | Study privacy-oriented protection and data-handling controls; contextual obligations need organization-specific requirements. |
+| Topics | [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pse-incident-security"></a>
+
+## NIST SP 800-61 Revision 3: Incident Response Recommendations and Considerations
+
+[Open resource](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
+
+| Field | Details |
+|---|---|
+| Type | Standard, framework, or specification |
+| Cost | Free to read or watch; optional products or hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Incident response, identity, and security risk |
+| Good for | Security incident considerations. |
+| Scope | Study cybersecurity response within risk management and clean recovery; adapt roles, evidence, and notification decisions to context. |
+| Topics | [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/) |
 | Last reviewed | December 12, 2026 |
