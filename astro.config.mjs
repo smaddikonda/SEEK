@@ -5,12 +5,14 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
 	site: 'https://seek.smaddikonda.com',
+	redirects: { '/start-here/paths': '/start-here/tracks' },
 	vite: { plugins: [tailwindcss()] },
 	integrations: [
 		starlight({
 			title: "SEEK",
 			logo: { src: './src/assets/seek-icon.png', alt: '', replacesTitle: false },
 			description: 'Software Engineer’s Essential Knowledge. A field guide to understanding, building, and reasoning about software.',
+			routeMiddleware: './src/routeData.ts',
 			customCss: ['./src/styles/custom.css'],
 			components: { ThemeSelect: './src/components/ThemeSelect.astro', Sidebar: './src/components/Sidebar.astro' },
 			favicon: '/seek-favicon.png',
@@ -23,11 +25,12 @@ export default defineConfig({
 			      "start-here/how-to-use",
 			      
 			      "start-here/topic-format",
-			      "start-here/paths",
+			      "start-here/tracks",
 			    ],
 			  },
 {
   label: "Roles, scope, and preparation strategy",
+  collapsed: true,
   items: [
     { slug: "start-here/roles-scope-and-strategy", label: "Overview" },
     "start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal",

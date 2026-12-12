@@ -58,6 +58,13 @@ import DefaultSidebar from '@astrojs/starlight/components/Sidebar.astro';
 
     connectedCallback() {
       this.querySelector<HTMLElement>('.sidebar-actions')?.removeAttribute('hidden');
+      // Category labels arrive as inert placeholder links; swap them for plain text elements.
+      this.querySelectorAll<HTMLAnchorElement>('a[data-sidebar-heading]').forEach((link) => {
+        const heading = document.createElement('p');
+        heading.className = 'sidebar-heading';
+        heading.textContent = link.textContent;
+        link.replaceWith(heading);
+      });
     }
   }
 

@@ -9,7 +9,7 @@ What the level you are targeting expects, and how to plan preparation around it.
 
 ## How to use this track
 
-Use the topic pages to understand how levels and roles differ, measure where you stand, and plan your preparation. Each definition stays below 500 words; checklists, learning links, and exercises sit outside that limit. Every topic includes three practice scenarios and a readiness check.
+Use the topic pages to understand how levels and roles differ, measure where you stand, and plan your preparation. Every topic includes three practice scenarios and a readiness check.
 
 Core means foundational to this track. Role-dependent topics matter mostly for particular career choices. Distinguish conceptual understanding, practical ability, and actual experience as you assess yourself.
 

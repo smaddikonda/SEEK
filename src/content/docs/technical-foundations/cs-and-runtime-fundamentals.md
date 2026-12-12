@@ -11,7 +11,7 @@ Understand how programs execute, share resources, use memory, and fail. This tra
 
 Start with execution and memory, then coordination and I/O, then runtime behavior and diagnosis. Follow prerequisites when a concept is unfamiliar. All 15 topics have definitions, checklists, depth and priority guidance, learning links, practice prompts, and readiness checks.
 
-Definitions are capped at 500 words. Checklists and practical guidance sit outside that limit. **Core** means foundational to this track, not mastery of every operating system or language implementation.
+**Core** means foundational to this track, not mastery of every operating system or language implementation.
 
 ## Topics
 

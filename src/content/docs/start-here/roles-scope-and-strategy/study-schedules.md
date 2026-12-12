@@ -13,7 +13,7 @@ Mix activities. Reading builds conceptual understanding, but practice builds the
 
 Spaced repetition improves retention. Reviewing material at increasing intervals helps you remember it with less total effort than cramming. Gwern Branwen’s essay explains the research and how to apply it. For interview preparation, revisit problems you failed after a few days, and then again after a few weeks, without looking at the answer.
 
-Plan for a long and a short version. A longer schedule, such as the reference 20-week plan on the Preparation paths page, suits steady growth. A four-week triage version suits an interview that is near. Review your hours and results each week and adjust.
+Plan for a long and a short version. A longer schedule, such as the reference 20-week plan on the Tracks page, suits steady growth. A four-week triage version suits an interview that is near. Review your hours and results each week and adjust.
 
 ## Why it matters
 
