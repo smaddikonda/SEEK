@@ -1,76 +1,114 @@
 ---
 title: "Delivery, testing, and platform engineering"
-description: "Shipping changes safely and building the platform others build on."
+description: "Build trustworthy artifacts, test useful behavior, deliver safely, and operate developer platforms."
 sidebar:
   order: 5
 ---
 
-Shipping changes safely and building the platform others build on.
+This track follows software from declared build inputs through tests, deployment, connectivity, and the platform experience that supports its teams. It covers **38 topics in four areas**.
 
-:::note[Status]
-Concept inventory only. Priority, depth, resources, practice prompts, and readiness checks are added per topic during curation.
-:::
-
-## Concept inventory
-
-Aim for conceptual familiarity across these areas, then choose hands-on depth according to your role. Operating a production cluster or mesh is a specialist responsibility, not a prerequisite for understanding its purpose.
-
-### Build and package
-
-- [ ] Reproducible builds and dependency management
-- [ ] Containerization: containers versus virtual machines
-- [ ] Docker: images, containers, Dockerfiles, and build contexts
-- [ ] Image layers, caching, multi-stage builds, tags, and digests
-- [ ] OCI image/runtime concepts and container registries
-- [ ] Isolation: namespaces, cgroups, and the shared kernel
-- [ ] Container networking, ports, volumes, and persistent data
-- [ ] Resource limits, process lifecycle, signals, and graceful shutdown
-- [ ] Rootless/non-root execution, least privilege, image scanning, and supply-chain controls
-- [ ] Environment consistency and local multi-service development
-
-### Deploy and orchestrate
-
-- [ ] CI/CD and infrastructure as code
-- [ ] Test pyramids and alternatives
-- [ ] Unit, integration, contract, and end-to-end testing
-- [ ] Deterministic testing
-- [ ] Feature flags, deployment strategies, rollback, and database compatibility
-- [ ] Orchestration: desired state, reconciliation, scheduling, and recovery
-- [ ] Kubernetes: control plane, worker nodes, pods, and controllers
-- [ ] Deployments, ReplicaSets, StatefulSets, DaemonSets, Jobs, and CronJobs
-- [ ] Configuration management, ConfigMaps, Secrets, and access controls
-- [ ] Resource requests/limits, quotas, placement, affinity, and disruption budgets
-- [ ] Startup, readiness, and liveness probes
-- [ ] Autoscaling, rollout, rollback, and safe termination
-- [ ] Persistent volumes, storage classes, and stateful workload tradeoffs
-- [ ] Multi-tenancy, namespaces, RBAC, and workload isolation
-
-### Service connectivity
-
-- [ ] Service discovery, Kubernetes Services, DNS, ingress, and gateways
-- [ ] Load balancing and network policies
-- [ ] Service mesh: purpose, applicability, and operational costs
-- [ ] Control plane versus data plane
-- [ ] Sidecar and sidecarless/ambient approaches
-- [ ] Workload identity, mutual TLS, and certificate lifecycle
-- [ ] Traffic splitting, routing policies, retries, timeouts, and retry amplification
-- [ ] Dependency isolation, telemetry, and debugging cross-service failures
-- [ ] Choosing between application libraries, gateways, and a mesh
-
-### Developer platforms
-
-- [ ] Developer experience, self-service workflows, and paved paths
-- [ ] Templates, platform APIs, and policy enforcement
-- [ ] Platform adoption, documentation, and feedback loops
-- [ ] Ownership boundaries and support responsibilities
-- [ ] Build-versus-buy decisions and platform operating cost
-
-For failure-handling mechanisms, see [Distributed systems](/technical-foundations/distributed-systems/). For rollout and incident outcomes, see [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/). Apply platform choices in [system design](/designing-and-operating-systems/high-level-system-design/); the [reading lists](/further-reading/) include cluster-management papers and production case studies.
+Aim for conceptual familiarity across the track, then choose implementation depth according to your role. Understanding why orchestration or a mesh exists does not require operating a production cluster. Each topic includes a definition, checklist, learning links, three practice scenarios, and an observable readiness check.
 
 ## Topic pages
 
-_Not yet written. See the [pilot plan](/start-here/build-plan/)._
+### Build and package
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) | Declared inputs, toolchain/platform identity, lockfiles, and transitive dependencies | Apply | Core |
+| [Containers versus virtual machines](/designing-and-operating-systems/delivery-testing-and-platform/containers-versus-vms/) | Processes/shared kernel versus guest kernels/hypervisors | Explain | Core |
+| [Docker images, containers, Dockerfiles, and build contexts](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/) | Image/container/build context/Dockerfile and registry roles | Implement | Core |
+| [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) | Layers, manifests/indexes, configuration, tags, digests, and platforms | Implement | Core |
+| [OCI image/runtime concepts and container registries](/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/) | OCI image/runtime/distribution scopes and runtime interoperability | Apply | Role-dependent |
+| [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/) | Namespace types, resource views, user mapping, and host integration | Apply | Role-dependent |
+| [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) | Listen address, container/host ports, publishing, bridges, and DNS | Implement | Core |
+| [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) | Entrypoint/PID 1, exec versus shell wrappers, signals, and child reaping | Implement | Core |
+| [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) | Rootless daemon/runtime versus non-root application identity | Apply | Core |
+| [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/) | Declared services, networks, volumes, configuration, versions, and seed data | Implement | Core |
+
+### Deploy and orchestrate
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) | Integration/delivery/deployment distinctions; stages, gates, and feedback | Implement | Core |
+| [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/) | Risk/invariant-based selection; pyramid and alternative portfolios | Defend | Core |
+| [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) | Scope and evidence of unit/integration/contract/end-to-end tests | Implement | Core |
+| [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) | Controlled clocks, randomness/seeds, locale, environment, and input data | Implement | Core |
+| [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) | Deployment versus release; flags, cohorts, access, and retirement | Defend | Core |
+| [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) | Desired/observed state, reconciliation loops, idempotence, and convergence | Explain | Core |
+| [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) | API server, state store, scheduler, controller manager, and node agents | Apply | Role-dependent |
+| [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) | Deployment/ReplicaSet ownership and replaceable replicas | Apply | Role-dependent |
+| [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) | ConfigMaps/Secrets, encoding versus encryption, and identity/RBAC access | Implement | Core |
+| [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) | Requests versus limits; CPU/memory behavior and scheduler accounting | Apply | Role-dependent |
+| [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) | Startup/readiness/liveness responsibilities and interactions | Implement | Core |
+| [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) | Horizontal/vertical/node scaling concepts; signals, delays, limits, and stabilization | Defend | Role-dependent |
+| [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) | Volumes/PVCs/storage classes/provisioners; binding and lifecycle | Defend | Role-dependent |
+| [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) | Namespace scope, API/RBAC identity, service accounts, and effective permissions | Defend | Role-dependent |
+
+### Service connectivity
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/) | Service discovery, DNS, Services, EndpointSlices, and changing endpoints | Apply | Core |
+| [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) | Endpoint eligibility, distribution scope, connection reuse, and traffic skew | Apply | Role-dependent |
+| [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) | Identity, encryption, routing, telemetry, policy, and their scopes | Explain | Core |
+| [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) | Configuration/identity/topology authority versus live execution | Apply | Core |
+| [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/) | Per-workload versus shared/node data-plane components | Apply | Role-dependent |
+| [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) | Workload identifiers, trust domains, issuers, attestation, and bootstrap | Apply | Role-dependent |
+| [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) | Routing/splitting, cohorts, affinity, weights, and propagation | Defend | Core |
+| [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) | Application/proxy/node/network/dependency evidence and operation correlation | Implement | Core |
+| [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) | North-south versus east-west paths; library/gateway/mesh responsibilities | Defend | Core |
+
+### Developer platforms
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) | Developer journeys, user research, friction, cognitive load, and useful outcomes | Defend | Core |
+| [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) | Scaffolding versus managed lifecycle; API contracts, versions, and status | Implement | Role-dependent |
+| [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) | User segments, discovery, onboarding, examples, and task-oriented documentation | Apply | Core |
+| [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/) | Platform/product/consumer responsibilities and supported contracts | Defend | Core |
+| [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) | Requirements and alternatives: build, open source, managed, or simpler workflow | Defend | Core |
+
+
+Core identifies foundations for this track; role-dependent topics need deeper hands-on study when the platform is part of your work. The [topic format](/start-here/topic-format/) explains depth and priority labels.
+
+## Suggested routes
+
+- **Package a small service:** [Containers versus virtual machines](/designing-and-operating-systems/delivery-testing-and-platform/containers-versus-vms/) → [Docker images, containers, Dockerfiles, and build contexts](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/) → [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) → [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) → [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) → [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) → [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/). Include [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) and understand the limits of [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/).
+- **Establish reliable delivery evidence:** [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/) → [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) → [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) → [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) → [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/). Know which artifact was validated and what each test actually proves.
+- **Learn orchestration at the needed depth:** [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) → [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) → [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) → [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) → [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) → [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) → [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/). Add [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) and [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) for relevant workloads.
+- **Reason about connectivity:** [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/) → [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) → [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) → [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) → [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/) → [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) → [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) → [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) → [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/).
+- **Treat platforms as products:** [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) → [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) → [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) → [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/) → [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/). Validate developer outcomes and total lifecycle cost.
+
+These are study sequences, not enforced prerequisites. Use each topic's prerequisites and related links to revisit foundations.
+
+## Practice approach
+
+Start with a small service, a real disposable dependency, and one background worker. Build an identified artifact; create a repeatable local environment; test a business invariant, dependency contract, and critical journey; then stage a compatible release with observable stop conditions.
+
+For platform-focused practice, use a disposable cluster or simulation to inspect reconciliation, routing, permissions, resource pressure, probes, termination, and recovery. Test one changed or failed boundary at a time. Keep production credentials and real customer effects out of the exercise.
+
+Retain a build-input record, artifact digest, test portfolio, pipeline sketch, rollout plan, connectivity trace, policy test, ownership matrix, and platform decision record as evidence.
+
+## Learning resources
+
+Resources favor Docker, OCI, Kubernetes, Istio, SPIFFE, DORA, CNCF, testing-tool documentation, and original engineering guidance. YouTube lessons from TechWorld with Nana and ByteByteGo provide visual introductions; older videos are paired with current documentation for supported APIs, security defaults, and commands.
+
+Product examples illustrate contracts and tradeoffs rather than prescribe one stack. The [resource catalog](/start-here/resource-catalog/) records prerequisites, scope, format, and suggested study time.
 
 ## Track readiness
 
-_To be defined: observable evidence that a reader has covered this track._
+- [ ] Identify build inputs and trace a promoted artifact through validation and release.
+- [ ] Explain container/VM boundaries, image identity, runtime authority, networking, storage, and graceful lifecycle.
+- [ ] Build a representative local workflow while stating its production-equivalence limits.
+- [ ] Defend a risk-based test portfolio and reproduce failures without uncontrolled time, state, or randomness.
+- [ ] Deliver compatible code, configuration, infrastructure, and schema changes with rollout and recovery evidence.
+- [ ] Explain reconciliation, controllers, scheduling, probes, and what orchestration cannot guarantee about business state.
+- [ ] For platform work, verify resource, storage, access, tenancy, and disruption policy under change and failure.
+- [ ] Trace a service request through discovery, routing, identity, policy, and telemetry.
+- [ ] Coordinate retry/deadline behavior and compare libraries, gateways, and mesh options.
+- [ ] Demonstrate developer value, ongoing API/policy support, clear ownership, and an affordable build/buy/exit plan.
+
+## Connected tracks
+
+[System design](/designing-and-operating-systems/high-level-system-design/) establishes architecture and migration tradeoffs. [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) supplies capacity, incident, and recovery practices. [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) covers identities, supply chains, secrets, and tenant boundaries. [Distributed systems](/technical-foundations/distributed-systems/) explains delivery and coordination guarantees. [Further reading](/further-reading/) includes cluster-management papers and production case studies.

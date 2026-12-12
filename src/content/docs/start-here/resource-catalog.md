@@ -2148,7 +2148,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Remote calls and latency distributions |
 | Good for | Timeout selection, retry amplification, idempotency, and jitter. |
 | Scope | Production reasoning with AWS examples; choose values from your own latency and failure evidence. |
-| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) |
+| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [Partial failure](/technical-foundations/distributed-systems/partial-failure/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) · [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="net-grpc-deadlines-doc"></a>
@@ -4273,7 +4273,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Workload capacity and cloud resource types |
 | Good for | Cost analysis. |
 | Scope | Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. |
-| Topics | [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/) · [Cost attribution](/designing-and-operating-systems/performance-and-efficiency/cost-attribution/) · [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/) |
+| Topics | [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/) · [Cost attribution](/designing-and-operating-systems/performance-and-efficiency/cost-attribution/) · [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-evolution"></a>
@@ -4324,7 +4324,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Service metrics and deployment behavior |
 | Good for | Migration planning; Mitigation. |
 | Scope | Study staged exposure, comparison signals, and release decisions; rollback safety also depends on state and schema compatibility. |
-| Topics | [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/) |
+| Topics | [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/) · [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-adr"></a>
@@ -4341,7 +4341,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Architecture tradeoffs |
 | Good for | Tradeoff communication. |
 | Scope | Original short decision-record guidance; capture context, alternatives, consequences, and evolving status. |
-| Topics | [Tradeoff communication](/designing-and-operating-systems/high-level-system-design/tradeoff-communication/) |
+| Topics | [Tradeoff communication](/designing-and-operating-systems/high-level-system-design/tradeoff-communication/) · [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-c4"></a>
@@ -4460,7 +4460,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Application requests and diagnostic evidence |
 | Good for | Observability. |
 | Scope | Study observability concepts and signal roles; instrumentation must still be designed around concrete questions. |
-| Topics | [Observability](/designing-and-operating-systems/reliability-and-operations/observability/) |
+| Topics | [Observability](/designing-and-operating-systems/reliability-and-operations/observability/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-sre-monitoring"></a>
@@ -4630,7 +4630,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | System behavior, telemetry, and debugging |
 | Good for | Root-cause analysis. |
 | Scope | Study hypothesis-driven diagnosis and evidence; distinguish correlated changes from established causes. |
-| Topics | [Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/) |
+| Topics | [Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-postmortem-culture"></a>
@@ -4698,7 +4698,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Resource pools and service dependencies |
 | Good for | Bulkheads. |
 | Scope | Study resource isolation, containment, and utilization tradeoffs; verify shared downstream limits. |
-| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/) |
+| Topics | [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-cells"></a>
@@ -4800,7 +4800,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Service ownership and production readiness |
 | Good for | Operational ownership. |
 | Scope | Study responsibility, readiness, collaboration, and engagement boundaries; no specific organization structure is required. |
-| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) |
+| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) · [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="hro-toil"></a>
@@ -4817,7 +4817,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Operational workflows and on-call work |
 | Good for | Operational ownership. |
 | Scope | Study identifying recurring operational work and removing it safely; automation needs bounds, evidence, and ownership. |
-| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) |
+| Topics | [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/) · [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="pse-latency-video"></a>
@@ -5497,7 +5497,7 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Prerequisites | Build pipelines and artifact promotion |
 | Good for | Dependency and supply-chain risks. |
 | Scope | Study source/build tracks, provenance, assurance levels, and verification policy in the current specification; provenance alone is not a safety verdict. |
-| Topics | [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) |
+| Topics | [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) · [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) |
 | Last reviewed | December 12, 2026 |
 
 <a id="pse-ssdf"></a>
@@ -5651,4 +5651,1092 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Good for | Security incident considerations. |
 | Scope | Study cybersecurity response within risk management and clean recovery; adapt roles, evidence, and notification decisions to context. |
 | Topics | [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-reproducible"></a>
+
+## Reproducible Builds: Definitions
+
+[Open resource](https://reproducible-builds.org/docs/definition/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Build inputs and artifact identity |
+| Good for | Reproducible builds and dependency management. |
+| Scope | Study reproducibility and declared inputs; repeatable output is distinct from trusted provenance. |
+| Topics | [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-containers"></a>
+
+## Docker: What is a container?
+
+[Open resource](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Processes and operating systems |
+| Good for | Containers versus virtual machines. |
+| Scope | Study processes, images, and VM differences; portability and isolation still depend on platform and configuration. |
+| Topics | [Containers versus virtual machines](/designing-and-operating-systems/delivery-testing-and-platform/containers-versus-vms/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-video"></a>
+
+## TechWorld with Nana: Docker Tutorial for Beginners
+
+[Open resource](https://www.youtube.com/watch?v=3c-iBn73dDE)
+
+| Field | Details |
+|---|---|
+| Type | YouTube course |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 45–90 min for selected chapters; full course is longer (editorial estimate) |
+| Prerequisites | Basic applications and command-line use |
+| Good for | Containers versus virtual machines; Docker images, containers, Dockerfiles, and build contexts. |
+| Scope | Select image, container, build, networking, and storage chapters; this older course requires current documentation for commands and security defaults. |
+| Topics | [Containers versus virtual machines](/designing-and-operating-systems/delivery-testing-and-platform/containers-versus-vms/) · [Docker images, containers, Dockerfiles, and build contexts](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-build"></a>
+
+## Docker: Build overview
+
+[Open resource](https://docs.docker.com/build/concepts/overview/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Images and containers |
+| Good for | Docker images, containers, Dockerfiles, and build contexts. |
+| Scope | Study Dockerfile, context, builder, and artifact responsibilities; follow linked context and Dockerfile references. |
+| Topics | [Docker images, containers, Dockerfiles, and build contexts](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-cache"></a>
+
+## Docker: Build cache
+
+[Open resource](https://docs.docker.com/build/cache/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Docker builds and lockfiles |
+| Good for | Image layers, caching, multi-stage builds, tags, and digests. |
+| Scope | Study cache reuse, invalidation, ordering, and mounts; cache hits do not prove dependency freshness or trust. |
+| Topics | [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-multistage"></a>
+
+## Docker: Multi-stage builds
+
+[Open resource](https://docs.docker.com/build/building/multi-stage/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Dockerfiles and images |
+| Good for | Image layers, caching, multi-stage builds, tags, and digests. |
+| Scope | Study build/runtime separation and copying artifacts between stages; verify required runtime libraries and permissions. |
+| Topics | [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-oci-image"></a>
+
+## OCI: Image Format Specification
+
+[Open resource](https://github.com/opencontainers/image-spec)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Image content and digests |
+| Good for | Image layers, caching, multi-stage builds, tags, and digests. |
+| Scope | Select image configuration, manifests, indexes, and layers; a format specification is not a full runtime or trust policy. |
+| Topics | [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-oci"></a>
+
+## Open Container Initiative: Specifications
+
+[Open resource](https://opencontainers.org/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Containers and artifact distribution |
+| Good for | OCI image/runtime concepts and container registries. |
+| Scope | Compare image, runtime, and distribution responsibilities through linked specifications. |
+| Topics | [OCI image/runtime concepts and container registries](/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-registry"></a>
+
+## CNCF Distribution: Documentation
+
+[Open resource](https://distribution.github.io/distribution/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Images, manifests, and network access |
+| Good for | OCI image/runtime concepts and container registries. |
+| Scope | Study registry operation and distribution interfaces; authentication, retention, availability, and promotion need explicit policy. |
+| Topics | [OCI image/runtime concepts and container registries](/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-namespaces"></a>
+
+## Linux man-pages: namespaces(7)
+
+[Open resource](https://man7.org/linux/man-pages/man7/namespaces.7.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Linux processes and permissions |
+| Good for | Namespaces, cgroups, and the shared kernel. |
+| Scope | Study namespace-scoped views and types; namespace isolation is not an independent guest kernel. |
+| Topics | [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-cgroups"></a>
+
+## Linux man-pages: cgroups(7)
+
+[Open resource](https://man7.org/linux/man-pages/man7/cgroups.7.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | CPU, memory, and processes |
+| Good for | Namespaces, cgroups, and the shared kernel. |
+| Scope | Study resource organization, accounting, and control; behavior depends on hierarchy, kernel, and runtime configuration. |
+| Topics | [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-security"></a>
+
+## Docker Engine: Security
+
+[Open resource](https://docs.docker.com/engine/security/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Container isolation and least privilege |
+| Good for | Namespaces, cgroups, and the shared kernel; Rootless execution and container supply-chain controls. |
+| Scope | Study kernel isolation, capabilities, daemon authority, and security profiles; verify effective deployed settings. |
+| Topics | [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-network"></a>
+
+## Docker: Container networking
+
+[Open resource](https://docs.docker.com/engine/network/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | TCP/IP, DNS, and containers |
+| Good for | Container networking, ports, volumes, and persistent data. |
+| Scope | Study networks, reachability, ports, and DNS; runtime networking differs from Kubernetes service routing. |
+| Topics | [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-storage"></a>
+
+## Docker: Storage
+
+[Open resource](https://docs.docker.com/engine/storage/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Files, ownership, and container lifecycle |
+| Good for | Container networking, ports, volumes, and persistent data. |
+| Scope | Compare writable layers, volumes, bind mounts, and lifecycle; persistence is distinct from backup. |
+| Topics | [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-docker-init"></a>
+
+## Docker: Run multiple processes in a container
+
+[Open resource](https://docs.docker.com/engine/containers/multi-service_container/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Processes and signals |
+| Good for | Resource limits, signals, and graceful shutdown. |
+| Scope | Study entrypoints, signal delivery, init behavior, and child reaping; prefer a deliberate process model over an unmanaged supervisor. |
+| Topics | [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-pod-lifecycle"></a>
+
+## Kubernetes: Pod Lifecycle
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Containers and Pod responsibilities |
+| Good for | Resource limits, signals, and graceful shutdown; Autoscaling, rollout, rollback, and safe termination. |
+| Scope | Study phases, conditions, restart, termination, and grace behavior; application durability remains a separate concern. |
+| Topics | [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) · [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-rootless"></a>
+
+## Docker: Rootless mode
+
+[Open resource](https://docs.docker.com/engine/security/rootless/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Linux user namespaces and runtime identity |
+| Good for | Rootless execution and container supply-chain controls. |
+| Scope | Study rootless runtime operation, prerequisites, and limitations; distinguish it from merely setting a non-root application user. |
+| Topics | [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-compose"></a>
+
+## Docker Compose: Introduction
+
+[Open resource](https://docs.docker.com/compose/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Container images and local dependencies |
+| Good for | Environment consistency and local multi-service development. |
+| Scope | Study multi-service declarations, configuration, networking, and lifecycle; local composition is not proof of production equivalence. |
+| Topics | [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-dora-ci"></a>
+
+## DORA: Continuous integration
+
+[Open resource](https://dora.dev/capabilities/continuous-integration/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Version control and automated testing |
+| Good for | CI/CD and infrastructure as code. |
+| Scope | Study small integration steps and fast reliable feedback; adapt workflow thresholds to risk and evidence. |
+| Topics | [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-iac"></a>
+
+## HashiCorp: Introduction to Terraform
+
+[Open resource](https://developer.hashicorp.com/terraform/intro)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Infrastructure resources and desired state |
+| Good for | CI/CD and infrastructure as code. |
+| Scope | A concrete IaC model for declared resources, plans, providers, and state; tool syntax does not eliminate drift or destructive transitions. |
+| Topics | [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-cicd-video"></a>
+
+## ByteByteGo: CI/CD In 5 Minutes
+
+[Open resource](https://www.youtube.com/watch?v=42UP1fxi2SY)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min including notes (editorial estimate) |
+| Prerequisites | Source changes and deployment basics |
+| Good for | CI/CD and infrastructure as code. |
+| Scope | A visual introduction to integration and delivery; implementation still needs trusted artifacts, identities, tests, and safe transitions. |
+| Topics | [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-swe-testing"></a>
+
+## Software Engineering at Google: Testing Overview
+
+[Open resource](https://abseil.io/resources/swe-book/html/ch11.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Basic automated tests |
+| Good for | Test pyramids and alternatives; Unit, integration, contract, and end-to-end testing; Deterministic testing. |
+| Scope | Study test scope, confidence, scale, determinism, and tradeoffs; focus on useful behavioral evidence rather than test-count targets. |
+| Topics | [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/) · [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) · [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-pyramid"></a>
+
+## Martin Fowler: Test Pyramid
+
+[Open resource](https://martinfowler.com/bliki/TestPyramid.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Unit and broad-scope tests |
+| Good for | Test pyramids and alternatives. |
+| Scope | Original heuristic for balancing test cost and feedback; the shape is guidance rather than a universal numeric ratio. |
+| Topics | [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-pact"></a>
+
+## Pact: Documentation
+
+[Open resource](https://docs.pact.io/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | APIs and independently deployed consumers |
+| Good for | Unit, integration, contract, and end-to-end testing. |
+| Scope | Study consumer/provider contracts and verification; schema compatibility alone does not establish business semantics. |
+| Topics | [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-playwright"></a>
+
+## Playwright: Best Practices
+
+[Open resource](https://playwright.dev/docs/best-practices)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Browser behavior and test assertions |
+| Good for | Unit, integration, contract, and end-to-end testing. |
+| Scope | Study resilient browser tests, isolation, web-first assertions, and diagnostics; choose critical journeys deliberately. |
+| Topics | [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-playwright-isolation"></a>
+
+## Playwright: Isolation
+
+[Open resource](https://playwright.dev/docs/browser-contexts)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Browser sessions and parallel tests |
+| Good for | Deterministic testing. |
+| Scope | A concrete example of isolated browser state; database and external effects still need separate control. |
+| Topics | [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-flags"></a>
+
+## Martin Fowler: Feature Toggles
+
+[Open resource](https://martinfowler.com/articles/feature-toggles.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Application configuration and releases |
+| Good for | Feature flags, deployment strategies, and compatibility. |
+| Scope | Study flag categories, lifecycle, testing, and complexity; access, defaults, propagation, and cleanup need ownership. |
+| Topics | [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-db-evolution"></a>
+
+## Martin Fowler: Evolutionary Database Design
+
+[Open resource](https://martinfowler.com/articles/evodb.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | SQL schemas and deployment compatibility |
+| Good for | Feature flags, deployment strategies, and compatibility. |
+| Scope | Study staged schema and application change with migrations and compatibility; test actual engine lock and rewrite behavior separately. |
+| Topics | [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-controllers"></a>
+
+## Kubernetes: Controllers
+
+[Open resource](https://kubernetes.io/docs/concepts/architecture/controller/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Declarative resources and processes |
+| Good for | Orchestration: desired state and reconciliation. |
+| Scope | Study desired state, observed state, control loops, and ownership; convergence can fail or be delayed. |
+| Topics | [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-video"></a>
+
+## ByteByteGo: Kubernetes Explained in 6 Minutes
+
+[Open resource](https://www.youtube.com/watch?v=TlHvYWVUZyc)
+
+| Field | Details |
+|---|---|
+| Type | YouTube lesson |
+| Cost | Free to read or watch; may include ads or promotions |
+| Suggested scope / length | 10–25 min including notes (editorial estimate) |
+| Prerequisites | Containers and service deployment |
+| Good for | Orchestration: desired state and reconciliation; Kubernetes control plane, nodes, pods, and controllers. |
+| Scope | A visual architecture refresher; use current official docs for APIs, runtime integration, and supported features. |
+| Topics | [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) · [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-components"></a>
+
+## Kubernetes: Components
+
+[Open resource](https://kubernetes.io/docs/concepts/overview/components/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Distributed systems and containers |
+| Good for | Kubernetes control plane, nodes, pods, and controllers; Control plane versus data plane. |
+| Scope | Study control-plane and node responsibilities; managed services and plugins change operating boundaries. |
+| Topics | [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) · [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-pods"></a>
+
+## Kubernetes: Pods
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/pods/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Container lifecycle and networking |
+| Good for | Kubernetes control plane, nodes, pods, and controllers. |
+| Scope | Study shared context, scheduling unit, and replacement; Pods are not persistent virtual machines. |
+| Topics | [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-workloads"></a>
+
+## Kubernetes: Workloads
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Pods and controllers |
+| Good for | Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs. |
+| Scope | Compare controllers for replaceable, stateful, node-wide, and finite work; application guarantees remain explicit. |
+| Topics | [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-jobs"></a>
+
+## Kubernetes: Jobs
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/controllers/job/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Finite work and idempotency |
+| Good for | Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs. |
+| Scope | Study completion, parallelism, retries, and related CronJob scheduling; business effects must tolerate repeats and delays. |
+| Topics | [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-config"></a>
+
+## Kubernetes: ConfigMaps
+
+[Open resource](https://kubernetes.io/docs/concepts/configuration/configmap/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Application configuration |
+| Good for | Configuration, ConfigMaps, Secrets, and access controls. |
+| Scope | Study configuration delivery and update behavior; environment and mounted data do not refresh identically. |
+| Topics | [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-secrets"></a>
+
+## Kubernetes: Secrets
+
+[Open resource](https://kubernetes.io/docs/concepts/configuration/secret/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Secrets and workload identity |
+| Good for | Configuration, ConfigMaps, Secrets, and access controls. |
+| Scope | Study delivery, access, and protection; encoding is not encryption and effective protection depends on cluster configuration. |
+| Topics | [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-config-design"></a>
+
+## Google SRE Workbook: Configuration Design and Best Practices
+
+[Open resource](https://sre.google/workbook/configuration-design/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service operation and rollout |
+| Good for | Configuration, ConfigMaps, Secrets, and access controls. |
+| Scope | Study configuration interfaces, validation, change safety, and ownership; treat configuration as a release surface. |
+| Topics | [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-resources"></a>
+
+## Kubernetes: Resource Management for Pods and Containers
+
+[Open resource](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | CPU/memory pressure and scheduling |
+| Good for | Requests, limits, quotas, placement, and disruption budgets. |
+| Scope | Study requests, limits, scheduling, and enforcement; behavior depends on resource type and runtime. |
+| Topics | [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-disruptions"></a>
+
+## Kubernetes: Disruptions
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Replicas, maintenance, and availability |
+| Good for | Requests, limits, quotas, placement, and disruption budgets. |
+| Scope | Study voluntary/involuntary disruption and budget limits; a budget cannot supply spare capacity or prevent every outage. |
+| Topics | [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-placement"></a>
+
+## Kubernetes: Assigning Pods to Nodes
+
+[Open resource](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Nodes, resources, and failure domains |
+| Good for | Requests, limits, quotas, placement, and disruption budgets. |
+| Scope | Study selectors, affinity, topology, and related scheduling constraints; verify recovery remains schedulable. |
+| Topics | [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-probes"></a>
+
+## Kubernetes: Configure Liveness, Readiness and Startup Probes
+
+[Open resource](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Application lifecycle and traffic admission |
+| Good for | Startup, readiness, and liveness probes. |
+| Scope | Study distinct probe behaviors and implementation options; test initialization, overload, and dependency failure. |
+| Topics | [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-hpa"></a>
+
+## Kubernetes: Horizontal Pod Autoscaling
+
+[Open resource](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Metrics, Pods, and capacity |
+| Good for | Autoscaling, rollout, rollback, and safe termination. |
+| Scope | Study control-loop signals, metrics, scaling behavior, and limits; scaling delay and shared destinations still constrain recovery. |
+| Topics | [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-deployments"></a>
+
+## Kubernetes: Deployments
+
+[Open resource](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Replica controllers and version transitions |
+| Good for | Autoscaling, rollout, rollback, and safe termination. |
+| Scope | Study rollout and rollback, revisions, surge, and availability; database and external effects remain outside workload rollback. |
+| Topics | [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-persistent-volumes"></a>
+
+## Kubernetes: Persistent Volumes
+
+[Open resource](https://kubernetes.io/docs/concepts/storage/persistent-volumes/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Storage and stateful workloads |
+| Good for | Persistent volumes and stateful workload tradeoffs. |
+| Scope | Study claims, binding, access modes, reclaim, and lifecycle; persistent storage does not provide application-consistent backup. |
+| Topics | [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-storage-classes"></a>
+
+## Kubernetes: Storage Classes
+
+[Open resource](https://kubernetes.io/docs/concepts/storage/storage-classes/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Volumes, topology, and storage operations |
+| Good for | Persistent volumes and stateful workload tradeoffs. |
+| Scope | Study provisioners, binding, reclaim, and topology options; behavior is provider-specific. |
+| Topics | [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-k8s-tenancy"></a>
+
+## Kubernetes: Multi-tenancy
+
+[Open resource](https://kubernetes.io/docs/concepts/security/multi-tenancy/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Tenant identity and resource boundaries |
+| Good for | Namespaces, RBAC, and workload isolation. |
+| Scope | Study isolation models, namespace/cluster boundaries, and trust assumptions; no single namespace control establishes complete isolation. |
+| Topics | [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-rbac"></a>
+
+## Kubernetes: RBAC
+
+[Open resource](https://kubernetes.io/docs/reference/access-authn-authz/rbac/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Identity and authorization |
+| Good for | Namespaces, RBAC, and workload isolation. |
+| Scope | Study role/binding scope, service identities, and privilege implications; test effective authority and escalation paths. |
+| Topics | [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-pod-security"></a>
+
+## Kubernetes: Pod Security Standards
+
+[Open resource](https://kubernetes.io/docs/concepts/security/pod-security-standards/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Container privilege and admission |
+| Good for | Namespaces, RBAC, and workload isolation. |
+| Scope | Study runtime security profiles and restricted capabilities; enforcement and version policy require deliberate configuration. |
+| Topics | [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-services"></a>
+
+## Kubernetes: Service
+
+[Open resource](https://kubernetes.io/docs/concepts/services-networking/service/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Networking, Pods, and discovery |
+| Good for | Service discovery, Services, DNS, ingress, and gateways; Load balancing and network policies. |
+| Scope | Study logical endpoints, types, selectors, and routing responsibilities; implementation and connection reuse affect observed behavior. |
+| Topics | [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/) · [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-gateway"></a>
+
+## Kubernetes: Gateway API
+
+[Open resource](https://kubernetes.io/docs/concepts/services-networking/gateway/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Services, ingress, routing, and TLS |
+| Good for | Service discovery, Services, DNS, ingress, and gateways. |
+| Scope | Study role-oriented routing resources and controller support; installing an API does not supply every implementation component. |
+| Topics | [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-network-policy"></a>
+
+## Kubernetes: Network Policies
+
+[Open resource](https://kubernetes.io/docs/concepts/services-networking/network-policies/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Network connections and namespaces |
+| Good for | Load balancing and network policies. |
+| Scope | Study additive ingress/egress policy, selectors, and implementation requirements; transport reachability is not application authorization. |
+| Topics | [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-mesh-concepts"></a>
+
+## Istio: What is a service mesh?
+
+[Open resource](https://istio.io/latest/about/service-mesh/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Proxies, TLS, and services |
+| Good for | Service mesh purpose and operational costs; Choosing libraries, gateways, or a mesh. |
+| Scope | Study communication capabilities and operating responsibilities through one implementation; evaluate applicability against simpler alternatives. |
+| Topics | [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) · [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-mesh-modes"></a>
+
+## Istio: Data Plane Modes
+
+[Open resource](https://istio.io/latest/docs/overview/dataplane-modes/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Mesh control/data responsibilities |
+| Good for | Service mesh purpose and operational costs; Sidecar and sidecarless or ambient approaches. |
+| Scope | Compare sidecar and ambient placement and capabilities; verify support and behavior for the selected version. |
+| Topics | [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) · [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-mesh-architecture"></a>
+
+## Istio: Architecture
+
+[Open resource](https://istio.io/latest/docs/ops/deployment/architecture/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Service mesh and proxies |
+| Good for | Control plane versus data plane. |
+| Scope | Study control and data components and configuration flow; identify what continues or becomes stale during control-plane failure. |
+| Topics | [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-ambient"></a>
+
+## Istio: Ambient data plane
+
+[Open resource](https://istio.io/latest/docs/ambient/architecture/data-plane/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Mesh identity and data-plane modes |
+| Good for | Sidecar and sidecarless or ambient approaches. |
+| Scope | Study node-level transport and waypoint processing boundaries; sidecarless does not mean proxyless or universally equivalent. |
+| Topics | [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-spiffe"></a>
+
+## SPIFFE: Overview
+
+[Open resource](https://spiffe.io/docs/latest/spiffe-about/overview/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | TLS and workload identity |
+| Good for | Workload identity, mutual TLS, and certificate lifecycle. |
+| Scope | Study workload identity, trust domains, and identity documents; identity authentication still needs authorization policy. |
+| Topics | [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-mesh-security"></a>
+
+## Istio: Security
+
+[Open resource](https://istio.io/latest/docs/concepts/security/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | mTLS and authorization |
+| Good for | Workload identity, mutual TLS, and certificate lifecycle. |
+| Scope | Study identity, peer authentication, authorization, and certificate lifecycle; verify gateways and mixed-mode boundaries. |
+| Topics | [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-mesh-traffic"></a>
+
+## Istio: Traffic Management
+
+[Open resource](https://istio.io/latest/docs/concepts/traffic-management/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | HTTP/RPC and distributed failures |
+| Good for | Traffic splitting, routing, retries, and timeouts. |
+| Scope | Study routes, traffic splitting, retries, and timeouts; coordinate end-to-end budgets and business semantics. |
+| Topics | [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-api-gateway"></a>
+
+## Microsoft: API gateways
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | HTTP, routing, and service boundaries |
+| Good for | Choosing libraries, gateways, or a mesh. |
+| Scope | Study entry-point responsibilities and tradeoffs; gateways do not replace every east-west or application control. |
+| Topics | [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-platform-whitepaper"></a>
+
+## CNCF: Platforms White Paper
+
+[Open resource](https://tag-app-delivery.cncf.io/whitepapers/platforms/)
+
+| Field | Details |
+|---|---|
+| Type | Technical white paper |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Developer workflows and shared infrastructure |
+| Good for | Developer experience, self-service, and paved paths; Platform adoption, documentation, and feedback; Build-versus-buy and platform operating cost. |
+| Scope | Study platforms as products, users, capabilities, and operating considerations; adopt according to demonstrated needs. |
+| Topics | [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-dora-platform"></a>
+
+## DORA: Platform engineering
+
+[Open resource](https://dora.dev/capabilities/platform-engineering/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Developer outcomes and platform ownership |
+| Good for | Developer experience, self-service, and paved paths. |
+| Scope | Study user-centered platform capabilities and research context; observed associations are not universal causal guarantees. |
+| Topics | [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-crossplane"></a>
+
+## Crossplane: Compositions
+
+[Open resource](https://docs.crossplane.io/latest/composition/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Declarative APIs, controllers, and infrastructure |
+| Good for | Templates, platform APIs, and policy enforcement. |
+| Scope | A concrete model for platform APIs and resource composition; production use needs version, policy, ownership, and provider review. |
+| Topics | [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-opa"></a>
+
+## Open Policy Agent: Policy Language
+
+[Open resource](https://www.openpolicyagent.org/docs/policy-language)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Authorization and structured data |
+| Good for | Templates, platform APIs, and policy enforcement. |
+| Scope | Study explicit policy inputs, rules, decisions, and tests; enforcement point and trustworthy context remain separate responsibilities. |
+| Topics | [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dpe-backstage"></a>
+
+## Backstage: Documentation
+
+[Open resource](https://backstage.io/docs/overview/what-is-backstage/)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation or original technical guide |
+| Cost | Free to read or watch; product usage or optional hosting may have separate costs |
+| Suggested scope / length | 25–60 min for selected sections (editorial estimate) |
+| Prerequisites | Developer workflows and service ownership |
+| Good for | Templates, platform APIs, and policy enforcement; Platform adoption, documentation, and feedback. |
+| Scope | Study developer-portal discovery, templates, and documentation as implementation examples; a portal alone is not the whole platform. |
+| Topics | [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) |
 | Last reviewed | December 12, 2026 |
