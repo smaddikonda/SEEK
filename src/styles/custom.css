@@ -1,0 +1,114 @@
+@layer base, starlight, theme, utilities;
+
+@import '@astrojs/starlight-tailwind';
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/roboto-condensed/500.css';
+@import '@fontsource/roboto-condensed/600.css';
+@import '@fontsource/roboto-condensed/700.css';
+@import '@fontsource/inconsolata/400.css';
+@import '@fontsource/inconsolata/700.css';
+
+@theme {
+	--font-sans: 'Inter', system-ui, sans-serif;
+	--font-heading: 'Roboto Condensed', 'Inter', system-ui, sans-serif;
+	--font-mono: 'Inconsolata', ui-monospace, monospace;
+	--color-highlight: #fdd35a;
+}
+
+/* Yellow is a highlight only. Text accents and links are blue. */
+:root {
+	--sl-color-accent-low: #3d3210;
+	--sl-color-accent: #fdd35a;
+	--sl-color-accent-high: #fdd35a;
+	--sl-color-text-accent: #60a5fa;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #fff1c2;
+	--sl-color-accent: #fdd35a;
+	--sl-color-accent-high: #1a1a1a;
+	--sl-color-text-accent: #2563eb;
+}
+
+@layer starlight {
+	:root {
+		--sl-font: 'Inter', system-ui, sans-serif;
+		--sl-font-mono: 'Inconsolata', ui-monospace, monospace;
+		--sl-font-heading: 'Roboto Condensed', 'Inter', system-ui, sans-serif;
+
+		/* Type scale, about 2px smaller than Starlight defaults */
+		--sl-text-2xs: 0.6875rem;
+		--sl-text-xs: 0.75rem;
+		--sl-text-sm: 0.8125rem;
+		--sl-text-base: 0.9375rem;
+		--sl-text-lg: 1.0625rem;
+		--sl-text-xl: 1.125rem;
+		--sl-text-2xl: 1.3125rem;
+		--sl-text-3xl: 1.625rem;
+		--sl-text-4xl: 2rem;
+		--sl-text-5xl: 2.375rem;
+		--sl-text-6xl: 3.5rem;
+		--sl-text-code: 0.875rem;
+		--sl-text-code-sm: 0.8125rem;
+	}
+}
+
+@layer base {
+	h1, h2, h3, h4, h5, .site-title {
+		@apply font-semibold tracking-tight;
+		font-family: var(--font-heading);
+	}
+	h1, .site-title {
+		@apply font-bold;
+	}
+	.sidebar-content summary .large {
+		@apply font-mono text-xs uppercase tracking-wider;
+	}
+	th, code, kbd {
+		@apply font-mono;
+	}
+}
+
+/* Dark theme: a dimmer, translucent yellow so white text stays legible */
+:root[data-theme='dark'] {
+	--color-highlight: rgb(253 211 90 / 0.3);
+}
+
+/* Highlighter-pen effect behind a phrase */
+.hl {
+	@apply px-1 text-inherit;
+	background: linear-gradient(transparent 58%, var(--color-highlight) 58%, var(--color-highlight) 92%, transparent 92%);
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+
+/* Yellow fills: dark text on light theme, white text on the dimmed dark-theme fill */
+.sl-link-button.primary,
+.sl-link-button.primary:hover {
+	@apply border-highlight text-neutral-900;
+	background-color: var(--color-highlight);
+}
+.sidebar-content a[aria-current='page'] {
+	@apply bg-highlight font-medium text-neutral-900;
+}
+:root[data-theme='dark'] .sl-link-button.primary,
+:root[data-theme='dark'] .sidebar-content a[aria-current='page'] {
+	@apply text-white;
+}
+
+.content-panel a:not(.sl-link-button) {
+	@apply underline-offset-2;
+}
+
+/* Top nav site title: black on light, white on dark (black would vanish on dark) */
+.site-title {
+	@apply text-black;
+}
+:root[data-theme='dark'] .site-title {
+	@apply text-white;
+}

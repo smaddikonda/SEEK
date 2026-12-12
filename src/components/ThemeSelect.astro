@@ -1,0 +1,134 @@
+---
+import { Icon } from '@astrojs/starlight/components';
+
+const options = [
+	{ value: 'light', label: 'Light', icon: 'sun' },
+	{ value: 'dark', label: 'Dark', icon: 'moon' },
+	{ value: 'auto', label: 'System', icon: 'laptop' },
+] as const;
+---
+
+<sf-theme-menu data-pref="auto" class="group relative inline-block">
+	<button
+		type="button"
+		aria-haspopup="menu"
+		aria-expanded="false"
+		aria-label="Change theme"
+		data-trigger
+		class="inline-flex size-9 cursor-pointer items-center justify-center rounded-lg border border-(--sl-color-hairline) bg-transparent text-(--sl-color-text) transition-colors hover:bg-(--sl-color-gray-6) focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-(--sl-color-text-accent)"
+	>
+		{
+			options.map((o) => (
+				<span
+					class:list={[
+						'hidden items-center justify-center',
+						o.value === 'light' && 'group-data-[pref=light]:inline-flex',
+						o.value === 'dark' && 'group-data-[pref=dark]:inline-flex',
+						o.value === 'auto' && 'group-data-[pref=auto]:inline-flex',
+					]}
+				>
+					<Icon name={o.icon} size="1.1rem" />
+				</span>
+			))
+		}
+	</button>
+
+	<div
+		role="menu"
+		aria-label="Theme"
+		data-menu
+		hidden
+		class="absolute right-0 z-50 w-40 rounded-xl border border-(--sl-color-hairline) bg-(--sl-color-bg-nav) p-1 shadow-lg"
+	>
+		{
+			options.map((o) => (
+				<button
+					type="button"
+					role="menuitemradio"
+					aria-checked="false"
+					data-value={o.value}
+					class="flex w-full cursor-pointer items-center gap-2.5 rounded-lg border-0 bg-transparent px-2.5 py-1.5 text-left text-sm text-(--sl-color-text) hover:bg-(--sl-color-gray-5) focus-visible:bg-(--sl-color-gray-5) focus-visible:outline-none aria-checked:font-semibold aria-checked:bg-(--sl-color-gray-6)"
+				>
+					<Icon name={o.icon} size="1rem" />
+					<span class="flex-1">{o.label}</span>
+					<span class="hidden text-xs group-data-[pref=light]:[&[data-for=light]]:inline group-data-[pref=dark]:[&[data-for=dark]]:inline group-data-[pref=auto]:[&[data-for=auto]]:inline" data-for={o.value} aria-hidden="true">✓</span>
+				</button>
+			))
+		}
+	</div>
+</sf-theme-menu>
+
+<script>
+	type Theme = 'auto' | 'dark' | 'light';
+	const storageKey = 'starlight-theme';
+	const parse = (t: unknown): Theme => (t === 'dark' || t === 'light' ? t : 'auto');
+	const load = (): Theme => parse(typeof localStorage !== 'undefined' && localStorage.getItem(storageKey));
+	const systemTheme = () => (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+
+	function apply(theme: Theme) {
+		document.documentElement.dataset.theme = theme === 'auto' ? systemTheme() : theme;
+		if (typeof localStorage !== 'undefined') localStorage.setItem(storageKey, theme === 'auto' ? '' : theme);
+		document.dispatchEvent(new CustomEvent('sf-theme-change', { detail: theme }));
+	}
+
+	matchMedia('(prefers-color-scheme: light)').addEventListener('change', () => {
+		if (load() === 'auto') apply('auto');
+	});
+
+	class SfThemeMenu extends HTMLElement {
+		connectedCallback() {
+			const trigger = this.querySelector<HTMLButtonElement>('[data-trigger]')!;
+			const menu = this.querySelector<HTMLElement>('[data-menu]')!;
+			const items = [...this.querySelectorAll<HTMLButtonElement>('[data-value]')];
+
+			const sync = (theme: Theme) => {
+				this.dataset.pref = theme;
+				items.forEach((i) => i.setAttribute('aria-checked', String(i.dataset.value === theme)));
+			};
+			const close = (refocus = false) => {
+				menu.hidden = true;
+				trigger.setAttribute('aria-expanded', 'false');
+				if (refocus) trigger.focus();
+			};
+			const open = () => {
+				menu.hidden = false;
+				trigger.setAttribute('aria-expanded', 'true');
+				// Open upward when there is no room below (e.g. the mobile menu footer).
+				const r = trigger.getBoundingClientRect();
+				const up = r.bottom + menu.offsetHeight + 12 > innerHeight;
+				menu.classList.toggle('bottom-full', up);
+				menu.classList.toggle('mb-2', up);
+				menu.classList.toggle('top-full', !up);
+				menu.classList.toggle('mt-2', !up);
+				(items.find((i) => i.getAttribute('aria-checked') === 'true') ?? items[0]).focus();
+			};
+
+			sync(load());
+			document.addEventListener('sf-theme-change', ((e: CustomEvent<Theme>) => sync(e.detail)) as EventListener);
+
+			trigger.addEventListener('click', () => (menu.hidden ? open() : close()));
+			items.forEach((i) =>
+				i.addEventListener('click', () => {
+					apply(parse(i.dataset.value));
+					close(true);
+				})
+			);
+			document.addEventListener('click', (e) => {
+				if (!this.contains(e.target as Node)) close();
+			});
+			this.addEventListener('keydown', (e) => {
+				if (e.key === 'Escape' && !menu.hidden) {
+					e.preventDefault();
+					close(true);
+				}
+				if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !menu.hidden) {
+					e.preventDefault();
+					const idx = items.indexOf(document.activeElement as HTMLButtonElement);
+					const next = e.key === 'ArrowDown' ? (idx + 1) % items.length : (idx - 1 + items.length) % items.length;
+					items[next].focus();
+				}
+			});
+		}
+	}
+	customElements.define('sf-theme-menu', SfThemeMenu);
+</script>

@@ -1,0 +1,50 @@
+---
+title: Topic format and priorities
+description: The consistent template every topic page follows.
+sidebar:
+  order: 1
+---
+
+## Template
+
+> **Topic: Idempotency**
+>
+> - **Why it matters:** The interview situations where it becomes relevant.
+> - **What to know:** A precise checklist of concepts.
+> - **Depth:** Explain, apply, implement, or defend.
+> - **Priority:** Core, role-dependent, or advanced.
+> - **Learn:** One primary resource and up to two complementary resources.
+> - **Practice:** A question or small exercise.
+> - **Readiness check:** An observable demonstration of understanding.
+> - **Related topics:** Retries, deduplication, delivery semantics, reconciliation.
+
+## Depth levels
+
+| Level | Meaning |
+|---|---|
+| Explain | Describe the concept and why it exists |
+| Apply | Choose and use it correctly in a design or problem |
+| Implement | Write working code for it |
+| Defend | Justify the choice against alternatives under probing |
+
+## Priority levels
+
+| Level | Meaning |
+|---|---|
+| Core | Expected of every reader |
+| Role-dependent | Matters for specific paths or role types |
+| Advanced | Differentiator; study after the core |
+
+## Example readiness check
+
+Design an idempotent payment request API. Explain concurrent retries, key expiration, and what happens if the payment succeeds but saving the response fails.
+
+## Resource rules
+
+- Prefer original papers, official documentation, and strong educational material.
+- Offer a free route wherever possible; label paid resources, prerequisites, format, and length.
+- Say briefly what each resource is good for.
+- Separate vendor-neutral concepts from vendor-specific implementations.
+- One primary link plus at most two complementary; no stacks of interchangeable links.
+- Record the last-reviewed date. Attribute sources and write original summaries.
+- Keep one [resource catalog](/start-here/resource-catalog/) and reference it from topics.
