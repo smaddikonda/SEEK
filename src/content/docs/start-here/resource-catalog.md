@@ -2337,3 +2337,938 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Scope | Introductory framework overview; performance claims need workload-specific measurement. |
 | Topics | [RPC](/technical-foundations/networking-and-web-foundations/rpc/) |
 | Last reviewed | December 12, 2026 |
+
+<a id="db-relational"></a>
+
+## PostgreSQL: Data Definition
+
+[Open resource](https://www.postgresql.org/docs/current/ddl.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Basic data structures |
+| Good for | Relational modeling. |
+| Scope | Tables, keys, relationships, and integrity in a concrete SQL engine; complement with normalization material. |
+| Topics | [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-design-video"></a>
+
+## freeCodeCamp.org: Relational Database Design — Full Course
+
+[Open resource](https://www.youtube.com/watch?v=26ls5lNiijk)
+
+| Field | Details |
+|---|---|
+| Type | YouTube course |
+| Cost | Free to read; video may include ads or promotions |
+| Suggested scope / length | 45–90 min for selected chapters; full course is longer (editorial estimate) |
+| Prerequisites | Basic database vocabulary |
+| Good for | Relational modeling. |
+| Scope | Study entity relationships, functional dependencies, normalization, and design; select the relevant chapters rather than treating the full course as required. |
+| Topics | [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-sql-doc"></a>
+
+## PostgreSQL: The SQL Language tutorial
+
+[Open resource](https://www.postgresql.org/docs/current/tutorial-sql.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Relational modeling |
+| Good for | SQL. |
+| Scope | Work through querying and modifying tables; syntax and types are PostgreSQL-specific. |
+| Topics | [SQL](/technical-foundations/databases-and-storage/sql/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-sql-video"></a>
+
+## freeCodeCamp.org: SQL Tutorial — Full Database Course for Beginners
+
+[Open resource](https://www.youtube.com/watch?v=HXV3zeQKqGY)
+
+| Field | Details |
+|---|---|
+| Type | YouTube course |
+| Cost | Free to read; video may include ads or promotions |
+| Suggested scope / length | 45–90 min for selected chapters; full course is longer (editorial estimate) |
+| Prerequisites | Basic programming |
+| Good for | SQL. |
+| Scope | A structured SQL refresher; follow query and join chapters and account for dialect/version differences in an older course. |
+| Topics | [SQL](/technical-foundations/databases-and-storage/sql/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-joins-doc"></a>
+
+## PostgreSQL: Table Expressions
+
+[Open resource](https://www.postgresql.org/docs/current/queries-table-expressions.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL SELECT and NULL |
+| Good for | Joins and window functions. |
+| Scope | Study joins, filtering, grouping, and derived tables; reason about cardinality and outer-join semantics. |
+| Topics | [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-windows-doc"></a>
+
+## PostgreSQL: Window Functions tutorial
+
+[Open resource](https://www.postgresql.org/docs/current/tutorial-window.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL joins and aggregation |
+| Good for | Joins and window functions. |
+| Scope | Study partitioning, ordering, and frames; follow links to window-function syntax and functions. |
+| Topics | [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-indexes-doc"></a>
+
+## PostgreSQL: Indexes
+
+[Open resource](https://www.postgresql.org/docs/current/indexes.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and access patterns |
+| Good for | Indexes. |
+| Scope | Select index types, multicolumn, expression, partial, and index-only sections; do not assume all engines share the same physical layout. |
+| Topics | [Indexes](/technical-foundations/databases-and-storage/indexes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-plans-doc"></a>
+
+## PostgreSQL: Using EXPLAIN
+
+[Open resource](https://www.postgresql.org/docs/current/using-explain.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and indexes |
+| Good for | Query plans. |
+| Scope | Interpret scans, joins, estimates, and actual execution; EXPLAIN ANALYZE executes the statement. |
+| Topics | [Query plans](/technical-foundations/databases-and-storage/query-plans/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-transactions-doc"></a>
+
+## PostgreSQL: Transactions tutorial
+
+[Open resource](https://www.postgresql.org/docs/current/tutorial-transactions.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL modifications |
+| Good for | Transactions. |
+| Scope | Study commit, rollback, and savepoints; use concurrency chapters for isolation guarantees. |
+| Topics | [Transactions](/technical-foundations/databases-and-storage/transactions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-wal-doc"></a>
+
+## PostgreSQL: Write-Ahead Logging
+
+[Open resource](https://www.postgresql.org/docs/current/wal.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions and basic storage |
+| Good for | Transactions. |
+| Scope | Understand crash-recovery and durability principles; engine settings affect the guarantee. |
+| Topics | [Transactions](/technical-foundations/databases-and-storage/transactions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-isolation-doc"></a>
+
+## PostgreSQL: Transaction Isolation
+
+[Open resource](https://www.postgresql.org/docs/current/transaction-iso.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions and concurrency |
+| Good for | Isolation. |
+| Scope | Compare actual isolation guarantees and reproduce anomalies with two sessions; other databases can interpret level names differently. |
+| Topics | [Isolation](/technical-foundations/databases-and-storage/isolation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-mvcc-doc"></a>
+
+## PostgreSQL: Concurrency Control
+
+[Open resource](https://www.postgresql.org/docs/current/mvcc.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions and isolation |
+| Good for | Locking and MVCC. |
+| Scope | Read the multiversion introduction and visibility/concurrency model; follow vacuum documentation for version cleanup. |
+| Topics | [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-locks-doc"></a>
+
+## PostgreSQL: Explicit Locking
+
+[Open resource](https://www.postgresql.org/docs/current/explicit-locking.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions and isolation |
+| Good for | Locking and MVCC. |
+| Scope | Study lock modes, conflicts, deadlocks, and advisory locks using local experiments. |
+| Topics | [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-constraints-doc"></a>
+
+## PostgreSQL: Constraints
+
+[Open resource](https://www.postgresql.org/docs/current/ddl-constraints.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Relational modeling and SQL |
+| Good for | Constraints. |
+| Scope | Study check, not-null, unique, primary-key, and foreign-key behavior, including NULL and referential actions. |
+| Topics | [Constraints](/technical-foundations/databases-and-storage/constraints/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-replication-doc"></a>
+
+## PostgreSQL: High Availability, Load Balancing, and Replication
+
+[Open resource](https://www.postgresql.org/docs/current/high-availability.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions and network failures |
+| Good for | Replication. |
+| Scope | Compare synchronous/asynchronous models, standby behavior, and failover; deployment details are PostgreSQL-specific. |
+| Topics | [Replication](/technical-foundations/databases-and-storage/replication/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-partition-doc"></a>
+
+## PostgreSQL: Table Partitioning
+
+[Open resource](https://www.postgresql.org/docs/current/ddl-partitioning.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Indexes and data modeling |
+| Good for | Partitioning. |
+| Scope | Study declarative partitioning, pruning, maintenance, and limitations; distinguish table partitions from independently routed shards. |
+| Topics | [Partitioning](/technical-foundations/databases-and-storage/partitioning/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-sharding-doc"></a>
+
+## MongoDB: Sharding
+
+[Open resource](https://www.mongodb.com/docs/manual/sharding/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Partitioning and replication |
+| Good for | Sharding. |
+| Scope | A concrete example of shard keys, routing, distribution, and balancing; MongoDB details are not universal sharding guarantees. |
+| Topics | [Sharding](/technical-foundations/databases-and-storage/sharding/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-selection-doc"></a>
+
+## AWS: Choosing an AWS database service
+
+[Open resource](https://docs.aws.amazon.com/decision-guides/latest/databases-on-aws-how-to-choose/databases-on-aws-how-to-choose.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Data models and transaction requirements |
+| Good for | SQL versus NoSQL. |
+| Scope | Use workload and decision criteria; treat product recommendations as AWS-specific and validate service limits and costs separately. |
+| Topics | [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-models-doc"></a>
+
+## Microsoft: Understand data store models
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/data-guide/technology-choices/understand-data-store-models)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Basic data modeling |
+| Good for | SQL versus NoSQL; Key-value, document, wide-column, and graph models. |
+| Scope | Compare relational, key-value, document, wide-column, and graph models; conceptual criteria are broader than the Azure product examples. |
+| Topics | [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) · [Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-wide-column-doc"></a>
+
+## Apache Cassandra: Data Modeling Introduction
+
+[Open resource](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Keys and access patterns |
+| Good for | Key-value, document, wide-column, and graph models. |
+| Scope | Study query-first modeling, denormalization, partitions, and clustering; wide-column is different from analytical columnar files. |
+| Topics | [Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-graph-doc"></a>
+
+## Neo4j: Graph Database Concepts
+
+[Open resource](https://neo4j.com/docs/getting-started/appendix/graphdb-concepts/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Basic data modeling |
+| Good for | Key-value, document, wide-column, and graph models. |
+| Scope | Learn nodes, relationships, labels, and properties; product query and transaction details need separate verification. |
+| Topics | [Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-object-doc"></a>
+
+## Amazon S3: Working with objects
+
+[Open resource](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingObjects.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | HTTP and access control |
+| Good for | Object storage. |
+| Scope | Study keys, metadata, uploads, consistency, and object operations; S3 guarantees do not automatically apply to other object stores. |
+| Topics | [Object storage](/technical-foundations/databases-and-storage/object-storage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-search-doc"></a>
+
+## Elasticsearch: Mapping
+
+[Open resource](https://www.elastic.co/docs/manage-data/data-store/mapping)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Indexes and document data |
+| Good for | Search indexes. |
+| Scope | Study field types, mappings, dynamic behavior, and their query implications; follow linked analysis and indexing guides. |
+| Topics | [Search indexes](/technical-foundations/databases-and-storage/search-indexes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-timeseries-doc"></a>
+
+## Timescale: Hypertables
+
+[Open resource](https://docs.timescale.com/use-timescale/latest/hypertables/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and partitioning |
+| Good for | Time-series storage. |
+| Scope | A concrete example of time-based partitioning, ingestion, and series layout; verify edition and version before using features. |
+| Topics | [Time-series storage](/technical-foundations/databases-and-storage/time-series-storage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-alter-doc"></a>
+
+## PostgreSQL: ALTER TABLE
+
+[Open resource](https://www.postgresql.org/docs/current/sql-altertable.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | DDL, transactions, and locking |
+| Good for | Schema evolution. |
+| Scope | Study lock levels, validation, rewrites, and compatible staged changes; rehearse the exact engine/version migration. |
+| Topics | [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-cdc-doc"></a>
+
+## Debezium: PostgreSQL connector
+
+[Open resource](https://debezium.io/documentation/reference/stable/connectors/postgresql.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions, database logs, and replication |
+| Good for | Change-data capture (CDC); CDC integration and incremental processing. |
+| Scope | Study snapshots, replication slots, change events, offsets, schema behavior, and recovery limitations. |
+| Topics | [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/) · [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-backups-doc"></a>
+
+## PostgreSQL: Backup and Restore
+
+[Open resource](https://www.postgresql.org/docs/current/backup.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Transactions, logs, and replication |
+| Good for | Backups. |
+| Scope | Compare logical dumps, filesystem backups, continuous archiving, and point-in-time recovery; test full restoration. |
+| Topics | [Backups](/technical-foundations/databases-and-storage/backups/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-lifecycle-doc"></a>
+
+## Amazon S3: Managing your storage lifecycle
+
+[Open resource](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage and retention goals |
+| Good for | Retention; Data lifecycle; Access control, privacy, retention, and deletion. |
+| Scope | Study transition and expiration rules, object versions, and operational limitations; general retention also needs application and backup policies. |
+| Topics | [Retention](/technical-foundations/databases-and-storage/retention/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-governance-doc"></a>
+
+## AWS Lake Formation: What is Lake Formation?
+
+[Open resource](https://docs.aws.amazon.com/lake-formation/latest/dg/what-is-lake-formation.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Identity, access control, and data catalogs |
+| Good for | Data lifecycle; Access control, privacy, retention, and deletion. |
+| Scope | A concrete governance model for cataloged lake data; follow permission and access-control chapters and inspect direct-storage access paths. |
+| Topics | [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-olap-doc"></a>
+
+## Microsoft: OLAP in Azure
+
+[Open resource](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/online-analytical-processing)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and transactions |
+| Good for | OLTP versus OLAP workloads. |
+| Scope | Compare analytical workload traits and architecture; service choices and product guidance are Azure-specific. |
+| Topics | [OLTP versus OLAP workloads](/technical-foundations/databases-and-storage/oltp-versus-olap/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-column-doc"></a>
+
+## DuckDB: Storage Format
+
+[Open resource](https://duckdb.org/docs/stable/internals/storage)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Basic database storage |
+| Good for | Row-oriented versus columnar storage. |
+| Scope | Study column-oriented storage, row groups, and compression as an implementation example; storage internals can change across versions. |
+| Topics | [Row-oriented versus columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-warehouse-doc"></a>
+
+## Microsoft Fabric: What is Fabric Data Warehouse?
+
+[Open resource](https://learn.microsoft.com/en-us/fabric/data-warehouse/data-warehousing)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and analytical workloads |
+| Good for | Data warehouses. |
+| Scope | A concrete warehouse architecture with analytical SQL and shared storage; distinguish general warehouse concepts from Fabric-specific capabilities. |
+| Topics | [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-dimensional-doc"></a>
+
+## Kimball Group: Dimensional Modeling Techniques
+
+[Open resource](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Relational modeling and analytical queries |
+| Good for | Data warehouses; Fact tables, dimensions, and slowly changing dimensions. |
+| Scope | Select grain, fact-table types, dimensions, additive facts, and slowly changing dimension techniques; work through a single business process. |
+| Topics | [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/) · [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-separation-doc"></a>
+
+## Snowflake: Architecture
+
+[Open resource](https://docs.snowflake.com/en/user-guide/intro-key-concepts)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Warehouses and shared storage |
+| Good for | Separation of storage and compute. |
+| Scope | Study independent storage, compute, and cloud services; caching and resource behavior are product-specific. |
+| Topics | [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-lake-doc"></a>
+
+## AWS: What is a data lake?
+
+[Open resource](https://aws.amazon.com/what-is/data-lake/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage and data processing |
+| Good for | Data lakes. |
+| Scope | A conceptual introduction to lakes, ingestion, analytics, and governance; vendor framing is not an implementation contract. |
+| Topics | [Data lakes](/technical-foundations/databases-and-storage/data-lakes/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-parquet-doc"></a>
+
+## Apache Parquet: Overview
+
+[Open resource](https://parquet.apache.org/docs/overview/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Serialization and columnar layouts |
+| Good for | File formats: Parquet, ORC, and Avro; Partition pruning, file sizing, and compaction. |
+| Scope | Study columnar representation, row groups, metadata, and encoding through linked format documentation. |
+| Topics | [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) · [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-orc-doc"></a>
+
+## Apache ORC: Documentation
+
+[Open resource](https://orc.apache.org/docs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Serialization and columnar layouts |
+| Good for | File formats: Parquet, ORC, and Avro. |
+| Scope | Study stripes, indexes, types, and compression through the documentation sections; compare with your engine's supported features. |
+| Topics | [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-avro-doc"></a>
+
+## Apache Avro: Specification
+
+[Open resource](https://avro.apache.org/docs/current/specification/)
+
+| Field | Details |
+|---|---|
+| Type | Format specification |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | Serialization and schema compatibility |
+| Good for | File formats: Parquet, ORC, and Avro. |
+| Scope | Read schemas, encoding, logical types, object container files, and schema resolution selectively; not a line-by-line implementation assignment. |
+| Topics | [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-layout-doc"></a>
+
+## Apache Iceberg: Performance
+
+[Open resource](https://iceberg.apache.org/docs/latest/performance/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Partitioning and columnar files |
+| Good for | Partition pruning, file sizing, and compaction. |
+| Scope | Study pruning, metadata planning, and layout benefits; verify behavior in the query engine actually used. |
+| Topics | [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-catalog-doc"></a>
+
+## Apache Iceberg: Configuration and catalogs
+
+[Open resource](https://iceberg.apache.org/docs/latest/configuration/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage and table metadata |
+| Good for | Catalogs, schemas, and metadata management. |
+| Scope | Understand catalog responsibilities and implementation options for locating and committing table metadata. |
+| Topics | [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-openmetadata-doc"></a>
+
+## OpenMetadata: Documentation
+
+[Open resource](https://docs.open-metadata.org/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Dataset metadata and access control |
+| Good for | Catalogs, schemas, and metadata management; Data lineage, provenance, and discoverability. |
+| Scope | Select discovery, ownership, data contracts, and lineage guides; a discovery system is distinct from an engine's transactional table catalog. |
+| Topics | [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/) · [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-iceberg-doc"></a>
+
+## Apache Iceberg: Introduction
+
+[Open resource](https://iceberg.apache.org/docs/latest/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage, Parquet, and transactions |
+| Good for | Lakehouses and transactional table formats. |
+| Scope | Read reliability, schema/partition evolution, and engine integrations; check the exact engine and format compatibility. |
+| Topics | [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-delta-doc"></a>
+
+## Delta Lake: Introduction
+
+[Open resource](https://docs.delta.io/latest/delta-intro.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage, Parquet, and transactions |
+| Good for | Lakehouses and transactional table formats. |
+| Scope | Study transaction log, batch/streaming use, schema behavior, and table updates; verify protocol and reader/writer compatibility. |
+| Topics | [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-hudi-doc"></a>
+
+## Apache Hudi: Overview
+
+[Open resource](https://hudi.apache.org/docs/overview/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Object storage and incremental processing |
+| Good for | Lakehouses and transactional table formats. |
+| Scope | Study timeline, table types, indexing, incremental queries, and table services; capabilities depend on engine and version. |
+| Topics | [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-maintenance-doc"></a>
+
+## Apache Iceberg: Maintenance
+
+[Open resource](https://iceberg.apache.org/docs/latest/maintenance/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Iceberg snapshots and retention |
+| Good for | Snapshots, schema evolution, and table maintenance. |
+| Scope | Study snapshot expiry, orphan-file cleanup, and file/manifest rewrites with their safety assumptions. |
+| Topics | [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-evolution-doc"></a>
+
+## Apache Iceberg: Evolution
+
+[Open resource](https://iceberg.apache.org/docs/latest/evolution/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Schemas and Iceberg metadata |
+| Good for | Snapshots, schema evolution, and table maintenance. |
+| Scope | Study field identity, schema changes, and partition evolution; validate every reader's support. |
+| Topics | [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-etl-doc"></a>
+
+## AWS: What is ETL?
+
+[Open resource](https://aws.amazon.com/what-is/etl/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and ingestion basics |
+| Good for | ETL versus ELT. |
+| Scope | Compare extraction, transformation, loading, and ELT; adapt boundaries to privacy and replay requirements. |
+| Topics | [ETL versus ELT](/technical-foundations/databases-and-storage/etl-versus-elt/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-stream-doc"></a>
+
+## Apache Flink: Timely Stream Processing
+
+[Open resource](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Events, ordering, and processing basics |
+| Good for | Batch versus streaming pipelines. |
+| Scope | Study event/processing time and watermarks; follow state and fault-tolerance guides for checkpoint and sink guarantees. |
+| Topics | [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-incremental-doc"></a>
+
+## Apache Hudi: Query Types
+
+[Open resource](https://hudi.apache.org/docs/sql_queries/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | CDC and incremental data processing |
+| Good for | CDC integration and incremental processing. |
+| Scope | Compare snapshot, incremental, and change-data-capture query semantics; distinguish latest changed records from complete change history. |
+| Topics | [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-orchestration-doc"></a>
+
+## Apache Airflow: Best Practices
+
+[Open resource](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Data pipelines and basic scheduling |
+| Good for | Pipeline orchestration, dependencies, and backfills. |
+| Scope | Study repeatable tasks, partitioned inputs/outputs, dependencies, and execution boundaries; adapt examples to the installed version. |
+| Topics | [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-backfill-doc"></a>
+
+## Apache Airflow: Backfill
+
+[Open resource](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/backfill.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | DAGs and logical data intervals |
+| Good for | Pipeline orchestration, dependencies, and backfills. |
+| Scope | Study historical intervals, reprocessing behavior, concurrency, and dry-run support; commands differ across Airflow versions. |
+| Topics | [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-quality-doc"></a>
+
+## Great Expectations: Documentation
+
+[Open resource](https://docs.greatexpectations.io/docs/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | SQL and data contracts |
+| Good for | Data quality, validation, and reconciliation. |
+| Scope | Study expectations, validation, results, and actions; focus on quality rules before framework APIs. |
+| Topics | [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-lineage-doc"></a>
+
+## OpenLineage: Object Model
+
+[Open resource](https://openlineage.io/docs/spec/object-model/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Pipeline orchestration and dataset metadata |
+| Good for | Data lineage, provenance, and discoverability. |
+| Scope | Study job, run, dataset, and facet relationships; capture does not guarantee complete dependency discovery. |
+| Topics | [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-data-slo-doc"></a>
+
+## Google SRE Workbook: Data Processing Pipelines
+
+[Open resource](https://sre.google/workbook/data-processing/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Pipelines, monitoring, and service objectives |
+| Good for | Freshness, completeness, and cost. |
+| Scope | Study correctness, freshness, monitoring, and operational tradeoffs for data pipelines; adapt objectives to consumers. |
+| Topics | [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="db-cost-doc"></a>
+
+## BigQuery: Estimate and control query costs
+
+[Open resource](https://cloud.google.com/bigquery/docs/best-practices-costs)
+
+| Field | Details |
+|---|---|
+| Type | Documentation or technical guide |
+| Cost | Free to read; product usage, hosting, or optional platform features can have separate costs |
+| Suggested scope / length | 25–60 min for the suggested sections and notes (editorial estimate) |
+| Prerequisites | Analytical queries and scanned bytes |
+| Good for | Freshness, completeness, and cost. |
+| Scope | Concrete examples of scan estimates, query limits, and cost controls; pricing and billing modes are product-specific. |
+| Topics | [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/) |
+| Last reviewed | December 12, 2026 |

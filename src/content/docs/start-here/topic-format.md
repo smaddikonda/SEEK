@@ -30,7 +30,7 @@ How a topic page is meant to be used:
 > - **Priority:** Core, role-dependent, or advanced.
 > - **Learn:** One primary resource and up to two complementary resources.
 > - **Practice:** Two to four bullet points with concrete problems or scenarios.
->   - In Coding and problem solving, Practice lists LeetCode problems grouped by difficulty (Easy, Medium, Hard) after the exercises.
+>   - In Coding and problem solving, and the SQL and Joins and window functions topics, Practice lists relevant LeetCode problems grouped by difficulty (Easy, Medium, Hard) after the exercises.
 > - **Readiness check:** An observable demonstration of understanding.
 > - **Related topics:** Retries, deduplication, delivery semantics, reconciliation.
 
