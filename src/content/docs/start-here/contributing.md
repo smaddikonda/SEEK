@@ -2,8 +2,10 @@
 title: Contributing
 description: How to suggest topics and resources.
 sidebar:
-  order: 5
+  order: 1
 ---
+
+See the [editorial build plan](/start-here/build-plan/) for what exists today and what is planned.
 
 Content is Markdown in `src/content/docs/`. Edit a page and the site, sidebar, and search update from it.
 

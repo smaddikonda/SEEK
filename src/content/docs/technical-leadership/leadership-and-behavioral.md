@@ -1,11 +1,11 @@
 ---
-title: "14. Leadership and behavioral interviews"
-description: "Evidence of judgment, execution, and influence."
+title: "14. Leadership and collaboration"
+description: "Working with others to make sound decisions, deliver outcomes, and improve engineering practice."
 sidebar:
   order: 1
 ---
 
-Evidence of judgment, execution, and influence.
+Working with others to make sound decisions, deliver outcomes, and improve engineering practice.
 
 :::note[Status]
 Concept inventory only. Priority, depth, resources, practice prompts, and readiness checks are added per topic during curation.
@@ -32,10 +32,11 @@ Tick items off as you cover them. Each one will become a topic page that follows
 - [ ] Delivering results
 - [ ] Improving standards
 - [ ] Organizational learning
-- [ ] Company value mappings
-- [ ] Story selection
-- [ ] Structured answers
-- [ ] Follow-up preparation
+- [ ] Shared goals and team working agreements
+- [ ] Collaborative decision making
+- [ ] Cross-functional communication
+- [ ] Reflecting on decisions and outcomes
+- [ ] Interview application: company values, story selection, structured answers, and follow-up questions
 
 ## Topic pages
 

@@ -2,7 +2,7 @@
 title: Build plan
 description: How this handbook gets built, and what exists today.
 sidebar:
-  order: 4
+  hidden: true
 ---
 
 | Stage | Deliverable | Status |
