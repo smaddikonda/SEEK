@@ -134,3 +134,33 @@
  outline: 2px solid currentColor;
  outline-offset: 3px;
 }
+
+/* Keep theme preferences available in the header at phone widths. */
+@media (max-width: 49.999rem) {
+ .header .right-group {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.5rem;
+ }
+ .header .right-group .social-icons {
+  display: none;
+ }
+ .mobile-preferences sf-theme-menu {
+  display: none;
+ }
+}
+
+/* Space only track rows; nested topic lists keep Starlight's existing density. */
+.sidebar-content .top-level > li > details > ul > li:has(
+ > details,
+ > a:is(
+  [href^="/technical-foundations/"],
+  [href^="/designing-and-operating-systems/"],
+  [href^="/technical-leadership/"],
+  [href^="/specialization-paths/"],
+  [href^="/practice-and-job-search/interview-practice-and-calibration/"],
+  [href^="/practice-and-job-search/job-search-and-role-selection/"]
+ )
+) {
+ margin-block: 0.4rem;
+}
