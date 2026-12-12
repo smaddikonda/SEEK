@@ -1,0 +1,51 @@
+---
+title: "Stream processing"
+description: "A field guide to Stream processing."
+sidebar:
+  order: 17
+---
+
+## Definition
+
+Stream processing continuously transforms an unbounded sequence of records, sometimes maintaining state across keys and time windows. Operations range from filtering and enrichment to joins and aggregations. Partitioning determines where related state lives and which work can run independently.
+
+Recovery combines replayable inputs, checkpoints or logged state, and sink behavior. Backpressure and retained state constrain capacity. Correctness also depends on record identity, ordering, late data, and changes to processing logic. This topic addresses the processing model; platform-specific pages cover Kafka clients and the database track covers analytical pipeline governance.
+
+## Why it matters
+
+A continuously running handler becomes a stateful distributed system when it aggregates, joins, or recovers work.
+
+## What to know
+
+- [ ] Stateless/stateful transforms, keyed state, repartitioning, and joins
+- [ ] Bounded/unbounded inputs; event versus processing time
+- [ ] Checkpoints, changelogs, restore, source positions, and sink commits
+- [ ] Backpressure, state growth, late data, and operational limits
+- [ ] Determinism, replay, upgrades, correction, and guarantee scope
+
+## Depth and priority
+
+**Depth:** Apply. **Priority:** Core for this track. **Prerequisites:** Delivery semantics; partitioning; basic aggregation.
+
+## Learn
+
+- **Primary:** [Apache Flink: Stateful Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Study keyed state, recovery, checkpoints, and source/sink boundaries; exact support depends on connectors and version. <a class="resource-details" href="/start-here/resource-catalog/#ds-flink-state" aria-label="Resource details for Apache Flink: Stateful Stream Processing">Resource details</a>
+- **Complementary:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Study event time, processing time, and watermarks; follow window/state guides for complete correction and recovery behavior. <a class="resource-details" href="/start-here/resource-catalog/#db-stream-doc" aria-label="Resource details for Apache Flink: Timely Stream Processing">Resource details</a>
+
+## Practice
+
+- Build a keyed count with restartable state and verify results after a crash and replay.
+- Join two streams with unequal arrival delays. Define retention, unmatched records, and late correction behavior.
+- Change aggregation logic and plan a state migration or full replay while bounding resource use.
+
+## Readiness check
+
+Explain where state lives and how inputs, state, and outputs remain consistent during recovery.
+
+## Related topics
+
+[Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/) · [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/)
+
+[Back to Distributed systems](/technical-foundations/distributed-systems/)
+
+_Resources reviewed: December 12, 2026._
