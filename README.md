@@ -1,4 +1,4 @@
-# Starlight Starter Kit: Basics
+# The Software Engineer’s Field Guide
 
 [![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
 
@@ -6,7 +6,11 @@
 npm create astro@latest -- --template starlight
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+A growing compendium of software engineering concepts for learning, self-assessment, and professional growth, built with Astro Starlight.
+
+## Contributing
+
+Start with [contributor guidance](src/content/docs/start-here/contributing.md) and the [editorial build plan](src/content/docs/start-here/build-plan.md). Most tracks currently contain concept inventories; detailed topic guidance and resource curation are in progress.
 
 ## 🚀 Project Structure
 

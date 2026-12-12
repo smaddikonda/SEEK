@@ -1,5 +1,5 @@
 ---
-title: "16. Project deep dives and articulation"
+title: "16. Communicating technical work"
 description: "Explaining the same work at several levels of detail."
 sidebar:
   order: 3
@@ -27,6 +27,10 @@ Tick items off as you cover them. Each one will become a topic page that follows
 - [ ] Explaining complexity
 - [ ] Executive communication
 - [ ] Technical writing
+- [ ] Design proposals and decision records
+- [ ] Documentation and knowledge transfer
+- [ ] Communicating risks, progress, and recommendations
+- [ ] Adapting explanations to different audiences
 - [ ] Diagrams
 - [ ] Handling uncertainty
 - [ ] Responding to probing questions

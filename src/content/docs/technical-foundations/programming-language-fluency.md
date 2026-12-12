@@ -1,11 +1,11 @@
 ---
 title: "03. Programming language fluency"
-description: "Fluency in one interview language, independent of which one you pick."
+description: "Using a language confidently to build, reason about, and debug software."
 sidebar:
   order: 2
 ---
 
-Fluency in one interview language, independent of which one you pick.
+Using a language confidently to build, reason about, and debug software.
 
 :::note[Status]
 Concept inventory only. Priority, depth, resources, practice prompts, and readiness checks are added per topic during curation.
