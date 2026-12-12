@@ -53,3 +53,7 @@ Design an idempotent payment request API. Explain concurrent retries, key expira
 ## Resource details badges
 
 Use a clickable **Resource details** badge beside each learning resource to link to its catalog entry. Keep format, prerequisites, and suggested reading time in the catalog instead of repeating a sentence beside every link. Give the badge an accessible label identifying the resource.
+
+## Further reading exception
+
+Track 21 is a reading list rather than a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.

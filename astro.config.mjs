@@ -132,6 +132,14 @@ export default defineConfig({
 			      "directory": "practice-and-job-search"
 			    } }]
 			  },
+              {
+                label: "21. Further Reading",
+                items: [
+                  { slug: "further-reading", label: "Overview" },
+                  "further-reading/foundational-papers",
+                  "further-reading/engineering-case-studies",
+                ],
+              },
 			  {
 			    label: "For Contributors",
 			    items: ["start-here/contributing"],
