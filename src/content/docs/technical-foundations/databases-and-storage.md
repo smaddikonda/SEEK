@@ -1,74 +1,104 @@
 ---
 title: "Databases, storage, and data platforms"
-description: "Data modeling, storage, analytical systems, and data-platform tradeoffs."
+description: "Model, query, store, move, and govern data with explicit correctness and recovery guarantees."
 sidebar:
   order: 6
 ---
 
-Data modeling, storage, analytical systems, and data-platform tradeoffs.
-
-:::note[Status]
-Concept inventory only. Priority, depth, resources, practice prompts, and readiness checks are added per topic during curation.
-:::
-
-## Concept inventory
-
-Tick items off as you cover them. Each one will become a topic page that follows the [topic format](/start-here/topic-format/).
-
-- [ ] Relational modeling
-- [ ] SQL
-- [ ] Joins and window functions
-- [ ] Indexes
-- [ ] Query plans
-- [ ] Transactions
-- [ ] Isolation
-- [ ] Locking and MVCC
-- [ ] Constraints
-- [ ] Replication
-- [ ] Partitioning
-- [ ] Sharding
-- [ ] SQL versus NoSQL
-- [ ] Key-value, document, wide-column, and graph models
-- [ ] Object storage
-- [ ] Search indexes
-- [ ] Time-series storage
-- [ ] Schema evolution
-- [ ] CDC
-- [ ] Backups
-- [ ] Retention
-- [ ] Data lifecycle
-
-### Analytical storage and data platforms
-
-- [ ] OLTP versus OLAP workloads
-- [ ] Row-oriented versus columnar storage
-- [ ] Data warehouses: analytical queries and dimensional modeling
-- [ ] Fact tables, dimensions, star schemas, and slowly changing dimensions
-- [ ] Separation of storage and compute
-- [ ] Data lakes: object storage, raw data, and curated datasets
-- [ ] File formats: Parquet, ORC, Avro, and their tradeoffs
-- [ ] Partition pruning, file sizing, and compaction
-- [ ] Catalogs, schemas, and metadata management
-- [ ] Lakehouse concepts and transactional table formats: Iceberg, Delta Lake, Hudi
-- [ ] Snapshots, schema evolution, and table maintenance
-
-### Data pipelines and governance
-
-- [ ] ETL versus ELT; ingestion and transformation boundaries
-- [ ] Batch versus streaming pipelines
-- [ ] Change-data capture integration and incremental processing
-- [ ] Pipeline orchestration, dependencies, and backfills
-- [ ] Data quality, validation, and reconciliation
-- [ ] Data lineage, provenance, and discoverability
-- [ ] Access control, privacy, retention, and deletion across datasets
-- [ ] Freshness, completeness, and cost as operational concerns
-
-For log-based ingestion, ordering, replay, and event-time processing, see [Distributed systems](/technical-foundations/distributed-systems/#messaging-and-streaming-platforms). The [further reading lists](/further-reading/) include storage and data-processing papers and case studies.
+Follow data from an operational schema through storage, replication, analytical models, and reliable pipelines. This track covers 41 topics across three areas. Use the checklists to locate gaps, the links to study, and the practice scenarios to produce evidence of understanding.
 
 ## Topic pages
 
-_Not yet written. See the [pilot plan](/start-here/build-plan/)._
+### Database and storage foundations
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) | Entity identity; candidate, primary, natural, and surrogate keys | Apply | Core |
+| [SQL](/technical-foundations/databases-and-storage/sql/) | SELECT, WHERE, ORDER BY, DISTINCT, LIMIT/OFFSET, and keyset pagination | Implement | Core |
+| [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) | Inner/left/right/full/cross/self joins; semi-joins and anti-joins | Implement | Core |
+| [Indexes](/technical-foundations/databases-and-storage/indexes/) | B-tree versus hash, inverted, spatial, and specialized indexes | Apply | Core |
+| [Query plans](/technical-foundations/databases-and-storage/query-plans/) | Estimated versus actual cardinality, cost units, and statistics | Apply | Core |
+| [Transactions](/technical-foundations/databases-and-storage/transactions/) | ACID scope; BEGIN/COMMIT/ROLLBACK and savepoints | Implement | Core |
+| [Isolation](/technical-foundations/databases-and-storage/isolation/) | Isolation levels and engine-specific guarantees | Defend | Core |
+| [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) | Row/table/range locks; shared/exclusive modes and lock compatibility | Apply | Core |
+| [Constraints](/technical-foundations/databases-and-storage/constraints/) | Primary/unique/foreign keys, NOT NULL, and CHECK constraints | Implement | Core |
+| [Replication](/technical-foundations/databases-and-storage/replication/) | Physical versus logical replication; leader/follower and multi-writer models | Defend | Core |
+| [Partitioning](/technical-foundations/databases-and-storage/partitioning/) | Range/list/hash keys; logical versus physical partitions | Apply | Core |
+| [Sharding](/technical-foundations/databases-and-storage/sharding/) | Hash/range/directory routing; shard keys and tenant locality | Defend | Role-dependent |
+| [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) | Access patterns, data shape, query flexibility, and integrity requirements | Defend | Core |
+| [Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/) | Key design, item bounds, conditional operations, and hot keys | Apply | Core |
+| [Object storage](/technical-foundations/databases-and-storage/object-storage/) | Object keys, prefixes, metadata, checksums, and multipart uploads | Apply | Core |
+| [Search indexes](/technical-foundations/databases-and-storage/search-indexes/) | Inverted indexes, tokenization, analyzers, stemming, and relevance | Apply | Role-dependent |
+| [Time-series storage](/technical-foundations/databases-and-storage/time-series-storage/) | Event versus ingest time; timestamps, precision, and time zones | Apply | Role-dependent |
+| [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) | Backward/forward compatibility and mixed-version deployments | Implement | Core |
+| [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/) | Log-based capture versus polling and business events | Apply | Core |
+| [Backups](/technical-foundations/databases-and-storage/backups/) | Full/incremental; physical/logical; snapshot and log-based recovery | Defend | Core |
+| [Retention](/technical-foundations/databases-and-storage/retention/) | Data classification, policy ownership, minimum/maximum retention, and holds | Apply | Core |
+| [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) | Collection purpose, dataset ownership, classification, and contracts | Apply | Core |
+
+### Analytical storage and data platforms
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [OLTP versus OLAP workloads](/technical-foundations/databases-and-storage/oltp-versus-olap/) | Point lookups/short writes versus scans/aggregates; latency and throughput | Apply | Core |
+| [Row-oriented versus columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/) | Row stores, column stores, hybrid layouts, and workload fit | Apply | Core |
+| [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/) | Staging, integration, marts, semantic definitions, and metric ownership | Apply | Core |
+| [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/) | Fact grain; transaction, periodic snapshot, and accumulating snapshot facts | Implement | Core |
+| [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/) | Durable shared storage, ephemeral workers, and metadata/control planes | Apply | Role-dependent |
+| [Data lakes](/technical-foundations/databases-and-storage/data-lakes/) | Raw/validated/curated zones and source-preserving ingestion | Apply | Core |
+| [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) | Columnar Parquet/ORC versus Avro records; schema and ecosystem fit | Apply | Core |
+| [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) | Partition pruning versus file/row-group skipping and predicate pushdown | Apply | Core |
+| [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/) | Catalog versus database/schema/namespace; business versus technical metadata | Apply | Core |
+| [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) | File formats versus table formats; lakehouse scope and transaction boundaries | Defend | Role-dependent |
+| [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) | Snapshot references, branches/tags where supported, and time-travel limits | Apply | Role-dependent |
+
+### Data pipelines and governance
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [ETL versus ELT](/technical-foundations/databases-and-storage/etl-versus-elt/) | Extraction boundaries, raw landing, staging, transformations, and publication | Apply | Core |
+| [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) | Bounded/unbounded input, micro-batches, and freshness tradeoffs | Apply | Core |
+| [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) | Source positions versus timestamp watermarks; ties and late commits | Implement | Core |
+| [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) | DAGs, task dependencies, logical intervals, schedules, and data readiness | Implement | Core |
+| [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) | Schema/type/domain checks; key uniqueness and referential integrity | Implement | Core |
+| [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) | Dataset/table/column lineage; static versus runtime capture | Apply | Core |
+| [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) | Classification, purpose, ownership, least privilege, and identity lifecycle | Defend | Core |
+| [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/) | Event/source/ingest/publish timestamps; lag and freshness definitions | Defend | Core |
+
+
+The [topic format](/start-here/topic-format/) explains depth and priority labels. Core means a foundation for this track; it does not require memorizing every product's configuration. Role-dependent topics need deeper practice when the workload is part of your responsibilities.
+
+## Suggested routes
+
+- **Build a relational foundation:** [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) → [Constraints](/technical-foundations/databases-and-storage/constraints/) → [SQL](/technical-foundations/databases-and-storage/sql/) → [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) → [Indexes](/technical-foundations/databases-and-storage/indexes/) → [Query plans](/technical-foundations/databases-and-storage/query-plans/).
+- **Protect correctness and recoverability:** [Transactions](/technical-foundations/databases-and-storage/transactions/) → [Isolation](/technical-foundations/databases-and-storage/isolation/) → [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) → [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) → [Replication](/technical-foundations/databases-and-storage/replication/) → [Backups](/technical-foundations/databases-and-storage/backups/).
+- **Choose and scale storage:** [Database models](/technical-foundations/databases-and-storage/database-models/) → [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) → [Partitioning](/technical-foundations/databases-and-storage/partitioning/) → [Sharding](/technical-foundations/databases-and-storage/sharding/). Add [Object storage](/technical-foundations/databases-and-storage/object-storage/), [Search indexes](/technical-foundations/databases-and-storage/search-indexes/), or [Time-series storage](/technical-foundations/databases-and-storage/time-series-storage/) when the access pattern calls for them.
+- **Build analytical platforms:** [OLTP versus OLAP](/technical-foundations/databases-and-storage/oltp-versus-olap/) → [Row and columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/) → [Dimensional modeling](/technical-foundations/databases-and-storage/dimensional-modeling/) → [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/). Then study [File formats](/technical-foundations/databases-and-storage/file-formats/), [Data lakes](/technical-foundations/databases-and-storage/data-lakes/), [Catalogs](/technical-foundations/databases-and-storage/data-catalogs/), and [Transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/).
+- **Operate data products:** [CDC](/technical-foundations/databases-and-storage/cdc/) → [ETL versus ELT](/technical-foundations/databases-and-storage/etl-versus-elt/) → [Batch versus streaming](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) → [Incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) → [Orchestration and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) → [Data quality](/technical-foundations/databases-and-storage/data-quality/) → [Lineage](/technical-foundations/databases-and-storage/data-lineage/) → [Governance](/technical-foundations/databases-and-storage/data-governance/) → [Platform operations](/technical-foundations/databases-and-storage/data-platform-operations/).
+
+These are study routes rather than strict prerequisites. Read each page's prerequisites and revisit connected concepts as needed.
+
+## SQL and RDBMS practice
+
+The [SQL practice list](/technical-foundations/databases-and-storage/sql/#leetcode-sql-practice) and [Joins and window functions practice list](/technical-foundations/databases-and-storage/joins-and-window-functions/#leetcode-sql-practice) contain **13 LeetCode problems grouped as Easy, Medium, and Hard**. They cover filtering, aggregation, anti-joins, dates, ranking, ties, and consecutive groups. Work through them in SQL rather than choosing the alternative dataframe exercises.
+
+For broader RDBMS readiness, also practice with a local disposable database: inspect an execution plan, reproduce a concurrency anomaly with two sessions, stage a compatible migration, and restore a backup. LeetCode does not test those operational and design skills.
+
+## Learning resources
+
+Primary links favor original documentation and engineering sources. PostgreSQL provides a concrete relational example; concepts are broader than its exact implementation. Other products illustrate particular storage or platform models, with their scope recorded in the [resource catalog](/start-here/resource-catalog/). SQL and modeling pages also include freeCodeCamp YouTube courses for a structured refresher.
+
+Use disposable environments for mutation, concurrency, deletion, and recovery exercises. No paid service is required to complete the core database exercises.
 
 ## Track readiness
 
-_To be defined: observable evidence that a reader has covered this track._
+- [ ] Model a business domain with explicit keys, relationships, grain, constraints, and history.
+- [ ] Write correct SQL under duplicates, NULLs, ties, empty inputs, and date boundaries; inspect a measured execution plan.
+- [ ] Demonstrate transaction and isolation behavior with concurrent sessions, and stage a safe schema change.
+- [ ] Defend storage, indexing, partitioning, and replication choices from access patterns and recovery needs.
+- [ ] Restore a backup and verify data integrity against stated recovery objectives.
+- [ ] Explain the boundaries between a warehouse, lake, file format, table format, catalog, and processing engine.
+- [ ] Design a rerunnable pipeline with explicit snapshot/change boundaries, late-data policy, reconciliation, and backfill limits.
+- [ ] Show how freshness, completeness, lineage, permissions, deletion, and cost are governed across derived copies.
+
+Keep a schema, query/plan analysis, concurrency experiment, restore record, and pipeline design as evidence. For broker ordering, replay, and event-time processing foundations, continue with [Distributed systems](/technical-foundations/distributed-systems/#messaging-and-streaming-platforms). The [further reading lists](/further-reading/) include storage and data-processing papers and case studies.

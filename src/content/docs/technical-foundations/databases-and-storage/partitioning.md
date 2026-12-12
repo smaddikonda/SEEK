@@ -1,0 +1,51 @@
+---
+title: "Partitioning"
+description: "A field guide to Partitioning."
+sidebar:
+  order: 11
+---
+
+## Definition
+
+Partitioning divides a logical dataset into subsets using a key, range, list, or hash rule. Within a database, table partitions can improve pruning and lifecycle operations while remaining under one database's control. Distribution across independent nodes is a separate concern commonly called sharding.
+
+A partition helps a query only when the engine can exclude irrelevant data or otherwise use the layout. A poor key can create hotspots, excessive partitions, or expensive cross-partition queries. Uniqueness, foreign-key support, partition attachment, and maintenance rules are engine-specific. Partitioning complements indexes rather than making them unnecessary.
+
+## Why it matters
+
+Partition design affects query cost, ingest balance, retention, and maintenance as datasets grow.
+
+## What to know
+
+- [ ] Range/list/hash keys; logical versus physical partitions
+- [ ] Partition pruning, predicate form, and local indexes
+- [ ] Skew, hotspots, partition count, and cross-partition queries
+- [ ] Uniqueness and referential constraints across partitions
+- [ ] Partition creation, attachment, archival, and dropping expired data
+
+## Depth and priority
+
+**Depth:** Apply. **Priority:** Core for this track. **Prerequisites:** Relational modeling; indexes.
+
+
+## Learn
+
+- **Primary:** [PostgreSQL: Table Partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html) — Study declarative partitioning, pruning, maintenance, and limitations; distinguish table partitions from independently routed shards. <a class="resource-details" href="/start-here/resource-catalog/#db-partition-doc" aria-label="Resource details for PostgreSQL: Table Partitioning">Resource details</a>
+
+## Practice
+
+- Partition an events table by month. Compare plans for bounded and unbounded date filters and verify pruning.
+- Compare tenant, time, and hash partition keys for a multi-tenant workload with one very large customer.
+- Plan monthly partition creation and retention removal while handling late-arriving events and rollback needs.
+
+## Readiness check
+
+Choose a partition key from access and lifecycle requirements, and verify which scans and constraints it changes.
+
+## Related topics
+
+[Sharding](/technical-foundations/databases-and-storage/sharding/) · [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) · [Retention](/technical-foundations/databases-and-storage/retention/)
+
+[Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
+
+_Resources reviewed: December 12, 2026._
