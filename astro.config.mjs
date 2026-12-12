@@ -27,9 +27,39 @@ export default defineConfig({
 			    ],
 			  },
 			  {
-			    "label": "Technical Foundations", "items": [{ "autogenerate": {
-			      "directory": "technical-foundations"
-			    } }]
+			    label: "Technical Foundations", items: [
+  "technical-foundations/coding-and-problem-solving",
+  "technical-foundations/programming-language-fluency",
+  "technical-foundations/software-construction-and-lld",
+  {
+    "label": "05. Computer science and runtime fundamentals",
+    "collapsed": true,
+    "items": [
+      {
+        "slug": "technical-foundations/cs-and-runtime-fundamentals",
+        "label": "Overview"
+      },
+      "technical-foundations/cs-and-runtime-fundamentals/processes-and-threads",
+      "technical-foundations/cs-and-runtime-fundamentals/scheduling",
+      "technical-foundations/cs-and-runtime-fundamentals/virtual-memory",
+      "technical-foundations/cs-and-runtime-fundamentals/stack-and-heap",
+      "technical-foundations/cs-and-runtime-fundamentals/synchronization",
+      "technical-foundations/cs-and-runtime-fundamentals/deadlocks",
+      "technical-foundations/cs-and-runtime-fundamentals/atomics",
+      "technical-foundations/cs-and-runtime-fundamentals/memory-visibility",
+      "technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io",
+      "technical-foundations/cs-and-runtime-fundamentals/event-loops",
+      "technical-foundations/cs-and-runtime-fundamentals/garbage-collection",
+      "technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior",
+      "technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks",
+      "technical-foundations/cs-and-runtime-fundamentals/profiling",
+      "technical-foundations/cs-and-runtime-fundamentals/debugging"
+    ]
+  },
+  "technical-foundations/networking-and-web-foundations",
+  "technical-foundations/databases-and-storage",
+  "technical-foundations/distributed-systems"
+]
 			  },
 			  {
 			    "label": "Designing and Operating Systems", "items": [{ "autogenerate": {
