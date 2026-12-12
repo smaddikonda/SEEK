@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: The Node.js Event Loop](https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick) — Event-loop phases, timers, and callback scheduling. See [resource details](/start-here/resource-catalog/#event-loop) for format, prerequisites, and suggested time.
+- **Primary:** [Node.js: The Node.js Event Loop](https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick) — Event-loop phases, timers, and callback scheduling. <a class="resource-details" href="/start-here/resource-catalog/#event-loop" aria-label="Resource details for Node.js: The Node.js Event Loop">Resource details</a>
 
 ## Practice
 
-In Node.js, schedule a timer and promise continuation, then perform synchronous CPU work. Predict and observe the output. Replace the CPU work with a worker or bounded chunks and compare timer delay.
+- In Node.js, schedule a timer and promise continuation, then perform synchronous CPU work. Predict and observe the output. Replace the CPU work with a worker or bounded chunks and compare timer delay.
+- Create a long chain of immediate continuations and investigate whether unrelated callbacks receive timely execution.
+- Design a request handler that offloads CPU-heavy work while limiting the number of outstanding tasks.
 
 ## Readiness check
 

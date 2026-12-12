@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Java Language Specification: Threads and Locks](https://docs.oracle.com/javase/specs/jls/se25/html/jls-17.html) — Happens-before, visibility, and safe publication. See [resource details](/start-here/resource-catalog/#memory-model) for format, prerequisites, and suggested time.
+- **Primary:** [Java Language Specification: Threads and Locks](https://docs.oracle.com/javase/specs/jls/se25/html/jls-17.html) — Happens-before, visibility, and safe publication. <a class="resource-details" href="/start-here/resource-catalog/#memory-model" aria-label="Resource details for Java Language Specification: Threads and Locks">Resource details</a>
 
 ## Practice
 
-Analyze a producer writing a payload and a readiness flag read by a consumer. Add a valid publication mechanism in your language and explain the exact ordering relationship.
+- Analyze a producer writing a payload and a readiness flag read by a consumer. Add a valid publication mechanism in your language and explain the exact ordering relationship.
+- Compare publishing immutable state through a valid synchronization mechanism with assigning it to an ordinary shared field.
+- Review a worker-stop flag implementation and justify its visibility guarantee without relying on sleeps.
 
 ## Readiness check
 

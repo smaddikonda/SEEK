@@ -34,12 +34,14 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Node.js: Profiling Applications](https://nodejs.org/learn/getting-started/profiling) — Collecting and interpreting a CPU profile. See [resource details](/start-here/resource-catalog/#node-profile) for format, prerequisites, and suggested time.
-- **Complementary:** [Dev.java: JFR, Monitoring and Troubleshooting](https://dev.java/learn/jvm/monitoring-troubleshooting/) — Finding JVM monitoring and recording tools. See [resource details](/start-here/resource-catalog/#jvm-monitoring) for format, prerequisites, and suggested time.
+- **Primary:** [Node.js: Profiling Applications](https://nodejs.org/learn/getting-started/profiling) — Collecting and interpreting a CPU profile. <a class="resource-details" href="/start-here/resource-catalog/#node-profile" aria-label="Resource details for Node.js: Profiling Applications">Resource details</a>
+- **Complementary:** [Dev.java: JFR, Monitoring and Troubleshooting](https://dev.java/learn/jvm/monitoring-troubleshooting/) — Finding JVM monitoring and recording tools. <a class="resource-details" href="/start-here/resource-catalog/#jvm-monitoring" aria-label="Resource details for Dev.java: JFR, Monitoring and Troubleshooting">Resource details</a>
 
 ## Practice
 
-Profile a local service with a known expensive operation. Select the appropriate profile, explain the dominant stacks, change one factor, and compare throughput and latency under the same load.
+- Profile a local service with a known expensive operation. Select the appropriate profile, explain the dominant stacks, change one factor, and compare throughput and latency under the same load.
+- Choose between CPU, wall-clock, allocation, and contention evidence for a slow request that spends most time waiting.
+- Review a flame graph and identify what the sampled metric can and cannot establish about end-to-end latency.
 
 ## Readiness check
 

@@ -34,11 +34,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [Linux: Pressure Stall Information](https://www.kernel.org/doc/html/latest/accounting/psi.html) — Distinguishing CPU, memory, and I/O resource stalls. See [resource details](/start-here/resource-catalog/#pressure) for format, prerequisites, and suggested time.
+- **Primary:** [Linux: Pressure Stall Information](https://www.kernel.org/doc/html/latest/accounting/psi.html) — Distinguishing CPU, memory, and I/O resource stalls. <a class="resource-details" href="/start-here/resource-catalog/#pressure" aria-label="Resource details for Linux: Pressure Stall Information">Resource details</a>
 
 ## Practice
 
-Compare sequential and scattered access over the same data, then vary working-set size. Record elapsed time and available CPU/memory observations; separate measurements from explanations you cannot yet verify.
+- Compare sequential and scattered access over the same data, then vary working-set size. Record elapsed time and available CPU/memory observations; separate measurements from explanations you cannot yet verify.
+- Diagnose a single saturated worker hidden by low aggregate CPU utilization; propose a discriminating measurement.
+- Compare memory-capacity pressure with poor cache locality and explain why adding RAM may help only one case.
 
 ## Readiness check
 

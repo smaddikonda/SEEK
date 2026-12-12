@@ -33,11 +33,13 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-- **Primary:** [OSTEP: Interlude — Memory API](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf) — Allocation lifetime and common memory errors. See [resource details](/start-here/resource-catalog/#memory-api) for format, prerequisites, and suggested time.
+- **Primary:** [OSTEP: Interlude — Memory API](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-api.pdf) — Allocation lifetime and common memory errors. <a class="resource-details" href="/start-here/resource-catalog/#memory-api" aria-label="Resource details for OSTEP: Interlude — Memory API">Resource details</a>
 
 ## Practice
 
-Trace a recursive function that creates objects retained by a caller. Mark call lifetimes, reference locations, object lifetimes, and when each resource can be released.
+- Trace a recursive function that creates objects retained by a caller. Mark call lifetimes, reference locations, object lifetimes, and when each resource can be released.
+- Create a recursive function with bounded inputs, then define a safe strategy when depth grows unexpectedly.
+- Trace a returned object referenced by several callers and explain when its storage can be reclaimed.
 
 ## Readiness check
 
