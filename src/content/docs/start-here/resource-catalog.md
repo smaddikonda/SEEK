@@ -1844,3 +1844,496 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Scope | A free account is needed to submit; some problems and features require a paid subscription |
 | Topics | [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) (practice problems in every topic) |
 | Last reviewed | December 12, 2026 |
+
+<a id="net-dns-doc"></a>
+
+## Cloudflare DNS documentation
+
+[Open resource](https://developers.cloudflare.com/dns/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Basic client/server communication |
+| Good for | DNS concepts and record management. |
+| Scope | Vendor implementation examples; focus on records, resolution, and TTLs. |
+| Topics | [DNS](/technical-foundations/networking-and-web-foundations/dns/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-tcp-doc"></a>
+
+## RFC 9293: Transmission Control Protocol
+
+[Open resource](https://www.rfc-editor.org/rfc/rfc9293)
+
+| Field | Details |
+|---|---|
+| Type | Standard |
+| Cost | Free online |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | IP and transport basics |
+| Good for | The TCP model, connection lifecycle, and reliability. |
+| Scope | Read the introduction and functional specification selectively; protocol internals are optional. |
+| Topics | [TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-udp-doc"></a>
+
+## RFC 768: User Datagram Protocol
+
+[Open resource](https://www.rfc-editor.org/rfc/rfc768)
+
+| Field | Details |
+|---|---|
+| Type | Standard |
+| Cost | Free online |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | IP and transport basics |
+| Good for | UDP datagrams and the minimal transport contract. |
+| Scope | Short original specification; does not describe QUIC or modern congestion-control guidance. |
+| Topics | [TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-tls-doc"></a>
+
+## RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3
+
+[Open resource](https://www.rfc-editor.org/rfc/rfc8446)
+
+| Field | Details |
+|---|---|
+| Type | Standard |
+| Cost | Free online |
+| Suggested scope / length | 45–90 min for selected sections (editorial estimate) |
+| Prerequisites | TCP and basic public-key cryptography |
+| Good for | TLS 1.3 handshake and security properties. |
+| Scope | Read overview and handshake sections selectively; not a cryptographic implementation exercise. |
+| Topics | [TLS](/technical-foundations/networking-and-web-foundations/tls/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-http-doc"></a>
+
+## MDN: Overview of HTTP
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Client/server basics |
+| Good for | Requests, responses, intermediaries, and HTTP properties. |
+| Scope | Overview with links to methods, status codes, and headers; use version-specific material for transport details. |
+| Topics | [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-connections-doc"></a>
+
+## MDN: Connection management in HTTP/1.x
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | TCP and HTTP basics |
+| Good for | Persistence, setup costs, and connection lifecycle. |
+| Scope | HTTP/1.x focus; pair with HTTP/2 and HTTP/3 material before generalizing. |
+| Topics | [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-proxy-doc"></a>
+
+## MDN: Proxy servers and tunneling
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Proxy_servers_and_tunneling)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and TLS |
+| Good for | Proxy roles, forwarding metadata, and tunneling. |
+| Scope | Conceptual overview; deployment settings depend on proxy software. |
+| Topics | [Proxies](/technical-foundations/networking-and-web-foundations/proxies/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-lb-doc"></a>
+
+## NGINX: HTTP load balancing
+
+[Open resource](https://nginx.org/en/docs/http/load_balancing.html)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Reverse proxies and HTTP |
+| Good for | Balancing methods, persistence, and backend behavior. |
+| Scope | NGINX configuration examples for basic balancing methods, weights, persistence, and passive checks; distinguish product features from general concepts. |
+| Topics | [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-cdn-doc"></a>
+
+## Cloudflare: What is a CDN?
+
+[Open resource](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/)
+
+| Field | Details |
+|---|---|
+| Type | Article |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | DNS and HTTP |
+| Good for | Edge delivery, caching benefits, and origin traffic. |
+| Scope | Conceptual introduction from a CDN provider; product claims are not universal guarantees. |
+| Topics | [CDNs](/technical-foundations/networking-and-web-foundations/cdns/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-cache-doc"></a>
+
+## MDN: HTTP caching
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP headers and status codes |
+| Good for | Freshness, validation, cache controls, and shared caches. |
+| Scope | Focus on response policies and cache keys; not an application-cache implementation guide. |
+| Topics | [Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-cookies-doc"></a>
+
+## MDN: Using HTTP cookies
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and TLS |
+| Good for | Cookie lifecycle, scope, attributes, and browser behavior. |
+| Scope | Browser rules evolve; test the browsers and deployment contexts you support. |
+| Topics | [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-session-doc"></a>
+
+## OWASP: Session Management Cheat Sheet
+
+[Open resource](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html)
+
+| Field | Details |
+|---|---|
+| Type | Security guide |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Cookies and authentication basics |
+| Good for | Session identifiers, rotation, expiration, and lifecycle security. |
+| Scope | A security checklist; adapt controls to your application's session model. |
+| Topics | [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-ws-doc"></a>
+
+## MDN: The WebSocket API
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and asynchronous programming |
+| Good for | Browser WebSocket behavior and implementation starting points. |
+| Scope | Follow the client/server guides; the conventional browser WebSocket API has no automatic backpressure. |
+| Topics | [WebSockets](/technical-foundations/networking-and-web-foundations/websockets/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-sse-doc"></a>
+
+## MDN: Using server-sent events
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and asynchronous programming |
+| Good for | EventSource, stream format, IDs, reconnection, and server output. |
+| Scope | Examples are starting points; add retention, authorization, and intermediary configuration for production. |
+| Topics | [Server-sent events](/technical-foundations/networking-and-web-foundations/server-sent-events/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-rpc-doc"></a>
+
+## gRPC: Core concepts, architecture and lifecycle
+
+[Open resource](https://grpc.io/docs/what-is-grpc/core-concepts/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and serialization basics |
+| Good for | Call patterns, metadata, deadlines, and RPC lifecycle. |
+| Scope | Framework-specific behavior; distinguish gRPC from RPC as a general pattern. |
+| Topics | [RPC](/technical-foundations/networking-and-web-foundations/rpc/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-serialization-doc"></a>
+
+## Protocol Buffers: Encoding
+
+[Open resource](https://protobuf.dev/programming-guides/encoding/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Basic data types and binary representation |
+| Good for | Wire types, field tags, and binary representation. |
+| Scope | Protocol Buffers-specific; use it to reason about a concrete wire contract. |
+| Topics | [Serialization](/technical-foundations/networking-and-web-foundations/serialization/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-proto-evolution-doc"></a>
+
+## Protocol Buffers: Proto3 language guide
+
+[Open resource](https://protobuf.dev/programming-guides/proto3/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Schema and serialization basics |
+| Good for | Field presence, reserved tags, and message evolution. |
+| Scope | Focus on updating message types and compatibility; JSON mapping has distinct constraints. |
+| Topics | [Serialization](/technical-foundations/networking-and-web-foundations/serialization/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-timeouts-doc"></a>
+
+## AWS Builders' Library: Timeouts, retries, and backoff with jitter
+
+[Open resource](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Remote calls and latency distributions |
+| Good for | Timeout selection, retry amplification, idempotency, and jitter. |
+| Scope | Production reasoning with AWS examples; choose values from your own latency and failure evidence. |
+| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-grpc-deadlines-doc"></a>
+
+## gRPC: Deadlines
+
+[Open resource](https://grpc.io/docs/guides/deadlines/)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | RPC lifecycle |
+| Good for | Deadline setting, propagation, cancellation, and server responsibilities. |
+| Scope | Language support and defaults differ; verify the client and server you use. |
+| Topics | [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-pool-doc"></a>
+
+## Node.js: HTTP Agent documentation
+
+[Open resource](https://nodejs.org/api/http.html#class-httpagent)
+
+| Field | Details |
+|---|---|
+| Type | API documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | HTTP and connection management |
+| Good for | Connection reuse, socket limits, queueing, and resource cleanup. |
+| Scope | Concrete HTTP/1.x client example; defaults are version-specific and do not describe every client's pool. |
+| Topics | [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-failures-doc"></a>
+
+## AWS Builders' Library: Challenges with distributed systems
+
+[Open resource](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/)
+
+| Field | Details |
+|---|---|
+| Type | Engineering article |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Remote calls and timeouts |
+| Good for | Independent failures, uncertainty, and distributed debugging. |
+| Scope | Conceptual production perspective; not a network-tool tutorial. |
+| Topics | [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-lifecycle-doc"></a>
+
+## MDN: Navigation and resource timings
+
+[Open resource](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Navigation_and_resource_timings)
+
+| Field | Details |
+|---|---|
+| Type | Documentation |
+| Cost | Free online |
+| Suggested scope / length | 20–45 min for the suggested scope (editorial estimate) |
+| Prerequisites | Browser requests and HTTP |
+| Good for | Measuring browser request phases and interpreting timing data. |
+| Scope | Not every phase is exposed for every request; account for reuse, caches, and cross-origin timing restrictions. |
+| Topics | [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-dns-video"></a>
+
+## ByteByteGo: Everything You Need to Know About DNS
+
+[Open resource](https://www.youtube.com/watch?v=27r4Bzuj5NQ)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | Client/server basics |
+| Good for | A visual introduction to recursive resolution and DNS hierarchy. |
+| Scope | Short overview from an established channel; use DNS documentation for operational details. |
+| Topics | [DNS](/technical-foundations/networking-and-web-foundations/dns/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-tcp-video"></a>
+
+## PowerCert Animated Videos: TCP vs UDP Comparison
+
+[Open resource](https://www.youtube.com/watch?v=uwoD5YsGACg)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | IP and ports |
+| Good for | An animated comparison of TCP and UDP. |
+| Scope | Introductory transport comparison; supplement with QUIC and modern protocol documentation. |
+| Topics | [TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-tls-video"></a>
+
+## ByteByteGo: SSL, TLS, HTTPS Explained
+
+[Open resource](https://www.youtube.com/watch?v=j9QmMEWmcfo)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | TCP and public-key concepts |
+| Good for | A visual introduction to HTTPS and TLS. |
+| Scope | Use the TLS 1.3 standard for precise current protocol behavior; historical SSL is not a deployment recommendation. |
+| Topics | [TLS](/technical-foundations/networking-and-web-foundations/tls/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-http-video"></a>
+
+## ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3
+
+[Open resource](https://www.youtube.com/watch?v=a-sBfyiXysI)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | TCP, UDP, and HTTP basics |
+| Good for | A compact visual comparison of HTTP transports. |
+| Scope | Overview of persistence, multiplexing, and QUIC; performance depends on workload and network conditions. |
+| Topics | [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-lb-video"></a>
+
+## PowerCert Animated Videos: Load Balancer Explained
+
+[Open resource](https://www.youtube.com/watch?v=1fN2UDbtGDQ)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | Client/server and proxy basics |
+| Good for | Animated load-balancing methods and use cases. |
+| Scope | Introductory model; not every load balancer provides the same health or security capabilities. |
+| Topics | [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-cdn-video"></a>
+
+## ByteByteGo: What Is A CDN? How Does It Work?
+
+[Open resource](https://www.youtube.com/watch?v=RI9np1LWzqw)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | DNS and HTTP |
+| Good for | A visual explanation of edge delivery and origins. |
+| Scope | Introductory CDN architecture; follow documentation for cache-key and privacy decisions. |
+| Topics | [CDNs](/technical-foundations/networking-and-web-foundations/cdns/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="net-rpc-video"></a>
+
+## ByteByteGo: What is RPC? gRPC Introduction.
+
+[Open resource](https://www.youtube.com/watch?v=gnchfOojMk4)
+
+| Field | Details |
+|---|---|
+| Type | YouTube video |
+| Cost | Free online; may include ads or promotions |
+| Suggested scope / length | 5–15 min including notes (editorial estimate) |
+| Prerequisites | HTTP and serialization basics |
+| Good for | A visual introduction to remote calls and gRPC. |
+| Scope | Introductory framework overview; performance claims need workload-specific measurement. |
+| Topics | [RPC](/technical-foundations/networking-and-web-foundations/rpc/) |
+| Last reviewed | December 12, 2026 |

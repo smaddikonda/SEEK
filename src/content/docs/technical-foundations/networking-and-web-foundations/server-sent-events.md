@@ -1,0 +1,54 @@
+---
+title: "Server-sent events"
+description: "A field guide to Server-sent events."
+sidebar:
+  order: 12
+---
+
+## Definition
+
+Server-sent events deliver a stream of text events from a server to a client over HTTP, conventionally using the text/event-stream media type. In browsers, EventSource consumes the stream and supports reconnection behavior. The channel is server-to-client; clients can still send commands through separate HTTP requests.
+
+Events may contain a type, data, identifier, and retry hint. An identifier can support recovery through Last-Event-ID, but the application must retain or reconstruct events to replay them. Reconnection by itself does not guarantee lossless delivery.
+
+HTTP intermediaries can buffer output, close idle connections, or impose limits. Heartbeat comments, prompt flushing, appropriate proxy settings, and bounded per-client state matter. Native browser EventSource also constrains how requests are configured, including custom authorization headers; fetch-based streaming requires implementing equivalent parsing and recovery behavior.
+
+## Why it matters
+
+Notifications, progress updates, and token streaming often need a simpler server-to-browser channel with explicit recovery.
+
+## What to know
+
+- [ ] Event-stream framing, data/event/id/retry fields, UTF-8, and comments
+- [ ] EventSource lifecycle, reconnect behavior, Last-Event-ID, and replay
+- [ ] Native EventSource credential/header constraints versus fetch streaming
+- [ ] Proxy buffering, idle timeouts, flushing, and HTTP connection limits
+- [ ] Cancellation, authorization expiry, slow consumers, and retention windows
+
+## Depth and priority
+
+**Depth:** Implement. **Priority:** Role-dependent. **Prerequisites:** HTTP semantics and versions; connection management.
+
+Everyone should explain the tradeoffs; implement this topic when building streaming or realtime applications.
+
+## Learn
+
+- **Primary:** [MDN: Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — EventSource, stream format, IDs, reconnection, and server output. <a class="resource-details" href="/start-here/resource-catalog/#net-sse-doc" aria-label="Resource details for MDN: Using server-sent events">Resource details</a>
+
+## Practice
+
+- Build a local progress stream with named events, IDs, and heartbeat comments. Verify that events arrive before the response closes.
+- Disconnect a client, reconnect with its last event ID, and recover events from a bounded log. Define the response when the cursor is too old.
+- Compare direct and reverse-proxied streaming. Diagnose buffering and idle closure, then verify cancellation releases server resources.
+
+## Readiness check
+
+Demonstrate a resumable stream and explain why automatic reconnection alone cannot guarantee that no events are missed.
+
+## Related topics
+
+[WebSockets](/technical-foundations/networking-and-web-foundations/websockets/) · [Proxies](/technical-foundations/networking-and-web-foundations/proxies/) · [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
+
+[Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
+
+_Resources reviewed: December 12, 2026._
