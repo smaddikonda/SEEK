@@ -1,5 +1,5 @@
 ---
-title: "10. Reliability and production operations"
+title: "Reliability and production operations"
 description: "Designing for failure and diagnosing production behavior."
 sidebar:
   order: 2

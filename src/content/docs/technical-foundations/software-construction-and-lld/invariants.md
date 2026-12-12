@@ -47,6 +47,6 @@ State the property and its observation boundary, then explain why every operatio
 
 [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/) · [Thread safety](/technical-foundations/software-construction-and-lld/thread-safety/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

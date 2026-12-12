@@ -1,5 +1,5 @@
 ---
-title: "12. Security, privacy, and trust"
+title: "Security, privacy, and trust"
 description: "Security reasoning for the systems you design."
 sidebar:
   order: 4

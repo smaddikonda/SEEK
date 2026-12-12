@@ -47,6 +47,6 @@ State the ordering contract and verify it across ties, extreme values, and colle
 
 [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Numeric behavior and overflow](/technical-foundations/programming-language-fluency/numeric-behavior-and-overflow/) · [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

@@ -1,5 +1,5 @@
 ---
-title: "11. Performance and efficiency"
+title: "Performance and efficiency"
 description: "Finding bottlenecks and trading performance against cost."
 sidebar:
   order: 3

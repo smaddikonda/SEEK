@@ -47,6 +47,6 @@ Explain the concrete problem solved and the new costs introduced by the pattern.
 
 [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/) · [Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

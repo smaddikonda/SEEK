@@ -47,6 +47,6 @@ Explain which changes stay local and identify coupling that remains despite an i
 
 [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/) · [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

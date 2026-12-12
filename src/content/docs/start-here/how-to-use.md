@@ -7,11 +7,21 @@ sidebar:
 
 ## Who this is for
 
-Experienced software engineers who want to level up toward Senior, Staff, or Principal, refresh fundamentals, check where they stand, learn for the fun of it, or get market-ready for interviews.
+Software engineering practitioners at every level, from early-career engineers to Principal and beyond. Your seniority or years of experience don't matter; what matters is what you want from the book:
+
+- **Level up:** grow into broader scope and responsibility.
+- **Refresh:** revisit fundamentals you haven't touched in a while.
+- **Prepare for interviews:** build the knowledge, practice, and stories a loop asks for.
+- **Learn something new:** explore a topic outside your daily work, just for the fun of it.
+- **Get market-ready:** check where you stand and close the gaps.
+
+Every track works at any level. Start with the topics that match your goals, and go as deep as they warrant.
 
 ## What it is
 
-A growing map of software engineering concepts, organized for exploration and self-assessment. Most tracks currently contain concept inventories; topic guidance, learning resources, priorities, and expected depth are being added during curation.
+A compendium of the concepts software engineers run into while building and running software, organized into tracks for exploration and self-assessment.
+
+It is a guide to resources, not a content repository. Each concept gets a short, high-level definition, a note on why it matters, and links to the best places to learn it in depth. The learning itself happens in those resources: official documentation, papers, books, and courses.
 
 Choose the areas relevant to your work and interests. Breadth of coverage does not mean every engineer needs the same depth in every topic.
 

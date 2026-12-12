@@ -49,6 +49,6 @@ Explain why the consumer can trust the payload after publication, why a volatile
 
 [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/) · [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

@@ -1,5 +1,5 @@
 ---
-title: "14. Leadership and collaboration"
+title: "Leadership and collaboration"
 description: "Working with others to make sound decisions, deliver outcomes, and improve engineering practice."
 sidebar:
   order: 1

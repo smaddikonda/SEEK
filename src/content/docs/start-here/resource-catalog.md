@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Tracks 03, 04, and 05 have curated resources below. Other tracks remain in progress. All listed resources are free to read online. PDF chapters are linked from the authors' [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) site. Suggested times are editorial estimates, excluding substantial exercises. Use the documentation matching your installed runtime when following commands.
+Programming language fluency, Software construction and low-level design, Computer science and runtime fundamentals, Roles, scope, and preparation strategy, and Coding and problem solving have curated resources below. All listed resources are free to read online. PDF chapters are linked from the authors' [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/) site. Suggested times are editorial estimates, excluding substantial exercises. Use the documentation matching your installed runtime when following commands.
 
 Each entry records its source, format, scope, prerequisites, use, related topics, and review date. Prefer one primary resource per topic, with complementary resources where they add a distinct perspective.
 
@@ -874,4 +874,973 @@ Each entry records its source, format, scope, prerequisites, use, related topics
 | Good for | Choose testing boundaries and balance feedback with confidence. |
 | Scope | Ham Vocke’s article; examples are illustrative |
 | Topics | [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="staff-archetypes"></a>
+
+## Staff archetypes — Staff Engineer (Will Larson)
+
+[Open resource](https://staffeng.com/guides/staff-archetypes/)
+
+| Field | Details |
+|---|---|
+| Type | Author guide, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | Recognize the common shapes of Staff-level roles and which one a role describes. |
+| Scope | One author’s model; company roles vary |
+| Topics | [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Generalist versus specialist roles](/start-here/roles-scope-and-strategy/generalist-versus-specialist-roles/), [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="senior-engineer"></a>
+
+## On Being A Senior Engineer (John Allspaw)
+
+[Open resource](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/)
+
+| Field | Details |
+|---|---|
+| Type | Author essay, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | Compare your habits with the traits of an engineer others rely on. |
+| Scope | One author’s view of seniority |
+| Topics | [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="levels-fyi"></a>
+
+## Levels.fyi
+
+[Open resource](https://www.levels.fyi/)
+
+| Field | Details |
+|---|---|
+| Type | Compensation and level database |
+| Cost | Free online |
+| Suggested scope / length | 15–30 min browsing (editorial estimate) |
+| Prerequisites | None |
+| Good for | See how titles and levels line up across companies. |
+| Scope | Crowdsourced data; verify against the role you are offered |
+| Topics | [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="dropbox-framework"></a>
+
+## Dropbox Engineering Career Framework
+
+[Open resource](https://dropbox.github.io/dbx-career-framework/)
+
+| Field | Details |
+|---|---|
+| Type | Public career ladder |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min selected levels (editorial estimate) |
+| Prerequisites | None |
+| Good for | Read what one company expects at each level, from IC1 through IC7. |
+| Scope | One company’s ladder; others differ |
+| Topics | [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/), [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/), [Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="pendulum"></a>
+
+## The Engineer/Manager Pendulum (Charity Majors)
+
+[Open resource](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/)
+
+| Field | Details |
+|---|---|
+| Type | Author essay, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | Weigh moving between individual-contributor and management work. |
+| Scope | One author’s perspective |
+| Topics | [Technical versus management paths](/start-here/roles-scope-and-strategy/technical-versus-management-paths/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="what-staff-do"></a>
+
+## What do Staff engineers actually do? — Staff Engineer
+
+[Open resource](https://staffeng.com/guides/what-do-staff-engineers-actually-do/)
+
+| Field | Details |
+|---|---|
+| Type | Author guide, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | See how Staff-level work differs from team-level work. |
+| Scope | One author’s model; company roles vary |
+| Topics | [Technical versus management paths](/start-here/roles-scope-and-strategy/technical-versus-management-paths/), [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="being-glue"></a>
+
+## Being Glue (Tanya Reilly)
+
+[Open resource](https://noidea.dog/glue)
+
+| Field | Details |
+|---|---|
+| Type | Author essay, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | Notice and plan for the cross-team work that keeps projects moving. |
+| Scope | One author’s perspective |
+| Topics | [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="product-minded"></a>
+
+## The Product-Minded Software Engineer (The Pragmatic Engineer)
+
+[Open resource](https://blog.pragmaticengineer.com/the-product-minded-engineer/)
+
+| Field | Details |
+|---|---|
+| Type | Newsletter article, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | Experience on a software team |
+| Good for | See what breadth beyond implementation looks like in an engineer. |
+| Scope | One author’s perspective |
+| Topics | [Generalist versus specialist roles](/start-here/roles-scope-and-strategy/generalist-versus-specialist-roles/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="google-hire"></a>
+
+## Our hiring process — Google Careers
+
+[Open resource](https://www.google.com/about/careers/applications/how-we-hire/)
+
+| Field | Details |
+|---|---|
+| Type | Employer guide, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | None |
+| Good for | Read one large employer’s published hiring process and interview guidance. |
+| Scope | Process details change; confirm with your recruiter |
+| Topics | [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/), [Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/), [Timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="meta-loop"></a>
+
+## Preparing for Your Full Loop Interview at Meta — Meta Careers
+
+[Open resource](https://www.metacareers.com/swe-prep-onsite/)
+
+| Field | Details |
+|---|---|
+| Type | Employer guide, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | None |
+| Good for | See how one company breaks a full interview loop into conversations. |
+| Scope | Process details change; confirm with your recruiter |
+| Topics | [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/), [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/), [Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="competency-matrix"></a>
+
+## Programmer Competency Matrix (Sijin Joseph)
+
+[Open resource](https://sijinjoseph.com/programmer-competency-matrix/)
+
+| Field | Details |
+|---|---|
+| Type | Self-assessment matrix, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | Programming experience |
+| Good for | Rate yourself on about 44 skills, from computer science and programming to security, operations, and experience. |
+| Scope | Self-assessment aid, not a standard; the author updated it in 2026 |
+| Topics | [Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/), [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/), [Readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="brag-doc"></a>
+
+## Get your work recognized: write a brag document (Julia Evans)
+
+[Open resource](https://jvns.ca/blog/brag-documents/)
+
+| Field | Details |
+|---|---|
+| Type | Author article, web |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | None |
+| Good for | Collect concrete evidence of your work for reviews, promotion, and interviews. |
+| Scope | One author’s method |
+| Topics | [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="spaced-repetition"></a>
+
+## Spaced Repetition for Efficient Learning (Gwern Branwen)
+
+[Open resource](https://gwern.net/spaced-repetition)
+
+| Field | Details |
+|---|---|
+| Type | Long-form essay, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min selected sections (editorial estimate) |
+| Prerequisites | None |
+| Good for | Understand why spaced review retains more than cramming, and how to schedule it. |
+| Scope | Long essay; read selected sections |
+| Topics | [Study schedules](/start-here/roles-scope-and-strategy/study-schedules/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-analysis"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 1.4 Analysis of Algorithms
+
+[Open resource](https://algs4.cs.princeton.edu/14analysis/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Basic programming and algebra |
+| Good for | Learn to measure and describe growth rates. |
+| Scope | Java-based examples; the concepts apply in any language |
+| Topics | [Complexity analysis](/technical-foundations/coding-and-problem-solving/complexity-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="big-o-cheatsheet"></a>
+
+## Big-O Cheat Sheet
+
+[Open resource](https://www.bigocheatsheet.com/)
+
+| Field | Details |
+|---|---|
+| Type | Reference tables, web |
+| Cost | Free online |
+| Suggested scope / length | 10–15 min (editorial estimate) |
+| Prerequisites | Basic complexity notation |
+| Good for | Look up typical costs of common data structures and algorithms. |
+| Scope | Reference, not a tutorial; verify against your language’s library |
+| Topics | [Complexity analysis](/technical-foundations/coding-and-problem-solving/complexity-analysis/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="loop-invariant"></a>
+
+## Loop invariant — Wikipedia
+
+[Open resource](https://en.wikipedia.org/wiki/Loop_invariant)
+
+| Field | Details |
+|---|---|
+| Type | Encyclopedia article |
+| Cost | Free online |
+| Suggested scope / length | 15 min (editorial estimate) |
+| Prerequisites | Basic programming |
+| Good for | Review the definition of an invariant and a worked example. |
+| Scope | Introductory; read the cited sources for depth |
+| Topics | [Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-intro"></a>
+
+## Algorithms (Jeff Erickson) — Introduction
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/00-intro.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Basic programming and discrete math |
+| Good for | See how algorithms are specified and argued correct. |
+| Scope | Free book; chapters are linked from the book’s site |
+| Topics | [Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-model"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 1.1 Programming Model
+
+[Open resource](https://algs4.cs.princeton.edu/11model/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Basic programming |
+| Good for | Review arrays, strings, and loops in an algorithms context. |
+| Scope | Java-based; the concepts apply in any language |
+| Topics | [Arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="neetcode-roadmap"></a>
+
+## NeetCode roadmap
+
+[Open resource](https://neetcode.io/roadmap)
+
+| Field | Details |
+|---|---|
+| Type | Curated problem roadmap, web |
+| Cost | Free online |
+| Suggested scope / length | Varies by topic (editorial estimate) |
+| Prerequisites | None |
+| Good for | Follow a curated sequence of problems grouped by pattern. |
+| Scope | A third-party roadmap; the roadmap itself is free to view |
+| Topics | [Arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/), [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/), [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/), [Prefix sums](/technical-foundations/coding-and-problem-solving/prefix-sums/), [Intervals](/technical-foundations/coding-and-problem-solving/intervals/), [Monotonic structures](/technical-foundations/coding-and-problem-solving/monotonic-structures/), [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/), [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/), [Timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-hash"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 3.4 Hash Tables
+
+[Open resource](https://algs4.cs.princeton.edu/34hash/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Arrays and linked lists |
+| Good for | Study hashing, collision resolution, and resizing. |
+| Scope | Java-based examples |
+| Topics | [Hashing](/technical-foundations/coding-and-problem-solving/hashing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="mit-6006"></a>
+
+## MIT 6.006 Introduction to Algorithms (Spring 2020)
+
+[Open resource](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/)
+
+| Field | Details |
+|---|---|
+| Type | University course, video and notes |
+| Cost | Free online |
+| Suggested scope / length | Select lectures, 45–60 min each (editorial estimate) |
+| Prerequisites | Discrete math and programming |
+| Good for | Watch lectures on a topic in a full algorithms course. |
+| Scope | Course resource; choose lectures that match the topic |
+| Topics | [Hashing](/technical-foundations/coding-and-problem-solving/hashing/), [Recursion](/technical-foundations/coding-and-problem-solving/recursion/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="usaco-two-pointers"></a>
+
+## USACO Guide — Two Pointers
+
+[Open resource](https://usaco.guide/silver/two-pointers/)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial with problems, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min plus exercises (editorial estimate) |
+| Prerequisites | Arrays and sorting |
+| Good for | Study the technique with explanations and practice problems. |
+| Scope | Written for competitive programming; examples in several languages |
+| Topics | [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/), [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="usaco-prefix-sums"></a>
+
+## USACO Guide — Prefix Sums
+
+[Open resource](https://usaco.guide/silver/prefix-sums/)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial with problems, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min plus exercises (editorial estimate) |
+| Prerequisites | Arrays |
+| Good for | Study one- and two-dimensional prefix sums with problems. |
+| Scope | Written for competitive programming; examples in several languages |
+| Topics | [Prefix sums](/technical-foundations/coding-and-problem-solving/prefix-sums/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-greedy"></a>
+
+## Algorithms (Jeff Erickson) — Greedy Algorithms
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Recursion and sorting |
+| Good for | Study greedy algorithms, scheduling, and proofs of correctness. |
+| Scope | Free book; theoretical treatment with proofs |
+| Topics | [Intervals](/technical-foundations/coding-and-problem-solving/intervals/), [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-stacks"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks
+
+[Open resource](https://algs4.cs.princeton.edu/13stacks/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Arrays and references |
+| Good for | Study stacks, queues, and linked lists, with implementations. |
+| Scope | Java-based examples |
+| Topics | [Linked lists](/technical-foundations/coding-and-problem-solving/linked-lists/), [Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="visualgo"></a>
+
+## VisuAlgo
+
+[Open resource](https://visualgo.net/en)
+
+| Field | Details |
+|---|---|
+| Type | Interactive visualizations, web |
+| Cost | Free online |
+| Suggested scope / length | 15–30 min per topic (editorial estimate) |
+| Prerequisites | None |
+| Good for | Step through data structure and algorithm operations visually. |
+| Scope | Visualization tool; pair it with a text |
+| Topics | [Linked lists](/technical-foundations/coding-and-problem-solving/linked-lists/), [Trees and BSTs](/technical-foundations/coding-and-problem-solving/trees-and-bsts/), [Graphs](/technical-foundations/coding-and-problem-solving/graphs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="usfca-visualizations"></a>
+
+## Data Structure Visualizations (David Galles, USFCA)
+
+[Open resource](https://www.cs.usfca.edu/~galles/visualization/Algorithms.html)
+
+| Field | Details |
+|---|---|
+| Type | Interactive visualizations, web |
+| Cost | Free online |
+| Suggested scope / length | 15–30 min per topic (editorial estimate) |
+| Prerequisites | None |
+| Good for | Watch operations on stacks, queues, tries, and trees animate step by step. |
+| Scope | Visualization tool; pair it with a text |
+| Topics | [Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/), [Tries](/technical-foundations/coding-and-problem-solving/tries/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-min-stack-queue"></a>
+
+## Minimum Stack / Minimum Queue — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/data_structures/stack_queue_modification.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | Stacks and queues |
+| Good for | See how stacks and queues keep a running minimum, the idea behind monotonic structures. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Monotonic structures](/technical-foundations/coding-and-problem-solving/monotonic-structures/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-binary-search"></a>
+
+## Binary Search — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/num_methods/binary_search.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Arrays and sorting |
+| Good for | Study binary search on arrays and on monotonic functions. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="usaco-binary-search"></a>
+
+## USACO Guide — Binary Search
+
+[Open resource](https://usaco.guide/silver/binary-search/)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial with problems, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min plus exercises (editorial estimate) |
+| Prerequisites | Arrays and sorting |
+| Good for | Practice binary searching on the answer with worked examples. |
+| Scope | Written for competitive programming; examples in several languages |
+| Topics | [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-mergesort"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 2.2 Mergesort
+
+[Open resource](https://algs4.cs.princeton.edu/22mergesort/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Recursion and arrays |
+| Good for | Study mergesort, its analysis, stability, and the sorting lower bound. |
+| Scope | Java-based examples |
+| Topics | [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-quicksort"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 2.3 Quicksort
+
+[Open resource](https://algs4.cs.princeton.edu/23quicksort/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Recursion and arrays |
+| Good for | Study quicksort, partitioning, and selection. |
+| Scope | Java-based examples |
+| Topics | [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="usaco-sorting-custom"></a>
+
+## USACO Guide — Custom Comparators and Coordinate Compression
+
+[Open resource](https://usaco.guide/silver/sorting-custom/)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial with problems, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min plus exercises (editorial estimate) |
+| Prerequisites | Basic sorting |
+| Good for | Practice sorting with custom comparators. |
+| Scope | Written for competitive programming; examples in several languages |
+| Topics | [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-bst"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees
+
+[Open resource](https://algs4.cs.princeton.edu/32bst/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Recursion and symbol tables |
+| Good for | Study binary search trees, ordered operations, and deletion. |
+| Scope | Java-based examples |
+| Topics | [Trees and BSTs](/technical-foundations/coding-and-problem-solving/trees-and-bsts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-balanced"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 3.3 Balanced Search Trees
+
+[Open resource](https://algs4.cs.princeton.edu/33balanced/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Binary search trees |
+| Good for | See how balanced trees keep operations logarithmic. |
+| Scope | Java-based examples |
+| Topics | [Trees and BSTs](/technical-foundations/coding-and-problem-solving/trees-and-bsts/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-pq"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 2.4 Priority Queues
+
+[Open resource](https://algs4.cs.princeton.edu/24pq/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Arrays and binary trees |
+| Good for | Study priority queues and binary heaps, including heap sort. |
+| Scope | Java-based examples |
+| Topics | [Heaps](/technical-foundations/coding-and-problem-solving/heaps/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="python-heapq"></a>
+
+## heapq — Heap queue algorithm (Python documentation)
+
+[Open resource](https://docs.python.org/3/library/heapq.html)
+
+| Field | Details |
+|---|---|
+| Type | Official documentation |
+| Cost | Free online |
+| Suggested scope / length | 15–20 min (editorial estimate) |
+| Prerequisites | Basic Python |
+| Good for | Check the heap API in Python, including the max-heap workaround. |
+| Scope | Python-specific; use the version matching your runtime |
+| Topics | [Heaps](/technical-foundations/coding-and-problem-solving/heaps/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-graph"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 4.1 Undirected Graphs
+
+[Open resource](https://algs4.cs.princeton.edu/41graph/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Linked lists and recursion |
+| Good for | Study undirected graphs, representations, and basic search. |
+| Scope | Java-based examples |
+| Topics | [Graphs](/technical-foundations/coding-and-problem-solving/graphs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-digraph"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 4.2 Directed Graphs
+
+[Open resource](https://algs4.cs.princeton.edu/42digraph/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Undirected graphs |
+| Good for | Study directed graphs, reachability, DAGs, and topological order. |
+| Scope | Java-based examples |
+| Topics | [Graphs](/technical-foundations/coding-and-problem-solving/graphs/), [Topological sorting](/technical-foundations/coding-and-problem-solving/topological-sorting/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-bfs"></a>
+
+## Breadth First Search — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/graph/breadth-first-search.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Queues and graphs |
+| Good for | Study BFS and its applications, including shortest paths. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-dfs"></a>
+
+## Depth First Search — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/graph/depth-first-search.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Recursion and graphs |
+| Good for | Study DFS, traversal order, and its applications. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-graphs"></a>
+
+## Algorithms (Jeff Erickson) — Basic Graph Algorithms
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Recursion |
+| Good for | Read the textbook treatment of graph traversal and its analysis. |
+| Scope | Free book; theoretical treatment with proofs |
+| Topics | [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-toposort"></a>
+
+## Topological Sorting — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/graph/topological-sort.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 20–30 min (editorial estimate) |
+| Prerequisites | DFS |
+| Good for | Study the DFS-based algorithm and its correctness. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Topological sorting](/technical-foundations/coding-and-problem-solving/topological-sorting/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-uf"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 1.5 Case Study: Union-Find
+
+[Open resource](https://algs4.cs.princeton.edu/15uf/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Arrays |
+| Good for | Study the union-find problem, its implementations, and their analysis. |
+| Scope | Java-based examples |
+| Topics | [Union-find](/technical-foundations/coding-and-problem-solving/union-find/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-dsu"></a>
+
+## Disjoint Set Union — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/data_structures/disjoint_set_union.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Arrays and graphs |
+| Good for | Study the optimizations and applications of disjoint set union. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Union-find](/technical-foundations/coding-and-problem-solving/union-find/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-sp"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 4.4 Shortest Paths
+
+[Open resource](https://algs4.cs.princeton.edu/44sp/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Graphs and priority queues |
+| Good for | Study edge-weighted digraphs, Dijkstra’s algorithm, and Bellman-Ford. |
+| Scope | Java-based examples |
+| Topics | [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-dijkstra"></a>
+
+## Dijkstra — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/graph/dijkstra.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Graphs and heaps |
+| Good for | Study Dijkstra’s algorithm and its implementations. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-bellman-ford"></a>
+
+## Bellman-Ford — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/graph/bellman_ford.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Graphs |
+| Good for | Study shortest paths with negative weights. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-recursion"></a>
+
+## Algorithms (Jeff Erickson) — Recursion
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/01-recursion.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Basic programming |
+| Good for | Study recursion and divide and conquer with worked examples. |
+| Scope | Free book; theoretical treatment with proofs |
+| Topics | [Recursion](/technical-foundations/coding-and-problem-solving/recursion/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-backtracking"></a>
+
+## Algorithms (Jeff Erickson) — Backtracking
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 60–90 min (editorial estimate) |
+| Prerequisites | Recursion |
+| Good for | Study backtracking, with worked examples and analysis. |
+| Scope | Free book; theoretical treatment with proofs |
+| Topics | [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="jeffe-dp"></a>
+
+## Algorithms (Jeff Erickson) — Dynamic Programming
+
+[Open resource](https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, PDF |
+| Cost | Free online |
+| Suggested scope / length | 90–120 min (editorial estimate) |
+| Prerequisites | Recursion |
+| Good for | Read the chapter on dynamic programming, with many worked recurrences. |
+| Scope | Free book; theoretical treatment with proofs |
+| Topics | [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-intro-dp"></a>
+
+## Introduction to Dynamic Programming — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/dynamic_programming/intro-to-dp.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Recursion |
+| Good for | Study the method on introductory problems, with state and transition separated. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-lis"></a>
+
+## Longest increasing subsequence — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Dynamic programming basics |
+| Good for | See how a classic DP problem improves from quadratic to O(n log n). |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="algs4-tries"></a>
+
+## Algorithms, 4th ed. (Sedgewick and Wayne) — 5.2 Tries
+
+[Open resource](https://algs4.cs.princeton.edu/52trie/)
+
+| Field | Details |
+|---|---|
+| Type | Textbook chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Symbol tables and strings |
+| Good for | Study tries and string symbol tables, including prefix operations. |
+| Scope | Java-based examples |
+| Topics | [Tries](/technical-foundations/coding-and-problem-solving/tries/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="cp-bit-manipulation"></a>
+
+## Bit manipulation — cp-algorithms
+
+[Open resource](https://cp-algorithms.com/algebra/bit-manipulation.html)
+
+| Field | Details |
+|---|---|
+| Type | Tutorial, web |
+| Cost | Free online |
+| Suggested scope / length | 30–45 min (editorial estimate) |
+| Prerequisites | Binary numbers |
+| Good for | Study bit operations, common tricks, and their uses. |
+| Scope | Competitive-programming style; C++ examples |
+| Topics | [Bit manipulation](/technical-foundations/coding-and-problem-solving/bit-manipulation/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="abseil-unit-testing"></a>
+
+## Software Engineering at Google — Unit Testing (Chapter 12)
+
+[Open resource](https://abseil.io/resources/swe-book/html/ch12.html)
+
+| Field | Details |
+|---|---|
+| Type | Book chapter, web |
+| Cost | Free online |
+| Suggested scope / length | 45–60 min (editorial estimate) |
+| Prerequisites | Experience writing tests |
+| Good for | Study what makes a unit test clear, stable, and useful. |
+| Scope | Written for large codebases; adapt the ideas to short solutions |
+| Topics | [Testing](/technical-foundations/coding-and-problem-solving/testing/) |
+| Last reviewed | December 12, 2026 |
+
+<a id="leetcode-problems"></a>
+
+## LeetCode problem set
+
+[Open resource](https://leetcode.com/problemset/)
+
+| Field | Details |
+|---|---|
+| Type | Practice platform, web |
+| Cost | Free online |
+| Suggested scope / length | Varies by problem |
+| Prerequisites | Basic programming |
+| Good for | Solve and submit practice problems, with discussion and editorial solutions on the site. |
+| Scope | A free account is needed to submit; some problems and features require a paid subscription |
+| Topics | [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) (practice problems in every topic) |
 | Last reviewed | December 12, 2026 |

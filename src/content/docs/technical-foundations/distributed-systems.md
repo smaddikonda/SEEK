@@ -1,5 +1,5 @@
 ---
-title: "08. Distributed systems"
+title: "Distributed systems"
 description: "How systems behave when parts of them fail, lag, or disagree."
 sidebar:
   order: 7

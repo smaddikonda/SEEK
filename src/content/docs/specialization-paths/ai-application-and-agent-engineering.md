@@ -1,5 +1,5 @@
 ---
-title: "17. AI application and agent engineering"
+title: "AI application and agent engineering"
 description: "Production AI engineering: quality, reliability, security, and cost."
 sidebar:
   order: 1

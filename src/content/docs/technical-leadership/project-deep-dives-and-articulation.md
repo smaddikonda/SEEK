@@ -1,5 +1,5 @@
 ---
-title: "16. Communicating technical work"
+title: "Communicating technical work"
 description: "Explaining the same work at several levels of detail."
 sidebar:
   order: 3

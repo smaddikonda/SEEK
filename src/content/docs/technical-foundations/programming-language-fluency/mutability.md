@@ -48,6 +48,6 @@ Predict mutation through aliases and explain exactly what protection a type or A
 
 [Value and reference semantics](/technical-foundations/programming-language-fluency/value-and-reference-semantics/) · [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

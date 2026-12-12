@@ -1,5 +1,5 @@
 ---
-title: "07. Databases, storage, and data platforms"
+title: "Databases, storage, and data platforms"
 description: "Data modeling, storage, analytical systems, and data-platform tradeoffs."
 sidebar:
   order: 6

@@ -1,5 +1,5 @@
 ---
-title: "05. Computer science and runtime fundamentals"
+title: "Computer science and runtime fundamentals"
 description: "What happens beneath frameworks and cloud services."
 sidebar:
   order: 0

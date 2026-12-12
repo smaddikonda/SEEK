@@ -1,5 +1,5 @@
 ---
-title: "04. Software construction and low-level design"
+title: "Software construction and low-level design"
 description: "Turning requirements into clean, testable, extensible code."
 sidebar:
   order: 0

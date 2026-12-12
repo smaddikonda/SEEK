@@ -47,6 +47,6 @@ Identify material issues, explain their consequences, and make feedback actionab
 
 [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

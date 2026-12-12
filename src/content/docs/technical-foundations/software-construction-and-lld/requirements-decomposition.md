@@ -47,6 +47,6 @@ Distinguish requirements from design choices and explain how each slice can be a
 
 [Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

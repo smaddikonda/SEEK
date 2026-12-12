@@ -51,6 +51,6 @@ Explain the causal mechanism, rejected hypotheses, and why the fix addresses the
 
 [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

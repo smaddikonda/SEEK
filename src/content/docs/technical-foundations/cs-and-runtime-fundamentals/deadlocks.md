@@ -50,6 +50,6 @@ Use evidence to distinguish a deadlock from slow work. Explain why your fix brea
 
 [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

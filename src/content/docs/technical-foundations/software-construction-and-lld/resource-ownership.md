@@ -47,6 +47,6 @@ Identify one owner for each cleanup obligation and trace every exit path.
 
 [Memory management](/technical-foundations/programming-language-fluency/memory-management/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/) · [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

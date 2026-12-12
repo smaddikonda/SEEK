@@ -47,6 +47,6 @@ Explain the preserved behavior and the evidence that makes each step safe.
 
 [Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/) · [Code review](/technical-foundations/software-construction-and-lld/code-review/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

@@ -47,6 +47,6 @@ Identify which behavior callers rely on and demonstrate that an alternative impl
 
 [API design](/technical-foundations/software-construction-and-lld/api-design/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

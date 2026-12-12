@@ -164,3 +164,69 @@
 ) {
  margin-block: 0.4rem;
 }
+
+/* Landing: outlined pill for the secondary hero action */
+.sl-link-button.minimal {
+	@apply rounded-full border border-(--sl-color-gray-4) px-5 text-(--sl-color-text) transition-colors hover:bg-(--sl-color-gray-6) hover:text-(--sl-color-text);
+}
+
+/* Top nav: tighter gap between the logo and the site name */
+.site-title {
+	gap: 0.625rem;
+}
+
+/* Landing: less empty space between the hero and the cards below it */
+.hero {
+	padding-block-end: 0.25rem;
+}
+@media (min-width: 50rem) {
+	.hero {
+		padding-block: clamp(2rem, calc(0.5rem + 6vmin), 5rem) 0.25rem;
+	}
+}
+
+/* Phone header: search icon sits at the right edge, next to the theme button. */
+@media (max-width: 49.999rem) {
+	.header {
+		gap: 0.5rem;
+	}
+	.header > .title-wrapper + div {
+		margin-inline-start: auto;
+	}
+}
+
+/* Roomier side navigation */
+.sidebar-content a {
+	padding-block: 0.45em;
+	line-height: 1.45;
+}
+.sidebar-content summary {
+	padding-block: 0.4em;
+	line-height: 1.45;
+}
+.sidebar-content .top-level > li + li {
+	margin-top: 1.25rem;
+}
+
+/* Column widths: wider left navigation (20rem, was 18.75rem), narrower right "On this page" column (16.5rem). */
+:root {
+	--sl-sidebar-width: 20rem;
+	--sf-toc-width: 16.5rem;
+}
+:root[data-has-toc] {
+	--__toc-width: var(--sf-toc-width);
+}
+@media (min-width: 72rem) {
+	.right-sidebar-container {
+		width: max(
+			var(--sf-toc-width),
+			calc(var(--sf-toc-width) + (100% - var(--sl-content-width) - var(--sf-toc-width)) / 2)
+		);
+	}
+	:root[data-has-sidebar][data-has-toc] .main-pane {
+		width: min(
+			calc(100% - var(--sf-toc-width)),
+			calc(var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sf-toc-width)) / 2)
+		);
+	}
+}

@@ -1,5 +1,5 @@
 ---
-title: "18. Interview practice and calibration"
+title: "Interview practice and calibration"
 description: "Converting knowledge into interview performance."
 sidebar:
   order: 1

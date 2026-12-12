@@ -21,17 +21,72 @@ export default defineConfig({
 			    label: "Start Here",
 			    items: [
 			      "start-here/how-to-use",
-			      "start-here/roles-scope-and-strategy",
+			      
 			      "start-here/topic-format",
 			      "start-here/paths",
-			      "start-here/resource-catalog",
 			    ],
 			  },
+{
+  label: "Roles, scope, and preparation strategy",
+  items: [
+    { slug: "start-here/roles-scope-and-strategy", label: "Overview" },
+    "start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal",
+    "start-here/roles-scope-and-strategy/company-specific-leveling",
+    "start-here/roles-scope-and-strategy/technical-versus-management-paths",
+    "start-here/roles-scope-and-strategy/team-versus-organization-scope",
+    "start-here/roles-scope-and-strategy/generalist-versus-specialist-roles",
+    "start-here/roles-scope-and-strategy/interpreting-job-descriptions",
+    "start-here/roles-scope-and-strategy/interview-formats",
+    "start-here/roles-scope-and-strategy/baseline-assessments",
+    "start-here/roles-scope-and-strategy/gap-analysis",
+    "start-here/roles-scope-and-strategy/preparation-prioritization",
+    "start-here/roles-scope-and-strategy/study-schedules",
+    "start-here/roles-scope-and-strategy/readiness-criteria",
+  ],
+},
 			  {
 			    label: "Technical Foundations", items: [
-  "technical-foundations/coding-and-problem-solving",
   {
-  "label": "03. Programming language fluency",
+  "label": "Coding and problem solving",
+  "collapsed": true,
+  "items": [
+    {
+      "slug": "technical-foundations/coding-and-problem-solving",
+      "label": "Overview"
+    },
+    "technical-foundations/coding-and-problem-solving/complexity-analysis",
+    "technical-foundations/coding-and-problem-solving/correctness-and-invariants",
+    "technical-foundations/coding-and-problem-solving/arrays-and-strings",
+    "technical-foundations/coding-and-problem-solving/hashing",
+    "technical-foundations/coding-and-problem-solving/two-pointers",
+    "technical-foundations/coding-and-problem-solving/sliding-windows",
+    "technical-foundations/coding-and-problem-solving/prefix-sums",
+    "technical-foundations/coding-and-problem-solving/intervals",
+    "technical-foundations/coding-and-problem-solving/linked-lists",
+    "technical-foundations/coding-and-problem-solving/stacks-and-queues",
+    "technical-foundations/coding-and-problem-solving/monotonic-structures",
+    "technical-foundations/coding-and-problem-solving/binary-search",
+    "technical-foundations/coding-and-problem-solving/sorting-and-selection",
+    "technical-foundations/coding-and-problem-solving/trees-and-bsts",
+    "technical-foundations/coding-and-problem-solving/heaps",
+    "technical-foundations/coding-and-problem-solving/graphs",
+    "technical-foundations/coding-and-problem-solving/bfs-and-dfs",
+    "technical-foundations/coding-and-problem-solving/topological-sorting",
+    "technical-foundations/coding-and-problem-solving/union-find",
+    "technical-foundations/coding-and-problem-solving/shortest-paths",
+    "technical-foundations/coding-and-problem-solving/recursion",
+    "technical-foundations/coding-and-problem-solving/backtracking",
+    "technical-foundations/coding-and-problem-solving/greedy-algorithms",
+    "technical-foundations/coding-and-problem-solving/dynamic-programming",
+    "technical-foundations/coding-and-problem-solving/tries",
+    "technical-foundations/coding-and-problem-solving/bit-manipulation",
+    "technical-foundations/coding-and-problem-solving/testing",
+    "technical-foundations/coding-and-problem-solving/explaining-solutions",
+    "technical-foundations/coding-and-problem-solving/timed-practice"
+  ]
+},
+  {
+  "label": "Programming language fluency",
   "collapsed": true,
   "items": [
     {
@@ -55,7 +110,7 @@ export default defineConfig({
   ]
 },
   {
-  "label": "04. Software construction and low-level design",
+  "label": "Software construction and low-level design",
   "collapsed": true,
   "items": [
     {
@@ -84,7 +139,7 @@ export default defineConfig({
   ]
 },
   {
-    "label": "05. Computer science and runtime fundamentals",
+    "label": "Computer science and runtime fundamentals",
     "collapsed": true,
     "items": [
       {
@@ -134,7 +189,7 @@ export default defineConfig({
 			    } }]
 			  },
               {
-                label: "21. Further Reading",
+                label: "Further Reading",
                 items: [
                   { slug: "further-reading", label: "Overview" },
                   "further-reading/foundational-papers",
@@ -144,6 +199,10 @@ export default defineConfig({
 			  {
 			    label: "For Contributors",
 			    items: ["start-here/contributing"],
+			  },
+			  {
+			    label: "Resources",
+			    items: ["start-here/resource-catalog"],
 			  },
 			],
 		}),

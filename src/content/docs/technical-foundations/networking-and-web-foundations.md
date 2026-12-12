@@ -1,5 +1,5 @@
 ---
-title: "06. Networking and web foundations"
+title: "Networking and web foundations"
 description: "The path of a request from browser to backend and back."
 sidebar:
   order: 5

@@ -50,6 +50,6 @@ Offer competing explanations for a latency spike and choose measurements that di
 
 [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
-[Back to track 05](/technical-foundations/cs-and-runtime-fundamentals/)
+[Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
 
 _Resources reviewed: December 12, 2026._

@@ -47,6 +47,6 @@ Explain caller action for each outcome, including uncertain completion and parti
 
 [Error handling](/technical-foundations/programming-language-fluency/error-handling/) · [API design](/technical-foundations/software-construction-and-lld/api-design/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 
-[Back to track 04](/technical-foundations/software-construction-and-lld/)
+[Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 
 _Resources reviewed: December 12, 2026._

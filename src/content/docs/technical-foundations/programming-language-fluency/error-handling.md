@@ -47,6 +47,6 @@ Trace each failure path and show that cleanup and caller-visible behavior match 
 
 [Error models](/technical-foundations/software-construction-and-lld/error-models/) · [Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/) · [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
 
-[Back to track 03](/technical-foundations/programming-language-fluency/)
+[Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
 
 _Resources reviewed: December 12, 2026._

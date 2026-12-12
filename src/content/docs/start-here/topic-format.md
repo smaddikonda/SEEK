@@ -5,6 +5,20 @@ sidebar:
   order: 1
 ---
 
+The book is organized into tracks, and each track is a set of topics. A topic is one concept a software engineer runs into while building and running software, such as idempotency, error handling, or interview formats. Every topic page, in every track, has the same sections in the same order, so you always know where to find the definition, the learning links, and the practice.
+
+This page explains that structure and the labels used on those pages. Read it once, then use it as a reference when you meet a term like "Implement" or "Role-dependent" on a topic page. For a real example, open [Error handling](/technical-foundations/programming-language-fluency/error-handling/).
+
+How a topic page is meant to be used:
+
+1. Read the **Definition** and **Why it matters** to learn what the concept is and when it matters.
+2. Use **What to know** as a checklist to find your gaps.
+3. Follow the links under **Learn** to study the concept in depth. The resource catalog records the format, length, and prerequisites for each link.
+4. Work through **Practice**, then try the **Readiness check** to confirm you can apply the concept, not only recognize it.
+5. Use **Related topics** to continue to connected concepts.
+
+**Depth** and **Priority** tell you how far to take a topic and how important it is for your path. They are defined below.
+
 ## Template
 
 > **Topic: Idempotency**
@@ -16,6 +30,7 @@ sidebar:
 > - **Priority:** Core, role-dependent, or advanced.
 > - **Learn:** One primary resource and up to two complementary resources.
 > - **Practice:** Two to four bullet points with concrete problems or scenarios.
+>   - In Coding and problem solving, Practice lists LeetCode problems grouped by difficulty (Easy, Medium, Hard) after the exercises.
 > - **Readiness check:** An observable demonstration of understanding.
 > - **Related topics:** Retries, deduplication, delivery semantics, reconciliation.
 
@@ -56,4 +71,4 @@ Use a clickable **Resource details** badge beside each learning resource to link
 
 ## Further reading exception
 
-Track 21 is a reading list rather than a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.
+The Further reading section is a reading list rather than a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.

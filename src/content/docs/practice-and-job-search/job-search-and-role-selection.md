@@ -1,5 +1,5 @@
 ---
-title: "19. Job search and role selection"
+title: "Job search and role selection"
 description: "Running an effective search and choosing well."
 sidebar:
   order: 2
