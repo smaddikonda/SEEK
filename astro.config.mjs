@@ -544,7 +544,49 @@ export default defineConfig({
     },
     "technical-leadership/leadership-and-behavioral/interview-application"
   ]
-}, "technical-leadership/technical-strategy-and-influence", "technical-leadership/project-deep-dives-and-articulation"]
+}, {
+  "label": "Technical strategy and organizational influence",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "technical-leadership/technical-strategy-and-influence"
+    },
+    {
+      "label": "Direction and investment",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/technical-strategy-and-influence/technical-vision",
+        "technical-leadership/technical-strategy-and-influence/roadmaps",
+        "technical-leadership/technical-strategy-and-influence/investment-prioritization",
+        "technical-leadership/technical-strategy-and-influence/technical-debt"
+      ]
+    },
+    {
+      "label": "Decisions and team boundaries",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/technical-strategy-and-influence/architecture-governance",
+        "technical-leadership/technical-strategy-and-influence/decision-records",
+        "technical-leadership/technical-strategy-and-influence/reversible-and-irreversible-decisions",
+        "technical-leadership/technical-strategy-and-influence/cross-team-dependencies",
+        "technical-leadership/technical-strategy-and-influence/organizational-boundaries"
+      ]
+    },
+    {
+      "label": "Adoption and lasting outcomes",
+      "collapsed": true,
+      "items": [
+        "technical-leadership/technical-strategy-and-influence/migration-strategy",
+        "technical-leadership/technical-strategy-and-influence/standardization",
+        "technical-leadership/technical-strategy-and-influence/adoption-strategy",
+        "technical-leadership/technical-strategy-and-influence/measuring-impact",
+        "technical-leadership/technical-strategy-and-influence/succession-and-knowledge-transfer",
+        "technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs"
+      ]
+    }
+  ]
+}, "technical-leadership/project-deep-dives-and-articulation"]
 			  },
 			  {
 			    "label": "Specialization Paths", "items": [{ "autogenerate": {
