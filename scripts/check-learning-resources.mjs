@@ -3,6 +3,12 @@ import path from 'node:path';
 
 // Local editorial gate. Network availability and teaching quality need separate review.
 const root = 'src/content/docs';
+function isSearchResult(url) {
+  const { hostname, pathname } = new URL(url);
+  // Match search endpoints, preserving legitimate documentation such as developers.google.com/search/docs.
+  return (/(^|\.)youtube\.com$/.test(hostname) && pathname === '/results') ||
+    (['google.com', 'www.google.com'].includes(hostname) && pathname === '/search');
+}
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
     const file = path.join(dir, entry.name);
@@ -34,7 +40,7 @@ for (const file of walk(root)) {
   topics++; resources += unique.size; tracks.add(path.dirname(file));
   if (unique.size < 8) { console.error(`${file}: ${unique.size} distinct resources; require at least 8`); errors++; }
   if (unique.size !== urls.length) { console.error(`${file}: repeated resource URL`); errors++; }
-  if (urls.some(url => /youtube\.com\/results|google\.com\/search/.test(url))) { console.error(`${file}: search result is not a direct resource`); errors++; }
+  if (urls.some(isSearchResult)) { console.error(`${file}: search result is not a direct resource`); errors++; }
   if (videos < 2) { videoGaps.push(`${file}: ${videos}`); errors++; }
 }
 for (const track of tracks) {

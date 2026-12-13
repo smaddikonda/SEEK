@@ -185,6 +185,6 @@ Optional deeper companions; each topic provides a free learning route.
 
 ## Related tracks
 
-Use [high-level system design](/designing-and-operating-systems/high-level-system-design/), [security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for shared foundations. Use [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) for interface and accessibility breadth; that track remains an inventory awaiting its own curation pass.
+Use [high-level system design](/designing-and-operating-systems/high-level-system-design/), [security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for shared foundations. Use [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) for browser behavior, interface architecture, accessibility, and performance.
 
 _Coverage and resources reviewed: December 12, 2026._

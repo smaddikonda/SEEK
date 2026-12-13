@@ -740,7 +740,124 @@ export default defineConfig({
     }
   ]
 },
-  "specialization-paths/frontend-engineering-and-ux",
+  {
+  "label": "Frontend engineering and user experience",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/frontend-engineering-and-ux"
+    },
+    {
+      "label": "Web platform",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/semantic-html",
+        "specialization-paths/frontend-engineering-and-ux/forms-and-validation",
+        "specialization-paths/frontend-engineering-and-ux/dom-events-and-delegation",
+        "specialization-paths/frontend-engineering-and-ux/storage-and-navigation",
+        "specialization-paths/frontend-engineering-and-ux/progressive-enhancement"
+      ]
+    },
+    {
+      "label": "CSS and layout",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/cascade-and-box-model",
+        "specialization-paths/frontend-engineering-and-ux/positioning-and-stacking",
+        "specialization-paths/frontend-engineering-and-ux/flexbox-and-grid",
+        "specialization-paths/frontend-engineering-and-ux/responsive-layouts",
+        "specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes",
+        "specialization-paths/frontend-engineering-and-ux/animation-and-reduced-motion"
+      ]
+    },
+    {
+      "label": "Language and browser execution",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/browser-javascript-and-typescript",
+        "specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation",
+        "specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline",
+        "specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks",
+        "specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work"
+      ]
+    },
+    {
+      "label": "Application architecture",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition",
+        "specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions",
+        "specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries",
+        "specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration"
+      ]
+    },
+    {
+      "label": "State and data",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation",
+        "specialization-paths/frontend-engineering-and-ux/pagination-and-async-races",
+        "specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery",
+        "specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration"
+      ]
+    },
+    {
+      "label": "Rendering and delivery",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/rendering-strategies",
+        "specialization-paths/frontend-engineering-and-ux/streaming-hydration-and-islands",
+        "specialization-paths/frontend-engineering-and-ux/routing-code-splitting-and-seo"
+      ]
+    },
+    {
+      "label": "Accessibility and usability",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria",
+        "specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs",
+        "specialization-paths/frontend-engineering-and-ux/screen-readers-and-status",
+        "specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow",
+        "specialization-paths/frontend-engineering-and-ux/accessibility-testing",
+        "specialization-paths/frontend-engineering-and-ux/interaction-and-recovery",
+        "specialization-paths/frontend-engineering-and-ux/internationalization-and-localization"
+      ]
+    },
+    {
+      "label": "Frontend system design",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/design-systems-and-governance",
+        "specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables",
+        "specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete",
+        "specialization-paths/frontend-engineering-and-ux/offline-and-synchronization",
+        "specialization-paths/frontend-engineering-and-ux/micro-frontends"
+      ]
+    },
+    {
+      "label": "Security and privacy",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering",
+        "specialization-paths/frontend-engineering-and-ux/sessions-third-parties-and-privacy"
+      ]
+    },
+    {
+      "label": "Testing and delivery",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures",
+        "specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing",
+        "specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets",
+        "specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts",
+        "specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases",
+        "specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow",
+        "specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership"
+      ]
+    }
+  ]
+},
   "specialization-paths/java-refresher",
   "specialization-paths/python-refresher",
   "specialization-paths/javascript-refresher"

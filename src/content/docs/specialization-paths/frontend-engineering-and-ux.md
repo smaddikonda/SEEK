@@ -5,174 +5,195 @@ sidebar:
   order: 2
 ---
 
-Build an understanding of how interfaces behave, how applications are structured, and how people experience them. Frameworks can illustrate these concepts; the learning goals apply across frameworks.
-
-:::note[Status]
-Concept inventory only. Per-topic priorities, depth, and curated learning resources are pending. The exercises and self-assessment below provide starting points for practice.
-:::
+Learn how browsers behave, how interface code is organized, and how people complete tasks through it. These **48 implemented topics** cover the original inventory through focused concept pages, curated resources, practical exercises, and observable readiness checks. Frameworks provide worked examples; the learning goals transfer across frameworks.
 
 ## Choose your depth
 
-| Reader | Emphasis |
+| Reader | Suggested emphasis |
 |---|---|
-| Backend engineer seeking breadth | Web platform, browser lifecycle, rendering strategies, accessibility basics, security, performance |
-| Full-stack engineer | Add components, state and data management, testing, tooling, and interaction design |
-| Frontend specialist or technical lead | Deepen browser internals, design systems, application architecture, migrations, and organizational adoption |
+| Backend engineer seeking breadth | Semantic HTML, forms, events, browser execution, rendering strategies, accessibility, security, and user-centric performance |
+| Full-stack engineer | Add components, state ownership, fetching, races, recovery, routing, testing, and production tooling |
+| Frontend specialist or technical lead | Add profiling, design systems, collaborative/offline interfaces, complex workflows, architecture migrations, and cross-team ownership |
 
-These are suggested paths, not requirements to master every concept. Topic pages will follow the [shared format](/start-here/topic-format/).
+Core topics form the working foundation. Role-dependent topics apply when the product needs those capabilities; micro-frontends are an advanced architectural option. Do not treat every framework, transport, or testing tool as a prerequisite.
 
-## Concept inventory
+## Coverage map
 
-### Web platform foundations
+Each original inventory area now maps to implemented topic pages.
 
-- [ ] Semantic HTML and document structure
-- [ ] Forms and native validation
-- [ ] DOM, events, propagation, and delegation
-- [ ] Browser storage and navigation
-- [ ] Progressive enhancement
+| Inventory area | Implementation coverage |
+|---|---|
+| Web platform | Semantic structure, forms/native validation, DOM/events/delegation, storage/navigation, progressive enhancement |
+| CSS and layout | Cascade/specificity/inheritance/box model, positioning/stacking, Flexbox/Grid, queries, typography/tokens/themes, motion preferences |
+| JavaScript and TypeScript | Closures/modules/references, promises/event loop, cancellation/errors, narrowing/generics/unions, boundary validation |
+| Browser rendering | DOM/CSSOM, style/layout/paint/compositing, blocking resources, long tasks, leaks/profiling, workers |
+| Components and architecture | Composition/lifecycles, state ownership, feature/dependency boundaries, framework evaluation and incremental migration |
+| State and data | Local/shared/URL/server/derived state, immutable transitions, caching/invalidation, optimistic recovery, pagination/races/deduplication, real-time updates |
+| Rendering and delivery | CSR/SSR/static generation, streaming/hydration/islands, routing/splitting, assets/SEO/metadata |
+| Accessibility | Names/ARIA, keyboard/focus, screen readers/status, contrast/zoom/reflow, forms/dialogs, automated and manual checks |
+| Interaction | Hierarchy/navigation/discoverability, loading/empty/error/success, form feedback, undo/touch, internationalization/RTL |
+| Design systems | Tokens/APIs/variants, documentation/accessibility, versioning/adoption, governance/design collaboration |
+| Frontend system design | Large/multi-tenant boundaries, workflows/tables, virtualization/autocomplete, collaboration/conflicts, offline/sync, micro-frontends |
+| Browser security/privacy | XSS/CSRF/CSP/CORS, cookie/token tradeoffs, untrusted HTML/third parties/iframes, minimized analytics and consent |
+| Testing | Unit/component/integration/end-to-end boundaries, async behavior, network failures, accessibility/visual checks, browsers and flakes |
+| Production reliability | Web Vitals/budgets, bundle/image/font optimization, caching/errors/source maps, field/synthetic evidence, degradation/releases |
+| Tooling | Packages/lockfiles, bundling/transpilation/linting, dev/configuration, CI/previews/browser targets |
+| Technical leadership | Architecture choices, migration/shared libraries, accessibility/performance ownership, design collaboration, consistency/autonomy |
 
-### CSS and interface layout
+## Topics
 
-- [ ] Cascade, specificity, inheritance, and box model
-- [ ] Positioning and stacking contexts
-- [ ] Flexbox and Grid
-- [ ] Responsive layouts, media queries, and container queries
-- [ ] Typography, design tokens, and themes
-- [ ] Animation and reduced-motion preferences
+### Web platform
 
-### JavaScript and TypeScript
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Semantic HTML and document structure](/specialization-paths/frontend-engineering-and-ux/semantic-html/) | Native meaning makes navigation and interaction more reliable across devices and input methods. | Implement / Core |
+| [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/) | A form must support completion, correction, autofill, and safe resubmission. | Implement / Core |
+| [DOM, events, and delegation](/specialization-paths/frontend-engineering-and-ux/dom-events-and-delegation/) | Incorrect event assumptions create broken controls, duplicate work, and leaked listeners. | Implement / Core |
+| [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/) | Local persistence and browser history must remain consistent with user expectations and access boundaries. | Implement / Core |
+| [Progressive enhancement](/specialization-paths/frontend-engineering-and-ux/progressive-enhancement/) | Slow networks, blocked scripts, and unsupported features should have deliberate outcomes. | Apply / Core |
 
-- [ ] Scope, closures, objects, prototypes, and modules
-- [ ] Equality, references, and immutability
-- [ ] Promises, event loop, and microtasks
-- [ ] Cancellation and error handling
-- [ ] Type narrowing, generics, and discriminated unions
-- [ ] Runtime validation at application boundaries
+### CSS and layout
 
-### Browser rendering and performance
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Cascade, specificity, and box model](/specialization-paths/frontend-engineering-and-ux/cascade-and-box-model/) | Understanding precedence avoids fragile overrides and layout fixes that fail in another context. | Implement / Core |
+| [Positioning and stacking contexts](/specialization-paths/frontend-engineering-and-ux/positioning-and-stacking/) | Overlays and sticky controls fail when local positioning rules are mistaken for global ordering. | Implement / Core |
+| [Flexbox and Grid](/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/) | A sound layout model reduces brittle pixel calculations and unnecessary breakpoints. | Implement / Core |
+| [Responsive layouts and queries](/specialization-paths/frontend-engineering-and-ux/responsive-layouts/) | Interfaces must remain usable beyond a few selected device widths. | Implement / Core |
+| [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/) | Styling consistency must survive long text, font failure, theme changes, and shared components. | Implement / Core |
+| [Animation and reduced motion](/specialization-paths/frontend-engineering-and-ux/animation-and-reduced-motion/) | Motion can create discomfort, obscure task status, or introduce dropped frames. | Implement / Core |
 
-- [ ] DOM and CSSOM; style calculation, layout, paint, and compositing
-- [ ] Render-blocking resources and layout thrashing
-- [ ] Main-thread blocking and long tasks
-- [ ] Memory leaks and browser profiling
-- [ ] Web Workers and off-main-thread work
+### Language and browser execution
 
-### Components and application architecture
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [JavaScript and TypeScript in the browser](/specialization-paths/frontend-engineering-and-ux/browser-javascript-and-typescript/) | A type-correct component can still retain stale state or block the browser. | Implement / Core |
+| [Runtime validation at boundaries](/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/) | Unvalidated data can corrupt UI state or reach unsafe rendering and action paths. | Implement / Core |
+| [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/) | A small script or style change can trigger expensive work across a large page. | Implement / Core |
+| [Profiling and memory leaks](/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/) | Unmeasured optimizations can miss the bottleneck or move it elsewhere. | Implement / Core |
+| [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/) | Heavy computation should not make typing and navigation unresponsive. | Implement / Core |
 
-- [ ] Component boundaries, composition, rendering, and lifecycle
-- [ ] State ownership and reusable behavior
-- [ ] Dependency boundaries, routing, and feature organization
-- [ ] Framework tradeoffs and incremental migration
+### Application architecture
 
-### State and data management
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/) | Reusable components need understandable ownership and behavior rather than only shared markup. | Implement / Core |
+| [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/) | Duplicated state creates synchronization bugs that become harder to repair as features grow. | Implement / Core |
+| [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/) | Shared code and global state can turn small product changes into broad regressions. | Defend / Core |
+| [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/) | A framework change is valuable only when it improves the actual system and remains reversible. | Defend / Role-dependent |
 
-- [ ] Local, shared, URL, server, and derived state
-- [ ] Immutable updates and state machines
-- [ ] Fetching, caching, and invalidation
-- [ ] Optimistic updates and failure recovery
-- [ ] Pagination, race conditions, stale responses, and request deduplication
-- [ ] Real-time updates and reconnect behavior
+### State and data
 
-### Rendering and delivery strategies
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Fetching, caching, and invalidation](/specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation/) | A fast cached response can still be wrong for the user, tenant, or current query. | Implement / Core |
+| [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/) | An older successful request can overwrite a newer query even when every individual request works. | Implement / Core |
+| [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/) | Immediate feedback must not silently turn an unconfirmed operation into an apparent durable result. | Implement / Core |
+| [Real-time updates and collaborative interfaces](/specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration/) | A live connection alone does not prevent lost edits, duplicate updates, or stale views. | Implement / Role-dependent |
 
-- [ ] Client-side rendering, server-side rendering, and static generation
-- [ ] Streaming, hydration, and selective interactivity
-- [ ] Routing, code splitting, and lazy loading
-- [ ] Asset delivery, SEO, and metadata
+### Rendering and delivery
 
-### Accessibility and inclusive design
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Client, server, and static rendering](/specialization-paths/frontend-engineering-and-ux/rendering-strategies/) | The right strategy depends on the page’s workload and users, not only a framework default. | Defend / Core |
+| [Streaming, hydration, and islands](/specialization-paths/frontend-engineering-and-ux/streaming-hydration-and-islands/) | Visible content is not necessarily interactive, and mismatched server/client output can break the experience. | Implement / Core |
+| [Routing, code splitting, and metadata](/specialization-paths/frontend-engineering-and-ux/routing-code-splitting-and-seo/) | Fast route transitions are incomplete if reload, back navigation, or discoverability fails. | Implement / Core |
 
-- [ ] Semantic structure, accessible names, and ARIA
-- [ ] Keyboard navigation and focus management
-- [ ] Screen readers and dynamic announcements
-- [ ] Contrast, zoom, and reflow
-- [ ] Accessible forms, errors, and dialogs
-- [ ] Automated checks and manual accessibility testing
+### Accessibility and usability
 
-### Interaction and usability
-
-- [ ] Visual hierarchy, navigation, and discoverability
-- [ ] Loading, empty, error, and success states
-- [ ] Form design, validation, and feedback
-- [ ] Undo, recovery, and touch interactions
-- [ ] Internationalization, localization, and right-to-left layouts
-
-### Design systems
-
-- [ ] Tokens, component APIs, variants, and interaction patterns
-- [ ] Documentation and accessibility standards
-- [ ] Consistency, versioning, and adoption
-- [ ] Governance and collaboration with designers
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Accessible names and ARIA](/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/) | Adding an ARIA attribute does not by itself create an accessible control. | Implement / Core |
+| [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/) | An interface can look complete while trapping or losing users who do not use a pointer. | Implement / Core |
+| [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/) | Visual loading and error messages can remain invisible to nonvisual users. | Implement / Core |
+| [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/) | A visually attractive default can fail when users change their environment. | Implement / Core |
+| [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/) | Many interaction and meaning failures cannot be inferred from markup checks alone. | Implement / Core |
+| [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/) | Ambiguous states cause duplicate submissions, abandoned tasks, and avoidable data loss. | Apply / Core |
+| [Internationalization and localization](/specialization-paths/frontend-engineering-and-ux/internationalization-and-localization/) | Replacing English strings is insufficient when layout and data formats assume one language. | Implement / Role-dependent |
 
 ### Frontend system design
 
-- [ ] Large application boundaries and multi-tenant interfaces
-- [ ] Complex workflows and data-heavy tables
-- [ ] Virtualization, search, and autocomplete
-- [ ] Collaborative interfaces and conflict resolution
-- [ ] Offline behavior, service workers, and synchronization
-- [ ] Micro-frontends and their tradeoffs
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/) | A shared component library without ownership or upgrade paths can become another source of fragmentation. | Defend / Role-dependent |
+| [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/) | A dense interface becomes unreliable when selection, permissions, or unsaved work loses its meaning. | Implement / Role-dependent |
+| [Virtualization, search, and autocomplete](/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/) | A fast list is not useful if users cannot navigate, select, or find its contents. | Implement / Role-dependent |
+| [Offline behavior and synchronization](/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/) | A reconnect can duplicate actions or overwrite newer data if offline work lacks identity and conflict handling. | Implement / Role-dependent |
+| [Micro-frontends and integration tradeoffs](/specialization-paths/frontend-engineering-and-ux/micro-frontends/) | Independent deployment helps only when teams can also manage shared experience and integration costs. | Defend / Advanced |
 
-### Security and privacy in the browser
+### Security and privacy
 
-- [ ] XSS, CSRF, content security policies, and CORS
-- [ ] Cookies, sessions, and token storage tradeoffs
-- [ ] Untrusted HTML, third-party scripts, and iframe isolation
-- [ ] Sensitive-data exposure, consent, and analytics
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Browser security and safe rendering](/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/) | A harmless-looking string can become executable code or an unintended authenticated action. | Implement / Core |
+| [Sessions, third parties, and privacy](/specialization-paths/frontend-engineering-and-ux/sessions-third-parties-and-privacy/) | A valid session should not expose credentials, private tenant state, or unnecessary behavioral data. | Defend / Core |
 
-### Testing and quality
+### Testing and delivery
 
-- [ ] Unit, component, integration, and end-to-end tests
-- [ ] Testing user behavior and asynchronous interactions
-- [ ] Network mocking and failure simulation
-- [ ] Accessibility and visual regression testing
-- [ ] Cross-browser testing, flaky tests, and testability
+| Topic | Focus | Depth / priority |
+|---|---|---|
+| [Behavior tests and network failures](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/) | Happy-path clicks do not prove correct behavior under delayed data, errors, or user interruption. | Implement / Core |
+| [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/) | A green test in one browser does not establish equivalent rendering or interaction everywhere. | Implement / Core |
+| [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/) | An excellent local benchmark can conceal poor experiences on real devices or particular routes. | Defend / Core |
+| [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/) | Bytes saved are valuable when they improve the critical path without breaking content or interactivity. | Implement / Core |
+| [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/) | A successful deployment and server health dashboard can coexist with a broken client journey. | Defend / Core |
+| [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/) | A working development server can hide missing assets, exposed secrets, or unsupported production syntax. | Implement / Core |
+| [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/) | Cross-team improvements fail when their adoption and ongoing responsibilities are left implicit. | Defend / Role-dependent |
 
-### Production performance and reliability
+## Suggested route
 
-- [ ] User-centric performance metrics and performance budgets
-- [ ] Bundle analysis, image optimization, and font optimization
-- [ ] Caching and client-side error reporting
-- [ ] Source maps and safe production access
-- [ ] Real-user monitoring and synthetic checks
-- [ ] Graceful degradation and release monitoring
+1. **Make the baseline usable:** Semantic HTML, native forms, events, basic layout, responsive behavior, and progressive enhancement.
+2. **Understand execution:** JavaScript/TypeScript, boundary validation, rendering, profiling, and workers. Use language foundations instead of memorizing framework behavior.
+3. **Structure one application:** Components, state ownership, feature boundaries, data freshness, races, optimistic updates, and navigation.
+4. **Include real users:** Names, keyboard/focus, screen readers, zoom/contrast, recovery, and localization. Test these as part of each feature.
+5. **Prove production behavior:** Browser security, tests/failure simulation, performance budgets, optimized assets, minimized telemetry, and release recovery.
+6. **Deepen for the role:** Design systems, complex tables, collaboration, offline sync, architecture migrations, and technical leadership. Evaluate micro-frontends only against concrete constraints.
 
-### Tooling and engineering workflow
+## Framework examples and alternatives
 
-- [ ] Package and dependency management
-- [ ] Bundlers, transpilation, linting, and formatting
-- [ ] Development servers and environment configuration
-- [ ] CI/CD, preview environments, and browser compatibility
+Follow one stack deeply enough to implement the exercises. Compare abstractions using the same state, accessibility, failure-recovery, and performance requirements.
 
-### Frontend technical leadership
+| Example | Focused free starting point |
+|---|---|
+| React | [Thinking in React](https://react.dev/learn/thinking-in-react): components and state ownership |
+| Vue | [Rendering mechanism](https://vuejs.org/guide/extras/rendering-mechanism.html): compile/runtime behavior |
+| Angular | [Component anatomy](https://angular.dev/guide/components): component structure and lifecycle |
+| Svelte | [Interactive tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte): reactivity and component behavior |
+| Astro | [Islands](https://docs.astro.build/en/concepts/islands/): selective client interactivity |
 
-- [ ] Architecture decisions and framework evaluation
-- [ ] Migration planning and shared-library adoption
-- [ ] Performance and accessibility ownership
-- [ ] Design–engineering collaboration
-- [ ] Balancing consistency with team autonomy
+The topic pages use TanStack Query, Testing Library, Playwright, Storybook, and other tools as examples with specific learning scopes. Equivalent tools can meet the same contracts; no paid tool is required for the learning route. Pin example dependencies and check current browser support before adopting a feature.
 
-## Practical exercises
+## Track self-assessment
 
-- Build an accessible autocomplete with keyboard navigation and cancellation of stale requests.
-- Diagnose a slow, data-heavy page with browser profiling. Measure the effect of your changes.
-- Design a multi-step form that preserves progress and handles partial failure.
-- Compare rendering strategies for a content site, dashboard, and collaborative editor.
-- Plan a gradual migration of a large frontend, including compatibility, rollout, and rollback.
+- **Conceptual understanding:** Trace a user action through event handling, state, asynchronous work, rendering, and accessibility updates. Distinguish static types, runtime validation, authentication, and authorization.
+- **Hands-on ability:** Build an accessible task flow, reproduce a stale-response or rendering bug, inspect evidence, and verify a repair across meaningful browser conditions.
+- **Experience evidence:** Present measured usability, accessibility, correctness, or performance outcomes with limitations. Separate practice evidence from production claims.
 
-## Self-assessment
+## Track readiness
 
-- **Conceptual understanding:** Explain how a user interaction becomes a rendered update, including asynchronous work and network boundaries.
-- **Hands-on ability:** Build and test an accessible interface; diagnose a rendering or data race problem using evidence.
-- **Experience evidence:** Describe decisions you made about usability, architecture, accessibility, or performance, with outcomes and limitations. If you lack production experience, identify what a practice project demonstrates and what remains untested.
+Build an accessible multi-step workflow with shareable filters, a data table or autocomplete, and failure recovery. Test keyboard/screen-reader use, zoom, slow/out-of-order requests, validation errors, account changes, and failed assets. Explain rendering and state ownership; diagnose one performance problem with a trace. Show reproducible tests, a production build, minimized telemetry, a performance budget, and a rollback plan. Add offline or collaborative behavior only when the chosen product needs it.
+
+## Books for this track
+
+Optional companions for depth; every topic offers a free learning route.
+
+| Book | Author | Purpose | Access |
+|---|---|---|---|
+| [Eloquent JavaScript](https://eloquentjavascript.net/) | Marijn Haverbeke | Browser programming, events, asynchronous work, and practical exercises; select the browser chapters. | Free online; print paid. |
+| [Web Browser Engineering](https://browser.engineering/) | Pavel Panchekha and Chris Harrelson | Build a small browser to understand parsing, layout, rendering, and interaction. | Free online; print paid. |
+| [Inclusive Components](https://inclusive-components.design/) | Heydon Pickering | Worked accessible interface patterns and the reasoning behind them. | Free articles; book paid. |
+| [Every Layout](https://every-layout.dev/) | Heydon Pickering and Andy Bell | Intrinsic layout primitives and composable CSS reasoning. | Some free material; full book paid. |
+| [Learning Patterns](https://www.patterns.dev/) | Lydia Hallie and Addy Osmani | Application, rendering, and performance patterns with examples. | Free online; editions/companion formats vary. |
+| [Don’t Make Me Think](https://sensible.com/dont-make-me-think/) | Steve Krug | Usability, discoverability, and lightweight user testing. | Paid book; author resources are free. |
+
+## Overarching resources
+
+- [MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development) — Free curriculum; select foundation gaps rather than reading reference pages end to end.
+- [web.dev learning courses](https://web.dev/learn) — Free lessons in HTML, CSS, accessibility, forms, responsive design, and performance.
+- [WAI tutorials](https://www.w3.org/WAI/tutorials/) — Free practical examples for page structure, forms, images, tables, and accessible interaction.
 
 ## Related tracks
 
-- [Programming language fluency](/technical-foundations/programming-language-fluency/)
-- [Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-- [High-level system design](/designing-and-operating-systems/high-level-system-design/)
-- [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-- [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-- [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
+Use [Programming language fluency](/technical-foundations/programming-language-fluency/) for shared language concepts and [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) for HTTP, transport, caching, and browser/server boundaries. Reuse [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for their common engineering foundations. [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/) adds A2UI and AG-UI when an interface integrates an agent.
 
-Use those tracks for shared foundations and this one for their application in the browser.
+_Resources and coverage reviewed: December 12, 2026._
