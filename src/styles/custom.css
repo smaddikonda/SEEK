@@ -438,6 +438,79 @@
 	color: #fff;
 }
 
+/* Tracks page: level chips, relevance matrix, and legend */
+.lvl {
+	@apply ml-1 inline-block rounded-full border px-2 py-px align-middle font-mono text-[0.6875rem] font-bold uppercase tracking-wider;
+	border-color: var(--sl-color-gray-4);
+	color: var(--sl-color-gray-2);
+}
+.lvl-core {
+	border-color: var(--seek-ink);
+	background: var(--color-highlight);
+	color: #171717;
+}
+:root[data-theme='dark'] .lvl-core {
+	color: #fff;
+}
+.dot {
+	@apply inline-block size-3 rounded-full align-middle;
+	border: 2px solid var(--sl-color-gray-4);
+}
+.dot-core {
+	background: var(--color-highlight);
+	border-color: var(--seek-ink);
+}
+.dot-rec {
+	background: linear-gradient(90deg, var(--color-highlight) 50%, transparent 50%);
+	border-color: var(--seek-ink);
+}
+.dot-opt {
+	background: transparent;
+	opacity: 0.55;
+}
+.route-legend {
+	@apply my-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm;
+	color: var(--sl-color-gray-2);
+}
+.route-matrix-wrap {
+	@apply my-4 overflow-x-auto rounded-xl border;
+	border-color: var(--sl-color-hairline);
+	background: var(--seek-card);
+}
+.route-matrix {
+	@apply w-full border-separate border-spacing-0 text-[0.8125rem];
+	min-width: 62rem;
+}
+.route-matrix th,
+.route-matrix td {
+	@apply px-2 py-2 text-center;
+	border-bottom: 1px solid var(--sl-color-hairline-light);
+}
+.route-matrix thead th {
+	@apply align-bottom text-xs font-semibold leading-tight;
+	background: var(--sl-color-bg-nav);
+	color: var(--sl-color-white);
+}
+.route-matrix .rm-track {
+	@apply sticky left-0 z-10 min-w-56 text-left font-medium;
+	background: var(--seek-card);
+}
+.route-matrix thead .rm-track {
+	background: var(--sl-color-bg-nav);
+}
+.route-matrix .rm-track a {
+	color: var(--sl-color-white);
+	text-decoration: none;
+}
+.route-matrix .rm-track a:hover {
+	color: var(--sl-color-text-accent);
+	text-decoration: underline;
+}
+.route-matrix .rm-group th {
+	@apply bg-(--sl-color-gray-6) text-left font-mono text-[0.6875rem] font-bold uppercase tracking-widest;
+	color: var(--sl-color-gray-3);
+}
+
 /* Tracks page: collapsible roadmap cards */
 .path-accordion {
 	@apply my-3 rounded-xl border bg-(--seek-card);

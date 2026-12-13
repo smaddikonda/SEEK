@@ -25,7 +25,7 @@ A track is a group of related topics on one subject. Each track has an overview 
 - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/): Model, query, store, move, and govern data with explicit correctness and recovery guarantees.
 - [Distributed systems](/technical-foundations/distributed-systems/): Reason about partial failure, agreement, event-driven workflows, and messaging guarantees.
 
-### Designing and operating systems
+### Building and running systems
 
 - [High-level system design](/designing-and-operating-systems/high-level-system-design/): Produce and defend a practical architecture from requirements, evidence, and explicit tradeoffs.
 - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/): Set user-centered goals, diagnose incidents, protect capacity, and verify production recovery.
@@ -62,672 +62,908 @@ Use these alongside the tracks when you need a worksheet, an AI-assisted practic
 
 ## Role-based roadmaps
 
-Choose a route for your starting point and the work you want to do. A career-stage route establishes appropriate depth; a specialty route adds the topics relevant to that work. Combine them selectively rather than completing both in full. Use a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to skip material you can already demonstrate.
+A roadmap is an ordered set of tracks for a starting point or role. Each stage explains why it matters for that route and lists its tracks with a level: **Core** tracks are the heart of the route, and **Recommended** tracks strengthen it. Tracks that are not listed are optional for that route. The matrix below shows the level of every track for every route.
 
-These are sequences through existing topics, not additional tracks. New routes name prerequisites, material to defer, and a practical milestone; every stage includes an observable completion check. Use your chosen language and platform documentation for the specific commands and tools needed by the exercises. Treat lab work as practice evidence, not production experience.
+Inside a track, topics carry their own priority: Core, Role-dependent, or Advanced. Follow the Core topics first, then add Role-dependent topics that match your work. See [Topic format and priorities](/start-here/topic-format/). Use a [baseline assessment](/start-here/roles-scope-and-strategy/) to skip what you can already demonstrate, and combine a career-stage route with a specialty route selectively rather than completing both in full.
+
+### Track relevance by route
+
+<div class="route-legend not-content"><span class="dot dot-core" aria-hidden="true"></span> Core <span class="dot dot-rec" aria-hidden="true"></span> Recommended <span class="dot dot-opt" aria-hidden="true"></span> Optional</div>
+
+<div class="not-content route-matrix-wrap" tabindex="0" role="region" aria-label="Track relevance by role"><table class="route-matrix"><thead><tr><th scope="col" class="rm-track">Track</th><th scope="col"><span>Student or new grad</span></th><th scope="col"><span>Career changer</span></th><th scope="col"><span>Mid-level to Senior</span></th><th scope="col"><span>Staff or Principal</span></th><th scope="col"><span>Backend</span></th><th scope="col"><span>Full-stack</span></th><th scope="col"><span>Frontend</span></th><th scope="col"><span>AI</span></th><th scope="col"><span>DevOps, SRE, platform</span></th><th scope="col"><span>Security</span></th><th scope="col"><span>Data</span></th><th scope="col"><span>Quality, test automation</span></th></tr></thead><tbody><tr class="rm-group"><th scope="rowgroup" colspan="13">Start here</th></tr><tr><th scope="row" class="rm-track"><a href="/start-here/roles-scope-and-strategy/">Roles, scope, and preparation strategy</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Technical foundations</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/coding-and-problem-solving/">Coding and problem solving</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/programming-language-fluency/">Programming language fluency</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/software-construction-and-lld/">Software construction and low-level design</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/cs-and-runtime-fundamentals/">Computer science and runtime fundamentals</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/networking-and-web-foundations/">Networking and web foundations</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/databases-and-storage/">Databases, storage, and data platforms</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/distributed-systems/">Distributed systems</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Building and running systems</th></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/high-level-system-design/">High-level system design</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/reliability-and-operations/">Reliability and production operations</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/performance-and-efficiency/">Performance and efficiency</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/security-privacy-and-trust/">Security, privacy, and trust</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/delivery-testing-and-platform/">Delivery, testing, and platform engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Technical leadership</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/leadership-and-behavioral/">Leadership and collaboration</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/technical-strategy-and-influence/">Technical strategy and organizational influence</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/project-deep-dives-and-articulation/">Communicating technical work</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Specialization paths</th></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/ai-application-and-agent-engineering/">AI application and agent engineering</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/frontend-engineering-and-ux/">Frontend engineering and user experience</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track">Language refreshers</th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Practice and job search</th></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/interview-practice-and-calibration/">Interview practice and calibration</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/job-search-and-role-selection/">Job search and role selection</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr></tbody></table></div>
+
+### Choose a route
 
 **Career stage and transitions**
 
-- [College student preparing for internships](#student-and-internship)
-- [New graduate / entry-level engineer](#entry-level-engineer)
-- [Self-taught developer / career changer](#career-changer)
-- [Mid-level engineer moving toward Senior](#mid-level-to-senior)
-- [Staff or Principal engineer](#staff-or-principal-engineer)
+- [Student or new graduate](#student-or-new-grad)
+- [Self-taught developer or career changer](#career-changer)
+- [Mid-level engineer moving toward Senior](#mid-to-senior)
+- [Staff or Principal engineer](#staff-or-principal)
 
 **Engineering specialties**
 
-- [Senior backend engineer](#senior-backend-engineer)
-- [Full-stack engineer](#full-stack-engineer)
-- [Frontend engineer](#frontend-engineer)
-- [AI application engineer](#ai-application-engineer)
-- [DevOps / cloud infrastructure engineer](#devops-engineer)
-- [Site reliability engineer (SRE)](#site-reliability-engineer)
-- [Platform engineer](#platform-engineer)
-- [Application / product security engineer](#application-security-engineer)
-- [Cloud / infrastructure security engineer](#cloud-security-engineer)
-- [Data engineer](#data-engineer)
-- [Quality / test automation engineer](#test-automation-engineer)
+- [Senior backend engineer](#backend)
+- [Full-stack engineer](#fullstack)
+- [Frontend engineer](#frontend)
+- [AI application engineer](#ai)
+- [DevOps, SRE, or platform engineer](#infra)
+- [Security engineer (application or cloud)](#security)
+- [Data engineer](#data)
+- [Quality or test automation engineer](#qa)
 
 **Goal-based paths**
 
-- [Urgent interview preparation](#urgent-interview-preparation)
+- [Urgent interview preparation](#urgent-interview-prep)
 - [Maintaining readiness](#maintaining-readiness)
 
-<details class="path-accordion" id="student-and-internship">
-<summary><h3 id="student-and-internship-title">College student preparing for internships</h3></summary>
+<details class="path-accordion" id="student-or-new-grad">
+<summary><h3 id="student-or-new-grad-title">Student or new graduate</h3></summary>
 
-For students seeking a first engineering internship and a manageable way to connect coursework to practical work.
+Students seeking an internship and new graduates preparing for a first engineering role.
 
-**Start with:** Basic ability to write and run a small program; use one language throughout. If programming is new, work through its introductory resources before timed practice.
+**Start with:** Ability to write and run a small program. Pick one language and use it throughout.
 
-**Defer for now:** Organization-wide architecture, advanced distributed systems, and learning several languages at once.
-
-<Steps>
-
-1. **Find the starting point.** Use [baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/) to sample coding and explanation skills. Compare the actual [interview formats](/start-here/roles-scope-and-strategy/interview-formats/) for your target internships.
-
-   _Done when:_ you have two concrete gaps and know the assessment format.
-
-2. **Make one language dependable.** Study [standard collections](/technical-foundations/programming-language-fluency/standard-collections/) and [error handling](/technical-foundations/programming-language-fluency/error-handling/); choose the relevant language refresher only for missing fundamentals.
-
-   _Done when:_ you can use collections, functions, and errors without basic API lookups.
-
-3. **Practice core problem solving.** Start with [arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/) and [hashing](/technical-foundations/coding-and-problem-solving/hashing/), then [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) when ready. Explain examples before implementation.
-
-   _Done when:_ you solve a fresh task, explain its cost, and test edge cases.
-
-4. **Finish something small.** Apply [interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) and [testing](/technical-foundations/software-construction-and-lld/testing-strategy/) to a CLI or small web feature. Explain your own contribution when collaborating.
-
-   _Done when:_ someone else can run it from your instructions and reproduce its tests.
-
-5. **Apply with evidence.** Prepare [résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/), rehearse a [coding mock](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/), and describe a genuine project or learning experience.
-
-   _Done when:_ your application is factual and a partner can follow your solution and project explanation.
-
-</Steps>
-
-**Practical milestone:** Build a tested small application, solve an unfamiliar foundational coding task, and explain one engineering choice. Public code is optional; a shareable demonstration and clear ownership are enough.
-
-</details>
-
-<details class="path-accordion" id="entry-level-engineer">
-<summary><h3 id="entry-level-engineer-title">New graduate / entry-level engineer</h3></summary>
-
-For graduates and other first-role applicants who can program but need to turn separate skills into a complete, reviewable project.
-
-**Start with:** Functions, basic collections, and a runnable development environment. Use the student route first if these are still unfamiliar.
-
-**Defer for now:** Large-scale architecture catalogs, deep orchestration, and Staff-level influence work.
+**Defer for now:** Large-scale architecture, deep distributed systems, and learning several languages at once.
 
 <Steps>
 
-1. **Calibrate the target.** Use [role fit](/practice-and-job-search/job-search-and-role-selection/role-fit/) and a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to choose a realistic opening and identify gaps.
+1. **Find your starting point.** A baseline shows which fundamentals need work, so you do not spend weeks on material you already know.
 
-   _Done when:_ you can distinguish required skills from preferences in a real posting.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Implement correctly.** Combine [programming language fluency](/technical-foundations/programming-language-fluency/) with selected [coding topics](/technical-foundations/coding-and-problem-solving/) and [code review](/technical-foundations/software-construction-and-lld/code-review/).
+   _Done when:_ you have two or three concrete gaps and know the assessment format of your target employers.
 
-   _Done when:_ you independently implement and test unfamiliar tasks in one language.
+2. **Make one language dependable.** Fluency removes friction from everything that follows. Projects and interviews both assume you can use collections, errors, and tests without looking them up.
 
-3. **Connect an API to data.** Study [API design](/technical-foundations/software-construction-and-lld/api-design/), [request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/), [SQL](/technical-foundations/databases-and-storage/sql/), and [constraints](/technical-foundations/databases-and-storage/constraints/).
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you trace a request to storage and explain validation and data integrity.
+   _Done when:_ you write small programs in your language without basic API lookups.
 
-4. **Ship a bounded feature.** Add [authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/), [authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/), and [CI/CD](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) at the depth your project needs.
+3. **Learn core problem solving.** Data structures and algorithms are the shared vocabulary of internship and entry-level interviews, and they train careful thinking about cost and edge cases.
 
-   _Done when:_ a fresh checkout builds and tests, with denied-access and failure cases demonstrated.
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
 
-5. **Practice the actual rounds.** Rehearse [practical coding](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/), [behavioral questions](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/), and a [project deep dive](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/).
+   _Done when:_ you solve unseen foundational problems, state their cost, and test edge cases.
 
-   _Done when:_ you diagnose one defect and explain project choices without overstating experience.
+4. **Build and finish small projects.** Finished, tested work is the strongest evidence a first-time candidate can show. It also builds design, testing, and delivery habits that coursework alone rarely covers.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ someone else can run your project from your instructions and reproduce its tests.
+
+5. **Understand what runs your code.** A working picture of machines, networks, data, and basic security makes you a more capable engineer and a better interview candidate.
+
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-rec">Recommended</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can explain, at a basic level, what happens between a user action and a stored result.
+
+6. **Explain it and apply.** Interviews reward people who can explain their work clearly, and a factual application gets you to them.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-core">Core</span>
+   - [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ a partner can follow your solution and your project explanation, and your application is accurate.
 
 </Steps>
 
-**Practical milestone:** Deliver one complete feature with persistent data, tests, and reproducible setup. Explain its limitations and pass a fresh implementation/debugging exercise; a tutorial clone alone does not demonstrate independent work.
+**Milestone:** A tested small application you can explain, an unfamiliar foundational coding task solved aloud, and an application that states only facts you can back up.
 
 </details>
 
 <details class="path-accordion" id="career-changer">
-<summary><h3 id="career-changer-title">Self-taught developer / career changer</h3></summary>
+<summary><h3 id="career-changer-title">Self-taught developer or career changer</h3></summary>
 
-For readers entering software from another field, or with an uneven self-taught background, who want an evidence-led route into a suitable role.
+Developers who learned outside a degree program, and experienced professionals moving into software.
 
-**Start with:** Ability to build a small program in one language. Use the student route to establish that foundation if needed; previous professional experience can still supply collaboration stories.
+**Start with:** Comfort building small programs. If you have only followed tutorials, build one project from scratch first.
 
-**Defer for now:** Relearning every university subject, collecting unrelated frameworks, or representing practice projects as production experience.
+**Defer for now:** Organization-wide architecture and leadership topics until the fundamentals are solid.
 
 <Steps>
 
-1. **Map strengths and gaps.** Use [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) against one [target role](/practice-and-job-search/job-search-and-role-selection/role-fit/). Separate transferable professional skills from engineering skills that still need evidence.
+1. **Find your starting point.** Self-taught paths leave uneven gaps. A baseline shows which areas hiring teams will probe that you have not yet covered.
 
-   _Done when:_ each claimed strength has an example and each important uncertainty has a diagnostic task.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Repair the highest-value foundations.** Prioritize [language fluency](/technical-foundations/programming-language-fluency/), [complexity](/technical-foundations/coding-and-problem-solving/complexity-analysis/), and [debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/) based on the diagnostics.
+   _Done when:_ you have a ranked gap list and a realistic target role.
 
-   _Done when:_ you can explain and repair a failing implementation rather than only follow a tutorial.
+2. **Language and problem solving.** These are the first things any technical screen checks, and they are also the quickest way to build confidence.
 
-3. **Build one coherent system.** Use [low-level design](/technical-foundations/software-construction-and-lld/), [network foundations](/technical-foundations/networking-and-web-foundations/), and selected [database topics](/technical-foundations/databases-and-storage/) for a small application relevant to the role.
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ the system has clear contracts, persistent data where needed, and meaningful tests.
+   _Done when:_ you solve unseen foundational problems in one language without lookups.
 
-4. **Show the transition honestly.** Create a [case study](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) and [résumé](/practice-and-job-search/job-search-and-role-selection/resume-evidence/). Label learning projects and separate previous-domain outcomes from software outcomes.
+3. **Fill the computer science gaps.** Formal programs teach how machines, networks, and databases work. Interviewers assume you know these, so closing the gap early prevents the most common surprises.
 
-   _Done when:_ a reviewer can see both your transferable strengths and your current engineering evidence.
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
 
-5. **Calibrate through practice and conversations.** Use [referrals and networking](/practice-and-job-search/job-search-and-role-selection/referrals-and-networking/) and [practical mocks](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/) to test readiness for the specific opening.
+   _Done when:_ you can explain how a request reaches a database and returns, and why each step costs time.
 
-   _Done when:_ you can handle an unfamiliar change and describe the remaining gaps accurately.
+4. **Write maintainable software.** Employers hire people who can work in a shared codebase. Design, testing, delivery, and basic security habits show you can.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ your project has tests, a clear structure, and documented decisions.
+
+5. **Show you can build and explain.** Your portfolio and your explanations replace the signal a degree would have given.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can describe one project at several levels of detail.
+
+6. **Interview and search.** Practice under realistic conditions and a deliberate search convert preparation into offers.
+
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-core">Core</span>
+   - [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ your mock results meet your own readiness criteria and your materials tell a consistent story.
 
 </Steps>
 
-**Practical milestone:** Produce a shareable project and a clear transition narrative, then implement an unprepared change with tests. Use feedback to choose the next gap rather than adding another certificate or framework by default.
+**Milestone:** A project you built and can defend end to end, plus fluent explanations of the fundamentals employers assume.
 
 </details>
 
-<details class="path-accordion" id="mid-level-to-senior">
-<summary><h3 id="mid-level-to-senior-title">Mid-level engineer moving toward Senior</h3></summary>
+<details class="path-accordion" id="mid-to-senior">
+<summary><h3 id="mid-to-senior-title">Mid-level engineer moving toward Senior</h3></summary>
 
-For engineers who already deliver features and want to demonstrate independent ownership, judgment, and support for others.
+Engineers who deliver well within a team and want to take on larger scope and ambiguity.
 
-**Start with:** Recent feature delivery experience and working fluency in your stack. Use current responsibilities and evidence rather than years alone to choose the route.
+**Start with:** Experience shipping features and fixing production issues in a team.
 
-**Defer for now:** Organization-wide strategy and promotion-title comparisons before demonstrating dependable team-level ownership.
+**Defer for now:** Organization-wide strategy and specialist depth you do not yet need.
 
 <Steps>
 
-1. **Define the expected scope.** Compare [company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/) with your recent work and prepare a [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+1. **Understand the bar.** Senior is mostly about scope and judgment, not speed. Knowing what the level expects lets you collect the right evidence.
 
-   _Done when:_ you can name which Senior expectations have evidence and which need an opportunity.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-core">Core</span>
 
-2. **Own design decisions.** Practice [requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/), [failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/), and [decision records](/technical-leadership/technical-strategy-and-influence/decision-records/).
+   _Done when:_ you can place your recent work against the expectations of the next level with specific evidence.
 
-   _Done when:_ you defend a choice and its strongest alternative under a changed constraint.
+2. **Design and build whole systems.** Seniors are trusted to take an ambiguous problem to a working design. That needs design fluency, clean construction, and sound data choices.
 
-3. **Own delivery and operation.** Connect [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/), [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), [SLOs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/), and [incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/).
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can explain release, detection, recovery, and a measured improvement.
+   _Done when:_ you can produce a complete design, name what fails first, and defend its hardest decision.
 
-4. **Multiply team effectiveness.** Apply [mentoring](/technical-leadership/leadership-and-behavioral/mentoring/), [collaborative decisions](/technical-leadership/leadership-and-behavioral/collaborative-decision-making/), and [cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/).
+3. **Own production.** Ownership means the service works after launch. Reliability, performance, security, and delivery practice are what separate owners from contributors.
 
-   _Done when:_ you show a specific example where others delivered more effectively because of your contribution.
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
 
-5. **Make evidence reviewable.** Prepare [project deep dives](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/) and a [readiness review](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/); distinguish actual ownership from hypothetical designs.
+   _Done when:_ you can describe how your service is measured, how it fails, and how a change reaches production safely.
 
-   _Done when:_ your narrative, artifacts, and feedback consistently support the target scope.
+4. **Lead and communicate.** Senior impact comes through other people: mentoring, aligning stakeholders, and writing and speaking clearly about technical decisions.
+
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-core">Core</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-core">Core</span>
+   - [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can give specific examples of improving a decision or a teammate’s independence.
+
+5. **Keep fundamentals sharp.** Senior interviews still test core skills, and strong fundamentals make every design discussion faster.
+
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you solve unseen problems at interview pace.
+
+6. **Prove it.** If you are moving companies or levels, calibrated practice shows where your evidence is thin.
+
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ your mock results meet your own readiness criteria.
 
 </Steps>
 
-**Practical milestone:** Present one end-to-end ownership example covering design, safe delivery, operation, and collaboration. For gaps in workplace opportunity, use labeled practice to show skills while keeping production claims factual.
+**Milestone:** A project where you owned design, delivery, and operation, with decisions and trade-offs you can explain.
 
 </details>
 
-<details class="path-accordion" id="staff-or-principal-engineer">
-<summary><h3 id="staff-or-principal-engineer-title">Staff or Principal engineer</h3></summary>
+<details class="path-accordion" id="staff-or-principal">
+<summary><h3 id="staff-or-principal-title">Staff or Principal engineer</h3></summary>
 
-For experienced engineers who already hold the technical bar and want to show broader scope, direction, and influence.
+Experienced engineers who hold the technical bar and want to show broader scope, direction, and influence.
+
+**Start with:** A record of senior-level delivery and some work that crossed team boundaries.
+
+**Defer for now:** Language and beginner topics; revisit them only to stay current.
 
 <Steps>
 
-1. **Orient on scope.** Read [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/), and [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+1. **Orient on scope.** At this level, evidence of scope matters more than additional knowledge. Be precise about what you owned and what reached beyond your team.
 
-   _Done when:_ you can place your recent work at team or organization scope, with evidence.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-core">Core</span>
 
-2. **Keep the technical bar.** Refresh [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) with [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/), then deepen [Distributed systems](/technical-foundations/distributed-systems/) and [High-level system design](/designing-and-operating-systems/high-level-system-design/).
+   _Done when:_ you can place your work at team or organization scope with evidence.
 
-   _Done when:_ you solve unseen problems and designs within round time and defend the hardest decision.
+2. **Architecture and distributed systems.** Staff-level work is largely about systems that span teams, so architecture and distributed-systems judgment are the technical core.
 
-3. **Operate at scale.** Study [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you defend the hardest decision in an unfamiliar design under follow-up questions.
+
+3. **Operate at scale.** Failure, cost, and risk across several services are a Staff-level concern. These tracks supply the vocabulary and evidence.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can reason about failure, cost, and risk across several systems.
 
-4. **Direction and influence.** Work through [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) and [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/).
+4. **Direction and influence.** Setting direction without authority is the defining skill of the level. These tracks cover strategy, alignment, and influence.
 
-   _Done when:_ you can describe a decision you shaped across teams, the alternatives, and the outcome.
+   - [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) <span class="lvl lvl-core">Core</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-core">Core</span>
 
-5. **Tell the story.** Prepare deep dives with [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and the [worksheets](/practice-and-job-search/templates/).
+   _Done when:_ you can describe a cross-team decision, the alternatives, and the results.
 
-   _Done when:_ you can explain one project at several levels of detail, including your own contribution and mistakes.
+5. **Tell the story.** Your scope is judged through how clearly you explain it. Deep dives let you show decisions, trade-offs, and mistakes.
 
-6. **Calibrate and apply.** Use [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) and [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/).
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-core">Core</span>
 
-   _Done when:_ you have target roles matched to your actual scope and consistent mock results.
+   _Done when:_ you explain one project at several levels of detail, including your own contribution.
 
-</Steps>
+6. **Stay sharp and move.** Coding and interview practice keep your signal calibrated, and a deliberate search matches your scope to roles.
 
-</details>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+   - [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/) <span class="lvl lvl-rec">Recommended</span>
 
-<details class="path-accordion" id="senior-backend-engineer">
-<summary><h3 id="senior-backend-engineer-title">Senior backend engineer</h3></summary>
-
-For engineers building and running services who want a complete, well-rounded backend foundation.
-
-<Steps>
-
-1. **Orient.** Read [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) and take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
-
-   _Done when:_ you have a ranked list of gaps.
-
-2. **Core coding.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/). Use a language refresher ([Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/)) if yours needs it.
-
-   _Done when:_ you solve unseen problems from each family without looking up basic APIs.
-
-3. **Backend foundations.** Study [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/), [Networking and web foundations](/technical-foundations/networking-and-web-foundations/), [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/), and [Distributed systems](/technical-foundations/distributed-systems/).
-
-   _Done when:_ you can explain why a system behaves the way it does, not only name the component.
-
-4. **Design and operate.** Cover [Software construction and low-level design](/technical-foundations/software-construction-and-lld/), [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), and [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/).
-
-   _Done when:_ you can produce a complete design, name what fails first, and say how you would see it.
-
-5. **Secure and ship.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
-
-   _Done when:_ you can describe how a change reaches production safely and how it is rolled back.
-
-6. **Show your work.** Read [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/), then write your stories and project deep dives with the [worksheets](/practice-and-job-search/templates/).
-
-   _Done when:_ your stories stay coherent under follow-up questions.
-
-7. **Practice.** Run mocks and timed rounds with [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/).
-
-   _Done when:_ your results meet your own [readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/) on repeated attempts.
+   _Done when:_ you have target roles matched to your real scope and consistent mock results.
 
 </Steps>
 
+**Milestone:** An account of a decision you shaped across teams: the alternatives, the outcome, and what you would change.
+
 </details>
 
-<details class="path-accordion" id="full-stack-engineer">
-<summary><h3 id="full-stack-engineer-title">Full-stack engineer</h3></summary>
+<details class="path-accordion" id="backend">
+<summary><h3 id="backend-title">Senior backend engineer</h3></summary>
 
-For engineers who work across the browser and the backend and want depth on both sides.
+Engineers who build and run services and want a complete, well-rounded backend foundation.
+
+**Start with:** Experience building services or APIs in at least one language.
+
+**Defer for now:** Frontend depth and specialist topics outside your stack.
 
 <Steps>
 
-1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) across front-end and back-end areas.
+1. **Orient.** A baseline directs the rest of the path toward your actual gaps.
+
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you have a ranked gap list.
+
+2. **Core coding.** Backend interviews and day-to-day work both depend on clean code in a language you know well.
+
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-rec">Recommended</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you solve unseen problems and use your language without lookups.
+
+3. **Backend foundations.** Services live on data, networks, and distributed coordination. Understanding them is what lets you explain behavior instead of naming components.
+
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can explain why a system behaves the way it does under load and failure.
+
+4. **Design and construct.** Backend engineers are expected to design a system and also write the code that implements it cleanly.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you produce a complete design and a testable implementation structure for it.
+
+5. **Operate and tune.** A service that cannot be observed or tuned is not finished.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can describe how you would detect and mitigate a latency regression.
+
+6. **Secure and ship.** Changes must reach production safely, and security failures are costly.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can describe how a change is tested, released, secured, and rolled back.
+
+7. **Lead and communicate.** Senior backend engineers influence design reviews and mentor others.
+
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-core">Core</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-core">Core</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ your stories stay coherent under follow-up questions and your mocks meet your criteria.
+
+</Steps>
+
+**Milestone:** A service you can design, build, secure, ship, and diagnose, with each decision explainable.
+
+</details>
+
+<details class="path-accordion" id="fullstack">
+<summary><h3 id="fullstack-title">Full-stack engineer</h3></summary>
+
+Engineers who work across the browser and the backend and want depth on both sides.
+
+**Start with:** Experience shipping features that touch both interface and data.
+
+**Defer for now:** Specialist depth in either side until the complete path is solid.
+
+<Steps>
+
+1. **Orient.** Full-stack gaps are usually lopsided. A baseline shows which side to strengthen first.
+
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you know which side is weaker.
 
-2. **Core coding.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/), with the [JavaScript refresher](/specialization-paths/javascript-refresher/) if relevant.
+2. **Core coding.** Both sides share the same fundamentals of code and problem solving.
+
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you solve unseen problems in your chosen language.
 
-3. **The browser side.** Study [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/): browser behavior, application structure, accessibility, performance, and API integration.
+3. **The browser side.** Interfaces fail in ways servers do not: rendering, accessibility, state, and client performance.
 
-   _Done when:_ you can explain what the browser does between a request and a rendered, accessible page.
+   - [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) <span class="lvl lvl-core">Core</span>
 
-4. **The request path.** Study [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) and [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/).
+   _Done when:_ you can explain what the browser does between a request and an accessible, rendered page.
+
+4. **The request path.** Full-stack engineers connect the interface to data, so the path in between must be clear.
+
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ you can trace one request from the browser to storage and back.
 
-5. **Design, secure, and ship.** Cover [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+5. **Design, secure, and ship.** A feature is only complete when it is designed for the whole stack, secured, and released safely.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ you can design a complete feature across client, API, and data.
 
-6. **Show your work.** Read [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and practice with [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/).
+6. **Run it well.** Services and interfaces that scale and recover need operational judgment.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can describe how the feature is monitored and how it degrades.
+
+7. **Explain and practice.** Full-stack work is cross-cutting, so you need to explain it clearly across teams.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can explain a full-stack project end to end.
 
 </Steps>
 
+**Milestone:** A feature you can design and explain from interface to storage, including its failure modes.
+
 </details>
 
-<details class="path-accordion" id="frontend-engineer">
-<summary><h3 id="frontend-engineer-title">Frontend engineer</h3></summary>
+<details class="path-accordion" id="frontend">
+<summary><h3 id="frontend-title">Frontend engineer</h3></summary>
 
-For engineers who specialize in interfaces and want depth in the browser while keeping the fundamentals sharp.
+Engineers who specialize in interfaces and want browser depth while keeping the fundamentals sharp.
+
+**Start with:** Experience building interfaces in at least one framework.
+
+**Defer for now:** Deep backend and distributed-systems material.
 
 <Steps>
 
-1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
+1. **Orient.** A baseline directs time toward browser depth or fundamentals, whichever is thinner.
 
-   _Done when:_ you have a ranked list of gaps.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Frontend in depth.** Study [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) first and thoroughly.
+   _Done when:_ you have a ranked gap list.
+
+2. **Frontend in depth.** This track is your core. Start here and take it seriously: structure, state, accessibility, and performance are what set frontend engineers apart.
+
+   - [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ you can defend choices about structure, state, accessibility, and performance.
 
-3. **Language and coding.** Work through [Programming language fluency](/technical-foundations/programming-language-fluency/), the [JavaScript refresher](/specialization-paths/javascript-refresher/), and [Coding and problem solving](/technical-foundations/coding-and-problem-solving/).
+3. **Language and coding.** Frontend interviews still test general problem solving, and language fluency pays off every day.
+
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you solve unseen problems in JavaScript or TypeScript.
 
-4. **How the web works.** Study [Networking and web foundations](/technical-foundations/networking-and-web-foundations/).
+4. **How the web works.** Every interface depends on the network. Understanding caching, connections, and failures lets you build resilient clients.
 
-   _Done when:_ you can explain caching, connections, and failure from the browser's point of view.
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
 
-5. **Secure and ship.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+   _Done when:_ you can explain caching, connections, and failure from the browser’s point of view.
+
+5. **Build well and ship safely.** Clean construction, security, tuned delivery, and performance are part of the frontend role.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can describe how a frontend change is tested, released, and rolled back.
 
-6. **Collaboration and communication.** Read [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/).
+6. **Design beyond the browser.** Senior frontend engineers contribute to API design and system boundaries.
+
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can discuss how your interface and its APIs fit together.
+
+7. **Collaborate and practice.** Frontend work sits between design, product, and backend.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can describe how you worked with design, product, and backend teams.
 
 </Steps>
 
+**Milestone:** An interface you can defend on structure, state, accessibility, performance, and release.
+
 </details>
 
-<details class="path-accordion" id="ai-application-engineer">
-<summary><h3 id="ai-application-engineer-title">AI application engineer</h3></summary>
+<details class="path-accordion" id="ai">
+<summary><h3 id="ai-title">AI application engineer</h3></summary>
 
-For engineers building products on language models who want production-grade reliability, security, and cost control.
+Engineers building products on language models who want production-grade reliability, security, and cost control.
+
+**Start with:** Experience building services and some familiarity with calling model APIs.
+
+**Defer for now:** Model training and research-level mathematics unless your role requires them.
 
 <Steps>
 
-1. **Orient.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/).
+1. **Orient.** A baseline separates general engineering gaps from AI-specific ones.
+
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you know your gaps in both general engineering and AI.
 
-2. **Core coding and language.** Work through [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) and [Programming language fluency](/technical-foundations/programming-language-fluency/), with the [Python refresher](/specialization-paths/python-refresher/) if relevant.
+2. **Core coding and language.** AI applications are software first, so code quality and problem solving remain the base.
+
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you solve unseen problems in your chosen language.
 
-3. **Data and distributed foundations.** Study [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) and [Distributed systems](/technical-foundations/distributed-systems/).
+3. **Data and distributed foundations.** Retrieval, state, queues, and retries are the machinery behind AI workflows.
 
-   _Done when:_ you can explain storage, search, queues, and retries that an AI workflow depends on.
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
 
-4. **AI engineering.** Study [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/): retrieval, tool use, evaluation, and agent workflows.
+   _Done when:_ you can explain the storage, search, and messaging an AI workflow depends on.
+
+4. **AI engineering.** This track covers retrieval, tool use, evaluation, and agent workflows, which are the defining skills of the role.
+
+   - [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ you can say when an agent is appropriate and when a deterministic workflow is enough.
 
-5. **Make it safe and dependable.** Add [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), and [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/).
+5. **Make it safe and dependable.** Model behavior introduces new risks: injection, data leakage, unpredictable cost and latency. These tracks supply the controls.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ you can defend your approach to evaluation, permissions, failure handling, latency, and cost.
 
-6. **Design and explain.** Cover [High-level system design](/designing-and-operating-systems/high-level-system-design/) and [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/).
+6. **Design and deliver.** AI features must fit into larger systems and ship safely.
 
-   _Done when:_ you can present an AI system's architecture and its trade-offs.
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can present an AI system’s architecture and trade-offs.
+
+7. **Explain and practice.** AI work needs clear communication about limits and uncertainty.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can explain quality and risk to non-specialists.
 
 </Steps>
 
+**Milestone:** An AI feature you can design, evaluate, secure, and operate, with its quality and cost measured.
+
 </details>
 
-<details class="path-accordion" id="devops-engineer">
-<summary><h3 id="devops-engineer-title">DevOps / cloud infrastructure engineer</h3></summary>
+<details class="path-accordion" id="infra">
+<summary><h3 id="infra-title">DevOps, SRE, or platform engineer</h3></summary>
 
-For engineers focusing on repeatable environments, build and deployment automation, and dependable infrastructure changes.
+Engineers who run infrastructure, keep services reliable, or build the platforms other engineers use.
 
-**Start with:** Basic terminal use and one scripting language; use your chosen platform’s documentation for command and provider-specific practice.
+**Start with:** Experience operating services and comfort with the command line and a scripting language.
 
-**Defer for now:** Advanced service meshes and multi-cluster complexity until one deployment path is reproducible and recoverable.
+**Defer for now:** Frontend depth and application-level algorithm practice beyond what interviews require.
 
 <Steps>
 
-1. **Understand the execution environment.** Study [processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/), [DNS](/technical-foundations/networking-and-web-foundations/dns/), and [connection failures](/technical-foundations/networking-and-web-foundations/network-failures/).
+1. **Orient.** These roles overlap, so a baseline and a look at your target role’s scope tell you where to emphasize.
 
-   _Done when:_ you trace a failing service connection and distinguish process, naming, and network symptoms.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Package reproducibly.** Use [Docker fundamentals](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/), [image digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/), and [reproducible builds](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/).
+   _Done when:_ you have a ranked gap list and know whether the role is delivery, reliability, or platform focused.
 
-   _Done when:_ a clean environment produces a testable artifact with identifiable dependencies.
+2. **How systems run.** Everything in these roles rests on how processes, memory, and networks behave under load.
 
-3. **Automate infrastructure and delivery.** Combine [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) with [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/).
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
 
-   _Done when:_ you can provision a disposable environment and deploy without embedding credentials in artifacts.
+   _Done when:_ you can diagnose a slow or failing host or connection from first principles.
 
-4. **Release and observe.** Add [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), [observability](/designing-and-operating-systems/reliability-and-operations/observability/), and [runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/).
+3. **Automation and code.** Operations work is increasingly software work: tools, pipelines, and platform APIs.
 
-   _Done when:_ a failed release is detected, stopped, and recovered using documented evidence.
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-rec">Recommended</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
-5. **Add orchestration only when needed.** Use [Kubernetes workloads](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) and [probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) when your target environment requires them; explain ownership and operational cost.
+   _Done when:_ you write and test automation without lookups.
 
-   _Done when:_ you justify the deployment model rather than treating orchestration as mandatory.
+4. **Delivery and platforms.** This is the defining area: build, deploy, orchestrate, and give engineers a dependable platform.
+
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can describe how a change is built, released, observed, and rolled back.
+
+5. **Reliability and performance.** Reliability goals, incident response, and capacity are the daily substance of SRE.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can set a service objective, respond to an incident, and verify recovery.
+
+6. **Distributed design.** Failures in distributed systems drive most incidents. Design judgment lets you prevent them.
+
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can describe how a design fails and how it recovers.
+
+7. **Security.** Infrastructure holds the keys. Least privilege, trust boundaries, and secrets handling belong to the role.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can review an infrastructure change for identity and trust-boundary risks.
+
+8. **Collaborate and practice.** These roles serve other engineers, so communication and incident leadership matter.
+
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can lead and explain an incident review.
 
 </Steps>
 
-**Practical milestone:** Build a pipeline that provisions a disposable environment, tests and deploys a pinned artifact, detects a failed rollout, and demonstrates recovery. Include teardown and reproducible instructions.
+**Milestone:** A delivery or reliability improvement you can measure, with the incident or toil it removed.
 
 </details>
 
-<details class="path-accordion" id="site-reliability-engineer">
-<summary><h3 id="site-reliability-engineer-title">Site reliability engineer (SRE)</h3></summary>
+<details class="path-accordion" id="security">
+<summary><h3 id="security-title">Security engineer (application or cloud)</h3></summary>
 
-For engineers whose primary concern is user-visible reliability, production diagnosis, recovery, and reducing recurring operational work.
+Engineers who secure applications, cloud environments, or both.
 
-**Start with:** Comfort with a service’s code, deployment, and request path; use the DevOps route first if those foundations are missing.
+**Start with:** Experience reading and writing code, and basic familiarity with how web and cloud systems fit together.
 
-**Defer for now:** Large observability stacks and sophisticated automation before defining what reliable behavior means for the user.
+**Defer for now:** Frontend design and non-security specialization.
 
 <Steps>
 
-1. **Define useful reliability.** Study [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/) and [error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/).
+1. **Orient.** A baseline separates application-security from cloud-security gaps.
 
-   _Done when:_ your target measures a real user outcome and has a defined measurement window.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Diagnose with evidence.** Connect [metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/), [alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/), and [bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/).
+   _Done when:_ you know whether your emphasis is application, cloud, or both.
 
-   _Done when:_ you distinguish a symptom from a cause and choose a check that separates hypotheses.
+2. **How systems work.** You cannot secure what you cannot explain. Networks, runtimes, and code are the ground you review.
 
-3. **Handle overload and partial failure.** Practice [backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/), [retry behavior](/designing-and-operating-systems/reliability-and-operations/retry-policies/), and [capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/).
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you explain a failure-amplification path and demonstrate a bounded mitigation.
+   _Done when:_ you can trace data and authority through a request across layers.
 
-4. **Recover and learn.** Rehearse [incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/), [disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/), and [postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/).
+3. **Security in depth.** This is your core track: identity, authority, trust boundaries, data protection, and recovery.
 
-   _Done when:_ a drill verifies recovery and produces a corrective action with an owner.
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
 
-5. **Automate a recurring pain.** Use [runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/), [safe delivery](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), and [impact measurement](/technical-leadership/technical-strategy-and-influence/measuring-impact/) to reduce a repeated task.
+   _Done when:_ you can threat-model a system and defend controls for each risk.
 
-   _Done when:_ the automation has bounded authority, failure handling, and evidence of reduced manual work.
+4. **Secure design and delivery.** Controls are cheapest when built into design and pipelines.
+
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can add security requirements to a design and a pipeline.
+
+5. **Data, distribution, and operations.** Data stores, distributed trust, and incident response are where many real failures occur.
+
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-rec">Recommended</span>
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can describe detection and recovery for a security incident.
+
+6. **Communicate and practice.** Security work succeeds when findings are understood and acted on.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can explain a finding to engineers and to leadership.
 
 </Steps>
 
-**Practical milestone:** Operate a test service against an SLO, inject one controlled failure, recover it, and document the timeline and follow-up. Show why the mitigation protects users rather than only improving a dashboard.
+**Milestone:** A threat model and review for a real system, with findings, fixes, and remaining risks stated plainly.
 
 </details>
 
-<details class="path-accordion" id="platform-engineer">
-<summary><h3 id="platform-engineer-title">Platform engineer</h3></summary>
+<details class="path-accordion" id="data">
+<summary><h3 id="data-title">Data engineer</h3></summary>
 
-For engineers building internal capabilities that help other teams deliver software with less repeated infrastructure work.
+Engineers who build the pipelines, storage, and platforms that analytics and machine learning depend on.
 
-**Start with:** Experience delivering or operating a service and familiarity with its users’ workflow; the DevOps route supplies infrastructure foundations.
+**Start with:** Experience with SQL and one programming language.
 
-**Defer for now:** Building a general platform, custom abstractions, or a service mesh before validating one concrete developer need.
+**Defer for now:** Frontend depth and low-level systems detail.
 
 <Steps>
 
-1. **Find the user problem.** Study [developer experience](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) and [platform build versus buy](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/).
+1. **Orient.** A baseline separates data-modeling gaps from engineering gaps.
 
-   _Done when:_ you can describe a repeated workflow, its friction, and a simpler alternative to building.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Design a supported contract.** Use [platform APIs and policies](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) and [platform ownership](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/).
+   _Done when:_ you have a ranked gap list.
 
-   _Done when:_ users know the supported interface, responsibility boundary, and escalation path.
+2. **Language and coding.** Pipelines are software. Clean code and problem solving carry the work and the interviews.
 
-3. **Implement a narrow self-service path.** Combine [local development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/), [CI/CD and IaC](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/), and [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/).
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ a second developer can complete the workflow without privileged manual intervention.
+   _Done when:_ you solve unseen problems and write testable transformations.
 
-4. **Make the platform dependable.** Apply [least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/), [SLOs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/), and [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/).
+3. **Data foundations.** This is the core: modeling, storage, query behavior, and data platforms.
 
-   _Done when:_ you can explain tenant boundaries, failures, recovery, and changes to the platform itself.
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
 
-5. **Validate adoption and value.** Use [platform adoption](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) and [documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/).
+   _Done when:_ you can model, query, and tune data and explain correctness and recovery guarantees.
 
-   _Done when:_ a pilot user completes the task and feedback changes the product or documentation.
+4. **Distributed processing.** Data at scale is distributed, so messaging, ordering, and failure semantics matter.
+
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can explain delivery guarantees and how a pipeline handles duplicates and failures.
+
+5. **Design, operate, and protect.** Pipelines must be designed for scale, observed, delivered safely, and secured.
+
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ you can describe how a pipeline is monitored, released, and secured.
+
+6. **Build well.** Maintainable data code and sound interfaces reduce long-term cost.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
+   - [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can structure a pipeline for testing and change.
+
+7. **Explain and practice.** Data engineers serve analysts and product teams, so communication is central.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you can explain data quality and trade-offs to non-engineers.
 
 </Steps>
 
-**Practical milestone:** Deliver one documented self-service capability to a second developer, measure the workflow before and after, and demonstrate both a guardrail and a recovery path. A provisioning script without a supported user experience is only a starting point.
+**Milestone:** A pipeline you can design, test, run, and recover, with data quality and lineage addressed.
 
 </details>
 
-<details class="path-accordion" id="application-security-engineer">
-<summary><h3 id="application-security-engineer-title">Application / product security engineer</h3></summary>
+<details class="path-accordion" id="qa">
+<summary><h3 id="qa-title">Quality or test automation engineer</h3></summary>
 
-For engineers reducing security risk in application behavior, APIs, identity flows, dependencies, and the development lifecycle.
+Engineers who design test strategy and build automation that gives teams fast, trustworthy feedback.
 
-**Start with:** Ability to read application code and trace an HTTP request; practice against an application you own or an authorized local lab.
+**Start with:** Experience writing automated tests and reading application code.
 
-**Defer for now:** Broad security-operations or offensive-specialist curricula; this route focuses on application engineering and defensive validation.
+**Defer for now:** Deep distributed-systems and architecture material.
 
 <Steps>
 
-1. **Model the application and threats.** Use [request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/), [data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/), and [threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/).
+1. **Orient.** A baseline shows whether to build coding depth or testing depth first.
 
-   _Done when:_ you identify assets, trust boundaries, actors, and a concrete abuse case.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
 
-2. **Review identity and access.** Connect [authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/), [authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/), [OAuth/OIDC](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/), and [tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/).
+   _Done when:_ you have a ranked gap list.
 
-   _Done when:_ you demonstrate allowed and denied actions, including access to another user’s resource.
+2. **Language and coding.** Automation is software. Strong coding makes tests faster, clearer, and less flaky.
 
-3. **Validate unsafe inputs and outputs.** Study [injection](/designing-and-operating-systems/security-privacy-and-trust/injection/), [SSRF](/designing-and-operating-systems/security-privacy-and-trust/ssrf/), and [common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/).
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
+   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ a regression test reproduces one bounded defect and confirms the repaired behavior.
+   _Done when:_ you write clear, maintainable test code in your language.
 
-4. **Integrate prevention into delivery.** Apply [dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) and [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/).
+3. **Construction and delivery.** Good tests depend on good design, and tests earn their value in pipelines.
 
-   _Done when:_ a useful automated check has a clear owner, triage route, and limitation.
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
 
-5. **Communicate and prioritize risk.** Use [audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/) and [communicating risks](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/).
+   _Done when:_ you can design a risk-based suite and run it reliably in CI.
 
-   _Done when:_ a reviewer understands the exposure, evidence, mitigation, and residual risk.
+4. **Understand what you test.** Knowing networks, data, security, and interfaces lets you find defects other testers miss.
 
-</Steps>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+   - [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) <span class="lvl lvl-rec">Recommended</span>
 
-**Practical milestone:** Threat-model a small application, repair one access-control or input-handling defect, and preserve reproducible tests plus a concise risk explanation. A clean scanner result alone is not sufficient validation.
+   _Done when:_ you can explain how a defect could arise at each layer.
 
-</details>
+5. **Reliability, load, and design.** Quality extends to behavior under load and failure.
 
-<details class="path-accordion" id="cloud-security-engineer">
-<summary><h3 id="cloud-security-engineer-title">Cloud / infrastructure security engineer</h3></summary>
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
 
-For engineers securing identities, deployment authority, network boundaries, workloads, and data in cloud environments.
+   _Done when:_ you can design a load or failure test and interpret its results.
 
-**Start with:** Basic cloud deployment, networking, and infrastructure-as-code familiarity. Use the selected provider’s documentation to translate concepts into actual policies.
+6. **Communicate and practice.** Quality work relies on clear defect reports and trade-off discussions.
 
-**Defer for now:** Provider-specific certification breadth, full security-operations training, and advanced multi-cloud controls before one environment is understood.
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
-<Steps>
-
-1. **Map assets and authority.** Apply [threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/), [least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/), and [identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/).
-
-   _Done when:_ you distinguish human, workload, and deployment identities and their trust relationships.
-
-2. **Protect credentials and data.** Study [secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/), [encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/), and [retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/).
-
-   _Done when:_ you explain credential lifetime, rotation, key authority, and data lifecycle boundaries.
-
-3. **Constrain workloads and networks.** Use [workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/), [network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/), and [container supply chain](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/).
-
-   _Done when:_ you demonstrate an intended connection and a denied path, and identify the artifact being deployed.
-
-4. **Secure the change path.** Connect [CI/CD and IaC](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) to [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) and policy review.
-
-   _Done when:_ a disposable deployment uses bounded permissions and exposes a misconfiguration in review or testing.
-
-5. **Detect and recover.** Practice [audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/), [security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/), and [recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/).
-
-   _Done when:_ you can investigate a controlled denied action and explain containment without losing required evidence.
+   _Done when:_ you can explain what remains untested and why.
 
 </Steps>
 
-**Practical milestone:** Provision a disposable environment with separated identities, constrained access, managed secrets, and audit evidence. Validate allowed and denied behavior, then rehearse credential revocation and teardown using the provider’s actual semantics.
+**Milestone:** A risk-based suite for a service or interface, run reliably in CI, with what remains untested stated honestly.
 
 </details>
 
-<details class="path-accordion" id="data-engineer">
-<summary><h3 id="data-engineer-title">Data engineer</h3></summary>
-
-For engineers building dependable analytical data flows, from source contracts to usable and governed datasets.
-
-**Start with:** Basic programming and SQL; use a small reproducible dataset and a local or disposable execution environment.
-
-**Defer for now:** Large clusters, every warehouse product, and streaming complexity until a correct incremental batch pipeline works.
-
-<Steps>
-
-1. **Model and query data.** Start with [SQL](/technical-foundations/databases-and-storage/sql/), [joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/), and [dimensional modeling](/technical-foundations/databases-and-storage/dimensional-modeling/).
-
-   _Done when:_ you define dataset grain and explain duplicate rows, joins, and aggregates correctly.
-
-2. **Choose an analytical layout.** Compare [row and columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/), [file formats](/technical-foundations/databases-and-storage/file-formats/), and [file layout and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/).
-
-   _Done when:_ your layout follows query and update needs rather than a preferred product name.
-
-3. **Build a repeatable pipeline.** Use [incremental processing](/technical-foundations/databases-and-storage/incremental-processing/), [orchestration](/technical-foundations/databases-and-storage/pipeline-orchestration/), and [schema evolution](/technical-foundations/databases-and-storage/schema-evolution/).
-
-   _Done when:_ a rerun or backfill does not silently double-count data and a schema change has a defined response.
-
-4. **Validate and govern outputs.** Apply [data quality](/technical-foundations/databases-and-storage/data-quality/), [lineage](/technical-foundations/databases-and-storage/data-lineage/), and [governance](/technical-foundations/databases-and-storage/data-governance/).
-
-   _Done when:_ consumers can identify provenance, freshness, access expectations, and a failed quality check.
-
-5. **Operate and extend deliberately.** Use [data platform operations](/technical-foundations/databases-and-storage/data-platform-operations/); add [CDC](/technical-foundations/databases-and-storage/cdc/) or [event time and watermarks](/technical-foundations/distributed-systems/event-time-and-watermarks/) only when required.
-
-   _Done when:_ you diagnose a late or failed run and explain the recovery and freshness implications.
-
-</Steps>
-
-**Practical milestone:** Build an incremental source-to-model pipeline with quality checks, lineage notes, a backfill, and a simulated schema change. Demonstrate reproducible results after rerunning and recovering a failed stage.
-
-</details>
-
-<details class="path-accordion" id="test-automation-engineer">
-<summary><h3 id="test-automation-engineer-title">Quality / test automation engineer</h3></summary>
-
-For engineers improving confidence through risk-based testing, useful automation, diagnosis, and release feedback.
-
-**Start with:** Ability to read and change application code, run tests, and understand a feature’s contract.
-
-**Defer for now:** Tool collections, blanket end-to-end coverage, and coverage-percentage targets without a corresponding failure risk.
-
-<Steps>
-
-1. **Choose what needs evidence.** Study [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/), [test levels](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/), and [interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/).
-
-   _Done when:_ you map a concrete product risk to the least costly useful test level.
-
-2. **Make tests deterministic.** Apply [deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) and [testing tools](/technical-foundations/programming-language-fluency/testing-tools/); control clocks, data, randomness, and external dependencies as needed.
-
-   _Done when:_ the suite reproduces a failure without relying on arbitrary sleeps or shared state.
-
-3. **Test boundaries and failure behavior.** Use [API design](/technical-foundations/software-construction-and-lld/api-design/), [dependency debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/), and [network failure behavior](/technical-foundations/networking-and-web-foundations/network-failures/).
-
-   _Done when:_ tests distinguish bad inputs, dependency faults, retries, and actual product defects.
-
-4. **Connect tests to release decisions.** Add [CI/CD](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) and [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/); include [browser behavior tests](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/) when relevant.
-
-   _Done when:_ a seeded regression blocks or changes a release decision and a failure has an actionable diagnostic.
-
-5. **Improve the feedback loop.** Practice [debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/) and [code review](/technical-foundations/software-construction-and-lld/code-review/); track flaky failures and recurring escapes with owners.
-
-   _Done when:_ you remove one source of flakiness and show why the repaired test remains useful.
-
-</Steps>
-
-**Practical milestone:** Design a small risk-based suite around a service or UI feature, expose a seeded defect, repair it with a regression test, and run the suite reliably in CI. Explain what remains untested and why.
-
-</details>
-
-<script is:inline src="/paths-accordion.js"></script>
-
-### Urgent interview preparation
+<details class="path-accordion" id="urgent-interview-prep">
+<summary><h3 id="urgent-interview-prep-title">Urgent interview preparation</h3></summary>
 
 For a loop that is a few weeks away. Narrow the scope, practice under realistic conditions, and postpone broad optional study. This is a planning estimate, not a promise of readiness.
 
+**Approach:** Within each track, follow the topics marked Core and skip Advanced ones.
+
 <Steps>
 
-1. **Week 1: Baseline and plan.** Take a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/), learn the [interview formats](/start-here/roles-scope-and-strategy/interview-formats/) for your target, and [prioritize](/start-here/roles-scope-and-strategy/preparation-prioritization/). Review language essentials in [Programming language fluency](/technical-foundations/programming-language-fluency/).
+1. **Week 1: baseline and plan.** Start by measuring and by learning the target format, so every later hour has a purpose.
 
-   _Done when:_ you have a written plan with what you will leave out.
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
 
-2. **Week 2: Core coding patterns.** Work the Easy and Medium problems in [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) for arrays, hashing, two pointers, trees, graphs, and dynamic programming. Keep an error log.
+   _Done when:_ you have a written plan with what you will leave out, and your language is dependable.
 
-   _Done when:_ you solve unseen Medium problems in about 30 to 40 minutes.
+2. **Week 2: core coding patterns.** Coding rounds are in nearly every loop, and patterns transfer to unseen problems.
 
-3. **Week 3: Design and stories.** Work six representative designs from [High-level system design](/designing-and-operating-systems/high-level-system-design/). Write eight stories and two project deep dives with [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) and the [worksheets](/practice-and-job-search/templates/).
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
 
-   _Done when:_ you can deliver each design and story aloud within the time limit.
+   _Done when:_ you solve unseen medium problems in about 30 to 40 minutes.
 
-4. **Week 4: Timed rounds and polish.** Run repeated [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/) and mock interviews from [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/). Re-solve what you missed.
+3. **Week 3: design and stories.** Design and behavioral rounds carry weight at every senior level, and they take longer to prepare than coding.
 
-   _Done when:_ your last few mocks meet your own [readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/).
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-core">Core</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ you deliver several designs and your stories aloud within the time limit.
+
+4. **Week 4: timed rounds and polish.** Realistic, repeated practice converts knowledge into performance.
+
+   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-core">Core</span>
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
+
+   _Done when:_ your last few mocks meet your own readiness criteria.
 
 </Steps>
 
-### Maintaining readiness
+</details>
+
+<details class="path-accordion" id="maintaining-readiness">
+<summary><h3 id="maintaining-readiness-title">Maintaining readiness</h3></summary>
 
 For engineers who are not interviewing now but want to stay sharp and keep evidence of their work current.
 
+**Approach:** Revisit tracks lightly; the goal is retention and current evidence, not a full course.
+
 <Steps>
 
-1. **Weekly: practice.** Solve one or two problems from [Coding and problem solving](/technical-foundations/coding-and-problem-solving/), and re-solve one you missed earlier. Follow a simple [study schedule](/start-here/roles-scope-and-strategy/study-schedules/).
+1. **Weekly: practice.** Short, regular practice retains skills at far lower cost than cramming.
+
+   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
 
    _Done when:_ the habit survives a busy month.
 
-2. **Monthly: one system.** Read an engineering case study or paper from [Further reading](/further-reading/), or design one system from [High-level system design](/designing-and-operating-systems/high-level-system-design/).
+2. **Monthly: one system.** Designing or studying one system a month keeps judgment current.
 
-   _Done when:_ you can explain what you learned in a few minutes.
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
 
-3. **Quarterly: reassess.** Repeat the [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) and update your [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+   _Done when:_ you can explain what you learned in a few minutes. Papers and case studies in [Further reading](/further-reading/) work well here.
 
-   _Done when:_ your gap list is current and the next quarter's focus is chosen.
+3. **Quarterly: reassess.** A repeated baseline shows drift and sets next quarter’s focus.
 
-4. **Continuously: keep evidence.** Record accomplishments, decisions, and outcomes as they happen, using the story and deep-dive [worksheets](/practice-and-job-search/templates/).
+   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-core">Core</span>
+
+   _Done when:_ your gap list is current and the next quarter’s focus is chosen.
+
+4. **Continuously: keep evidence.** Accomplishments are easiest to record when they happen. Use the [worksheets](/practice-and-job-search/templates/) for stories and deep dives.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you could write a résumé or a promotion case from your notes in an afternoon.
 
 </Steps>
+
+</details>
+
+<script is:inline src="/paths-accordion.js"></script>
 
 ## Reference 20-week interview plan
 
