@@ -635,9 +635,89 @@ export default defineConfig({
 }]
 			  },
 			  {
-			    "label": "Specialization Paths", "items": [{ "autogenerate": {
-			      "directory": "specialization-paths"
-			    } }]
+			    "label": "Specialization Paths", "items": [
+  {
+    "label": "AI application and agent engineering",
+    "collapsed": true,
+    "items": [
+      {
+        "label": "Overview",
+        "slug": "specialization-paths/ai-application-and-agent-engineering"
+      },
+      {
+        "label": "Model foundations",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/model-fundamentals",
+          "specialization-paths/ai-application-and-agent-engineering/tokens-and-context",
+          "specialization-paths/ai-application-and-agent-engineering/embeddings",
+          "specialization-paths/ai-application-and-agent-engineering/inference",
+          "specialization-paths/ai-application-and-agent-engineering/structured-outputs"
+        ]
+      },
+      {
+        "label": "Retrieval and evidence",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/retrieval",
+          "specialization-paths/ai-application-and-agent-engineering/chunking",
+          "specialization-paths/ai-application-and-agent-engineering/hybrid-search",
+          "specialization-paths/ai-application-and-agent-engineering/reranking"
+        ]
+      },
+      {
+        "label": "Tools and execution",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/tool-calling",
+          "specialization-paths/ai-application-and-agent-engineering/workflow-orchestration",
+          "specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination"
+        ]
+      },
+      {
+        "label": "Evaluation and change",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/evaluation-datasets",
+          "specialization-paths/ai-application-and-agent-engineering/quality-measurement",
+          "specialization-paths/ai-application-and-agent-engineering/model-changes",
+          "specialization-paths/ai-application-and-agent-engineering/hallucination-handling"
+        ]
+      },
+      {
+        "label": "Security and trust",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/prompt-injection",
+          "specialization-paths/ai-application-and-agent-engineering/permissions",
+          "specialization-paths/ai-application-and-agent-engineering/data-leakage"
+        ]
+      },
+      {
+        "label": "Production operations",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/observability",
+          "specialization-paths/ai-application-and-agent-engineering/latency",
+          "specialization-paths/ai-application-and-agent-engineering/cost",
+          "specialization-paths/ai-application-and-agent-engineering/caching",
+          "specialization-paths/ai-application-and-agent-engineering/routing"
+        ]
+      },
+      {
+        "label": "Human control",
+        "collapsed": true,
+        "items": [
+          "specialization-paths/ai-application-and-agent-engineering/human-oversight"
+        ]
+      }
+    ]
+  },
+  "specialization-paths/frontend-engineering-and-ux",
+  "specialization-paths/java-refresher",
+  "specialization-paths/python-refresher",
+  "specialization-paths/javascript-refresher"
+]
 			  },
 			  {
 			    "label": "Practice and Job Search", "items": [{ "autogenerate": {
