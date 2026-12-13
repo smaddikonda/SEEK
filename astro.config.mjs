@@ -858,9 +858,133 @@ export default defineConfig({
     }
   ]
 },
-  "specialization-paths/java-refresher",
-  "specialization-paths/python-refresher",
-  "specialization-paths/javascript-refresher"
+  {
+  "label": "Java refresher",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/java-refresher"
+    },
+    {
+      "label": "Language and correctness",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/java-refresher/syntax-types-and-methods",
+        "specialization-paths/java-refresher/collections-and-complexity",
+        "specialization-paths/java-refresher/sorting-and-comparators",
+        "specialization-paths/java-refresher/equality-hashing-and-mutation",
+        "specialization-paths/java-refresher/numbers-overflow-and-boxing",
+        "specialization-paths/java-refresher/object-design-and-immutability",
+        "specialization-paths/java-refresher/generics-and-exceptions"
+      ]
+    },
+    {
+      "label": "Modern Java and runtime",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/java-refresher/lambdas-streams-and-collectors",
+        "specialization-paths/java-refresher/records-patterns-and-modern-java",
+        "specialization-paths/java-refresher/concurrency-and-memory-model",
+        "specialization-paths/java-refresher/executors-and-virtual-threads",
+        "specialization-paths/java-refresher/jvm-diagnostics"
+      ]
+    },
+    {
+      "label": "Practice and evidence",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/java-refresher/testing-and-tooling",
+        "specialization-paths/java-refresher/implementation-milestone"
+      ]
+    }
+  ]
+},
+  {
+  "label": "Python refresher",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/python-refresher"
+    },
+    {
+      "label": "Language and correctness",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/python-refresher/syntax-functions-and-errors",
+        "specialization-paths/python-refresher/collections-and-operation-costs",
+        "specialization-paths/python-refresher/heaps-and-bisect",
+        "specialization-paths/python-refresher/sorting-and-key-functions",
+        "specialization-paths/python-refresher/identity-copying-and-mutation",
+        "specialization-paths/python-refresher/equality-and-hashability",
+        "specialization-paths/python-refresher/numeric-semantics",
+        "specialization-paths/python-refresher/defaults-closures-and-scope",
+        "specialization-paths/python-refresher/iterators-generators-and-comprehensions",
+        "specialization-paths/python-refresher/recursion-and-memoization",
+        "specialization-paths/python-refresher/classes-dataclasses-and-types"
+      ]
+    },
+    {
+      "label": "Concurrency and tooling",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/python-refresher/threads-processes-and-free-threading",
+        "specialization-paths/python-refresher/asyncio-and-cancellation",
+        "specialization-paths/python-refresher/testing-environments-and-profiling"
+      ]
+    },
+    {
+      "label": "Practice and evidence",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/python-refresher/implementation-milestone"
+      ]
+    }
+  ]
+},
+  {
+  "label": "JavaScript refresher",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/javascript-refresher"
+    },
+    {
+      "label": "Language and correctness",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/javascript-refresher/syntax-functions-and-modules",
+        "specialization-paths/javascript-refresher/arrays-maps-and-sets",
+        "specialization-paths/javascript-refresher/queues-heaps-and-priorities",
+        "specialization-paths/javascript-refresher/sorting-and-comparators",
+        "specialization-paths/javascript-refresher/equality-coercion-and-mutation",
+        "specialization-paths/javascript-refresher/numbers-bigint-and-bitwise",
+        "specialization-paths/javascript-refresher/scope-this-and-prototypes",
+        "specialization-paths/javascript-refresher/functional-tools-and-iteration"
+      ]
+    },
+    {
+      "label": "Asynchrony, runtime, and tools",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/javascript-refresher/promises-and-event-loop",
+        "specialization-paths/javascript-refresher/async-errors-and-cancellation",
+        "specialization-paths/javascript-refresher/runtime-memory-and-workers",
+        "specialization-paths/javascript-refresher/typescript-contracts",
+        "specialization-paths/javascript-refresher/testing-debugging-and-tooling"
+      ]
+    },
+    {
+      "label": "Practice and evidence",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/javascript-refresher/implementation-milestone"
+      ]
+    }
+  ]
+}
 ]
 			  },
 			  {
