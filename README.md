@@ -2,58 +2,52 @@
 
 **Software Engineer’s Essential Knowledge**
 
-A field guide to understanding, building, and reasoning about software.
+A free field guide to understanding, building, and reasoning about software.
 
-Website: [seek.smaddikonda.com](https://seek.smaddikonda.com)
+**Read the guide:** [seek.smaddikonda.com](https://seek.smaddikonda.com)
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+SEEK brings together focused learning resources, exercises, readiness checks,
+role-based roadmaps, worksheets, and copyable AI prompts. It is built with
+[Astro Starlight](https://starlight.astro.build).
 
-```
-npm create astro@latest -- --template starlight
-```
+## Maintainer and editorial direction
 
-A growing compendium of software engineering concepts for learning, self-assessment, and professional growth, built with Astro Starlight.
+Created and maintained by **Sai Maddikonda**. Contributions are welcome; Sai has
+final editorial approval for the official edition. The About Me section reflects
+the maintainer's authorship and does not change the project's reuse permissions.
 
-## Contributing
+Open an issue to suggest a correction, resource, or topic. Submit focused pull
+requests for improvements. See [CONTRIBUTING.md](CONTRIBUTING.md) and the
+[reader-facing contributor guide](https://seek.smaddikonda.com/start-here/contributing/).
 
-Start with [contributor guidance](src/content/docs/start-here/contributing.md) and the [editorial build plan](src/content/docs/start-here/build-plan.md). Most tracks currently contain concept inventories; detailed topic guidance and resource curation are in progress.
+## Local development
 
-## 🚀 Project Structure
+Use Node.js 24 and npm:
 
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
+```sh
+npm ci
+npm run check:resources
+npm run build
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+Run `npm run dev` for local development. Content lives in `src/content/docs/`;
+components, styles, and navigation follow the existing Starlight structure.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+## Deployment
 
-Static assets, like favicons, can be placed in the `public/` directory.
+The GitHub Pages workflow builds `main`, runs resource checks, and publishes the
+static `dist/` output. Pull requests run checks without deploying the site.
+The canonical URL is `https://seek.smaddikonda.com`; keep Astro's `base` unset.
 
-## 🧞 Commands
+See [the hosting and repository setup guide](docs/hosting-migration.md) for Pages,
+branch rules, the Route 53 DNS change, verification, and recovery instructions.
 
-All commands are run from the root of the project, from a terminal:
+## Licensing
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+- **Original written content:** [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
+- **Website code and example source code:** [MIT](LICENSE).
+- **Branding, logos, portraits, and third-party material:** excluded from these
+  grants unless separately stated.
 
-## 👀 Want to learn more?
-
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+See [LICENSING.md](LICENSING.md) for scope and an attribution example.
+Contributors retain ownership and grant the applicable license for their work.

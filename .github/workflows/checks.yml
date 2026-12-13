@@ -1,0 +1,27 @@
+name: Content and build checks
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Content and build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check resources, build, and upload artifact
+        uses: withastro/action@v6
+        with:
+          node-version: 24
+          build-cmd: npm run check:resources && npm run build
