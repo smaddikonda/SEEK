@@ -3,7 +3,7 @@ import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 // Category groups that are shown as muted section labels, with their tracks promoted to the top level.
 const CATEGORIES = new Set([
 	'Technical Foundations',
-	'Designing and Operating Systems',
+	'Building and Running Systems',
 	'Technical Leadership',
 	'Specialization Paths',
 	'Practice and Job Search',

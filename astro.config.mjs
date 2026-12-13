@@ -315,7 +315,7 @@ export default defineConfig({
 ]
 			  },
 			  {
-    label: "Designing and Operating Systems",
+    label: "Building and Running Systems",
     items: [
       {
         label: "High-level system design",
