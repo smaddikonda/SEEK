@@ -90,7 +90,7 @@ For behavioral and project rounds, execution means personal decisions and action
 
 ## Practice records
 
-Use the [story bank, project deep dive, error log, and weekly plan](/practice-and-job-search/templates/). Add a row after every rehearsal:
+Use the [practice worksheets and templates](/practice-and-job-search/templates/) for stories, project deep dives, error logs, and weekly plans. Capture each rehearsal with the [mock interview feedback sheet](/practice-and-job-search/templates/#mock-interview-feedback), then use a [readiness review](/practice-and-job-search/templates/#readiness-review) before deciding on next steps. Add a row after every rehearsal:
 
 | Date / round | Prompt novelty / conditions | Evidence and assistance | Main gap | Repair / delayed transfer date |
 |---|---|---|---|---|

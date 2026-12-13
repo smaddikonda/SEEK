@@ -85,6 +85,8 @@ Professional presence belongs here because it helps people discover relevant evi
 
 ## Discoverability workflow
 
+Use the [professional presence audit](/practice-and-job-search/templates/#professional-presence-audit) to review your chosen channels and prioritize one concrete improvement.
+
 | Surface | Main job | Observable check |
 |---|---|---|
 | LinkedIn | Explain your expertise and help relevant people find you | A signed-out reader understands your specialty; relevant conversations increase or become better matched |
@@ -96,6 +98,8 @@ Professional presence belongs here because it helps people discover relevant evi
 Keep names, biographies, work dates, and cross-links consistent. Publish descriptive titles and explain projects in the language your intended audience uses. Treat analytics as partial evidence: impressions are not conversations, conversations are not interviews, and interviews are not offers. Changes to search and platform reach take time and have multiple causes.
 
 ## Search records
+
+Copy an [application tracker](/practice-and-job-search/templates/#application-tracker) and a [company and role research brief](/practice-and-job-search/templates/#company-and-role-research-brief) to make next actions and uncertainties explicit. When written offers arrive, use the [offer comparison worksheet](/practice-and-job-search/templates/#offer-comparison).
 
 Use a private tracker with role URL, source, team, scope, level, location/work model, résumé version, stage, contact, last interaction, next action, and due date. Keep offer details and personal contact information private. Group comparable opportunities before using stage conversion to diagnose the search; small samples do not justify precise claims about what works.
 

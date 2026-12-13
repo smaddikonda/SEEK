@@ -1095,7 +1095,7 @@ export default defineConfig({
     }
   ]
 },
-  "practice-and-job-search/templates"
+  { slug: "practice-and-job-search/templates", badge: { text: "Resource", variant: "note" } }
 ]
 			  },
               {
