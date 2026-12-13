@@ -49,7 +49,7 @@ Identify the dominant latency stage and show a measured improvement without exce
 
 ## Related topics
 
-[Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+[Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

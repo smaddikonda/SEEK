@@ -49,7 +49,7 @@ Demonstrate a ranking improvement on held-out queries while distinguishing retri
 
 ## Related topics
 
-[Retrieval](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

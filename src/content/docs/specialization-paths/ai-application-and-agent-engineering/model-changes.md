@@ -49,7 +49,7 @@ Present a migration report that identifies regressions, rollout gates, rollback 
 
 ## Related topics
 
-[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

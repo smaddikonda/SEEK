@@ -49,7 +49,7 @@ Demonstrate schema parsing and domain validation with explicit handling for refu
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/) · [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

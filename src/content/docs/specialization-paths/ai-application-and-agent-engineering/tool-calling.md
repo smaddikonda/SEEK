@@ -49,7 +49,7 @@ Show a tool call rejected for invalid arguments or insufficient permission, with
 
 ## Related topics
 
-[Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+[Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) · [Strands Agents](/specialization-paths/ai-application-and-agent-engineering/strands-agents/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

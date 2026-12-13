@@ -49,7 +49,7 @@ Choose a chunking policy from labeled-query results and explain its behavior on 
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Retrieval](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/)
+[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

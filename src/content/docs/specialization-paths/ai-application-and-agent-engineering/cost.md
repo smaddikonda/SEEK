@@ -49,7 +49,7 @@ Produce a reproducible cost breakdown and justify an optimization using quality,
 
 ## Related topics
 
-[Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+[Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

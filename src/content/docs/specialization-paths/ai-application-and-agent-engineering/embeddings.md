@@ -49,7 +49,7 @@ Retrieve relevant passages for labeled queries and explain failures caused by do
 
 ## Related topics
 
-[Retrieval](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/) · [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

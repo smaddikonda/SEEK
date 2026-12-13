@@ -49,7 +49,7 @@ Demonstrate success, cancellation, timeout, and non-progress termination with du
 
 ## Related topics
 
-[Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+[Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

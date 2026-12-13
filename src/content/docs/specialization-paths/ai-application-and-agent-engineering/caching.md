@@ -49,7 +49,7 @@ Demonstrate correct invalidation and tenant isolation, then report savings along
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

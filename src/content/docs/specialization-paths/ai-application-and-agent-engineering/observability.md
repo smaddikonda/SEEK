@@ -17,7 +17,7 @@ A successful HTTP response can still contain a failed task or unsupported answer
 
 - [ ] Trace propagation across asynchronous steps
 - [ ] Model, prompt, dataset, and tool versions
-- [ ] Latency, usage, errors, and task outcomes
+- [ ] Latency, usage, errors, task outcomes, and trace-linked evaluation
 - [ ] Sampling, redaction, and retention
 
 ## Depth and priority
@@ -49,7 +49,7 @@ Use a redacted trace to locate a failure and connect it to configuration, latenc
 
 ## Related topics
 
-[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
+[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

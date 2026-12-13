@@ -49,7 +49,7 @@ Explain why a fluent answer can be wrong, then choose a model using task evidenc
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/) · [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

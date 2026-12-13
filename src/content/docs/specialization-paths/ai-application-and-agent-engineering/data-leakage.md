@@ -49,7 +49,7 @@ Demonstrate a data-flow review and leakage tests covering retrieval, tools, logs
 
 ## Related topics
 
-[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/)
+[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

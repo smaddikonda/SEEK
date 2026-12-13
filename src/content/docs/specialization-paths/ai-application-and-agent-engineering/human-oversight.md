@@ -16,7 +16,7 @@ A nominal approval step is ineffective if reviewers cannot understand or stop th
 ## What to know
 
 - [ ] Risk-based review and reviewer authority
-- [ ] Evidence, uncertainty, and exact action previews
+- [ ] Evidence, uncertainty, exact action previews, and accessible agent interfaces
 - [ ] Pause/resume, rejection, expiry, and escalation
 - [ ] Automation bias and review effectiveness
 
@@ -49,7 +49,7 @@ Demonstrate review, rejection, expiry, and recovery with an audit trail and meas
 
 ## Related topics
 
-[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) · [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

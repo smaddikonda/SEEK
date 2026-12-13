@@ -1,5 +1,5 @@
 ---
-title: "Retrieval"
+title: "Retrieval-augmented generation (RAG)"
 description: "An answer cannot reliably use a fact the retrieval pipeline never supplies."
 sidebar:
   order: 6
@@ -7,7 +7,7 @@ sidebar:
 
 ## Definition
 
-Retrieval selects external evidence for a query. In retrieval-augmented generation, ingestion, indexing, filtering, ranking, and context assembly feed evidence to a model while retaining provenance.
+Retrieval-augmented generation (RAG) combines external evidence retrieval with model generation. Ingestion, indexing, filtering, ranking, context assembly, and source attribution form an end-to-end pipeline. A basic two-step pipeline retrieves before generation; agentic variants choose additional retrieval steps dynamically.
 
 ## Why it matters
 
@@ -18,7 +18,7 @@ An answer cannot reliably use a fact the retrieval pipeline never supplies.
 - [ ] Ingestion, freshness, and document identity
 - [ ] Query/document encoding and candidate generation
 - [ ] Authorization filters before evidence exposure
-- [ ] Recall, provenance, and answer grounding
+- [ ] Retrieval recall, answer faithfulness, citations, and no-answer behavior
 
 ## Depth and priority
 
@@ -34,8 +34,8 @@ Start with an explanation, then fill checklist gaps. Reading and videos are free
 - **Worked article:** [Anthropic: Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) — Read contextual chunks, BM25, and reranking; treat benchmarks as workload-specific.
 - **Article:** [Pinecone: Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) — Compare chunk size, overlap, and document structure.
 - **Selected guide:** [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) — Select dataset design and continuous evaluation.
-- **YouTube video:** [James Briggs: Hybrid search](https://www.youtube.com/watch?v=0cKtkaR883c) — Compare lexical and vector matches.
-- **YouTube video:** [James Briggs: RAG but better, rerankers](https://www.youtube.com/watch?v=Uh9bYiVrW_s) — Watch candidate retrieval followed by cross-encoder scoring.
+- **YouTube lesson:** [LangChain: RAG overview](https://www.youtube.com/watch?v=wd7TZ4w1mSw) — Trace indexing, retrieval, and generation together.
+- **YouTube lesson:** [LangChain: RAG indexing](https://www.youtube.com/watch?v=bjb_EMsTDKI) — Follow document loading, splitting, and embedding.
 
 ## Practice
 
@@ -49,7 +49,7 @@ Diagnose an unsupported answer by separating ingestion, retrieval, context assem
 
 ## Related topics
 
-[Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+[Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

@@ -15,7 +15,7 @@ Retries and partial failures must preserve the intended business process.
 
 ## What to know
 
-- [ ] Chains, routing, parallelism, and agent loops
+- [ ] Chains, routing, ReAct loops, plan/execute, and framework control boundaries
 - [ ] Persistent checkpoints and replay
 - [ ] Timeouts, retries, and idempotent side effects
 - [ ] Cancellation, compensation, and failure states
@@ -49,7 +49,7 @@ Resume a failed workflow from a checkpoint without duplicating a committed effec
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [LangChain and LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/) · [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

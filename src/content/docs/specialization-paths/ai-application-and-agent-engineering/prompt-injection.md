@@ -49,7 +49,7 @@ Trace an injection attempt through the system and demonstrate enforcement outsid
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
+[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) · [Agent skills and sandboxed execution](/specialization-paths/ai-application-and-agent-engineering/agent-skills-and-sandboxed-execution/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

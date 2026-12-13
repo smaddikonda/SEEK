@@ -18,7 +18,7 @@ An attractive aggregate score can hide severe errors or unreliable judging.
 - [ ] Task success versus style and plausibility
 - [ ] Deterministic checks and rubric-based review
 - [ ] Judge calibration, agreement, and bias
-- [ ] Slice metrics, uncertainty, and repeated trials
+- [ ] Slice metrics, uncertainty, repeated trials, and environment-verified task success
 
 ## Depth and priority
 
@@ -49,7 +49,7 @@ Defend a release decision using task outcomes, validated grading, failure slices
 
 ## Related topics
 
-[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

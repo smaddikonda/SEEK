@@ -49,7 +49,7 @@ Explain an inference trace and identify whether prompt processing, generation, q
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/)
+[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/) · [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

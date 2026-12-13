@@ -18,7 +18,7 @@ A convenient test set can conceal the failures users actually encounter.
 - [ ] Production sampling, privacy, and representativeness
 - [ ] Expert labels and ambiguous cases
 - [ ] Development sets versus held-out tests
-- [ ] Adversarial, rare, and no-answer examples
+- [ ] Adversarial, rare, no-answer, multi-turn, and tool-failure examples
 
 ## Depth and priority
 
@@ -49,7 +49,7 @@ Produce a versioned dataset with documented sampling, labels, slices, privacy ha
 
 ## Related topics
 
-[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

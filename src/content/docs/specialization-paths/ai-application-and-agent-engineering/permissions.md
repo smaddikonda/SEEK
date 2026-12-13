@@ -15,7 +15,7 @@ A model selecting a resource or action does not establish the caller’s authori
 
 ## What to know
 
-- [ ] User, agent, and service identities
+- [ ] User, agent, service, and delegated protocol identities
 - [ ] Resource-level authorization and tenant isolation
 - [ ] Least privilege and short-lived credentials
 - [ ] Confused deputies and approval scope
@@ -49,7 +49,7 @@ Show that manipulated prompts and tool arguments cannot bypass resource authoriz
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/) · [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

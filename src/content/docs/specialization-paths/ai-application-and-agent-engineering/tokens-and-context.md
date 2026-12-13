@@ -49,7 +49,7 @@ Show a deterministic context-budget policy that preserves required instructions 
 
 ## Related topics
 
-[Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/)
+[Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Prompt engineering](/specialization-paths/ai-application-and-agent-engineering/prompt-engineering/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

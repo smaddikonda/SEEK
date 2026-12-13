@@ -49,7 +49,7 @@ Demonstrate unsupported-claim detection and useful abstention without treating c
 
 ## Related topics
 
-[Retrieval](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

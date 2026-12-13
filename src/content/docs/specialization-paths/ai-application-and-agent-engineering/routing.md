@@ -49,7 +49,7 @@ Show routing gains on held-out traffic with selection overhead, failure paths, a
 
 ## Related topics
 
-[Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/)
+[Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 

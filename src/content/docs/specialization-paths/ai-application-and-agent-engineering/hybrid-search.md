@@ -49,7 +49,7 @@ Show which query slices improve with hybrid search and account for fusion latenc
 
 ## Related topics
 
-[Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/) · [Retrieval](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/)
+[Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/) · [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
 
