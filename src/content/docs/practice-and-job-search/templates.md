@@ -7,6 +7,8 @@ sidebar:
 
 Copy these worksheets into your own notes to organize preparation, capture evidence, and review progress. Use them alongside the learning tracks whenever you need a structured starting point. This is a supporting resource collection: choose a worksheet when it helps, rather than treating the page as a course to complete.
 
+For help generating questions, reviewing an artifact, or planning a practice session, use the [copyable AI prompts](/resources/ai-prompts/). Save verified outcomes in the worksheets below.
+
 ## How to use these worksheets
 
 1. Choose a worksheet below and read its linked topic for the underlying method.

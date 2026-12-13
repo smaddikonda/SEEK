@@ -45,7 +45,7 @@ The book has seven parts. See [Tracks](/start-here/tracks/) for the complete lis
 | Practice and Job Search | [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/), [job search and role selection](/practice-and-job-search/job-search-and-role-selection/), and [practice worksheets and templates](/practice-and-job-search/templates/) as supporting resources for preparation, interview review, applications, and decisions |
 | Further Reading | [Foundational papers](/further-reading/foundational-papers/) and [engineering case studies](/further-reading/engineering-case-studies/), grouped by subject |
 
-Two reference pages sit alongside the parts. The [resource catalog](/start-here/resource-catalog/) records detailed metadata for catalogued resources; newer additions state their format and useful scope on the topic page, and the [contributing page](/start-here/contributing/) explains how to suggest topics and resources.
+Supporting resources include [practice worksheets and templates](/practice-and-job-search/templates/) for saving evidence and [copyable AI prompts](/resources/ai-prompts/) for guided learning, practice, and review. Two other reference pages sit alongside the parts. The [resource catalog](/start-here/resource-catalog/) records detailed metadata for catalogued resources; newer additions state their format and useful scope on the topic page, and the [contributing page](/start-here/contributing/) explains how to suggest topics and resources.
 
 ## Three dimensions of understanding
 

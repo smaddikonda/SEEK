@@ -1112,7 +1112,33 @@ export default defineConfig({
 			  },
 			  {
 			    label: "Resources",
-			    items: ["start-here/resource-catalog"],
+			    items: [
+{
+  "label": "Copyable AI prompts",
+  "collapsed": true,
+  "badge": {
+    "text": "Resource",
+    "variant": "note"
+  },
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "resources/ai-prompts"
+    },
+    "resources/ai-prompts/learning-and-understanding",
+    "resources/ai-prompts/preparation-and-review",
+    "resources/ai-prompts/coding-practice",
+    "resources/ai-prompts/system-design",
+    "resources/ai-prompts/engineering-work",
+    "resources/ai-prompts/technical-communication",
+    "resources/ai-prompts/behavioral-stories",
+    "resources/ai-prompts/job-search",
+    "resources/ai-prompts/professional-presence",
+    "resources/ai-prompts/ai-application-work"
+  ]
+},
+"start-here/resource-catalog"
+],
 			  },
 			],
 		}),
