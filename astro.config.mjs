@@ -1037,7 +1037,64 @@ export default defineConfig({
       }
     ]
   },
-  "practice-and-job-search/job-search-and-role-selection",
+{
+  "label": "Job search and role selection",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "practice-and-job-search/job-search-and-role-selection"
+    },
+    {
+      "label": "Evidence and positioning",
+      "collapsed": true,
+      "items": [
+        "practice-and-job-search/job-search-and-role-selection/resume-evidence",
+        "practice-and-job-search/job-search-and-role-selection/portfolio-case-studies"
+      ]
+    },
+    {
+      "label": "Professional presence and discoverability",
+      "collapsed": true,
+      "items": [
+        "practice-and-job-search/job-search-and-role-selection/linkedin-profile",
+        "practice-and-job-search/job-search-and-role-selection/github-profile",
+        "practice-and-job-search/job-search-and-role-selection/personal-website",
+        "practice-and-job-search/job-search-and-role-selection/google-seo",
+        "practice-and-job-search/job-search-and-role-selection/technical-blog"
+      ]
+    },
+    {
+      "label": "Finding and qualifying opportunities",
+      "collapsed": true,
+      "items": [
+        "practice-and-job-search/job-search-and-role-selection/referrals-and-networking",
+        "practice-and-job-search/job-search-and-role-selection/recruiter-conversations",
+        "practice-and-job-search/job-search-and-role-selection/target-company-research",
+        "practice-and-job-search/job-search-and-role-selection/role-fit",
+        "practice-and-job-search/job-search-and-role-selection/level-calibration"
+      ]
+    },
+    {
+      "label": "Running the process",
+      "collapsed": true,
+      "items": [
+        "practice-and-job-search/job-search-and-role-selection/interview-logistics",
+        "practice-and-job-search/job-search-and-role-selection/application-tracking"
+      ]
+    },
+    {
+      "label": "Due diligence and decisions",
+      "collapsed": true,
+      "items": [
+        "practice-and-job-search/job-search-and-role-selection/evaluating-team-health",
+        "practice-and-job-search/job-search-and-role-selection/hiring-manager-questions",
+        "practice-and-job-search/job-search-and-role-selection/offer-comparison",
+        "practice-and-job-search/job-search-and-role-selection/negotiation-preparation"
+      ]
+    }
+  ]
+},
   "practice-and-job-search/templates"
 ]
 			  },
