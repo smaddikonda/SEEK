@@ -27,9 +27,9 @@ Every track works at any level. Start with the topics that match your goals, and
 
 ## Why I wrote this book
 
-I started this while planning my own preparation for senior-level engineering interviews. The material I needed already existed: papers, textbooks, documentation, courses, and good writing from working engineers. The hard part was knowing which concepts to cover, how they connect, and where the best explanation of each one lives.
+I wanted a compendium that software engineers could return to when revisiting their craft: refreshing fundamentals, connecting ideas, and exploring areas outside their everyday work. The material is already out there, but figuring out what to cover and finding useful explanations can take considerable time.
 
-As the map grew, it turned out to be useful beyond interviews. The same list helps when you want to refresh a rusty fundamental, find the gap between where you are and the next level, or learn something new for the pleasure of it. So I wrote it as a map of concepts with the best resources attached, and made it free for anyone to use.
+SEEK brings that map together, with focused resources and opportunities to practice. Whether you’re preparing for interviews, getting market-ready, working toward a broader role, or simply brushing up on your skills, it gives you a starting point and a way to identify what needs attention.
 
 ## The seven parts
 
@@ -57,13 +57,8 @@ Reading supports conceptual understanding. Practice and real projects help you d
 
 ## About me
 
-I’m Sai Maddikonda, a software engineer at Amazon Web Services, a writer, and an eternal student. My work has taken me across financial technology, healthcare, e-commerce, and cloud applications, building both the interfaces people use and the systems behind them. I studied electronics and communication engineering at GITAM before earning my master’s in computer science at Northeastern University, where I also worked as a teaching assistant for algorithms and databases.
+I’m Sai Maddikonda, a software engineer at Amazon Web Services, with experience across financial technology, healthcare, e-commerce, and cloud applications. I’ve worked across the stack, with a particular interest in distributed systems, cloud applications, and AI.
 
-What draws me to software is the combination of curiosity and craft: understanding how something works, questioning the tradeoffs, and turning that understanding into something useful. That curiosity extends beyond technology to economics, psychology, sociology, philosophy, and world affairs. Writing helps me make sense of what I learn.
-
-SEEK grew out of my own interview preparation, but its purpose reflects that broader approach to learning. There is more good material available than any of us can read; deciding what deserves attention, how the ideas fit together, and whether we can actually apply them takes work. I built SEEK to make that process easier for myself and for other engineers: a place to revisit foundations, discover gaps, explore unfamiliar areas, and turn reading into practice.
-
-I’m still learning, too. This book is a way to organize that continuing effort and share it openly, with room for others to improve it.
+I built SEEK as a resource I could keep coming back to, and made it freely available for other engineers to use and improve. I’m still learning, too, and this guide will keep growing along the way.
 
 You can find more about me and my work at [smaddikonda.com](https://www.smaddikonda.com/).
-
