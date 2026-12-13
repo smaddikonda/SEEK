@@ -477,3 +477,12 @@
 .path-accordion[open] > :last-child {
 	@apply mb-5;
 }
+
+/* Topic groups inside a track: Inter, semibold, sentence case, a step larger than topic names */
+.sidebar-content ul ul summary .large {
+	font-family: var(--font-sans);
+	font-size: 0.9375rem;
+	font-weight: 600;
+	letter-spacing: normal;
+	text-transform: none;
+}
