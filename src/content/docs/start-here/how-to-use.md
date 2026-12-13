@@ -57,7 +57,13 @@ Reading supports conceptual understanding. Practice and real projects help you d
 
 ## About me
 
-I’m Sai Maddikonda, a software engineer with more than nine years of experience building across the stack, with a focus on distributed systems, cloud applications, and, more recently, AI. Outside of software, I write, follow world affairs, and explore ideas across disciplines.
+I’m Sai Maddikonda, a software engineer at Amazon Web Services, a writer, and an eternal student. My work has taken me across financial technology, healthcare, e-commerce, and cloud applications, building both the interfaces people use and the systems behind them. I studied electronics and communication engineering at GITAM before earning my master’s in computer science at Northeastern University, where I also worked as a teaching assistant for algorithms and databases.
+
+What draws me to software is the combination of curiosity and craft: understanding how something works, questioning the tradeoffs, and turning that understanding into something useful. That curiosity extends beyond technology to economics, psychology, sociology, philosophy, and world affairs. Writing helps me make sense of what I learn.
+
+SEEK grew out of my own interview preparation, but its purpose reflects that broader approach to learning. There is more good material available than any of us can read; deciding what deserves attention, how the ideas fit together, and whether we can actually apply them takes work. I built SEEK to make that process easier for myself and for other engineers: a place to revisit foundations, discover gaps, explore unfamiliar areas, and turn reading into practice.
+
+I’m still learning, too. This book is a way to organize that continuing effort and share it openly, with room for others to improve it.
 
 You can find more about me and my work at [smaddikonda.com](https://www.smaddikonda.com/).
 
