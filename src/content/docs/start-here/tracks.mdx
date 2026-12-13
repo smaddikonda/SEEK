@@ -62,15 +62,219 @@ Use these alongside the tracks when you need a worksheet, an AI-assisted practic
 
 ## Role-based roadmaps
 
-Each roadmap is a suggested order through the tracks above. Take the one closest to your goal, skip stages you already know, and use the [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to decide where to spend time. Every stage ends with a short "done when" check so you can tell it is finished.
+Choose a route for your starting point and the work you want to do. A career-stage route establishes appropriate depth; a specialty route adds the topics relevant to that work. Combine them selectively rather than completing both in full. Use a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to skip material you can already demonstrate.
+
+These are sequences through existing topics, not additional tracks. New routes name prerequisites, material to defer, and a practical milestone; every stage includes an observable completion check. Use your chosen language and platform documentation for the specific commands and tools needed by the exercises. Treat lab work as practice evidence, not production experience.
+
+**Career stage and transitions**
+
+- [College student preparing for internships](#student-and-internship)
+- [New graduate / entry-level engineer](#entry-level-engineer)
+- [Self-taught developer / career changer](#career-changer)
+- [Mid-level engineer moving toward Senior](#mid-level-to-senior)
+- [Staff or Principal engineer](#staff-or-principal-engineer)
+
+**Engineering specialties**
 
 - [Senior backend engineer](#senior-backend-engineer)
-- [Staff or Principal engineer](#staff-or-principal-engineer)
 - [Full-stack engineer](#full-stack-engineer)
 - [Frontend engineer](#frontend-engineer)
 - [AI application engineer](#ai-application-engineer)
+- [DevOps / cloud infrastructure engineer](#devops-engineer)
+- [Site reliability engineer (SRE)](#site-reliability-engineer)
+- [Platform engineer](#platform-engineer)
+- [Application / product security engineer](#application-security-engineer)
+- [Cloud / infrastructure security engineer](#cloud-security-engineer)
+- [Data engineer](#data-engineer)
+- [Quality / test automation engineer](#test-automation-engineer)
+
+**Goal-based paths**
+
 - [Urgent interview preparation](#urgent-interview-preparation)
 - [Maintaining readiness](#maintaining-readiness)
+
+<details class="path-accordion" id="student-and-internship">
+<summary><h3 id="student-and-internship-title">College student preparing for internships</h3></summary>
+
+For students seeking a first engineering internship and a manageable way to connect coursework to practical work.
+
+**Start with:** Basic ability to write and run a small program; use one language throughout. If programming is new, work through its introductory resources before timed practice.
+
+**Defer for now:** Organization-wide architecture, advanced distributed systems, and learning several languages at once.
+
+<Steps>
+
+1. **Find the starting point.** Use [baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/) to sample coding and explanation skills. Compare the actual [interview formats](/start-here/roles-scope-and-strategy/interview-formats/) for your target internships.
+
+   _Done when:_ you have two concrete gaps and know the assessment format.
+
+2. **Make one language dependable.** Study [standard collections](/technical-foundations/programming-language-fluency/standard-collections/) and [error handling](/technical-foundations/programming-language-fluency/error-handling/); choose the relevant language refresher only for missing fundamentals.
+
+   _Done when:_ you can use collections, functions, and errors without basic API lookups.
+
+3. **Practice core problem solving.** Start with [arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/) and [hashing](/technical-foundations/coding-and-problem-solving/hashing/), then [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) when ready. Explain examples before implementation.
+
+   _Done when:_ you solve a fresh task, explain its cost, and test edge cases.
+
+4. **Finish something small.** Apply [interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) and [testing](/technical-foundations/software-construction-and-lld/testing-strategy/) to a CLI or small web feature. Explain your own contribution when collaborating.
+
+   _Done when:_ someone else can run it from your instructions and reproduce its tests.
+
+5. **Apply with evidence.** Prepare [résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/), rehearse a [coding mock](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/), and describe a genuine project or learning experience.
+
+   _Done when:_ your application is factual and a partner can follow your solution and project explanation.
+
+</Steps>
+
+**Practical milestone:** Build a tested small application, solve an unfamiliar foundational coding task, and explain one engineering choice. Public code is optional; a shareable demonstration and clear ownership are enough.
+
+</details>
+
+<details class="path-accordion" id="entry-level-engineer">
+<summary><h3 id="entry-level-engineer-title">New graduate / entry-level engineer</h3></summary>
+
+For graduates and other first-role applicants who can program but need to turn separate skills into a complete, reviewable project.
+
+**Start with:** Functions, basic collections, and a runnable development environment. Use the student route first if these are still unfamiliar.
+
+**Defer for now:** Large-scale architecture catalogs, deep orchestration, and Staff-level influence work.
+
+<Steps>
+
+1. **Calibrate the target.** Use [role fit](/practice-and-job-search/job-search-and-role-selection/role-fit/) and a [baseline assessment](/start-here/roles-scope-and-strategy/baseline-assessments/) to choose a realistic opening and identify gaps.
+
+   _Done when:_ you can distinguish required skills from preferences in a real posting.
+
+2. **Implement correctly.** Combine [programming language fluency](/technical-foundations/programming-language-fluency/) with selected [coding topics](/technical-foundations/coding-and-problem-solving/) and [code review](/technical-foundations/software-construction-and-lld/code-review/).
+
+   _Done when:_ you independently implement and test unfamiliar tasks in one language.
+
+3. **Connect an API to data.** Study [API design](/technical-foundations/software-construction-and-lld/api-design/), [request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/), [SQL](/technical-foundations/databases-and-storage/sql/), and [constraints](/technical-foundations/databases-and-storage/constraints/).
+
+   _Done when:_ you trace a request to storage and explain validation and data integrity.
+
+4. **Ship a bounded feature.** Add [authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/), [authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/), and [CI/CD](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) at the depth your project needs.
+
+   _Done when:_ a fresh checkout builds and tests, with denied-access and failure cases demonstrated.
+
+5. **Practice the actual rounds.** Rehearse [practical coding](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/), [behavioral questions](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/), and a [project deep dive](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/).
+
+   _Done when:_ you diagnose one defect and explain project choices without overstating experience.
+
+</Steps>
+
+**Practical milestone:** Deliver one complete feature with persistent data, tests, and reproducible setup. Explain its limitations and pass a fresh implementation/debugging exercise; a tutorial clone alone does not demonstrate independent work.
+
+</details>
+
+<details class="path-accordion" id="career-changer">
+<summary><h3 id="career-changer-title">Self-taught developer / career changer</h3></summary>
+
+For readers entering software from another field, or with an uneven self-taught background, who want an evidence-led route into a suitable role.
+
+**Start with:** Ability to build a small program in one language. Use the student route to establish that foundation if needed; previous professional experience can still supply collaboration stories.
+
+**Defer for now:** Relearning every university subject, collecting unrelated frameworks, or representing practice projects as production experience.
+
+<Steps>
+
+1. **Map strengths and gaps.** Use [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) against one [target role](/practice-and-job-search/job-search-and-role-selection/role-fit/). Separate transferable professional skills from engineering skills that still need evidence.
+
+   _Done when:_ each claimed strength has an example and each important uncertainty has a diagnostic task.
+
+2. **Repair the highest-value foundations.** Prioritize [language fluency](/technical-foundations/programming-language-fluency/), [complexity](/technical-foundations/coding-and-problem-solving/complexity-analysis/), and [debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/) based on the diagnostics.
+
+   _Done when:_ you can explain and repair a failing implementation rather than only follow a tutorial.
+
+3. **Build one coherent system.** Use [low-level design](/technical-foundations/software-construction-and-lld/), [network foundations](/technical-foundations/networking-and-web-foundations/), and selected [database topics](/technical-foundations/databases-and-storage/) for a small application relevant to the role.
+
+   _Done when:_ the system has clear contracts, persistent data where needed, and meaningful tests.
+
+4. **Show the transition honestly.** Create a [case study](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) and [résumé](/practice-and-job-search/job-search-and-role-selection/resume-evidence/). Label learning projects and separate previous-domain outcomes from software outcomes.
+
+   _Done when:_ a reviewer can see both your transferable strengths and your current engineering evidence.
+
+5. **Calibrate through practice and conversations.** Use [referrals and networking](/practice-and-job-search/job-search-and-role-selection/referrals-and-networking/) and [practical mocks](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/) to test readiness for the specific opening.
+
+   _Done when:_ you can handle an unfamiliar change and describe the remaining gaps accurately.
+
+</Steps>
+
+**Practical milestone:** Produce a shareable project and a clear transition narrative, then implement an unprepared change with tests. Use feedback to choose the next gap rather than adding another certificate or framework by default.
+
+</details>
+
+<details class="path-accordion" id="mid-level-to-senior">
+<summary><h3 id="mid-level-to-senior-title">Mid-level engineer moving toward Senior</h3></summary>
+
+For engineers who already deliver features and want to demonstrate independent ownership, judgment, and support for others.
+
+**Start with:** Recent feature delivery experience and working fluency in your stack. Use current responsibilities and evidence rather than years alone to choose the route.
+
+**Defer for now:** Organization-wide strategy and promotion-title comparisons before demonstrating dependable team-level ownership.
+
+<Steps>
+
+1. **Define the expected scope.** Compare [company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/) with your recent work and prepare a [gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+
+   _Done when:_ you can name which Senior expectations have evidence and which need an opportunity.
+
+2. **Own design decisions.** Practice [requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/), [failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/), and [decision records](/technical-leadership/technical-strategy-and-influence/decision-records/).
+
+   _Done when:_ you defend a choice and its strongest alternative under a changed constraint.
+
+3. **Own delivery and operation.** Connect [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/), [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), [SLOs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/), and [incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/).
+
+   _Done when:_ you can explain release, detection, recovery, and a measured improvement.
+
+4. **Multiply team effectiveness.** Apply [mentoring](/technical-leadership/leadership-and-behavioral/mentoring/), [collaborative decisions](/technical-leadership/leadership-and-behavioral/collaborative-decision-making/), and [cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/).
+
+   _Done when:_ you show a specific example where others delivered more effectively because of your contribution.
+
+5. **Make evidence reviewable.** Prepare [project deep dives](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/) and a [readiness review](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/); distinguish actual ownership from hypothetical designs.
+
+   _Done when:_ your narrative, artifacts, and feedback consistently support the target scope.
+
+</Steps>
+
+**Practical milestone:** Present one end-to-end ownership example covering design, safe delivery, operation, and collaboration. For gaps in workplace opportunity, use labeled practice to show skills while keeping production claims factual.
+
+</details>
+
+<details class="path-accordion" id="staff-or-principal-engineer">
+<summary><h3 id="staff-or-principal-engineer-title">Staff or Principal engineer</h3></summary>
+
+For experienced engineers who already hold the technical bar and want to show broader scope, direction, and influence.
+
+<Steps>
+
+1. **Orient on scope.** Read [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/), and [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
+
+   _Done when:_ you can place your recent work at team or organization scope, with evidence.
+
+2. **Keep the technical bar.** Refresh [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) with [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/), then deepen [Distributed systems](/technical-foundations/distributed-systems/) and [High-level system design](/designing-and-operating-systems/high-level-system-design/).
+
+   _Done when:_ you solve unseen problems and designs within round time and defend the hardest decision.
+
+3. **Operate at scale.** Study [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
+
+   _Done when:_ you can reason about failure, cost, and risk across several systems.
+
+4. **Direction and influence.** Work through [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) and [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/).
+
+   _Done when:_ you can describe a decision you shaped across teams, the alternatives, and the outcome.
+
+5. **Tell the story.** Prepare deep dives with [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and the [worksheets](/practice-and-job-search/templates/).
+
+   _Done when:_ you can explain one project at several levels of detail, including your own contribution and mistakes.
+
+6. **Calibrate and apply.** Use [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) and [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/).
+
+   _Done when:_ you have target roles matched to your actual scope and consistent mock results.
+
+</Steps>
+
+</details>
 
 <details class="path-accordion" id="senior-backend-engineer">
 <summary><h3 id="senior-backend-engineer-title">Senior backend engineer</h3></summary>
@@ -106,41 +310,6 @@ For engineers building and running services who want a complete, well-rounded ba
 7. **Practice.** Run mocks and timed rounds with [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/).
 
    _Done when:_ your results meet your own [readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/) on repeated attempts.
-
-</Steps>
-
-</details>
-
-<details class="path-accordion" id="staff-or-principal-engineer">
-<summary><h3 id="staff-or-principal-engineer-title">Staff or Principal engineer</h3></summary>
-
-For experienced engineers who already hold the technical bar and want to show broader scope, direction, and influence.
-
-<Steps>
-
-1. **Orient on scope.** Read [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/), [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/), and [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/).
-
-   _Done when:_ you can place your recent work at team or organization scope, with evidence.
-
-2. **Keep the technical bar.** Refresh [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) with [timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/), then deepen [Distributed systems](/technical-foundations/distributed-systems/) and [High-level system design](/designing-and-operating-systems/high-level-system-design/).
-
-   _Done when:_ you solve unseen problems and designs within round time and defend the hardest decision.
-
-3. **Operate at scale.** Study [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/).
-
-   _Done when:_ you can reason about failure, cost, and risk across several systems.
-
-4. **Direction and influence.** Work through [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) and [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/).
-
-   _Done when:_ you can describe a decision you shaped across teams, the alternatives, and the outcome.
-
-5. **Tell the story.** Prepare deep dives with [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) and the [worksheets](/practice-and-job-search/templates/).
-
-   _Done when:_ you can explain one project at several levels of detail, including your own contribution and mistakes.
-
-6. **Calibrate and apply.** Use [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) and [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/).
-
-   _Done when:_ you have target roles matched to your actual scope and consistent mock results.
 
 </Steps>
 
@@ -251,9 +420,268 @@ For engineers building products on language models who want production-grade rel
 
 </details>
 
+<details class="path-accordion" id="devops-engineer">
+<summary><h3 id="devops-engineer-title">DevOps / cloud infrastructure engineer</h3></summary>
+
+For engineers focusing on repeatable environments, build and deployment automation, and dependable infrastructure changes.
+
+**Start with:** Basic terminal use and one scripting language; use your chosen platform’s documentation for command and provider-specific practice.
+
+**Defer for now:** Advanced service meshes and multi-cluster complexity until one deployment path is reproducible and recoverable.
+
+<Steps>
+
+1. **Understand the execution environment.** Study [processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/), [DNS](/technical-foundations/networking-and-web-foundations/dns/), and [connection failures](/technical-foundations/networking-and-web-foundations/network-failures/).
+
+   _Done when:_ you trace a failing service connection and distinguish process, naming, and network symptoms.
+
+2. **Package reproducibly.** Use [Docker fundamentals](/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/), [image digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/), and [reproducible builds](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/).
+
+   _Done when:_ a clean environment produces a testable artifact with identifiable dependencies.
+
+3. **Automate infrastructure and delivery.** Combine [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) with [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/).
+
+   _Done when:_ you can provision a disposable environment and deploy without embedding credentials in artifacts.
+
+4. **Release and observe.** Add [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), [observability](/designing-and-operating-systems/reliability-and-operations/observability/), and [runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/).
+
+   _Done when:_ a failed release is detected, stopped, and recovered using documented evidence.
+
+5. **Add orchestration only when needed.** Use [Kubernetes workloads](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) and [probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) when your target environment requires them; explain ownership and operational cost.
+
+   _Done when:_ you justify the deployment model rather than treating orchestration as mandatory.
+
+</Steps>
+
+**Practical milestone:** Build a pipeline that provisions a disposable environment, tests and deploys a pinned artifact, detects a failed rollout, and demonstrates recovery. Include teardown and reproducible instructions.
+
+</details>
+
+<details class="path-accordion" id="site-reliability-engineer">
+<summary><h3 id="site-reliability-engineer-title">Site reliability engineer (SRE)</h3></summary>
+
+For engineers whose primary concern is user-visible reliability, production diagnosis, recovery, and reducing recurring operational work.
+
+**Start with:** Comfort with a service’s code, deployment, and request path; use the DevOps route first if those foundations are missing.
+
+**Defer for now:** Large observability stacks and sophisticated automation before defining what reliable behavior means for the user.
+
+<Steps>
+
+1. **Define useful reliability.** Study [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/) and [error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/).
+
+   _Done when:_ your target measures a real user outcome and has a defined measurement window.
+
+2. **Diagnose with evidence.** Connect [metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/), [alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/), and [bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/).
+
+   _Done when:_ you distinguish a symptom from a cause and choose a check that separates hypotheses.
+
+3. **Handle overload and partial failure.** Practice [backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/), [retry behavior](/designing-and-operating-systems/reliability-and-operations/retry-policies/), and [capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/).
+
+   _Done when:_ you explain a failure-amplification path and demonstrate a bounded mitigation.
+
+4. **Recover and learn.** Rehearse [incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/), [disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/), and [postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/).
+
+   _Done when:_ a drill verifies recovery and produces a corrective action with an owner.
+
+5. **Automate a recurring pain.** Use [runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/), [safe delivery](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/), and [impact measurement](/technical-leadership/technical-strategy-and-influence/measuring-impact/) to reduce a repeated task.
+
+   _Done when:_ the automation has bounded authority, failure handling, and evidence of reduced manual work.
+
+</Steps>
+
+**Practical milestone:** Operate a test service against an SLO, inject one controlled failure, recover it, and document the timeline and follow-up. Show why the mitigation protects users rather than only improving a dashboard.
+
+</details>
+
+<details class="path-accordion" id="platform-engineer">
+<summary><h3 id="platform-engineer-title">Platform engineer</h3></summary>
+
+For engineers building internal capabilities that help other teams deliver software with less repeated infrastructure work.
+
+**Start with:** Experience delivering or operating a service and familiarity with its users’ workflow; the DevOps route supplies infrastructure foundations.
+
+**Defer for now:** Building a general platform, custom abstractions, or a service mesh before validating one concrete developer need.
+
+<Steps>
+
+1. **Find the user problem.** Study [developer experience](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) and [platform build versus buy](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/).
+
+   _Done when:_ you can describe a repeated workflow, its friction, and a simpler alternative to building.
+
+2. **Design a supported contract.** Use [platform APIs and policies](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) and [platform ownership](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/).
+
+   _Done when:_ users know the supported interface, responsibility boundary, and escalation path.
+
+3. **Implement a narrow self-service path.** Combine [local development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/), [CI/CD and IaC](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/), and [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/).
+
+   _Done when:_ a second developer can complete the workflow without privileged manual intervention.
+
+4. **Make the platform dependable.** Apply [least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/), [SLOs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/), and [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/).
+
+   _Done when:_ you can explain tenant boundaries, failures, recovery, and changes to the platform itself.
+
+5. **Validate adoption and value.** Use [platform adoption](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) and [documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/).
+
+   _Done when:_ a pilot user completes the task and feedback changes the product or documentation.
+
+</Steps>
+
+**Practical milestone:** Deliver one documented self-service capability to a second developer, measure the workflow before and after, and demonstrate both a guardrail and a recovery path. A provisioning script without a supported user experience is only a starting point.
+
+</details>
+
+<details class="path-accordion" id="application-security-engineer">
+<summary><h3 id="application-security-engineer-title">Application / product security engineer</h3></summary>
+
+For engineers reducing security risk in application behavior, APIs, identity flows, dependencies, and the development lifecycle.
+
+**Start with:** Ability to read application code and trace an HTTP request; practice against an application you own or an authorized local lab.
+
+**Defer for now:** Broad security-operations or offensive-specialist curricula; this route focuses on application engineering and defensive validation.
+
+<Steps>
+
+1. **Model the application and threats.** Use [request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/), [data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/), and [threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/).
+
+   _Done when:_ you identify assets, trust boundaries, actors, and a concrete abuse case.
+
+2. **Review identity and access.** Connect [authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/), [authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/), [OAuth/OIDC](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/), and [tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/).
+
+   _Done when:_ you demonstrate allowed and denied actions, including access to another user’s resource.
+
+3. **Validate unsafe inputs and outputs.** Study [injection](/designing-and-operating-systems/security-privacy-and-trust/injection/), [SSRF](/designing-and-operating-systems/security-privacy-and-trust/ssrf/), and [common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/).
+
+   _Done when:_ a regression test reproduces one bounded defect and confirms the repaired behavior.
+
+4. **Integrate prevention into delivery.** Apply [dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) and [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/).
+
+   _Done when:_ a useful automated check has a clear owner, triage route, and limitation.
+
+5. **Communicate and prioritize risk.** Use [audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/) and [communicating risks](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/).
+
+   _Done when:_ a reviewer understands the exposure, evidence, mitigation, and residual risk.
+
+</Steps>
+
+**Practical milestone:** Threat-model a small application, repair one access-control or input-handling defect, and preserve reproducible tests plus a concise risk explanation. A clean scanner result alone is not sufficient validation.
+
+</details>
+
+<details class="path-accordion" id="cloud-security-engineer">
+<summary><h3 id="cloud-security-engineer-title">Cloud / infrastructure security engineer</h3></summary>
+
+For engineers securing identities, deployment authority, network boundaries, workloads, and data in cloud environments.
+
+**Start with:** Basic cloud deployment, networking, and infrastructure-as-code familiarity. Use the selected provider’s documentation to translate concepts into actual policies.
+
+**Defer for now:** Provider-specific certification breadth, full security-operations training, and advanced multi-cloud controls before one environment is understood.
+
+<Steps>
+
+1. **Map assets and authority.** Apply [threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/), [least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/), and [identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/).
+
+   _Done when:_ you distinguish human, workload, and deployment identities and their trust relationships.
+
+2. **Protect credentials and data.** Study [secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/), [encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/), and [retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/).
+
+   _Done when:_ you explain credential lifetime, rotation, key authority, and data lifecycle boundaries.
+
+3. **Constrain workloads and networks.** Use [workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/), [network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/), and [container supply chain](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/).
+
+   _Done when:_ you demonstrate an intended connection and a denied path, and identify the artifact being deployed.
+
+4. **Secure the change path.** Connect [CI/CD and IaC](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) to [configuration and secrets](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) and policy review.
+
+   _Done when:_ a disposable deployment uses bounded permissions and exposes a misconfiguration in review or testing.
+
+5. **Detect and recover.** Practice [audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/), [security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/), and [recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/).
+
+   _Done when:_ you can investigate a controlled denied action and explain containment without losing required evidence.
+
+</Steps>
+
+**Practical milestone:** Provision a disposable environment with separated identities, constrained access, managed secrets, and audit evidence. Validate allowed and denied behavior, then rehearse credential revocation and teardown using the provider’s actual semantics.
+
+</details>
+
+<details class="path-accordion" id="data-engineer">
+<summary><h3 id="data-engineer-title">Data engineer</h3></summary>
+
+For engineers building dependable analytical data flows, from source contracts to usable and governed datasets.
+
+**Start with:** Basic programming and SQL; use a small reproducible dataset and a local or disposable execution environment.
+
+**Defer for now:** Large clusters, every warehouse product, and streaming complexity until a correct incremental batch pipeline works.
+
+<Steps>
+
+1. **Model and query data.** Start with [SQL](/technical-foundations/databases-and-storage/sql/), [joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/), and [dimensional modeling](/technical-foundations/databases-and-storage/dimensional-modeling/).
+
+   _Done when:_ you define dataset grain and explain duplicate rows, joins, and aggregates correctly.
+
+2. **Choose an analytical layout.** Compare [row and columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/), [file formats](/technical-foundations/databases-and-storage/file-formats/), and [file layout and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/).
+
+   _Done when:_ your layout follows query and update needs rather than a preferred product name.
+
+3. **Build a repeatable pipeline.** Use [incremental processing](/technical-foundations/databases-and-storage/incremental-processing/), [orchestration](/technical-foundations/databases-and-storage/pipeline-orchestration/), and [schema evolution](/technical-foundations/databases-and-storage/schema-evolution/).
+
+   _Done when:_ a rerun or backfill does not silently double-count data and a schema change has a defined response.
+
+4. **Validate and govern outputs.** Apply [data quality](/technical-foundations/databases-and-storage/data-quality/), [lineage](/technical-foundations/databases-and-storage/data-lineage/), and [governance](/technical-foundations/databases-and-storage/data-governance/).
+
+   _Done when:_ consumers can identify provenance, freshness, access expectations, and a failed quality check.
+
+5. **Operate and extend deliberately.** Use [data platform operations](/technical-foundations/databases-and-storage/data-platform-operations/); add [CDC](/technical-foundations/databases-and-storage/cdc/) or [event time and watermarks](/technical-foundations/distributed-systems/event-time-and-watermarks/) only when required.
+
+   _Done when:_ you diagnose a late or failed run and explain the recovery and freshness implications.
+
+</Steps>
+
+**Practical milestone:** Build an incremental source-to-model pipeline with quality checks, lineage notes, a backfill, and a simulated schema change. Demonstrate reproducible results after rerunning and recovering a failed stage.
+
+</details>
+
+<details class="path-accordion" id="test-automation-engineer">
+<summary><h3 id="test-automation-engineer-title">Quality / test automation engineer</h3></summary>
+
+For engineers improving confidence through risk-based testing, useful automation, diagnosis, and release feedback.
+
+**Start with:** Ability to read and change application code, run tests, and understand a feature’s contract.
+
+**Defer for now:** Tool collections, blanket end-to-end coverage, and coverage-percentage targets without a corresponding failure risk.
+
+<Steps>
+
+1. **Choose what needs evidence.** Study [test strategy](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/), [test levels](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/), and [interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/).
+
+   _Done when:_ you map a concrete product risk to the least costly useful test level.
+
+2. **Make tests deterministic.** Apply [deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) and [testing tools](/technical-foundations/programming-language-fluency/testing-tools/); control clocks, data, randomness, and external dependencies as needed.
+
+   _Done when:_ the suite reproduces a failure without relying on arbitrary sleeps or shared state.
+
+3. **Test boundaries and failure behavior.** Use [API design](/technical-foundations/software-construction-and-lld/api-design/), [dependency debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/), and [network failure behavior](/technical-foundations/networking-and-web-foundations/network-failures/).
+
+   _Done when:_ tests distinguish bad inputs, dependency faults, retries, and actual product defects.
+
+4. **Connect tests to release decisions.** Add [CI/CD](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) and [safe rollouts](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/); include [browser behavior tests](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/) when relevant.
+
+   _Done when:_ a seeded regression blocks or changes a release decision and a failure has an actionable diagnostic.
+
+5. **Improve the feedback loop.** Practice [debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/) and [code review](/technical-foundations/software-construction-and-lld/code-review/); track flaky failures and recurring escapes with owners.
+
+   _Done when:_ you remove one source of flakiness and show why the repaired test remains useful.
+
+</Steps>
+
+**Practical milestone:** Design a small risk-based suite around a service or UI feature, expose a seeded defect, repair it with a regression test, and run the suite reliably in CI. Explain what remains untested and why.
+
+</details>
+
 <script is:inline src="/paths-accordion.js"></script>
 
-## Urgent interview preparation
+### Urgent interview preparation
 
 For a loop that is a few weeks away. Narrow the scope, practice under realistic conditions, and postpone broad optional study. This is a planning estimate, not a promise of readiness.
 
@@ -277,7 +705,7 @@ For a loop that is a few weeks away. Narrow the scope, practice under realistic 
 
 </Steps>
 
-## Maintaining readiness
+### Maintaining readiness
 
 For engineers who are not interviewing now but want to stay sharp and keep evidence of their work current.
 
