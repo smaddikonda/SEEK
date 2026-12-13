@@ -988,9 +988,58 @@ export default defineConfig({
 ]
 			  },
 			  {
-			    "label": "Practice and Job Search", "items": [{ "autogenerate": {
-			      "directory": "practice-and-job-search"
-			    } }]
+			    label: "Practice and Job Search", items: [
+  {
+    "label": "Interview practice and calibration",
+    "collapsed": true,
+    "items": [
+      {
+        "label": "Overview",
+        "slug": "practice-and-job-search/interview-practice-and-calibration"
+      },
+      {
+        "label": "Round rehearsals",
+        "collapsed": true,
+        "items": [
+          "practice-and-job-search/interview-practice-and-calibration/coding-mocks",
+          "practice-and-job-search/interview-practice-and-calibration/design-mocks",
+          "practice-and-job-search/interview-practice-and-calibration/behavioral-mocks",
+          "practice-and-job-search/interview-practice-and-calibration/project-deep-dives",
+          "practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging",
+          "practice-and-job-search/interview-practice-and-calibration/take-homes"
+        ]
+      },
+      {
+        "label": "Execution and collaboration",
+        "collapsed": true,
+        "items": [
+          "practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies",
+          "practice-and-job-search/interview-practice-and-calibration/time-management",
+          "practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration"
+        ]
+      },
+      {
+        "label": "Feedback and durable learning",
+        "collapsed": true,
+        "items": [
+          "practice-and-job-search/interview-practice-and-calibration/feedback-rubrics",
+          "practice-and-job-search/interview-practice-and-calibration/error-logs",
+          "practice-and-job-search/interview-practice-and-calibration/spaced-repetition"
+        ]
+      },
+      {
+        "label": "Loop and readiness",
+        "collapsed": true,
+        "items": [
+          "practice-and-job-search/interview-practice-and-calibration/full-loop-simulations",
+          "practice-and-job-search/interview-practice-and-calibration/readiness-reviews"
+        ]
+      }
+    ]
+  },
+  "practice-and-job-search/job-search-and-role-selection",
+  "practice-and-job-search/templates"
+]
 			  },
               {
                 label: "Further Reading",
