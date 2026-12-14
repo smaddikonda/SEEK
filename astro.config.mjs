@@ -2,12 +2,17 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import tailwindcss from '@tailwindcss/vite';
+import seekProgressManifest from './src/integrations/seek-progress-manifest.mjs';
+import { satteri } from '@astrojs/markdown-satteri';
+import { topicStructure } from './src/plugins/topic-structure.mjs';
 
 export default defineConfig({
 	site: 'https://seek.smaddikonda.com',
+	markdown: { processor: satteri({ mdastPlugins: [topicStructure] }) },
 	redirects: { '/start-here/paths': '/start-here/tracks' },
 	vite: { plugins: [tailwindcss()] },
 	integrations: [
+		seekProgressManifest(),
 		starlight({
 			title: "SEEK",
 			logo: { src: './src/assets/seek-icon.png', alt: '', replacesTitle: false },
@@ -16,7 +21,10 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			components: { ThemeSelect: './src/components/ThemeSelect.astro', Sidebar: './src/components/Sidebar.astro' },
 			favicon: '/seek-favicon.png',
-			head: [{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/seek-apple-touch-icon.png' } }],
+			head: [
+				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/seek-apple-touch-icon.png' } },
+				{ tag: 'script', attrs: { src: '/seek-progress.js', defer: true } },
+			],
 			lastUpdated: false,
 			sidebar: [
 			  {
