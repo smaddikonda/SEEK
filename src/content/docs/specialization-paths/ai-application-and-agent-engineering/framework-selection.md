@@ -5,7 +5,7 @@ sidebar:
   order: 41
 ---
 
-## Definition
+## What it is
 
 Framework selection compares the control, integration, state, testing, and operational guarantees needed by an application. A protocol, agent SDK, evaluation platform, and runtime occupy different architectural layers and can be combined.
 
@@ -26,9 +26,8 @@ A feature matrix is useful only when backed by a workload and failure tests.
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
 - **Worked guide:** [Strands: Get started](https://strandsagents.com/latest/documentation/docs/user-guide/quickstart/) — Run a small agent with one custom tool.
 - **Worked guide:** [CrewAI: Quickstart](https://docs.crewai.com/en/quickstart) — Follow a Flow-first example with a contained crew.
 - **Worked guide:** [LangChain: Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart) — Build an agent with one model and one tool.
@@ -49,8 +48,8 @@ Recommend a stack using measured workload evidence and a clear separation of pro
 
 ## Related topics
 
-[Strands Agents](/specialization-paths/ai-application-and-agent-engineering/strands-agents/) · [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/) · [LangChain and LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/)
+- [Strands Agents](/specialization-paths/ai-application-and-agent-engineering/strands-agents/)
+- [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/)
+- [LangChain and LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

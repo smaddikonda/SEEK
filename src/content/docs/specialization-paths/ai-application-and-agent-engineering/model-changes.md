@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Model changes include upgrades to weights, providers, settings, prompts, or supporting interfaces. Safe adoption treats the application contract and measured behavior as the unit of compatibility.
 
@@ -26,9 +26,8 @@ A nominal upgrade can regress tools, refusals, latency, or uncommon user tasks.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Selected guide:** [Anthropic: Migrating to a new model](https://platform.claude.com/docs/en/about-claude/models/migration-guide) — Review behavior changes and migration testing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected guide:** [Anthropic: Migrating to a new model](https://platform.claude.com/docs/en/about-claude/models/migration-guide) — Review behavior changes and migration testing.
 - **Selected guide:** [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) — Select dataset design and continuous evaluation.
 - **Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
 - **Worked article:** [Hamel Husain: LLM-as-a-judge guide](https://hamel.dev/blog/posts/llm-judge/) — Read expert labels and judge validation.
@@ -49,8 +48,10 @@ Present a migration report that identifies regressions, rollout gates, rollback 
 
 ## Related topics
 
-[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
+- [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+- [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/)
+- [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Project selection chooses which work to discuss for an interview, review, proposal, or learning session. Strong examples provide enough context to explain your decisions, contribution, collaboration, results, and limitations. Relevance and depth matter more than novelty, scale, or a recognizable project name.
 
@@ -26,10 +26,9 @@ An impressive project title offers little evidence if you cannot explain your ow
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Assess a project’s scope, uncertainty, and organizational significance.
 - **Article and template:** [Julia Evans: Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/) — Collect concrete work, collaboration, learning, and supporting evidence.
-- **Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Assess a project’s scope, uncertainty, and organizational significance.
 - **Article:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Select work where your contribution changes the outcome.
 - **University question bank:** [MIT CAPD: Sample Interview Questions](https://capd.mit.edu/resources/sample-interview-questions/) — Test story coverage against different questions and follow-ups.
 - **University guide and worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Structure truthful examples and identify your personal contribution.
@@ -49,8 +48,8 @@ Defend why an example fits the question and explain its scope, your role, and th
 
 ## Related topics
 
-[Career narrative](/technical-leadership/project-deep-dives-and-articulation/career-narrative/) · [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/) · [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [Career narrative](/technical-leadership/project-deep-dives-and-articulation/career-narrative/)
+- [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

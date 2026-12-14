@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Async functions compose asynchronous operations through promises. Correct coordination preserves failures, bounds concurrency, and cooperatively cancels obsolete work; aggregate promise rejection does not automatically stop already-started operations.
 
@@ -26,10 +26,9 @@ A short Promise.all expression can launch too much work or leave side effects ru
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Using promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) — Read chaining, rejection, and concurrency.
 - **Selected guide/examples:** [MDN: async functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) — Trace await, return values, and exception propagation.
-- **Selected guide/examples:** [MDN: Using promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises) — Read chaining, rejection, and concurrency.
 - **Selected guide/examples:** [MDN: Promise.all](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all) — Read result ordering and fail-fast rejection.
 - **Selected guide/examples:** [MDN: Promise.allSettled](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled) — Keep per-operation success and failure outcomes.
 - **Selected guide/examples:** [MDN: AbortController](https://developer.mozilla.org/en-US/docs/Web/API/AbortController) — Cancel cooperating operations and clean up listeners.
@@ -49,8 +48,8 @@ Demonstrate bounded asynchronous work with correct error reporting and no assump
 
 ## Related topics
 
-[Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/) · [JavaScript runtime, memory, and workers](/specialization-paths/javascript-refresher/runtime-memory-and-workers/) · [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
+- [Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/)
+- [JavaScript runtime, memory, and workers](/specialization-paths/javascript-refresher/runtime-memory-and-workers/)
+- [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

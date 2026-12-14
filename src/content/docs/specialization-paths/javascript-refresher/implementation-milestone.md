@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A language milestone demonstrates that familiar algorithmic ideas can be translated into correct, tested code using the chosen runtime and containers. The objective is fluent implementation with explicit invariants, not memorized library signatures.
 
@@ -26,10 +26,9 @@ Language familiarity becomes useful when it survives edge cases and time pressur
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked implementation:** [JavaScript Algorithms: Binary heap](https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/heap) — Inspect sift operations and tests; implement your own version.
 - **Worked implementation:** [JavaScript Algorithms: Queue](https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/queue) — Compare linked queue operations with shifting an array.
-- **Worked implementation:** [JavaScript Algorithms: Binary heap](https://github.com/trekhleb/javascript-algorithms/tree/master/src/data-structures/heap) — Inspect sift operations and tests; implement your own version.
 - **Selected guide/examples:** [MDN: Array.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — Read default string ordering, stability, and comparator rules.
 - **Selected guide/examples:** [MDN: Map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) — Read key equality and insertion-order behavior.
 - **Worked tutorial:** [Vitest: Getting started](https://vitest.dev/guide/) — Run focused tests and inspect failures.
@@ -49,8 +48,8 @@ Implement all four tasks without basic API lookups; explain complexity, ownershi
 
 ## Related topics
 
-[JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/) · [JavaScript sorting and comparators](/specialization-paths/javascript-refresher/sorting-and-comparators/) · [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
+- [JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/)
+- [JavaScript sorting and comparators](/specialization-paths/javascript-refresher/sorting-and-comparators/)
+- [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

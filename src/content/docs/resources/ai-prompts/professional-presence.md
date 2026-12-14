@@ -45,7 +45,8 @@ Inspect signed-out visibility, run the selected project’s setup instructions, 
 
 ### Related topics
 
-[LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/) · [GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/)
+- [LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/)
+- [GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/)
 
 ## Review my website and search discoverability
 

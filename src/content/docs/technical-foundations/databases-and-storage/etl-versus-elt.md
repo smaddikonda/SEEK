@@ -1,11 +1,11 @@
 ---
 title: "ETL versus ELT"
-description: "A field guide to ETL versus ELT."
+description: "Transformation placement changes privacy boundaries, recovery options, source load, and compute ownership."
 sidebar:
   order: 34
 ---
 
-## Definition
+## What it is
 
 Extract-transform-load transforms data before publishing it into a destination. Extract-load-transform lands data first and transforms it using destination-side compute. These labels describe placement and ordering of transformation boundaries; real platforms often mix both approaches.
 
@@ -30,8 +30,7 @@ Transformation placement changes privacy boundaries, recovery options, source lo
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Data warehouses and data lakes](https://www.youtube.com/watch?v=oFLa5Z4D0yE) — Video · Compare raw and curated data, analytical serving, and workload fit.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Microsoft: Extract, transform, and load](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl) — Concept guide · Compare ETL and ELT placement, processing, and source impact.
+- **Start with this:** [Microsoft: Extract, transform, and load](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl) — Concept guide · Compare ETL and ELT placement, processing, and source impact.
 - **Explore:** [Kimball Group: ETL architecture's 34 subsystems](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/etl-architecture-34-subsystems/) — Original architecture guide · Select extraction, cleansing, conforming, and delivery responsibilities.
 - **Explore:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
 - **Explore:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
@@ -64,9 +63,8 @@ Choose transformation boundaries and demonstrate a replay-safe path from source 
 
 ## Related topics
 
-[Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/)
+- [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

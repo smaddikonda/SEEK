@@ -1,11 +1,11 @@
 ---
 title: "Server-side request forgery (SSRF)"
-description: "A field guide to Server-side request forgery (SSRF)."
+description: "An innocent-looking server fetch can cross trust boundaries into internal services or credential-bearing environments."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 SSRF occurs when attacker-influenced input causes a server to make unintended network requests. A URL preview, webhook tester, image fetcher, or document importer can expose network reachability and credentials that the caller does not possess.
 
@@ -29,8 +29,7 @@ An innocent-looking server fetch can cross trust boundaries into internal servic
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Request forgery on the web](https://www.youtube.com/watch?v=Cih5cDJQxzc) — Video · Select SSRF versus CSRF and clickjacking; follow the matching current defense guide.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PortSwigger Academy: SSRF](https://portswigger.net/web-security/ssrf) — Tutorial and labs · Trace internal service access, redirects, and input filters. Read the explanation, then try one relevant lab.
+- **Start with this:** [PortSwigger Academy: SSRF](https://portswigger.net/web-security/ssrf) — Tutorial and labs · Trace internal service access, redirects, and input filters. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: Blind SSRF](https://portswigger.net/web-security/ssrf/blind) — Tutorial and labs · Understand why lack of a visible response does not remove risk. Read the explanation, then try one relevant lab.
 - **Explore:** [Amazon EC2: Configure instance metadata options](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/configuring-instance-metadata-options.html) — Practical guide · Study IMDSv2 controls alongside egress and application fetch policy.
 - **Explore:** [Node.js: WHATWG URL API](https://nodejs.org/api/url.html#the-whatwg-url-api) — API tutorial · Test parsed protocol, hostname, credentials, and port instead of string-prefix checks.
@@ -62,9 +61,8 @@ Explain and verify how the final connection destination and redirect path remain
 
 ## Related topics
 
-[Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/) · [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/) · [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/)
+- [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

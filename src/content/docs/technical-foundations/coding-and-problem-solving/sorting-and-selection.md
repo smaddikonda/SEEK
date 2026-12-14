@@ -1,11 +1,11 @@
 ---
 title: "Sorting and selection"
-description: "Concepts, resources, and practice for sorting and selection."
+description: "Sorting is the first step of many solutions, and you should know when to sort and when a cheaper selection suffices."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Sorting arranges elements in order so later steps can use that order. Comparison sorts such as merge sort, heap sort, and quicksort take O(n log n) time in the typical or worst case, and no comparison sort can do better in general. Merge sort is stable and uses extra memory. Quicksort is usually fast and in place, but a poor pivot choice degrades it to quadratic time. Simple sorts such as insertion sort are fast on small or nearly sorted inputs.
 
@@ -36,15 +36,14 @@ Sorting is the first step of many solutions, and you should know when to sort an
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Sort an Array](https://www.youtube.com/watch?v=MsYZSinhuFo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Sort an Array](https://www.youtube.com/watch?v=MsYZSinhuFo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Kth Largest Element in an Array](https://www.youtube.com/watch?v=XEmy13g1Qxc) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Princeton: Quicksort](https://algs4.cs.princeton.edu/23quicksort/) — Focus on partition invariants, duplicates, and selection; compare expected and worst-case cost.
 - **Read · tutorial:** [Python: Sorting HOW TO](https://docs.python.org/3/howto/sorting.html) — Read stability, key functions, tuple keys, and in-place versus copied output.
 - **Worked tutorial · NeetCode:** [Sort Colors](https://neetcode.io/solutions/sort-colors) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Merge K Sorted Lists](https://neetcode.io/solutions/merge-k-sorted-lists) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 2.2 Mergesort](https://algs4.cs.princeton.edu/22mergesort/) — Study mergesort and its analysis, including stability and the sorting lower bound. <a class="resource-details" href="/start-here/resource-catalog/#algs4-mergesort" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 2.2 Mergesort">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 2.2 Mergesort](https://algs4.cs.princeton.edu/22mergesort/) — Study mergesort and its analysis, including stability and the sorting lower bound. <a class="resource-details" href="/start-here/resource-catalog/#algs4-mergesort" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 2.2 Mergesort">Resource details</a>
 - **Complementary:** [USACO Guide — Custom Comparators and Coordinate Compression](https://usaco.guide/silver/sorting-custom/) — Practice sorting with custom comparators. <a class="resource-details" href="/start-here/resource-catalog/#usaco-sorting-custom" aria-label="Resource details for USACO Guide — Custom Comparators and Coordinate Compression">Resource details</a>
 
 ## Practice
@@ -88,9 +87,8 @@ Choose a sort or selection method for a new problem, justify its cost and stabil
 
 ## Related topics
 
-[Heaps](/technical-foundations/coding-and-problem-solving/heaps/) · [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/) · [Intervals](/technical-foundations/coding-and-problem-solving/intervals/)
+- [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
+- [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/)
+- [Intervals](/technical-foundations/coding-and-problem-solving/intervals/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

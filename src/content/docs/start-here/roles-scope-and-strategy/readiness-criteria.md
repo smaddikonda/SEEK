@@ -1,11 +1,11 @@
 ---
 title: "Readiness criteria"
-description: "Concepts, resources, and practice for readiness criteria."
+description: "Deciding when to start interviewing and avoiding both premature applications and endless preparation."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Readiness criteria are observable results that show you can perform in the situations you will face. Reading a topic improves only your knowledge. Readiness needs evidence of independent application, timed performance, and clear communication.
 
@@ -32,7 +32,7 @@ Deciding when to start interviewing and avoiding both premature applications and
 
 ## Learn
 
-- **Primary:** [Tracks](/start-here/tracks/) — The readiness scorecard lists proposed evidence for each area.
+- **Start with this:** [Tracks](/start-here/tracks/) — The readiness scorecard lists proposed evidence for each area.
 - **Complementary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Re-rate yourself against your criteria after a block of practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 
 ### More ways to learn
@@ -59,9 +59,8 @@ Show written criteria, dated results from at least two attempts per area, and a 
 
 ## Related topics
 
-[Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/) · [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) · [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
+- [Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/)
+- [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
+- [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

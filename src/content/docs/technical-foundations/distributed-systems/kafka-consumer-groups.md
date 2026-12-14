@@ -1,11 +1,11 @@
 ---
 title: "Consumer groups, assignment, and rebalancing"
-description: "A field guide to Consumer groups, assignment, and rebalancing."
+description: "Autoscaling consumers changes ownership and recovery behavior rather than simply adding arbitrary parallelism."
 sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Consumers in one Kafka group divide topic partitions so a partition has one current group owner under the assignment protocol. Different groups maintain independent progress and can read the same records. Within a group, partition count bounds simultaneous partition-level work unless the application introduces additional concurrency.
 
@@ -29,10 +29,8 @@ Autoscaling consumers changes ownership and recovery behavior rather than simply
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **Short video lesson and transcript:** [Confluent Kafka 101: Consumers](https://developer.confluent.io/courses/apache-kafka/consumers/) — Read positions, polling, groups, and recovery from the last committed offset.
 - **Illustrated design guide:** [Confluent: Kafka consumer design](https://docs.confluent.io/kafka/design/consumer-design.html) — Trace group assignment, pull/fetch behavior, offsets, and failure recovery.
@@ -57,9 +55,8 @@ Demonstrate a rebalance without silently skipping work and explain how stale in-
 
 ## Related topics
 
-[Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/)
+- [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
+- [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/)
+- [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Responsive layouts adapt to available space, content, input capabilities, and user preferences. Media queries describe the environment; container queries allow reusable components to respond to their own layout context.
 
@@ -26,9 +26,8 @@ Interfaces must remain usable beyond a few selected device widths.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Responsive design basics](https://web.dev/articles/responsive-web-design-basics) — Start with fluid layouts and content-driven breakpoints.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Responsive design basics](https://web.dev/articles/responsive-web-design-basics) — Start with fluid layouts and content-driven breakpoints.
 - **Short lesson:** [web.dev: Media queries](https://web.dev/learn/design/media-queries) — Respond to viewport and user preferences.
 - **Short lesson:** [web.dev: Container queries](https://web.dev/learn/css/container-queries) — Make a component respond to its available space.
 - **Short lesson:** [web.dev: Sizing units](https://web.dev/learn/css/sizing) — Compare viewport, relative, and intrinsic units.
@@ -49,8 +48,8 @@ Demonstrate responsive behavior at intermediate widths and zoom levels without l
 
 ## Related topics
 
-[Flexbox and Grid](/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/) · [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/) · [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/)
+- [Flexbox and Grid](/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/)
+- [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/)
+- [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

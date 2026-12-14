@@ -1,11 +1,11 @@
 ---
 title: "Bulkheads"
-description: "A field guide to Bulkheads."
+description: "Failure isolation requires real resource boundaries rather than separate names or queues alone."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Bulkheads separate resources or failure domains so one workload cannot exhaust everything shared with it. Examples include independent connection pools, worker limits, queues, tenant quotas, and deployment cells. The boundary should match the pressure or failure being contained.
 
@@ -29,9 +29,8 @@ Failure isolation requires real resource boundaries rather than separate names o
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
 - **Tutorial:** [Resilience4j: Bulkhead](https://resilience4j.readme.io/docs/bulkhead) — Compare semaphore limits and bounded worker pools.
 - **Practitioner article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Reserve capacity before a failure occurs.
 - **Practitioner article:** [AWS Builders’ Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Protect useful throughput with admission limits.
@@ -53,9 +52,8 @@ Demonstrate that a saturated or failing workload cannot exhaust the resources re
 
 ## Related topics
 
-[Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Multi-tenancy](/designing-and-operating-systems/high-level-system-design/multi-tenancy/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
+- [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
+- [Multi-tenancy](/designing-and-operating-systems/high-level-system-design/multi-tenancy/)
+- [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

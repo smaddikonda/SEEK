@@ -1,11 +1,11 @@
 ---
 title: "Audit logging"
-description: "A field guide to Audit logging."
+description: "Trustworthy audit evidence supports detection and accountability without creating a new sensitive-data leak."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Audit logging records security- or business-significant actions so authorized reviewers can reconstruct who did what, to which resource, with which outcome and context. It differs from verbose diagnostic logging, though they may share infrastructure. Identity, delegation, tenant, time, correlation, and policy decisions are important evidence.
 
@@ -29,8 +29,7 @@ Trustworthy audit evidence supports detection and accountability without creatin
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Five philosophies for better application logs](https://www.youtube.com/watch?v=8LTpLhRJZVI) — Video · Focus on event quality, useful context, and investigation needs.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS CloudTrail: CloudTrail record contents](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) — Worked event reference · Select actor, action, resource, outcome, and correlation fields.
+- **Start with this:** [AWS CloudTrail: CloudTrail record contents](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-event-reference-record-contents.html) — Worked event reference · Select actor, action, resource, outcome, and correlation fields.
 - **Explore:** [AWS CloudTrail: Validating log file integrity](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-log-file-validation-intro.html) — Concept guide · Distinguish integrity evidence from collection completeness.
 - **Explore:** [OpenTelemetry: Logs data model](https://opentelemetry.io/docs/specs/otel/logs/data-model/) — Focused reference · Select timestamps, severity, trace context, and attributes.
 - **Explore:** [OpenTelemetry: Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) — Practical guide · Inspect collection boundaries, redaction, and processor choices.
@@ -62,9 +61,8 @@ Reconstruct a significant action reliably while demonstrating controlled access,
 
 ## Related topics
 
-[Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
+- [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

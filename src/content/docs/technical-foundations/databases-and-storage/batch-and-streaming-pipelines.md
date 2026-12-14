@@ -1,11 +1,11 @@
 ---
 title: "Batch versus streaming pipelines"
-description: "A field guide to Batch versus streaming pipelines."
+description: "Processing mode determines state, failure recovery, late-data behavior, and the cost of meeting freshness goals."
 sidebar:
   order: 35
 ---
 
-## Definition
+## What it is
 
 Batch processing operates on bounded input, while streaming processes an ongoing sequence. Micro-batching groups a stream into short bounded executions. The appropriate model follows freshness needs, event volume, update semantics, and operating cost rather than a general preference for realtime.
 
@@ -30,8 +30,7 @@ Processing mode determines state, failure recovery, late-data behavior, and the 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Event time and watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Video · Trace late events and watermark progress; pause at the timeline examples.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Tyler Akidau: The world beyond batch: Streaming 101](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/) — Original illustrated article · Work through bounded/unbounded data and processing-time diagrams.
+- **Start with this:** [Tyler Akidau: The world beyond batch: Streaming 101](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-101/) — Original illustrated article · Work through bounded/unbounded data and processing-time diagrams.
 - **Explore:** [Tyler Akidau: The world beyond batch: Streaming 102](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/) — Original illustrated article · Trace windows, watermarks, triggers, and accumulation.
 - **Explore:** [Apache Flink: Stateful stream processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Concept tutorial · Follow checkpoints, state, and recovery boundaries.
 - **Explore:** [Apache Beam: Programming guide](https://beam.apache.org/documentation/programming-guide/) — Tutorial · Select windowing, watermarks, triggers, and late-data examples.
@@ -63,9 +62,8 @@ Defend a processing model and explain its late-data, restart, state, and sink gu
 
 ## Related topics
 
-[CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) · [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) · [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
+- [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
+- [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/)
+- [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

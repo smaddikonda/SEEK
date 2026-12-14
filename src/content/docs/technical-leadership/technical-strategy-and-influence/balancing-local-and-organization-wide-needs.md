@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Balancing local and organization-wide needs weighs a team’s immediate constraints against broader benefits and costs. Shared capabilities can reduce duplication while imposing migration work or unsuitable defaults. Make those external effects visible, agree who funds and owns shared work, and permit bounded exceptions where the evidence supports them.
 
@@ -26,12 +26,11 @@ A locally efficient choice can move cost onto other teams; an organization-wide 
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Team Topologies: Key Concepts](https://teamtopologies.com/key-concepts) — Focus on cognitive load, team types, and interaction modes.
 - **Article:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Check direction and surface risks before commitments diverge.
 - **Article:** [Will Larson: To lead, you have to follow](https://staffeng.com/guides/to-lead-follow/) — Support a shared direction while contributing independent judgment.
 - **Article:** [Will Larson: Magnitudes of exploration](https://lethain.com/magnitudes-of-exploration/) — Compare standardization with bounded experiments in new technology.
-- **Illustrated guide:** [Team Topologies: Key Concepts](https://teamtopologies.com/key-concepts) — Focus on cognitive load, team types, and interaction modes.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Workshop:** [Atlassian: Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) — Negotiate which constraints can move and which must hold.
 - **YouTube interview, selected sections:** [Gregor Hohpe: Platform Strategy — Innovation Through Harmonization](https://www.youtube.com/watch?v=8hlorSidNFw) — Focus on platforms, harmonization, and reducing friction for adopting teams.
@@ -49,8 +48,8 @@ Defend a choice with local and shared costs, acknowledged commitments, an except
 
 ## Related topics
 
-[Standardization](/technical-leadership/technical-strategy-and-influence/standardization/) · [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/) · [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
+- [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/)
+- [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
+- [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

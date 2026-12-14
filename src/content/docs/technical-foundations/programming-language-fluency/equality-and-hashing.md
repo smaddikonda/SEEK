@@ -1,11 +1,11 @@
 ---
 title: "Equality and hashing"
-description: "Concepts, resources, and practice for equality and hashing."
+description: "Preventing subtle lookup, deduplication, caching, and key-design bugs."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Equality defines when values count as equivalent for a particular abstraction. Identity asks whether two references denote the same object. Hashing maps a value to a hash code used to narrow searches; collisions mean a hash is not proof of equality.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Equality](https://web.mit.edu/6.031/www/sp21/classes/15-equality/) — Compare identity, observational equality, hashing, and mutable-key hazards.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Equality](https://web.mit.edu/6.031/www/sp21/classes/15-equality/) — Compare identity, observational equality, hashing, and mutable-key hazards.
 - **Short original article:** [Martin Fowler: Value Object](https://martinfowler.com/bliki/ValueObject.html) — Connect value equality, identity, and immutability in domain objects.
 - **Guide:** [MDN: Equality Comparisons and Sameness](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness) — Compare strict equality, Object.is, SameValueZero, and collection behavior.
 - **Guide:** [MDN: Keyed Collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) — Compare Map, Set, WeakMap, and WeakSet; inspect identity and lifetime implications.
@@ -56,9 +55,8 @@ Explain the contract and defend key design, including why hash equality alone is
 
 ## Related topics
 
-[Standard collections](/technical-foundations/programming-language-fluency/standard-collections/) · [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
+- [Mutability](/technical-foundations/programming-language-fluency/mutability/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

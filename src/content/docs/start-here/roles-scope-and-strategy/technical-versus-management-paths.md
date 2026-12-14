@@ -1,11 +1,11 @@
 ---
 title: "Technical versus management paths"
-description: "Concepts, resources, and practice for technical versus management paths."
+description: "Planning a career, answering “where do you want to be?” in interviews, and choosing roles that fit your interests."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Software careers branch into an individual-contributor (IC) track, where growth comes from technical scope and influence, and a management track, where growth comes from leading people and teams. Both can lead to senior leadership, and the two are not a ranking. They involve different daily work: ICs spend more time on design, code, and technical direction; managers spend more time on hiring, coaching, prioritization, and alignment.
 
@@ -32,7 +32,7 @@ Planning a career, answering “where do you want to be?” in interviews, and c
 
 ## Learn
 
-- **Primary:** [The Engineer/Manager Pendulum (Charity Majors)](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/) — Think about which phase you are in and what you would try next. <a class="resource-details" href="/start-here/resource-catalog/#pendulum" aria-label="Resource details for The Engineer/Manager Pendulum (Charity Majors)">Resource details</a>
+- **Start with this:** [The Engineer/Manager Pendulum (Charity Majors)](https://charity.wtf/2017/05/11/the-engineer-manager-pendulum/) — Think about which phase you are in and what you would try next. <a class="resource-details" href="/start-here/resource-catalog/#pendulum" aria-label="Resource details for The Engineer/Manager Pendulum (Charity Majors)">Resource details</a>
 - **Complementary:** [What do Staff engineers actually do? — Staff Engineer](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — See what senior IC work looks like in practice. <a class="resource-details" href="/start-here/resource-catalog/#what-staff-do" aria-label="Resource details for What do Staff engineers actually do? — Staff Engineer">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Explain your current preference and your reasons, name what would change your mi
 
 ## Related topics
 
-[Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/) · [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) · [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
+- [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/)
+- [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
+- [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

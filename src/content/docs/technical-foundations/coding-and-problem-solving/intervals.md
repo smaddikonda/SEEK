@@ -1,11 +1,11 @@
 ---
 title: "Intervals"
-description: "Concepts, resources, and practice for intervals."
+description: "Scheduling, calendars, resource allocation, and range merging all reduce to interval reasoning."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 An interval is a pair of endpoints on a line, such as a meeting time or a range of IDs. Interval problems ask whether ranges overlap, how to merge them, how many overlap at once, or how to choose a largest set that does not overlap.
 
@@ -35,15 +35,14 @@ Scheduling, calendars, resource allocation, and range merging all reduce to inte
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Merge Intervals](https://www.youtube.com/watch?v=44H3cEC2fFM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Meeting Rooms II](https://www.youtube.com/watch?v=FdzJmTCVyJU) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [USACO Guide: Sweep Line](https://usaco.guide/plat/sweep-line/) — Start with interval events and active counts; leave the geometric extensions optional.
 - **Read · tutorial:** [Princeton: Priority Queues](https://algs4.cs.princeton.edu/24pq/) — Focus on min-heaps for the earliest finishing active interval.
 - **Worked tutorial · NeetCode:** [Insert Interval](https://neetcode.io/solutions/insert-interval) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Non Overlapping Intervals](https://neetcode.io/solutions/non-overlapping-intervals) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms (Jeff Erickson) — Greedy Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf) — Read the interval-scheduling analysis in the greedy-algorithms chapter. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-greedy" aria-label="Resource details for Algorithms (Jeff Erickson) — Greedy Algorithms">Resource details</a>
+- **Resource:** [Algorithms (Jeff Erickson) — Greedy Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf) — Read the interval-scheduling analysis in the greedy-algorithms chapter. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-greedy" aria-label="Resource details for Algorithms (Jeff Erickson) — Greedy Algorithms">Resource details</a>
 - **Reference implementation · NeetCode:** [Merge Intervals in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0056-merge-intervals.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -85,9 +84,8 @@ For an interval problem, choose the sort key, justify it, and state how touching
 
 ## Related topics
 
-[Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) · [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/) · [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
+- [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/)
+- [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/)
+- [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

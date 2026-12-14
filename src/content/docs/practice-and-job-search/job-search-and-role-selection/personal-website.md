@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 A personal website is a stable, controlled home for your professional identity, work samples, writing, and contact routes.
 
@@ -26,9 +26,8 @@ A clear destination connects fragmented profiles and survives changes to third-p
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Worked tutorial:** [GitHub: Pages quickstart](https://docs.github.com/en/pages/quickstart) — Publish a small site and inspect its public URL.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked tutorial:** [GitHub: Pages quickstart](https://docs.github.com/en/pages/quickstart) — Publish a small site and inspect its public URL.
 - **Scoped documentation:** [GitHub: Managing a custom domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) — Read DNS setup and domain-verification guidance.
 - **Scoped documentation:** [GitHub: Securing your Pages site with HTTPS](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https) — Check HTTPS and mixed-content problems.
 - **Planning exercise:** [MDN: What will your website look like?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/What_will_your_website_look_like) — Plan audience, content, and a simple structure.
@@ -49,8 +48,9 @@ A visitor can identify your specialty, inspect real work, and contact you quickl
 
 ## Related topics
 
-[Google SEO for professional discoverability](/practice-and-job-search/job-search-and-role-selection/google-seo/) · [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) · [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/) · [Semantic HTML](/specialization-paths/frontend-engineering-and-ux/semantic-html/)
+- [Google SEO for professional discoverability](/practice-and-job-search/job-search-and-role-selection/google-seo/)
+- [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/)
+- [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/)
+- [Semantic HTML](/specialization-paths/frontend-engineering-and-ux/semantic-html/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

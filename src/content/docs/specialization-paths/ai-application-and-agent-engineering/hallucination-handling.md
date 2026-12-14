@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Hallucination handling reduces and detects unsupported generated claims. Grounding, source checking, abstention, and escalation address different failure modes; no single prompt or retrieval step guarantees truth.
 
@@ -26,9 +26,8 @@ Plausible invented details can survive both schema validation and superficial re
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked guide:** [Anthropic: Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) — Read abstention and grounding techniques.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Anthropic: Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) — Read abstention and grounding techniques.
 - **Worked guide:** [Anthropic: Citations](https://platform.claude.com/docs/en/build-with-claude/citations) — Trace claims to source passages.
 - **Explainer:** [Pinecone: Retrieval-augmented generation](https://www.pinecone.io/learn/retrieval-augmented-generation/) — Start with ingestion, retrieval, and generation.
 - **Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
@@ -49,8 +48,10 @@ Demonstrate unsupported-claim detection and useful abstention without treating c
 
 ## Related topics
 
-[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

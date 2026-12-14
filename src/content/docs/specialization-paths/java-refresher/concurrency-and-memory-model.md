@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Java concurrency requires reasoning about shared-state invariants, atomicity, visibility, and ordering. Synchronization and happens-before relationships provide guarantees that timing assumptions and successful test runs cannot establish.
 
@@ -26,9 +26,8 @@ A program may look correct in one run while losing updates or reading stale stat
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Short tutorial:** [Oracle tutorial: Memory consistency](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Read the small happens-before examples; syntax is from an older JDK.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short tutorial:** [Oracle tutorial: Memory consistency](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Read the small happens-before examples; syntax is from an older JDK.
 - **Short tutorial:** [Oracle tutorial: Synchronized methods](https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html) — Distinguish mutual exclusion from memory visibility.
 - **Selected API examples:** [Java API: AtomicInteger](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/atomic/AtomicInteger.html) — Compare atomic updates with compound invariants.
 - **Selected API examples:** [Java API: ReentrantLock](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/locks/ReentrantLock.html) — Read try/finally release and lock semantics.
@@ -49,8 +48,8 @@ Identify the synchronization relationship that makes each shared-state access sa
 
 ## Related topics
 
-[Executors, futures, and virtual threads](/specialization-paths/java-refresher/executors-and-virtual-threads/) · [Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/) · [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
+- [Executors, futures, and virtual threads](/specialization-paths/java-refresher/executors-and-virtual-threads/)
+- [Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/)
+- [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

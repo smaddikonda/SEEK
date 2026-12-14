@@ -1,11 +1,11 @@
 ---
 title: "Retention and deletion"
-description: "A field guide to Retention and deletion."
+description: "Lifecycle controls protect privacy while preserving justified recovery and audit requirements."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Retention defines how long data is needed or required; deletion implements the end of permitted use or storage under the applicable policy. Data classes, business purposes, recovery needs, holds, and organizational obligations can require different schedules. A TTL marker or hidden UI record is not evidence that every copy has disappeared.
 
@@ -29,8 +29,7 @@ Lifecycle controls protect privacy while preserving justified recovery and audit
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
+- **Start with this:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
 - **Explore:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
 - **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
 - **Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
@@ -63,9 +62,9 @@ Explain when each copy becomes inaccessible or removed and demonstrate how failu
 
 ## Related topics
 
-[Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/) · [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
+- [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
+- [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/)
+- [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+- [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 A language milestone demonstrates that familiar algorithmic ideas can be translated into correct, tested code using the chosen runtime and containers. The objective is fluent implementation with explicit invariants, not memorized library signatures.
 
@@ -26,9 +26,8 @@ Language familiarity becomes useful when it survives edge cases and time pressur
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: collections](https://docs.python.org/3/library/collections.html) — Select deque, Counter, defaultdict, and OrderedDict.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: collections](https://docs.python.org/3/library/collections.html) — Select deque, Counter, defaultdict, and OrderedDict.
 - **Worked documentation:** [Python: heapq](https://docs.python.org/3/library/heapq.html) — Read priority queues and version notes for max-heaps.
 - **Worked documentation:** [Python: bisect](https://docs.python.org/3/library/bisect.html) — Distinguish logarithmic search from linear list insertion.
 - **Worked documentation:** [Python: functools](https://docs.python.org/3/library/functools.html) — Select cmp_to_key, cache, and lru_cache examples.
@@ -49,8 +48,8 @@ Implement all four tasks without basic API lookups; explain complexity, ownershi
 
 ## Related topics
 
-[Python heaps, priorities, and bisect](/specialization-paths/python-refresher/heaps-and-bisect/) · [Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/) · [Python testing, environments, and profiling](/specialization-paths/python-refresher/testing-environments-and-profiling/)
+- [Python heaps, priorities, and bisect](/specialization-paths/python-refresher/heaps-and-bisect/)
+- [Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/)
+- [Python testing, environments, and profiling](/specialization-paths/python-refresher/testing-environments-and-profiling/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

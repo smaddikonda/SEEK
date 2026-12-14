@@ -1,11 +1,11 @@
 ---
 title: "Cohesion and coupling"
-description: "Concepts, resources, and practice for cohesion and coupling."
+description: "Choosing module boundaries that match reasons to change and remain understandable."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Cohesion describes how strongly a module’s responsibilities belong together. Coupling describes the dependencies between modules, including shared data, assumptions, timing, and deployment constraints.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Open book chapter:** [Cosmic Python: Coupling and Abstractions](https://www.cosmicpython.com/book/chapter_03_abstractions.html) — Choose abstraction boundaries by the behavior you want to test.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Cosmic Python: Coupling and Abstractions](https://www.cosmicpython.com/book/chapter_03_abstractions.html) — Choose abstraction boundaries by the behavior you want to test.
 - **Short original article:** [Martin Fowler: Bounded Context](https://martinfowler.com/bliki/BoundedContext.html) — Separate models when the same term carries different meanings.
 - **Original article:** [Martin Fowler: Inversion of Control Containers and Dependency Injection](https://martinfowler.com/articles/injection.html) — Focus on constructor injection, configuration versus use, and service-locator tradeoffs.
 - **Original blog post:** [Mark Seemann: Composition Root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/) — Put construction at the entry point and reason about dependency ownership.
@@ -56,9 +55,8 @@ Explain which changes stay local and identify coupling that remains despite an i
 
 ## Related topics
 
-[Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/) · [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/)
+- [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

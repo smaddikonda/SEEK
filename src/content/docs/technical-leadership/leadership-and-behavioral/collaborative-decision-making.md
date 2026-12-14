@@ -5,7 +5,7 @@ sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Collaborative decision making gathers the perspectives needed to choose well and makes the decision process explicit. Participants need to know whether they advise, decide, execute, or must be informed. Consultation can improve a decision without requiring unanimity; dissent and the rationale should remain visible.
 
@@ -26,9 +26,8 @@ Unclear decision rights create repeated debates, hidden vetoes, and missing expe
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
 - **Facilitation guide:** [Lara Hogan: How to Facilitate a Working Group Meeting](https://larahogan.me/blog/facilitating-working-group-meetings/) — Keep a group discussion moving toward an explicit outcome.
 - **Article:** [Will Larson: Learn to never be wrong](https://staffeng.com/guides/learn-to-never-be-wrong/) — Improve decisions by making room for other perspectives.
 - **Article:** [Lara Hogan: How to make hard decisions: even/over statements](https://larahogan.me/blog/even-over-statements/) — Make the preference behind a difficult tradeoff explicit.
@@ -49,8 +48,8 @@ Run a bounded decision with relevant input, an explicit decider, and a durable r
 
 ## Related topics
 
-[Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/) · [Judgment](/technical-leadership/leadership-and-behavioral/judgment/) · [Disagreement](/technical-leadership/leadership-and-behavioral/disagreement/)
+- [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
+- [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
+- [Disagreement](/technical-leadership/leadership-and-behavioral/disagreement/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

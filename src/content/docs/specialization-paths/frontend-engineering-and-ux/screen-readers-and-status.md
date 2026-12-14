@@ -5,7 +5,7 @@ sidebar:
   order: 30
 ---
 
-## Definition
+## What it is
 
 Screen readers interpret structured semantics and changes exposed through accessibility APIs. Dynamic status should communicate useful progress, errors, and completion without repeatedly interrupting the user or moving focus unnecessarily.
 
@@ -26,10 +26,9 @@ Visual loading and error messages can remain invisible to nonvisual users.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical tutorial:** [WAI: Status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) — Select polite status versus urgent alerts.
 - **Selected guide:** [MDN: ARIA live regions](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Guides/Live_regions) — Announce status without stealing focus.
-- **Practical tutorial:** [WAI: Status messages](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html) — Select polite status versus urgent alerts.
 - **Short lesson:** [web.dev: Accessible JavaScript](https://web.dev/learn/accessibility/javascript) — Read dynamic changes and assistive-technology behavior.
 - **Practical tutorial:** [WAI: Accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/) — Distinguish a visible label, name, and description.
 - **Practical tutorial:** [WAI: Labeling controls](https://www.w3.org/WAI/tutorials/forms/labels/) — Associate labels, descriptions, and groups.
@@ -49,8 +48,8 @@ Complete a dynamic task with a screen reader and show that important changes are
 
 ## Related topics
 
-[Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/) · [Accessible names and ARIA](/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/) · [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
+- [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/)
+- [Accessible names and ARIA](/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/)
+- [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

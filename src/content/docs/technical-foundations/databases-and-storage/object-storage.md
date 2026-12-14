@@ -1,11 +1,11 @@
 ---
 title: "Object storage"
-description: "A field guide to Object storage."
+description: "Many data platforms depend on object semantics, request costs, and security rather than filesystem assumptions."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Object storage stores data as objects addressed by keys, typically with bytes and metadata. A bucket or namespace provides organization and policy, but a prefix is not generally a filesystem directory. Large analytical files, media, exports, and backups are common uses.
 
@@ -30,8 +30,7 @@ Many data platforms depend on object semantics, request costs, and security rath
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Upload a large file in multiple parts to S3](https://www.youtube.com/watch?v=y9wdBwUmRaM) — Video · Follow part upload, completion, and cleanup in a disposable test bucket.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Amazon S3: Multipart upload overview](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html) — Tutorial · Trace parts, checksums, completion, and abandoned-upload cleanup.
+- **Start with this:** [Amazon S3: Multipart upload overview](https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html) — Tutorial · Trace parts, checksums, completion, and abandoned-upload cleanup.
 - **Explore:** [Amazon S3: Conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html) — Worked guide · Use preconditions to prevent accidental object overwrites.
 - **Explore:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
 - **Explore:** [Amazon S3: Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html) — Guide · Select expiration, storage transitions, and versioned-object behavior.
@@ -63,9 +62,8 @@ Defend a safe publication and read protocol without assuming atomic rename or mu
 
 ## Related topics
 
-[Data lakes](/technical-foundations/databases-and-storage/data-lakes/) · [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
+- [Data lakes](/technical-foundations/databases-and-storage/data-lakes/)
+- [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/)
+- [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

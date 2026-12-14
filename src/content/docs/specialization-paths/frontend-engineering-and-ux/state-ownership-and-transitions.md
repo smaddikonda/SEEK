@@ -5,7 +5,7 @@ sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 State ownership defines which part of an application is authoritative for each value. Local, shared, URL, server, and derived state have different lifecycles; explicit transitions prevent contradictory interface states.
 
@@ -26,9 +26,8 @@ Duplicated state creates synchronization bugs that become harder to repair as fe
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Worked tutorial:** [React: Choosing state structure](https://react.dev/learn/choosing-the-state-structure) — Avoid duplication, contradictions, and deep nesting.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked tutorial:** [React: Choosing state structure](https://react.dev/learn/choosing-the-state-structure) — Avoid duplication, contradictions, and deep nesting.
 - **Worked tutorial:** [React: Sharing state](https://react.dev/learn/sharing-state-between-components) — Lift ownership to the nearest useful boundary.
 - **Worked tutorial:** [React: You might not need an effect](https://react.dev/learn/you-might-not-need-an-effect) — Derive values during rendering when possible.
 - **Worked tutorial:** [React: Reducers and context](https://react.dev/learn/scaling-up-with-reducer-and-context) — Keep transitions explicit and scopes understandable.
@@ -49,8 +48,8 @@ Explain the authority and lifecycle of every value and show transitions that can
 
 ## Related topics
 
-[Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/) · [Fetching, caching, and invalidation](/specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation/) · [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/)
+- [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/)
+- [Fetching, caching, and invalidation](/specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation/)
+- [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

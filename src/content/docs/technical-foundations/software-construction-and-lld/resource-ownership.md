@@ -1,11 +1,11 @@
 ---
 title: "Resource ownership"
-description: "Concepts, resources, and practice for resource ownership."
+description: "Preventing resource leaks, premature closure, and ambiguous cleanup responsibilities."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Resource ownership assigns responsibility for acquiring, using, transferring, and releasing a resource. Files, sockets, database connections, locks, and worker pools have lifecycles that may require deterministic cleanup even in garbage-collected languages.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Short tutorial:** [Java Tutorials: The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html) — Trace close ordering, partial acquisition, and suppressed cleanup failures.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short tutorial:** [Java Tutorials: The try-with-resources Statement](https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html) — Trace close ordering, partial acquisition, and suppressed cleanup failures.
 - **Worked documentation:** [Python: contextlib](https://docs.python.org/3/library/contextlib.html) — Study contextmanager and ExitStack for deterministic cleanup and partial acquisition.
 - **Open book chapter:** [Rust Book: Drop](https://doc.rust-lang.org/book/ch15-03-drop.html) — Observe deterministic destruction and explicit early release.
 - **Open book chapter:** [Rust Book: References and Borrowing](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html) — Borrowing, mutable aliases, and dangling references through executable examples.
@@ -56,9 +55,8 @@ Identify one owner for each cleanup obligation and trace every exit path.
 
 ## Related topics
 
-[Memory management](/technical-foundations/programming-language-fluency/memory-management/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/) · [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
+- [Memory management](/technical-foundations/programming-language-fluency/memory-management/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

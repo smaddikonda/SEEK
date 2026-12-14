@@ -1,11 +1,11 @@
 ---
 title: "Queues, publish–subscribe, and durable logs"
-description: "A field guide to Queues, publish–subscribe, and durable logs."
+description: "The right abstraction follows who needs the data, for how long, and how independently they recover."
 sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 Messaging systems decouple producers from consumers, but they organize delivery differently. A work queue commonly distributes tasks among competing workers. Publish–subscribe delivers events to independent subscriptions. A durable append-only log retains an ordered sequence within each partition and lets readers maintain their own positions.
 
@@ -29,12 +29,10 @@ The right abstraction follows who needs the data, for how long, and how independ
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on tutorial:** [RabbitMQ: Work Queues](https://www.rabbitmq.com/tutorials/tutorial-two-python) — Run competing consumers and test acknowledgements, durable queues, and prefetch.
 - **YouTube author talk:** [Chris Richardson: Not Just Events, Developing Asynchronous Microservices](https://www.youtube.com/watch?v=kyNL7yCvQQc) — Focus on the saga and CQRS case studies, separating transaction steps from query projections.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
-- **Hands-on tutorial:** [RabbitMQ: Work Queues](https://www.rabbitmq.com/tutorials/tutorial-two-python) — Run competing consumers and test acknowledgements, durable queues, and prefetch.
 - **Hands-on tutorial:** [RabbitMQ: Publish/Subscribe](https://www.rabbitmq.com/tutorials/tutorial-three-python) — Build fan-out and distinguish exchanges, bindings, and per-subscriber queues.
 - **Scoped guide:** [RabbitMQ: Consumer Acknowledgements and Publisher Confirms](https://www.rabbitmq.com/docs/confirms) — Separate broker acceptance from consumer completion and examine redelivery.
 - **Illustrated guide:** [Confluent: Kafka introduction](https://docs.confluent.io/kafka/introduction.html) — Read events, topics, partitions, keys, and the producer/consumer model.
@@ -59,9 +57,8 @@ Choose a messaging pattern using delivery, fan-out, replay, ordering, and operat
 
 ## Related topics
 
-[Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) · [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/) · [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/)
+- [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/)
+- [Choosing a queue, log, or direct workflow](/technical-foundations/distributed-systems/messaging-selection/)
+- [Kafka brokers, topics, records, and partitions](/technical-foundations/distributed-systems/kafka-fundamentals/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

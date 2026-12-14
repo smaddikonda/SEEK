@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Embeddings represent inputs as vectors whose geometry supports similarity comparisons. Retrieval embeddings may encode queries and documents differently; similarity is learned relevance evidence rather than a guarantee of matching meaning.
 
@@ -26,9 +26,8 @@ Poor model or distance choices undermine every downstream retrieval step.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Tutorial:** [Hugging Face: Getting started with embeddings](https://huggingface.co/blog/getting-started-with-embeddings) — Build vectors and compare sentence similarity.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Tutorial:** [Hugging Face: Getting started with embeddings](https://huggingface.co/blog/getting-started-with-embeddings) — Build vectors and compare sentence similarity.
 - **Tutorial:** [Sentence Transformers: Semantic similarity](https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html) — Compute cosine similarity on sentence pairs.
 - **Tutorial:** [Sentence Transformers: Semantic search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html) — Read asymmetric search and query/document encoding.
 - **Tutorial:** [Sentence Transformers: Retrieve and rerank](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) — Follow the bi-encoder and cross-encoder pipeline.
@@ -49,8 +48,10 @@ Retrieve relevant passages for labeled queries and explain failures caused by do
 
 ## Related topics
 
-[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/) · [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/)
+- [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

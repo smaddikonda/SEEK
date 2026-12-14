@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A repeatable Java workflow pins the runtime, compiles the intended language level, and runs tests that check observable behavior. Focused diagnostics and dependency tools make failures reproducible outside an IDE.
 
@@ -26,9 +26,8 @@ A passing editor run does not prove the build or tests use the intended environm
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected tutorial sections:** [JUnit: Writing tests](https://docs.junit.org/current/user-guide/) — Select writing tests, parameterized cases, and assertions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected tutorial sections:** [JUnit: Writing tests](https://docs.junit.org/current/user-guide/) — Select writing tests, parameterized cases, and assertions.
 - **Practical guide:** [Maven: Getting started](https://maven.apache.org/guides/getting-started/) — Select project layout, test, and package commands.
 - **Worked guide:** [Gradle: JVM toolchains](https://docs.gradle.org/current/userguide/toolchains.html) — Pin the compilation/test runtime independently of the shell.
 - **Worked guide:** [Dev.java: Interfaces](https://dev.java/learn/language/oop/interfaces/) — Use explicit behavior contracts and implementations.
@@ -49,8 +48,8 @@ Produce a repeatable build/test command and explain a failing edge case using co
 
 ## Related topics
 
-[Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/) · [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/) · [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
+- [Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/)
+- [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
+- [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

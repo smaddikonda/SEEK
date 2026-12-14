@@ -1,11 +1,11 @@
 ---
 title: "Complexity analysis"
-description: "Concepts, resources, and practice for complexity analysis."
+description: "Choosing between approaches, predicting whether a solution will pass the input limits, and explaining a solution’s cost in an interview."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Complexity analysis describes how an algorithm’s time and memory use grow as the input grows. Big-O notation gives an upper bound on that growth and ignores constant factors, so O(n) and O(n log n) describe shapes of growth rather than exact running times. Big-Theta describes a tight bound, and Big-Omega a lower bound.
 
@@ -33,15 +33,14 @@ Choosing between approaches, predicting whether a solution will pass the input l
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [USACO Guide: Time Complexity](https://usaco.guide/bronze/time-comp/) — Translate input limits into feasible growth rates and account for nested loops.
 - **Video · NeetCode:** [Contains Duplicate](https://www.youtube.com/watch?v=3OamzN90kPg) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Kth Largest Element in an Array](https://www.youtube.com/watch?v=XEmy13g1Qxc) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [USACO Guide: Time Complexity](https://usaco.guide/bronze/time-comp/) — Translate input limits into feasible growth rates and account for nested loops.
 - **Read · tutorial:** [Open Data Structures: ArrayStack](https://opendatastructures.org/ods-python/2_1_ArrayStack_Fast_Stack_O.html) — Read the resize analysis to distinguish amortized append from worst-case append.
 - **Worked tutorial · NeetCode:** [Sort an Array](https://neetcode.io/solutions/sort-an-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Merge K Sorted Lists](https://neetcode.io/solutions/merge-k-sorted-lists) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.4 Analysis of Algorithms](https://algs4.cs.princeton.edu/14analysis/) — Learn to measure and describe growth rates, and to relate them to running time. <a class="resource-details" href="/start-here/resource-catalog/#algs4-analysis" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.4 Analysis of Algorithms">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.4 Analysis of Algorithms](https://algs4.cs.princeton.edu/14analysis/) — Learn to measure and describe growth rates, and to relate them to running time. <a class="resource-details" href="/start-here/resource-catalog/#algs4-analysis" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.4 Analysis of Algorithms">Resource details</a>
 - **Complementary:** [Big-O Cheat Sheet](https://www.bigocheatsheet.com/) — Look up the usual costs of common data structures and sorting algorithms. <a class="resource-details" href="/start-here/resource-catalog/#big-o-cheatsheet" aria-label="Resource details for Big-O Cheat Sheet">Resource details</a>
 
 ## Practice
@@ -79,9 +78,8 @@ Given an unfamiliar solution, derive its time and space complexity, justify each
 
 ## Related topics
 
-[Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/) · [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/)
+- [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

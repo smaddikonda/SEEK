@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 asyncio coordinates cooperative tasks that yield while waiting for supported operations. Task groups, timeouts, cancellation, and bounded queues make lifetime and failure behavior explicit without creating implicit CPU parallelism.
 
@@ -26,9 +26,8 @@ An async function can still block the event loop or leave orphaned tasks after f
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: asyncio tasks](https://docs.python.org/3/library/asyncio-task.html) — Select tasks, TaskGroup, cancellation, and timeouts.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: asyncio tasks](https://docs.python.org/3/library/asyncio-task.html) — Select tasks, TaskGroup, cancellation, and timeouts.
 - **Worked documentation:** [Python: asyncio queues](https://docs.python.org/3/library/asyncio-queue.html) — Use bounded queues and completion accounting.
 - **Worked documentation:** [Python: Developing with asyncio](https://docs.python.org/3/library/asyncio-dev.html) — Find blocking work, un-awaited coroutines, and debug signals.
 - **Worked documentation:** [Python: concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) — Compare thread/process pools and failure propagation.
@@ -49,8 +48,8 @@ Demonstrate bounded task lifetime and cancellation with no un-awaited work, swal
 
 ## Related topics
 
-[Python threads, processes, and free threading](/specialization-paths/python-refresher/threads-processes-and-free-threading/) · [Python iterators, generators, and comprehensions](/specialization-paths/python-refresher/iterators-generators-and-comprehensions/) · [Python syntax, functions, and errors](/specialization-paths/python-refresher/syntax-functions-and-errors/)
+- [Python threads, processes, and free threading](/specialization-paths/python-refresher/threads-processes-and-free-threading/)
+- [Python iterators, generators, and comprehensions](/specialization-paths/python-refresher/iterators-generators-and-comprehensions/)
+- [Python syntax, functions, and errors](/specialization-paths/python-refresher/syntax-functions-and-errors/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

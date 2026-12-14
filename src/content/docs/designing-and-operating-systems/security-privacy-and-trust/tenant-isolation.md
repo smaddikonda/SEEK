@@ -1,11 +1,11 @@
 ---
 title: "Tenant isolation"
-description: "A field guide to Tenant isolation."
+description: "A single missed path can undermine an otherwise well-isolated multitenant architecture."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Tenant isolation prevents one customer or organizational context from accessing or disrupting another beyond the explicitly shared service contract. It spans data, identity, compute, storage, caches, messages, logs, administration, and recovery. Infrastructure separation is one control, not the complete policy.
 
@@ -29,8 +29,7 @@ A single missed path can undermine an otherwise well-isolated multitenant archit
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS Partner Network: Tenant isolation and data partitioning](https://www.youtube.com/watch?v=7MRugm27CJo) — Video · Compare tenant identity, resource isolation, and partitioned data access.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS: Multitenant data isolation with PostgreSQL row-level security](https://aws.amazon.com/blogs/database/multi-tenant-data-isolation-with-postgresql-row-level-security/) — Original hands-on article · Compare silo/bridge/pool models, then test row-level tenant filtering and bypass risks.
+- **Start with this:** [AWS: Multitenant data isolation with PostgreSQL row-level security](https://aws.amazon.com/blogs/database/multi-tenant-data-isolation-with-postgresql-row-level-security/) — Original hands-on article · Compare silo/bridge/pool models, then test row-level tenant filtering and bypass risks.
 - **Explore:** [Microsoft: Architectural considerations in a multitenant solution](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/overview) — Architecture guide · Select tenant boundaries, scale, isolation, and operational tradeoffs.
 - **Explore:** [PortSwigger Academy: Access control](https://portswigger.net/web-security/access-control) — Tutorial and labs · Trace vertical, horizontal, and object-level authorization failures. Read the explanation, then try one relevant lab.
 - **Explore:** [OWASP API1: Broken object level authorization](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) — Short worked example · Bind object access to the trusted caller and tenant.
@@ -63,9 +62,9 @@ Demonstrate data and authority isolation across synchronous, asynchronous, admin
 
 ## Related topics
 
-[Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Multitenant architecture](/designing-and-operating-systems/high-level-system-design/multi-tenancy/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
+- [Multitenant architecture](/designing-and-operating-systems/high-level-system-design/multi-tenancy/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

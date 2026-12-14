@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Typography determines readable text hierarchy and rhythm. Design tokens name reusable visual decisions; custom properties and theme boundaries apply those decisions consistently across components and user preferences.
 
@@ -26,9 +26,8 @@ Styling consistency must survive long text, font failure, theme changes, and sha
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Text and typography](https://web.dev/learn/css/typography) — Read font choice, wrapping, and readable text.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Text and typography](https://web.dev/learn/css/typography) — Read font choice, wrapping, and readable text.
 - **Short lesson:** [web.dev: Custom properties](https://web.dev/learn/css/custom-properties) — Build reusable tokens and scoped themes.
 - **Short lesson:** [web.dev: Color](https://web.dev/learn/css/color) — Choose color representations and theme values.
 - **Short lesson:** [web.dev: Font best practices](https://web.dev/articles/font-best-practices) — Select loading, subsets, and fallback metrics.
@@ -49,8 +48,8 @@ Show a themeable interface with readable fallback typography and consistent sema
 
 ## Related topics
 
-[Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/) · [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/) · [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/)
+- [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/)
+- [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/)
+- [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Preparation prioritization"
-description: "Concepts, resources, and practice for preparation prioritization."
+description: "Using limited weeks well, especially when interviews are scheduled soon."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 You cannot cover everything, and the book’s breadth does not imply equal time for every topic. Prioritization chooses what to study first and how deep to go. Three inputs drive it: how likely the topic is to be assessed, how large your gap is, and how long it takes to close.
 
@@ -32,7 +32,7 @@ Using limited weeks well, especially when interviews are scheduled soon.
 
 ## Learn
 
-- **Primary:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — Use the listed conversations to decide which areas deserve the most time. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
+- **Start with this:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — Use the listed conversations to decide which areas deserve the most time. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
 - **Complementary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Use low ratings to find where extra time will help most. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Show a prioritized plan with the reasoning for the order and depth of each topic
 
 ## Related topics
 
-[Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) · [Study schedules](/start-here/roles-scope-and-strategy/study-schedules/) · [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/)
+- [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
+- [Study schedules](/start-here/roles-scope-and-strategy/study-schedules/)
+- [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

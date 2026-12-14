@@ -1,11 +1,11 @@
 ---
 title: "Replication"
-description: "A field guide to Replication."
+description: "Replica consistency and failover assumptions directly affect user-visible correctness and recovery objectives."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Replication maintains additional copies of data by transferring changes between nodes. It supports availability, read scaling, and disaster recovery, but each purpose has different requirements. Synchronous acknowledgement can reduce some data-loss windows at the cost of latency or availability; asynchronous replication permits lag.
 
@@ -30,8 +30,7 @@ Replica consistency and failover assumptions directly affect user-visible correc
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Distributed OLTP Database Systems](https://www.youtube.com/watch?v=3wNmpE6DsSs) — University video · Select transactions, replication, and coordination tradeoffs. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PostgreSQL: Log-shipping standby servers](https://www.postgresql.org/docs/current/warm-standby.html) — Guide · Read streaming replication, lag, synchronous commits, and failover sections.
+- **Start with this:** [PostgreSQL: Log-shipping standby servers](https://www.postgresql.org/docs/current/warm-standby.html) — Guide · Read streaming replication, lag, synchronous commits, and failover sections.
 - **Explore:** [PostgreSQL: Logical replication](https://www.postgresql.org/docs/current/logical-replication.html) — Guide · Focus on publications, subscriptions, and limitations.
 - **Explore:** [PostgreSQL: Logical decoding concepts](https://www.postgresql.org/docs/current/logicaldecoding-explanation.html) — Concept guide · Trace replication slots, retained WAL, and restart positions.
 - **Explore:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — Hands-on guide · Follow backup prerequisites and recovery-target examples.
@@ -62,9 +61,8 @@ Defend a replication and failover design against stale reads, leader loss, and a
 
 ## Related topics
 
-[Backups](/technical-foundations/databases-and-storage/backups/) · [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/) · [Sharding](/technical-foundations/databases-and-storage/sharding/)
+- [Backups](/technical-foundations/databases-and-storage/backups/)
+- [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/)
+- [Sharding](/technical-foundations/databases-and-storage/sharding/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

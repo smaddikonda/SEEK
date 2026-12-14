@@ -1,11 +1,11 @@
 ---
 title: "Network failures"
-description: "A field guide to Network failures."
+description: "Partial failure is a normal property of distributed services, and careless recovery can make the original outage larger."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 A network failure can prevent communication, delay it, or make only some paths work. Failures include resolution errors, refused connections, resets, packet loss, blackholed traffic, and partitions. A system can also be reachable but too slow to provide a useful response.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Read independent failures, uncertain outcomes, and why local reasoning breaks down.
 - **YouTube video:** [PowerCert: TCP vs UDP comparison](https://www.youtube.com/watch?v=uwoD5YsGACg) — Use the animation for transport intuition, then read framing and congestion details.
 - **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
-- **Engineering article:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Read independent failures, uncertain outcomes, and why local reasoning breaks down.
 - **Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
 - **Hands-on reference:** [Linux netem manual](https://man7.org/linux/man-pages/man8/tc-netem.8.html) — Use delay/loss/reordering examples in an isolated local test environment.
 - **Hands-on tutorial:** [Shopify: Toxiproxy](https://github.com/Shopify/toxiproxy#readme) — Inject latency, resets, and bandwidth limits into a disposable local client/server.
@@ -57,9 +55,8 @@ Investigate an intermittent timeout with a layer-by-layer evidence plan and prop
 
 ## Related topics
 
-[Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
+- [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
+- [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
+- [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

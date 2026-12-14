@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 A referral introduces your candidacy through someone who can explain your relevant work or direct you to the right team; networking builds relationships before and beyond that request.
 
@@ -26,9 +26,8 @@ Specific, respectful outreach creates more useful conversations than mass reques
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **University guide:** [MIT CAPD: How to network](https://capd.mit.edu/resources/how-to-network/) — Prepare a specific outreach request and follow-up.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · University guide:** [MIT CAPD: How to network](https://capd.mit.edu/resources/how-to-network/) — Prepare a specific outreach request and follow-up.
 - **Selected guide sections:** [MIT CAPD: Informational interviews](https://capd.mit.edu/channels/network-conduct-informational-interview/) — Read preparation and sample conversation guidance.
 - **Selected guide sections:** [MIT CAPD: Connecting with employers](https://capd.mit.edu/channels/connecting-with-employers/) — Use employer contact and written-communication guidance.
 - **Practical guide:** [MIT CAPD: Resumes](https://capd.mit.edu/resources/resumes/) — Use the five steps and tailoring checklist.
@@ -49,8 +48,8 @@ Explain why the contact is relevant, make a request they can assess quickly, and
 
 ## Related topics
 
-[LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/) · [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/) · [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/)
+- [LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/)
+- [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/)
+- [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

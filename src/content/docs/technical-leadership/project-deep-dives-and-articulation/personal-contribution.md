@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Personal contribution identifies what you personally decided, built, investigated, coordinated, or improved within shared work. Explain the team context, the authority you held, and the contributions of others. Separate proposing, approving, implementing, and operating a change so the listener can assess your role accurately.
 
@@ -26,10 +26,9 @@ Vague collective claims hide useful evidence; overstating individual ownership m
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University guide and worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Structure truthful examples and identify your personal contribution.
 - **Article and template:** [Julia Evans: Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/) — Collect concrete work, collaboration, learning, and supporting evidence.
-- **University guide and worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Structure truthful examples and identify your personal contribution.
 - **Article:** [Will Larson: Promotion packets](https://staffeng.com/guides/promo-packets/) — Connect scope and accomplishments to specific, reviewable evidence.
 - **Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Assess a project’s scope, uncertainty, and organizational significance.
 - **University question bank:** [MIT CAPD: Sample Interview Questions](https://capd.mit.edu/resources/sample-interview-questions/) — Test story coverage against different questions and follow-ups.
@@ -49,8 +48,8 @@ Explain your actions, responsibility, evidence, and collaborators without claimi
 
 ## Related topics
 
-[Project selection](/technical-leadership/project-deep-dives-and-articulation/project-selection/) · [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/) · [Failures and learning](/technical-leadership/project-deep-dives-and-articulation/failures-and-learning/)
+- [Project selection](/technical-leadership/project-deep-dives-and-articulation/project-selection/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [Failures and learning](/technical-leadership/project-deep-dives-and-articulation/failures-and-learning/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

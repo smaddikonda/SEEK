@@ -1,11 +1,11 @@
 ---
 title: "Hot partitions and throughput/latency tradeoffs"
-description: "A field guide to Hot partitions and throughput/latency tradeoffs."
+description: "Scaling decisions must account for skew, ownership, downstream capacity, and recovery rather than only average traffic."
 sidebar:
   order: 33
 ---
 
-## Definition
+## What it is
 
 Kafka throughput depends on producer batching, partitions, brokers, network and disk capacity, consumer work, and downstream sinks. A partition with a hot key can bottleneck even when aggregate cluster capacity is available. More consumers in the same group cannot distribute one partition among simultaneous owners.
 
@@ -29,12 +29,10 @@ Scaling decisions must account for skew, ownership, downstream capacity, and rec
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
 - **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
 - **Illustrated design guide:** [Confluent: Kafka consumer design](https://docs.confluent.io/kafka/design/consumer-design.html) — Trace group assignment, pull/fetch behavior, offsets, and failure recovery.
 - **Scoped reference:** [Apache Kafka: Consumer configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Read group.id, enable.auto.commit, max.poll.interval.ms, isolation.level, and auto.offset.reset.
@@ -57,9 +55,8 @@ Diagnose a hot partition and defend a capacity plan that preserves the required 
 
 ## Related topics
 
-[Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
+- [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/)
+- [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
+- [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

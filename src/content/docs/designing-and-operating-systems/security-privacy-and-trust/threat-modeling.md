@@ -1,11 +1,11 @@
 ---
 title: "Threat modeling"
-description: "A field guide to Threat modeling."
+description: "Explicit threat reasoning reveals missing controls before security depends on accidental implementation behavior."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Threat modeling is a structured way to identify what a system must protect, who or what could harm it, and how design decisions reduce that risk. It starts with assets, data flows, identities, trust boundaries, and assumptions, then considers plausible misuse and failure paths.
 
@@ -29,8 +29,7 @@ Explicit threat reasoning reveals missing controls before security depends on ac
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Threat modeling for developers](https://www.youtube.com/watch?v=ekwOAPlkf9c) — Video · Select the four-question method and examples connecting threats to engineering decisions.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS: How to approach threat modeling](https://aws.amazon.com/blogs/security/how-to-approach-threat-modeling/) — Original engineering article · Trace scope, assets, threats, mitigations, and validation.
+- **Start with this:** [AWS: How to approach threat modeling](https://aws.amazon.com/blogs/security/how-to-approach-threat-modeling/) — Original engineering article · Trace scope, assets, threats, mitigations, and validation.
 - **Explore:** [Microsoft: Threats in the threat modeling tool](https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats) — Worked guide · Apply STRIDE categories to a data-flow diagram.
 - **Explore:** [OWASP Threat Dragon: Getting started](https://www.threatdragon.com/docs/) — Hands-on tutorial · Draw data flows, trust boundaries, and linked threats.
 - **Explore:** [LINDDUN: Getting started](https://linddun.org/) — Illustrated method · Add privacy threats and data subjects to security-focused diagrams.
@@ -62,9 +61,8 @@ Produce an actionable model that connects trust boundaries to prioritized threat
 
 ## Related topics
 
-[Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
+- [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

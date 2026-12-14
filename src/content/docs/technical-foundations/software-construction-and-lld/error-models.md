@@ -1,11 +1,11 @@
 ---
 title: "Error models"
-description: "Concepts, resources, and practice for error models."
+description: "Giving callers actionable failure behavior and preventing unsafe recovery attempts."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 An error model defines which failures an abstraction exposes, what they mean, and what a caller can safely do next. It is a design contract rather than merely a choice between exceptions and return values.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Open book chapter:** [Rust Book: To panic! or Not to panic!](https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html) — Distinguish broken assumptions from recoverable caller-visible errors.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Rust Book: To panic! or Not to panic!](https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html) — Distinguish broken assumptions from recoverable caller-visible errors.
 - **Author blog:** [Go Blog: Error Handling and Go](https://go.dev/blog/error-handling-and-go) — Compare explicit error results, error interfaces, and caller recovery decisions.
 - **Author blog:** [Go Blog: Working with Errors in Go 1.13](https://go.dev/blog/go1.13-errors) — Preserve causes with wrapping while deciding which implementation details become API commitments.
 - **Focused design guide:** [Google AIP-193: Errors](https://google.aip.dev/193) — Provide stable status categories, machine-readable details, and safe messages.
@@ -57,9 +56,8 @@ Explain caller action for each outcome, including uncertain completion and parti
 
 ## Related topics
 
-[Error handling](/technical-foundations/programming-language-fluency/error-handling/) · [API design](/technical-foundations/software-construction-and-lld/api-design/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
+- [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
+- [API design](/technical-foundations/software-construction-and-lld/api-design/)
+- [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

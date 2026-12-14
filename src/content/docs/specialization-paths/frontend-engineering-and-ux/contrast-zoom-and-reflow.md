@@ -5,7 +5,7 @@ sidebar:
   order: 31
 ---
 
-## Definition
+## What it is
 
 Inclusive visual design preserves perceivable content and usable controls under magnification, text resizing, narrow layouts, and system color preferences. Color alone must not carry essential meaning.
 
@@ -26,9 +26,8 @@ A visually attractive default can fail when users change their environment.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Color and contrast](https://web.dev/learn/accessibility/color-contrast) — Avoid color-only meaning and test contrast.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Color and contrast](https://web.dev/learn/accessibility/color-contrast) — Avoid color-only meaning and test contrast.
 - **Practical tutorial:** [WAI: Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html) — Test narrow viewports and magnification.
 - **Practical tutorial:** [WAI: Resize text](https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html) — Keep content and controls usable under text resizing.
 - **Selected guide:** [MDN: Forced colors](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/forced-colors) — Preserve affordances in system contrast themes.
@@ -49,8 +48,8 @@ Demonstrate readable, operable content across zoom, reflow, contrast themes, and
 
 ## Related topics
 
-[Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/) · [Responsive layouts and queries](/specialization-paths/frontend-engineering-and-ux/responsive-layouts/) · [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
+- [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/)
+- [Responsive layouts and queries](/specialization-paths/frontend-engineering-and-ux/responsive-layouts/)
+- [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

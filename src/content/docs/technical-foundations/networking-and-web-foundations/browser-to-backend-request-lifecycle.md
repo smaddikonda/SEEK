@@ -1,11 +1,11 @@
 ---
 title: "Browser-to-backend request lifecycle"
-description: "A field guide to Browser-to-backend request lifecycle."
+description: "End-to-end reasoning joins frontend symptoms with backend evidence and helps locate where user-visible latency actually comes from."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 A browser request crosses several layers before producing a visible result. The browser interprets a URL, applies security and cache policies, resolves a name when needed, establishes or reuses a connection, negotiates TLS where applicable, and exchanges HTTP messages. A service worker or cache may satisfy the request without a new origin call.
 
@@ -33,10 +33,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
 - **YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
 - **Illustrated guide:** [MDN: How browsers work](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work) — Follow navigation, DNS lookup, connection setup, response, parsing, and rendering.
 - **Illustrated explainer:** [Cloudflare: What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/) — Follow recursive resolution and distinguish authoritative servers from resolvers.
@@ -61,9 +59,8 @@ Narrate an authenticated request and a page navigation end to end, identifying c
 
 ## Related topics
 
-[DNS](/technical-foundations/networking-and-web-foundations/dns/) · [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [DNS](/technical-foundations/networking-and-web-foundations/dns/)
+- [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

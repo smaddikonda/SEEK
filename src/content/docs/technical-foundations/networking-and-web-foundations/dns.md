@@ -1,11 +1,11 @@
 ---
 title: "DNS"
-description: "A field guide to DNS."
+description: "Name resolution is a separate dependency with its own latency, caching, and failure modes. It affects migrations, regional routing, and incident diagnosis."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 DNS is the distributed naming system that maps names to records, including IP addresses. A client usually asks a recursive resolver, which consults caches and, when necessary, the hierarchy of root, top-level-domain, and authoritative servers. The authoritative server owns the answer for a zone; the resolver performs lookups on the client's behalf.
 
@@ -31,10 +31,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [ByteByteGo: Everything You Need to Know About DNS](https://www.youtube.com/watch?v=27r4Bzuj5NQ) — Follow recursive resolution and DNS hierarchy.
 - **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
 - **Illustrated explainer:** [Cloudflare: What is DNS?](https://www.cloudflare.com/learning/dns/what-is-dns/) — Follow recursive resolution and distinguish authoritative servers from resolvers.
 - **Focused explainers:** [Cloudflare: DNS records](https://www.cloudflare.com/learning/dns/dns-records/) — Read A, AAAA, CNAME, MX, TXT, NS, and SOA record examples.
@@ -59,9 +57,8 @@ Explain a stale-answer incident and propose a migration plan that accounts for e
 
 ## Related topics
 
-[TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/) · [CDNs](/technical-foundations/networking-and-web-foundations/cdns/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
+- [TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/)
+- [CDNs](/technical-foundations/networking-and-web-foundations/cdns/)
+- [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

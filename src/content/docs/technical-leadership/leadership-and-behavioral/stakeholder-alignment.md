@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Stakeholder alignment makes agreement and unresolved differences explicit among people affected by the work. It covers goals, decision rights, dependencies, success measures, and communication. Alignment must be checked as circumstances change; attendance or silence alone is weak evidence of agreement.
 
@@ -26,9 +26,8 @@ Different interpretations of the same plan create expensive late surprises.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
 - **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
@@ -49,8 +48,8 @@ Produce a shared plan with acknowledged commitments, open disagreements, and a c
 
 ## Related topics
 
-[Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/) · [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
+- [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "TLS"
-description: "A field guide to TLS."
+description: "Certificate outages and incorrect trust boundaries can break otherwise healthy services or expose traffic."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Transport Layer Security protects communication between endpoints by authenticating peers and providing confidentiality and integrity. In typical HTTPS, the server presents a certificate, the client validates its chain and hostname, and the handshake establishes keys for encrypted communication. Mutual TLS additionally authenticates the client with a certificate.
 
@@ -33,10 +33,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — Watch the certificate and key-exchange overview before the packet walkthrough.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — Watch the certificate and key-exchange overview before the packet walkthrough.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
 - **Illustrated explainer:** [Cloudflare: What is TLS?](https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/) — Separate encryption, authentication, and integrity.
 - **Short explainer:** [Cloudflare: Why use TLS 1.3?](https://www.cloudflare.com/learning/ssl/why-use-tls-1.3/) — Compare handshake round trips and removed legacy cryptography.
@@ -61,9 +59,8 @@ Diagnose hostname mismatch, expired certificate, and untrusted issuer errors wit
 
 ## Related topics
 
-[DNS](/technical-foundations/networking-and-web-foundations/dns/) · [Proxies](/technical-foundations/networking-and-web-foundations/proxies/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+- [DNS](/technical-foundations/networking-and-web-foundations/dns/)
+- [Proxies](/technical-foundations/networking-and-web-foundations/proxies/)
+- [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

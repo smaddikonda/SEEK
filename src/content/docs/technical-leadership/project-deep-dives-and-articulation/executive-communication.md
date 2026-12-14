@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Executive communication helps a decision maker understand an outcome, risk, recommendation, or request within limited attention. Lead with the issue and decision needed, connect technical consequences to organizational goals, and make supporting evidence accessible. Adapt to the audience’s questions without hiding material uncertainty or implementation constraints.
 
@@ -26,9 +26,8 @@ A detailed presentation can end without a decision if the request and consequenc
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Article:** [Will Larson: Present to executives](https://staffeng.com/guides/present-to-executives/) — Clarify the decision, supporting evidence, and audience expectations.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Present to executives](https://staffeng.com/guides/present-to-executives/) — Clarify the decision, supporting evidence, and audience expectations.
 - **Article:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Check direction and surface risks before commitments diverge.
 - **Article and template:** [Lara Hogan: Week in Review Leadership Comms](https://larahogan.me/blog/week-in-review/) — Share context, unresolved questions, and next steps in writing.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
@@ -49,8 +48,8 @@ Deliver a concise recommendation that enables an informed decision, with evidenc
 
 ## Related topics
 
-[Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/) · [Communicating risks, progress, and recommendations](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/) · [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
+- [Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/)
+- [Communicating risks, progress, and recommendations](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/)
+- [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Error handling"
-description: "Concepts, resources, and practice for error handling."
+description: "Making failures diagnosable while avoiding silent corruption or leaked resources."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Error handling is the language-level machinery for reporting failure, transferring control, and preserving useful context. Exceptions, result values, error codes, and optional values serve different purposes; absence is not always failure.
 
@@ -31,11 +31,10 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Author blog:** [Go Blog: Error Handling and Go](https://go.dev/blog/error-handling-and-go) — Compare explicit error results, error interfaces, and caller recovery decisions.
 - **Open book chapter:** [Rust Book: Recoverable Errors with Result](https://doc.rust-lang.org/book/ch09-02-recoverable-errors-with-result.html) — Model failures, propagate causes, and compare match with the ? operator.
 - **Open book chapter:** [Rust Book: To panic! or Not to panic!](https://doc.rust-lang.org/book/ch09-03-to-panic-or-not-to-panic.html) — Distinguish broken assumptions from recoverable caller-visible errors.
-- **Author blog:** [Go Blog: Error Handling and Go](https://go.dev/blog/error-handling-and-go) — Compare explicit error results, error interfaces, and caller recovery decisions.
 - **Author blog:** [Go Blog: Working with Errors in Go 1.13](https://go.dev/blog/go1.13-errors) — Preserve causes with wrapping while deciding which implementation details become API commitments.
 - **Worked documentation:** [Python: contextlib](https://docs.python.org/3/library/contextlib.html) — Study contextmanager and ExitStack for deterministic cleanup and partial acquisition.
 - **Focused design guide:** [Google AIP-193: Errors](https://google.aip.dev/193) — Provide stable status categories, machine-readable details, and safe messages.
@@ -57,9 +56,8 @@ Trace each failure path and show that cleanup and caller-visible behavior match 
 
 ## Related topics
 
-[Error models](/technical-foundations/software-construction-and-lld/error-models/) · [Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/) · [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
+- [Error models](/technical-foundations/software-construction-and-lld/error-models/)
+- [Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/)
+- [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

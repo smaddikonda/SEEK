@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 The DOM represents a document as mutable nodes. Event listeners observe interaction through propagation and default actions; delegation handles related descendants from a stable ancestor.
 
@@ -26,9 +26,8 @@ Incorrect event assumptions create broken controls, duplicate work, and leaked l
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Selected guide:** [MDN: Events](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events) — Follow listeners, event objects, and default actions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide:** [MDN: Events](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events) — Follow listeners, event objects, and default actions.
 - **Selected guide:** [MDN: Event bubbling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling) — Implement delegation and inspect propagation.
 - **Selected guide:** [MDN: DOM manipulation](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting) — Create, update, and remove nodes safely.
 - **Selected guide:** [MDN: Pointer events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Unify pointer interaction and capture.
@@ -49,8 +48,8 @@ Demonstrate predictable event handling for nested and dynamically created contro
 
 ## Related topics
 
-[JavaScript and TypeScript in the browser](/specialization-paths/frontend-engineering-and-ux/browser-javascript-and-typescript/) · [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/) · [Profiling and memory leaks](/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/)
+- [JavaScript and TypeScript in the browser](/specialization-paths/frontend-engineering-and-ux/browser-javascript-and-typescript/)
+- [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
+- [Profiling and memory leaks](/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

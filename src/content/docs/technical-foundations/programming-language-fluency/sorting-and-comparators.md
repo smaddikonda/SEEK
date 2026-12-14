@@ -1,11 +1,11 @@
 ---
 title: "Sorting and comparators"
-description: "Concepts, resources, and practice for sorting and comparators."
+description: "Producing predictable ordering in reports, heaps, and ordered collections."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Sorting arranges values according to an ordering relation. A comparator encodes that relation, often combining multiple fields and explicit tie-breakers. Correctness depends on consistency, including transitivity and how equivalent values are treated.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Hands-on guide:** [Python: Sorting Techniques](https://docs.python.org/3/howto/sorting.html) — Work key functions, stable sorting, multi-field order, and comparator conversion.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on guide:** [Python: Sorting Techniques](https://docs.python.org/3/howto/sorting.html) — Work key functions, stable sorting, multi-field order, and comparator conversion.
 - **Worked reference:** [MDN: Array.prototype.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — Read comparator constraints, stability, in-place mutation, and numeric-sort examples.
 - **Guide:** [MDN: Equality Comparisons and Sameness](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness) — Compare strict equality, Object.is, SameValueZero, and collection behavior.
 - **University reading:** [MIT Software Construction: Equality](https://web.mit.edu/6.031/www/sp21/classes/15-equality/) — Compare identity, observational equality, hashing, and mutable-key hazards.
@@ -56,9 +55,8 @@ State the ordering contract and verify it across ties, extreme values, and colle
 
 ## Related topics
 
-[Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Numeric behavior and overflow](/technical-foundations/programming-language-fluency/numeric-behavior-and-overflow/) · [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
+- [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/)
+- [Numeric behavior and overflow](/technical-foundations/programming-language-fluency/numeric-behavior-and-overflow/)
+- [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Animation communicates change through time. Useful motion explains state or continuity while respecting user preferences and avoiding expensive rendering work or blocking interaction.
 
@@ -26,9 +26,8 @@ Motion can create discomfort, obscure task status, or introduce dropped frames.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Animations](https://web.dev/learn/css/animations) — Use keyframes, timing, and lifecycle controls.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Animations](https://web.dev/learn/css/animations) — Use keyframes, timing, and lifecycle controls.
 - **Short lesson:** [web.dev: Transitions](https://web.dev/learn/css/transitions) — Choose useful property changes and timings.
 - **Short lesson:** [web.dev: High-performance animations](https://web.dev/articles/animations-guide) — Avoid layout-triggering animation and inspect compositing.
 - **Selected guide:** [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion) — Provide a reduced-motion alternative.
@@ -49,8 +48,8 @@ Demonstrate an interruptible animation with acceptable frame behavior and a mean
 
 ## Related topics
 
-[Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/) · [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/) · [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
+- [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/)
+- [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/)
+- [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

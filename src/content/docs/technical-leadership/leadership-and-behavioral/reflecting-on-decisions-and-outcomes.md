@@ -5,7 +5,7 @@ sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 Reflection compares intentions, information, actions, and outcomes to find useful changes. It separates what was controllable from luck and distinguishes the quality of a decision from its result. Regular review should test predictions and close the loop on previous lessons, including successful work.
 
@@ -26,10 +26,9 @@ Hindsight and selective memory can turn experience into misplaced confidence.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective) — Choose one improvement with an owner and follow-up date.
 - **Article and worksheet:** [Lara Hogan: Tools for Introspection](https://larahogan.me/blog/team-introspection/) — Compare your leadership intentions with the experience of others.
-- **Workshop:** [Atlassian: Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective) — Choose one improvement with an owner and follow-up date.
 - **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
 - **Worked example:** [Google SRE Workbook: Postmortem Culture](https://sre.google/workbook/postmortem-culture/) — Study the example postmortem and action-item review.
 - **Article:** [Lara Hogan: Acknowledging When You Mess Up](https://larahogan.me/blog/acknowledge-mess-up/) — Correct a mistake across the channels where it spread.
@@ -49,8 +48,8 @@ Explain what you knew then, what changed, and how one tested lesson alters your 
 
 ## Related topics
 
-[Judgment](/technical-leadership/leadership-and-behavioral/judgment/) · [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/) · [Failure](/technical-leadership/leadership-and-behavioral/failure/)
+- [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
+- [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
+- [Failure](/technical-leadership/leadership-and-behavioral/failure/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

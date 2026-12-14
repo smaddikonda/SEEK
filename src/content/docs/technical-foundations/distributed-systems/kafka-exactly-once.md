@@ -1,11 +1,11 @@
 ---
 title: "Transactions and exactly-once boundaries"
-description: "A field guide to Transactions and exactly-once boundaries."
+description: "Exactly-once claims must name participating resources, visibility rules, and the behavior outside the transaction."
 sidebar:
   order: 30
 ---
 
-## Definition
+## What it is
 
 Kafka transactions can atomically publish records to supported Kafka partitions and include consumer-group offsets in the same transaction. Read-committed consumers can avoid aborted transactional output. This enables a supported Kafka-to-Kafka processing boundary, including Kafka Streams processing when its guarantees and configuration are satisfied.
 
@@ -29,10 +29,8 @@ Exactly-once claims must name participating resources, visibility rules, and the
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
 - **Engineering article:** [Confluent: Exactly-Once Semantics Are Possible](https://www.confluent.io/blog/simplified-robust-exactly-one-semantics-in-kafka-2-5/) — Study transactions, idempotent producers, fencing, and read-process-write boundaries; historical release context is labeled.
 - **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
@@ -57,9 +55,8 @@ State a precise exactly-once claim and demonstrate its abort, restart, consumer-
 
 ## Related topics
 
-[Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/) · [Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/) · [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/)
+- [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/)
+- [Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/)
+- [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

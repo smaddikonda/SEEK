@@ -1,11 +1,11 @@
 ---
 title: "Processes and threads"
-description: "A field guide to processes and threads."
+description: "Choosing worker models, containing failures, and understanding why shared state needs coordination."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 A process is an operating-system abstraction for a running program, with an address space and resources such as open files. A thread is an execution flow within a process. Threads generally share process memory and resources while maintaining their own execution state, including registers and a stack.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Neso Academy: Process Management](https://www.youtube.com/watch?v=OrM7nZcxXZU) — Start with the process/thread distinction and the resources a process owns.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Neso Academy: Process Management](https://www.youtube.com/watch?v=OrM7nZcxXZU) — Start with the process/thread distinction and the resources a process owns.
 - **Watch · YouTube:** [Neso Academy: Introduction to Threads](https://www.youtube.com/watch?v=LOfGJcVnvAk) — Compare single-threaded and multithreaded execution, shared state, and benefits.
 - **Read · book chapter:** [OSTEP: Process API](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) — Read fork, exec, and wait examples; predict child/parent output before running them.
 - **Read · book chapter:** [OSTEP: Limited Direct Execution](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf) — Focus on user/kernel mode, traps, timer interrupts, and context switches.
@@ -57,9 +56,8 @@ Draw two processes with two threads each. Identify what can be shared, what is i
 
 ## Related topics
 
-[Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
+- [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
+- [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)
+- [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

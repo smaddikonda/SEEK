@@ -1,11 +1,11 @@
 ---
 title: "Composition and inheritance"
-description: "Concepts, resources, and practice for composition and inheritance."
+description: "Avoiding brittle hierarchies and making behavior changes easier to reason about."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Composition builds behavior by connecting collaborators. Inheritance defines a relationship in which a subtype inherits behavior or structure and may override it. Both can reduce duplication, but they create different dependencies.
 
@@ -31,11 +31,10 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
 - **Tutorial:** [Dev.java: Inheritance](https://dev.java/learn/inheritance/) — Compare overriding, interface inheritance, and substitutability constraints.
 - **Tutorial:** [TypeScript Handbook: Classes](https://www.typescriptlang.org/docs/handbook/2/classes.html) — Study inheritance, visibility, abstract classes, and structural compatibility.
-- **Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
 - **Open book chapter:** [Game Programming Patterns: Subclass Sandbox](https://gameprogrammingpatterns.com/subclass-sandbox.html) — Inspect the benefits and coupling costs of a deliberately limited inheritance interface.
 - **Worked catalog entry:** [Refactoring: Replace Conditional with Polymorphism](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html) — Compare branching with behavior delegation; evaluate whether the extra types help.
 - **University reading:** [MIT Software Construction: Interfaces, Generics, and Enums](https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/) — Connect subtyping, generic abstractions, and enum-based domain models.
@@ -57,9 +56,8 @@ Defend the relationship using substitutability and expected changes rather than 
 
 ## Related topics
 
-[Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A full-loop simulation rehearses the sequence of round types, breaks, tools, and handoffs expected in a target interview process.
 
@@ -26,9 +26,8 @@ Isolated strong rounds may not reveal fatigue, context switching, or inconsisten
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Employer guide:** [Meta: Full-loop interview preparation](https://www.metacareers.com/swe-prep-onsite/) — Compare round types against your recruiter-confirmed loop.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Employer guide:** [Meta: Full-loop interview preparation](https://www.metacareers.com/swe-prep-onsite/) — Compare round types against your recruiter-confirmed loop.
 - **Employer explanation:** [Monzo: Backend engineering interviews](https://monzo.com/blog/demystifying-the-backend-engineering-interview-process) — Read practical exercise and system-design sections.
 - **Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
 - **Guide:** [Tech Interview Handbook: Behavioral interviews](https://www.techinterviewhandbook.org/behavioral-interview/) — Prepare truthful examples and practice follow-up questions.
@@ -49,8 +48,8 @@ Complete the planned loop without logistical surprises, maintain consistent proj
 
 ## Related topics
 
-[Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/) · [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/) · [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
+- [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/)
+- [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
+- [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 47
 ---
 
-## Definition
+## What it is
 
 Frontend tooling turns source modules, assets, and configuration into tested deployable output. Development conveniences, production bundling, support targets, and environment values have different contracts and must be verified separately.
 
@@ -26,9 +26,8 @@ A working development server can hide missing assets, exposed secrets, or unsupp
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Practical guide:** [Vite: Getting started](https://vite.dev/guide/) — Compare dev-server behavior and production builds.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical guide:** [Vite: Getting started](https://vite.dev/guide/) — Compare dev-server behavior and production builds.
 - **Practical guide:** [Vite: Production build](https://vite.dev/guide/build) — Read targets, chunks, and deployment assumptions.
 - **Worked guide:** [Vite: Environment variables](https://vite.dev/guide/env-and-mode) — Distinguish build-time public configuration from secrets.
 - **Selected guide:** [npm: package-lock.json](https://docs.npmjs.com/cli/v11/configuring-npm/package-lock-json/) — Read reproducibility and dependency graph changes.
@@ -49,8 +48,8 @@ Produce a reproducible preview/build pipeline with explicit support targets and 
 
 ## Related topics
 
-[Browser security and safe rendering](/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/) · [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/) · [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
+- [Browser security and safe rendering](/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/)
+- [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/)
+- [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

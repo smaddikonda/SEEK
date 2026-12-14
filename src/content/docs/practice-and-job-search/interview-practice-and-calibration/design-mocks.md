@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 A design mock rehearses turning an ambiguous prompt into a defensible system or object design through questions, diagrams, and changing constraints.
 
@@ -26,9 +26,8 @@ Reciting a familiar architecture does not demonstrate design judgment.
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Hello Interview: Delivery framework](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery) — Study requirements through working design and deep dives.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Hello Interview: Delivery framework](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery) — Study requirements through working design and deep dives.
 - **Guide:** [Hello Interview: How to prepare](https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare) — Turn study into independent timed design practice.
 - **Worked example:** [Hello Interview: Design Bitly](https://www.hellointerview.com/learn/system-design/problem-breakdowns/bitly) — Compare your APIs and design with a worked example.
 - **Guide:** [Hello Interview: Low-level design delivery](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/delivery) — Translate requirements into objects and executable behavior.
@@ -49,8 +48,8 @@ Trace one request end to end, explain persistence and failure recovery, and revi
 
 ## Related topics
 
-[Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/) · [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/) · [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)
+- [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

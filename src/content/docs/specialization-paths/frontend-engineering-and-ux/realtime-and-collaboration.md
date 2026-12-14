@@ -5,7 +5,7 @@ sidebar:
   order: 24
 ---
 
-## Definition
+## What it is
 
 Real-time interfaces integrate remote changes while users continue working locally. Transport reconnection, event ordering, versioning, presence, and conflict handling determine whether the displayed state converges meaningfully.
 
@@ -26,9 +26,8 @@ A live connection alone does not prevent lost edits, duplicate updates, or stale
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Selected guide:** [MDN: WebSocket client](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications) — Implement connection lifecycle and failure handling.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide:** [MDN: WebSocket client](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications) — Implement connection lifecycle and failure handling.
 - **Selected guide:** [MDN: Server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — Read reconnects, event IDs, and stream consumption.
 - **Worked tutorial:** [Yjs: Collaborative editor](https://docs.yjs.dev/getting-started/a-collaborative-editor) — Trace shared types, providers, and document updates.
 - **Worked tutorial:** [Yjs: Awareness and presence](https://docs.yjs.dev/getting-started/adding-awareness) — Keep transient presence separate from durable content.
@@ -49,8 +48,8 @@ Demonstrate reconnect and concurrent-edit behavior with no silent loss, duplicat
 
 ## Related topics
 
-[Offline behavior and synchronization](/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/) · [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/) · [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
+- [Offline behavior and synchronization](/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/)
+- [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/)
+- [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

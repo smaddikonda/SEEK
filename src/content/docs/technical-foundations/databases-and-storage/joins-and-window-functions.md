@@ -1,11 +1,11 @@
 ---
 title: "Joins and window functions"
-description: "A field guide to Joins and window functions."
+description: "Many reporting mistakes come from duplicated joins, lost unmatched rows, or windows with unintended frames."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Joins combine rows according to a relationship or predicate. Inner joins keep matches; outer joins preserve unmatched rows from one or both inputs. Many-to-many matches can multiply rows, so correctness depends on the intended output grain and the cardinality of each input.
 
@@ -30,8 +30,7 @@ Many reporting mistakes come from duplicated joins, lost unmatched rows, or wind
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Modern SQL](https://www.youtube.com/watch?v=MzigBKf84aY) — University video · Watch the sections matching joins, grouping, and windows; use a local SQL shell. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
+- **Start with this:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
 - **Explore:** [PostgreSQL: Joins between tables](https://www.postgresql.org/docs/current/tutorial-join.html) — Short tutorial · Work through inner and outer joins before optimizer internals.
 - **Explore:** [Use The Index, Luke: Join operations](https://use-the-index-luke.com/sql/join) — Open book chapter · Relate SQL joins to index access and execution.
 - **Explore:** [Use The Index, Luke: Sorting and grouping](https://use-the-index-luke.com/sql/sorting-grouping) — Open book chapter · Connect index order, ORDER BY, and GROUP BY.
@@ -81,9 +80,8 @@ Explain the output grain and expected row count of a multi-table query, then def
 
 ## Related topics
 
-[SQL](/technical-foundations/databases-and-storage/sql/) · [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) · [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
+- [SQL](/technical-foundations/databases-and-storage/sql/)
+- [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/)
+- [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

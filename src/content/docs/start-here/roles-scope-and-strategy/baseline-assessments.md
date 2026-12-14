@@ -1,11 +1,11 @@
 ---
 title: "Baseline assessments"
-description: "Concepts, resources, and practice for baseline assessments."
+description: "Choosing what to study, avoiding wasted effort, and showing progress to yourself over time."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 A baseline assessment is an honest measurement of your current ability across the areas you will be evaluated on. Without one, preparation tends to follow comfort: people revisit what they already know and avoid what they do not. A baseline gives you a starting point, a list of gaps, and a way to see progress.
 
@@ -32,7 +32,7 @@ Choosing what to study, avoiding wasted effort, and showing progress to yourself
 
 ## Learn
 
-- **Primary:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Rate yourself, then check the ratings against timed practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
+- **Start with this:** [Programmer Competency Matrix (Sijin Joseph)](https://sijinjoseph.com/programmer-competency-matrix/) — Rate yourself, then check the ratings against timed practice. <a class="resource-details" href="/start-here/resource-catalog/#competency-matrix" aria-label="Resource details for Programmer Competency Matrix (Sijin Joseph)">Resource details</a>
 - **Complementary:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Compare your work with the expectations at your target level. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Show a dated assessment with ratings by area, evidence behind each rating, and a
 
 ## Related topics
 
-[Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) · [Readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/) · [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
+- [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
+- [Readiness criteria](/start-here/roles-scope-and-strategy/readiness-criteria/)
+- [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

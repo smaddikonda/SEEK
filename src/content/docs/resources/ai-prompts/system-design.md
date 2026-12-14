@@ -45,7 +45,8 @@ Trace a success and failure path through your design and defend the changed-cons
 
 ### Related topics
 
-[Design mocks](/practice-and-job-search/interview-practice-and-calibration/design-mocks/) · [Representative design exercises](/designing-and-operating-systems/high-level-system-design/representative-design-exercises/)
+- [Design mocks](/practice-and-job-search/interview-practice-and-calibration/design-mocks/)
+- [Representative design exercises](/designing-and-operating-systems/high-level-system-design/representative-design-exercises/)
 
 ## Challenge my architecture proposal
 

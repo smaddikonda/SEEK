@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Technical debt describes design or implementation limitations that make later changes more costly or risky. It may arise from deliberate tradeoffs or from learning that reveals an earlier model was inadequate. Manage it through specific evidence of carrying cost, proportionate repayment, and practices that prevent recurring problems.
 
@@ -26,9 +26,8 @@ Treating every disliked implementation as debt obscures which changes actually i
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Short article:** [Martin Fowler: Technical Debt](https://martinfowler.com/bliki/TechnicalDebt.html) — Identify the ongoing cost of a design problem and incremental repayment.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short article:** [Martin Fowler: Technical Debt](https://martinfowler.com/bliki/TechnicalDebt.html) — Identify the ongoing cost of a design problem and incremental repayment.
 - **Short article:** [Martin Fowler: Technical Debt Quadrant](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) — Separate deliberate choices from newly discovered design limitations.
 - **Short article:** [Martin Fowler: Design Stamina Hypothesis](https://martinfowler.com/bliki/DesignStaminaHypothesis.html) — Relate internal quality investment to the future cost of changes.
 - **Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
@@ -49,8 +48,8 @@ Explain a specific debt’s mechanism, consequences, repayment options, and why 
 
 ## Related topics
 
-[Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/) · [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/) · [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
+- [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
+- [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
+- [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

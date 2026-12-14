@@ -1,11 +1,11 @@
 ---
 title: "Cost analysis"
-description: "A field guide to Cost analysis."
+description: "Cost is a design constraint whose tradeoffs include reliability, latency, and engineering effort."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Cost analysis connects an architecture's resource use to workload and business value. It includes compute, storage, requests, transfer, replication, observability, managed-service fees, and operational labor. Unit cost per useful operation is often more informative than the total monthly bill alone.
 
@@ -29,10 +29,8 @@ Cost is a design constraint whose tradeoffs include reliability, latency, and en
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [FinOps Foundation: Making Unit Economics Actionable](https://www.youtube.com/watch?v=jNF3SP95NQo) — A short talk connecting technical unit costs to business decisions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [FinOps Foundation: Making Unit Economics Actionable](https://www.youtube.com/watch?v=jNF3SP95NQo) — A short talk connecting technical unit costs to business decisions.
 - **Video:** [FinOps Foundation: A Developer’s Guide to Unit Economics](https://www.youtube.com/watch?v=uSVvDKYxo_A) — Focus on the developer checklist and cost feedback examples.
 
 - **Focused guide:** [FinOps Foundation: Unit economics](https://www.finops.org/framework/capabilities/unit-economics/) — Define business units, cost per unit, and decision context.
@@ -42,7 +40,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Hands-on guide:** [AWS Pricing Calculator: Getting started](https://docs.aws.amazon.com/pricing-calculator/latest/userguide/getting-started.html) — Build an estimate from workload assumptions; record region, date, and exclusions.
 - **Engineering article:** [AWS Builders’ Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Start with modal behavior, cold caches, and source protection.
 
-- **Primary:** [AWS Well-Architected: Cost Optimization Pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html) — Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. <a class="resource-details" href="/start-here/resource-catalog/#hro-cost-framework" aria-label="Resource details for AWS Well-Architected: Cost Optimization Pillar">Resource details</a>
+- **Resource:** [AWS Well-Architected: Cost Optimization Pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html) — Study cost ownership, resource usage, pricing models, and optimization; use current regional prices for numerical estimates. <a class="resource-details" href="/start-here/resource-catalog/#hro-cost-framework" aria-label="Resource details for AWS Well-Architected: Cost Optimization Pillar">Resource details</a>
 
 ## Practice
 
@@ -56,9 +54,8 @@ Present a cost model with stated inputs, unit costs, sensitivity, operational ef
 
 ## Related topics
 
-[Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/) · [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
+- [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
+- [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/)
+- [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

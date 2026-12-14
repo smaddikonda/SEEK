@@ -1,11 +1,11 @@
 ---
 title: "Schema evolution"
-description: "A field guide to Schema evolution."
+description: "Safe evolution avoids incidents caused by deployment skew, blocked writes, or irreversible data transformations."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Schema evolution changes a data contract while applications, jobs, or readers may run different versions. Database migrations can add fields, alter types, strengthen constraints, or reshape relationships. Compatibility requires considering both stored data and every active producer or consumer.
 
@@ -30,8 +30,7 @@ Safe evolution avoids incidents caused by deployment skew, blocked writes, or ir
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Partitioning and partition evolution](https://www.youtube.com/watch?v=KPI3YsmNzzg) — Video · Trace changed partition specifications and pruning; Tableflow provisioning is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Short original article · Apply expand, migrate, and contract to mixed-version deployments.
+- **Start with this:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Short original article · Apply expand, migrate, and contract to mixed-version deployments.
 - **Explore:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Original article · Read the migration, transition, and automated-test sections.
 - **Explore:** [Confluent: Schema evolution and compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Guide · Compare backward/forward compatibility and mixed-version consumers.
 - **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
@@ -63,9 +62,8 @@ Present a staged migration with measurable gates, bounded load, and an honest ro
 
 ## Related topics
 
-[Constraints](/technical-foundations/databases-and-storage/constraints/) · [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) · [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
+- [Constraints](/technical-foundations/databases-and-storage/constraints/)
+- [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/)
+- [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

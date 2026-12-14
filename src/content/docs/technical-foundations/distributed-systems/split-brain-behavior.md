@@ -1,11 +1,11 @@
 ---
 title: "Split-brain behavior"
-description: "A field guide to Split-brain behavior."
+description: "Incorrect ownership can cause corruption that survives after connectivity is restored."
 sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 Split brain occurs when multiple participants act as authoritative owners for a scope that should have one. Network partitions, stale leases, pauses, or unsafe manual failover can create conflicting writers. Observing one healthy leader from each side does not mean ownership is safe globally.
 
@@ -29,12 +29,10 @@ Incorrect ownership can cause corruption that survives after connectivity is res
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
 - **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
 - **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
-- **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
 - **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
 - **Design tutorial:** [Redis: Distributed Locks](https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/) — Compare single-node and multi-node locking assumptions with the fencing critique.
 - **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
@@ -57,9 +55,8 @@ Show how conflicting writers are prevented at the effect boundary and explain re
 
 ## Related topics
 
-[Leader election](/technical-foundations/distributed-systems/leader-election/) · [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Leader election](/technical-foundations/distributed-systems/leader-election/)
+- [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Input validation"
-description: "A field guide to Input validation."
+description: "Well-defined boundaries prevent malformed, ambiguous, or expensive data from becoming unsafe internal assumptions."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Input validation checks whether data is structurally and semantically acceptable at a boundary. Types, ranges, lengths, formats, relationships, and resource limits are part of the contract. Validation must occur on the server or trusted processor even when a client performs friendly preliminary checks.
 
@@ -29,8 +29,7 @@ Well-defined boundaries prevent malformed, ambiguous, or expensive data from bec
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Top Ten Proactive Controls](https://www.youtube.com/watch?v=9nKn-8cKJFw) — Video · Select validation and safe query/output sections; historical talk, paired with current cheat sheets.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [JSON Schema: Objects](https://json-schema.org/understanding-json-schema/reference/object) — Worked tutorial · Select properties, required fields, additional properties, and unevaluated fields.
+- **Start with this:** [JSON Schema: Objects](https://json-schema.org/understanding-json-schema/reference/object) — Worked tutorial · Select properties, required fields, additional properties, and unevaluated fields.
 - **Explore:** [JSON Schema: Strings](https://json-schema.org/understanding-json-schema/reference/string) — Worked tutorial · Test length, patterns, formats, and validation limitations.
 - **Explore:** [JSON Schema: Numeric types](https://json-schema.org/understanding-json-schema/reference/numeric) — Worked tutorial · Express bounds and distinguish numeric representations.
 - **Explore:** [PortSwigger Academy: Business logic vulnerabilities](https://portswigger.net/web-security/logic-flaws) — Tutorial and labs · Trace trusted workflow assumptions and invalid state transitions. Read the explanation, then try one relevant lab.
@@ -62,9 +61,8 @@ Define and test input rules on the representation and resource boundary that the
 
 ## Related topics
 
-[Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/) · [Server-side request forgery (SSRF)](/designing-and-operating-systems/security-privacy-and-trust/ssrf/) · [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/)
+- [Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/)
+- [Server-side request forgery (SSRF)](/designing-and-operating-systems/security-privacy-and-trust/ssrf/)
+- [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

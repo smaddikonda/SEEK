@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Technical writing turns engineering knowledge into text that supports a reader’s task or decision. It requires a clear purpose, suitable vocabulary, coherent structure, and precise statements about behavior and responsibility. Revise for correctness and usability, and use reader feedback to uncover assumptions that an expert writer may overlook.
 
@@ -26,9 +26,8 @@ Ambiguous text can create implementation errors, repeated questions, and conflic
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Short lesson and exercises:** [Google Technical Writing: Clear sentences](https://developers.google.com/tech-writing/one/clear-sentences) — Use precise verbs and evidence instead of vague claims.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson and exercises:** [Google Technical Writing: Clear sentences](https://developers.google.com/tech-writing/one/clear-sentences) — Use precise verbs and evidence instead of vague claims.
 - **Lesson and exercises:** [Google Technical Writing: Short sentences](https://developers.google.com/tech-writing/one/short-sentences) — Remove unnecessary words and separate independent ideas.
 - **Short lesson and exercises:** [Google Technical Writing: Paragraphs](https://developers.google.com/tech-writing/one/paragraphs) — Lead with the point and keep each paragraph focused.
 - **Lesson and exercises:** [Google Technical Writing: Active voice vs. passive voice](https://developers.google.com/tech-writing/one/active-voice) — Make the actor, action, and responsibility explicit.
@@ -49,8 +48,8 @@ Produce a short document a target reader can use correctly without requiring the
 
 ## Related topics
 
-[Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/) · [Design proposals and decision records](/technical-leadership/project-deep-dives-and-articulation/design-proposals-and-decision-records/) · [Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/)
+- [Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/)
+- [Design proposals and decision records](/technical-leadership/project-deep-dives-and-articulation/design-proposals-and-decision-records/)
+- [Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Testing tools"
-description: "Concepts, resources, and practice for testing tools."
+description: "Getting fast feedback and producing clear evidence that code meets its contract."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Testing tools execute checks, report failures, and help arrange reproducible inputs. Assertions, fixtures, parameterized cases, test doubles, and runners support different tasks. A passing suite establishes only the behavior it actually observes.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Hands-on tutorial:** [pytest: Get Started](https://docs.pytest.org/en/stable/getting-started.html) — Run assertions, fixtures, and a first local suite; Python required.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on tutorial:** [pytest: Get Started](https://docs.pytest.org/en/stable/getting-started.html) — Run assertions, fixtures, and a first local suite; Python required.
 - **Hands-on guide:** [pytest: How to Use Fixtures](https://docs.pytest.org/en/stable/how-to/fixtures.html) — Study setup, teardown, scope, and safe fixture composition.
 - **Hands-on guide:** [pytest: Parametrizing Fixtures and Test Functions](https://docs.pytest.org/en/stable/how-to/parametrize.html) — Turn boundary and input partitions into clear parameterized cases.
 - **Hands-on guide:** [Vitest: Mocking](https://vitest.dev/guide/mocking) — Choose small test doubles and reset mock state; JavaScript/TypeScript examples.
@@ -56,9 +55,8 @@ Run tests independently and explain what they verify, what they isolate, and wha
 
 ## Related topics
 
-[Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/) · [Error handling](/technical-foundations/programming-language-fluency/error-handling/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

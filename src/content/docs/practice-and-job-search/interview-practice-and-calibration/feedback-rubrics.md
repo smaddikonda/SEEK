@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 A feedback rubric maps observable interview behavior to explicit criteria; calibration compares independent judgments against the same evidence.
 
@@ -26,9 +26,8 @@ A single overall impression hides whether the gap was reasoning, execution, comm
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, reasoning, implementation, and testing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, reasoning, implementation, and testing.
 - **Guide:** [Tech Interview Handbook: Behavioral interview rubrics](https://www.techinterviewhandbook.org/behavioral-interview-rubrics/) — Compare evidence of ownership, collaboration, and learning.
 - **Guide:** [Tech Interview Handbook: Interviewer cheatsheet](https://www.techinterviewhandbook.org/interviewer-cheatsheet/) — Standardize hints, timing notes, and follow-ups.
 - **Article and diagram:** [Lara Hogan: Feedback equation](https://larahogan.me/blog/feedback-equation/) — Turn observed behavior into impact and a request.
@@ -49,8 +48,8 @@ Produce a dimension-by-dimension assessment supported by evidence and a schedule
 
 ## Related topics
 
-[Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/) · [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/) · [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
+- [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
+- [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/)
+- [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

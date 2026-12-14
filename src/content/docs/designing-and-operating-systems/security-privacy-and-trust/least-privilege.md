@@ -1,11 +1,11 @@
 ---
 title: "Least privilege"
-description: "A field guide to Least privilege."
+description: "Reducing effective authority limits the damage of mistakes, compromised identities, and confused deputies."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Least privilege grants an actor only the authority required for a specific task and limits its duration and scope. It applies to users, services, pipelines, operators, and temporary support access. Small permissions are ineffective if an actor can assume a broader role or modify the policy that constrains it.
 
@@ -29,8 +29,7 @@ Reducing effective authority limits the damage of mistakes, compromised identiti
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Empowering developers to implement least-privilege IAM permissions](https://www.youtube.com/watch?v=y2eB2EZSoGs) — Video · Select Access Analyzer and permission-review examples; conference deep dive is optional.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS IAM: Policy evaluation logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html) — Illustrated guide · Trace allows, explicit denies, and multiple policy types.
+- **Start with this:** [AWS IAM: Policy evaluation logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html) — Illustrated guide · Trace allows, explicit denies, and multiple policy types.
 - **Explore:** [AWS IAM: Roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html) — Concept guide · Separate role trust from resource permissions.
 - **Explore:** [AWS IAM: Access Analyzer policy validation](https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-policy-validation.html) — Practical tutorial · Validate policies and understand the checks' limits.
 - **Explore:** [AWS IAM: Temporary security credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html) — Concept guide · Trace lifetime, delegation, and session scope.
@@ -63,9 +62,8 @@ Show effective allowed and denied operations across the full trust chain and exp
 
 ## Related topics
 
-[Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

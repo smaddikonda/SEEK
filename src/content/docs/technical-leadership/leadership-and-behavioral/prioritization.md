@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Prioritization allocates limited attention and capacity across competing outcomes. It considers expected benefit, risk, dependencies, uncertainty, and opportunity cost. A useful ranking makes exclusions explicit and changes when evidence or constraints change; numerical scoring can support judgment but cannot replace it.
 
@@ -26,9 +26,8 @@ Unbounded commitments dilute effort and conceal the cost of saying yes.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Article:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Select work where your contribution changes the outcome.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Select work where your contribution changes the outcome.
 - **Article:** [Lara Hogan: When to delegate, when to say no](https://larahogan.me/blog/when-to-delegate-when-to-say-no/) — Separate urgency, importance, and work others can own.
 - **Workshop:** [Atlassian: Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) — Negotiate which constraints can move and which must hold.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
@@ -49,8 +48,6 @@ Defend a ranked plan, its exclusions, and the evidence that would change the ord
 
 ## Related topics
 
-[Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
+- [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

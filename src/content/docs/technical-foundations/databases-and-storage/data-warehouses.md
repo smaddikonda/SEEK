@@ -1,11 +1,11 @@
 ---
 title: "Data warehouses"
-description: "A field guide to Data warehouses."
+description: "Warehouses support shared analytics only when data contracts, resource isolation, and metric semantics are clear."
 sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 A data warehouse organizes integrated data for analytical queries and reporting. It commonly combines ingestion, durable storage, compute, modeling, security, and workload management. Curated definitions for entities and metrics help different teams ask consistent questions across source systems.
 
@@ -30,8 +30,7 @@ Warehouses support shared analytics only when data contracts, resource isolation
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Distributed OLAP Database Systems](https://www.youtube.com/watch?v=L6E75IyBgpk) — University video · Select distributed scans, shuffles, and analytical execution. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Microsoft: Dimensional modeling in a data warehouse](https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-overview) — Concept guide · Trace facts, dimensions, history, and warehouse design decisions.
+- **Start with this:** [Microsoft: Dimensional modeling in a data warehouse](https://learn.microsoft.com/en-us/fabric/data-warehouse/dimensional-modeling-overview) — Concept guide · Trace facts, dimensions, history, and warehouse design decisions.
 - **Explore:** [Kimball Group: Grain](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/) — Short original explanation · Declare what one fact row represents before choosing measures.
 - **Explore:** [dbt: Snapshots](https://docs.getdbt.com/docs/build/snapshots) — Tutorial · Trace historical versions and slowly changing dimensions.
 - **Explore:** [Microsoft: Extract, transform, and load](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl) — Concept guide · Compare ETL and ELT placement, processing, and source impact.
@@ -62,9 +61,8 @@ Describe an analytical platform that produces consistent metrics and can recover
 
 ## Related topics
 
-[Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/) · [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
+- [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

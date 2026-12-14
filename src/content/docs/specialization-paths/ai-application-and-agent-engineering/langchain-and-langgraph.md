@@ -5,7 +5,7 @@ sidebar:
   order: 39
 ---
 
-## Definition
+## What it is
 
 LangChain supplies higher-level agent building blocks and integrations. LangGraph supplies stateful orchestration primitives such as graph transitions, checkpoints, and interrupts. Their relationship and APIs depend on the installed versions.
 
@@ -26,9 +26,8 @@ Framework selection should match control-flow and recovery needs rather than a l
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [LangChain: Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart) — Build an agent with one model and one tool.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [LangChain: Quickstart](https://docs.langchain.com/oss/python/langchain/quickstart) — Build an agent with one model and one tool.
 - **Worked guide:** [LangChain: Agents](https://docs.langchain.com/oss/python/langchain/agents) — Read tool execution, model selection, and middleware.
 - **Worked guide:** [LangGraph: Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api) — Read state, nodes, edges, and reducers.
 - **Worked guide:** [LangGraph: Persistence](https://docs.langchain.com/oss/python/langgraph/persistence) — Trace checkpoints, threads, and replay.
@@ -49,8 +48,8 @@ Explain the abstraction boundary and demonstrate a version-pinned workflow with 
 
 ## Related topics
 
-[Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

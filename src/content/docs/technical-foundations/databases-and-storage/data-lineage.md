@@ -1,11 +1,11 @@
 ---
 title: "Data lineage, provenance, and discoverability"
-description: "A field guide to Data lineage, provenance, and discoverability."
+description: "Reliable lineage supports incident impact analysis, metric explanations, schema changes, and deletion planning."
 sidebar:
   order: 39
 ---
 
-## Definition
+## What it is
 
 Lineage records how datasets and fields depend on sources and transformations. Provenance adds evidence about how a particular result was produced, including input versions, parameters, code, and execution. Discoverability helps people find a dataset and understand its purpose, owner, and limitations.
 
@@ -30,8 +30,7 @@ Reliable lineage supports incident impact analysis, metric explanations, schema 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [OpenLineage: About](https://openlineage.io/docs/) — Concept guide · Start with run/job/dataset events and linked examples.
+- **Start with this:** [OpenLineage: About](https://openlineage.io/docs/) — Concept guide · Start with run/job/dataset events and linked examples.
 - **Explore:** [OpenLineage: Facets](https://openlineage.io/docs/spec/facets/) — Focused guide · Select schema, ownership, quality, and version metadata.
 - **Explore:** [DataHub: Lineage](https://docs.datahub.com/docs/features/feature-guides/lineage/) — Practical guide · Explore upstream/downstream impact and column-level lineage.
 - **Explore:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
@@ -64,9 +63,8 @@ Explain where a result came from and identify affected consumers of a change wit
 
 ## Related topics
 
-[Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
+- [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

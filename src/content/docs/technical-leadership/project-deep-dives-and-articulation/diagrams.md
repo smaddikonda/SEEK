@@ -5,7 +5,7 @@ sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 A technical diagram represents the relationships, boundaries, sequence, or state needed to understand a question. Choose a view that matches the purpose, maintain a consistent abstraction level, and label relationships clearly. A useful diagram can be explained, checked against reality, and maintained as the system changes.
 
@@ -26,9 +26,8 @@ Unlabeled boxes and mixed levels of detail can create a false shared understandi
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Illustrated guide:** [Simon Brown: System context diagram](https://c4model.com/diagrams/system-context) — Show users, system scope, and external dependencies before internals.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Simon Brown: System context diagram](https://c4model.com/diagrams/system-context) — Show users, system scope, and external dependencies before internals.
 - **Illustrated guide:** [Simon Brown: Container diagram](https://c4model.com/diagrams/container) — Show application and data-store responsibilities at a consistent level.
 - **Illustrated guide:** [Simon Brown: Dynamic diagram](https://c4model.com/diagrams/dynamic) — Trace one runtime collaboration through a concrete use case.
 - **Practical guide:** [Simon Brown: Diagram notation](https://c4model.com/diagrams/notation) — Label elements, relationships, scope, and a usable legend.
@@ -49,8 +48,8 @@ Produce a diagram a new reader can interpret correctly and use to answer the int
 
 ## Related topics
 
-[Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/) · [Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/) · [Technical writing](/technical-leadership/project-deep-dives-and-articulation/technical-writing/)
+- [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/)
+- [Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/)
+- [Technical writing](/technical-leadership/project-deep-dives-and-articulation/technical-writing/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

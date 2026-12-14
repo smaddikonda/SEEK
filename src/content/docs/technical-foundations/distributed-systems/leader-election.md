@@ -1,11 +1,11 @@
 ---
 title: "Leader election"
-description: "A field guide to Leader election."
+description: "One active-looking coordinator is not enough to prevent stale owners from corrupting shared state."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Leader election selects a participant to coordinate work within a defined scope and epoch. A safe design also prevents a former leader from continuing to mutate protected resources. A process that pauses or loses network access may resume believing its lease remains valid.
 
@@ -29,12 +29,10 @@ One active-looking coordinator is not enough to prevent stale owners from corrup
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
 - **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
 - **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
-- **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
 - **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
 - **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
 - **Implementation tutorial:** [Jon Gjengset: Students' Guide to Raft](https://thesquareplanet.com/blog/students-guide-to-raft/) — Read recurring election, replication, and persistence mistakes after the animation.
@@ -53,9 +51,8 @@ Demonstrate prevention of stale-leader writes rather than relying only on the el
 
 ## Related topics
 
-[Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/) · [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/) · [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
+- [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/)
+- [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/)
+- [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

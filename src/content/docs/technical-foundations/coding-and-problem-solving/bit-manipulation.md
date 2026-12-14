@@ -1,11 +1,11 @@
 ---
 title: "Bit manipulation"
-description: "Concepts, resources, and practice for bit manipulation."
+description: "It appears in problems about counting, uniqueness, subsets, and low-level encodings, and it shows a precise understanding of data representation."
 sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Bit manipulation uses operators on the individual bits of integers: AND, OR, XOR, NOT, and left and right shifts. These operations take constant time and use little memory, which makes them useful for compact state, fast arithmetic, and tricks that avoid extra data structures.
 
@@ -36,8 +36,8 @@ It appears in problems about counting, uniqueness, subsets, and low-level encodi
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Bit manipulation — cp-algorithms](https://cp-algorithms.com/algebra/bit-manipulation.html) — Study bit operations, common tricks, and their uses. <a class="resource-details" href="/start-here/resource-catalog/#cp-bit-manipulation" aria-label="Resource details for Bit manipulation — cp-algorithms">Resource details</a>
 - **Video · NeetCode:** [Single Number](https://www.youtube.com/watch?v=qMPX1AOa83k) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Number of 1 Bits](https://www.youtube.com/watch?v=5Km3utixwZs) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Stanford: Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html) — Use only counting bits, power-of-two tests, and clearing the lowest set bit; check width assumptions.
@@ -45,7 +45,6 @@ Choose a route through these resources; this is a menu, not a requirement to com
 - **Read · tutorial:** [MDN: Bitwise AND](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_AND) — Compare JavaScript 32-bit number operations with BigInt behavior.
 - **Worked tutorial · NeetCode:** [Reverse Bits](https://neetcode.io/solutions/reverse-bits) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Sum of Two Integers](https://neetcode.io/solutions/sum-of-two-integers) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Bit manipulation — cp-algorithms](https://cp-algorithms.com/algebra/bit-manipulation.html) — Study bit operations, common tricks, and their uses. <a class="resource-details" href="/start-here/resource-catalog/#cp-bit-manipulation" aria-label="Resource details for Bit manipulation — cp-algorithms">Resource details</a>
 
 ## Practice
 
@@ -89,9 +88,8 @@ Use bitwise identities to solve a new problem in constant extra space, and state
 
 ## Related topics
 
-[Hashing](/technical-foundations/coding-and-problem-solving/hashing/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) · [Tries](/technical-foundations/coding-and-problem-solving/tries/)
+- [Hashing](/technical-foundations/coding-and-problem-solving/hashing/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Tries](/technical-foundations/coding-and-problem-solving/tries/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

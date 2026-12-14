@@ -1,11 +1,11 @@
 ---
 title: "Interpreting job descriptions"
-description: "Concepts, resources, and practice for interpreting job descriptions."
+description: "Deciding which roles to apply for, tailoring your résumé, and preparing for the interviews a role will use."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 A job description is a mix of required skills, wishes, and standard text. Read it for signals. The level, the scope of the problems, the reporting line, the size of the team, and the verbs it uses (build, own, lead, define, influence) tell you what the work really involves. “Own”, “define”, and “influence across teams” suggest wider scope than “implement” and “contribute”.
 
@@ -32,7 +32,7 @@ Deciding which roles to apply for, tailoring your résumé, and preparing for th
 
 ## Learn
 
-- **Primary:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Use a level’s expectations to decode similar wording in a posting. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
+- **Start with this:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Use a level’s expectations to decode similar wording in a posting. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
 - **Complementary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Match a Staff-level posting to the archetype it describes. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Take an unfamiliar posting and, in a few minutes, state its likely level, its co
 
 ## Related topics
 
-[Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/) · [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/) · [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
+- [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/)
+- [Interview formats](/start-here/roles-scope-and-strategy/interview-formats/)
+- [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

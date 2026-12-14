@@ -5,7 +5,7 @@ sidebar:
   order: 46
 ---
 
-## Definition
+## What it is
 
 Agent skills package reusable instructions, references, and scripts that an agent loads for a task. Skills provide procedural knowledge; execution permissions and sandbox boundaries determine what their scripts can actually do.
 
@@ -26,9 +26,8 @@ Loading a useful-looking skill must not silently grant access to private data or
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [Agent Skills: Overview](https://agentskills.io/what-are-skills) — Compare procedural knowledge with tools and subagents.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Agent Skills: Overview](https://agentskills.io/what-are-skills) — Compare procedural knowledge with tools and subagents.
 - **Worked guide:** [Agent Skills: Format](https://agentskills.io/specification) — Read metadata, instructions, scripts, and progressive disclosure.
 - **Worked guide:** [Agent Skills: Integration](https://agentskills.io/integrate-skills) — Read discovery, activation, and execution responsibilities.
 - **Article:** [Anthropic: Equipping agents with skills](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills) — Read reusable expertise and incremental context loading.
@@ -49,8 +48,8 @@ Show useful skill activation with versioned artifacts and constrained execution,
 
 ## Related topics
 
-[Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/)
+- [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

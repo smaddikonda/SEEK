@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Cross-team dependencies arise when one team needs another team’s capability, decision, capacity, or service to achieve an outcome. Managing them includes clarifying interfaces, ownership, timing, failure behavior, and escalation. Persistent coordination friction can signal a need to change the design or team boundary.
 
@@ -26,9 +26,8 @@ An individually reasonable plan can fail when its required work is missing from 
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Workshop:** [Atlassian: Dependency mapping](https://www.atlassian.com/team-playbook/plays/dependency-mapping) — Map dependencies, risks, owners, and a plan to resolve bottlenecks.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Dependency mapping](https://www.atlassian.com/team-playbook/plays/dependency-mapping) — Map dependencies, risks, owners, and a plan to resolve bottlenecks.
 - **Open-source worksheet:** [Team Topologies: Team API template](https://github.com/TeamTopologies/Team-API-template) — Describe team responsibilities, interfaces, service expectations, and interaction modes.
 - **Illustrated guide:** [Team Topologies: Key Concepts](https://teamtopologies.com/key-concepts) — Focus on cognitive load, team types, and interaction modes.
 - **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
@@ -49,8 +48,8 @@ Produce a dependency map with acknowledged commitments, interface expectations, 
 
 ## Related topics
 
-[Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/) · [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/) · [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
+- [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
+- [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/)
+- [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

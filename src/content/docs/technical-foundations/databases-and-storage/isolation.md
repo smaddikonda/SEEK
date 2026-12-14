@@ -1,11 +1,11 @@
 ---
 title: "Isolation"
-description: "A field guide to Isolation."
+description: "Concurrency bugs can pass sequential tests while violating inventory, quota, or financial rules in production."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Isolation defines which effects concurrent transactions may observe and which interleavings are allowed. Names such as Read Committed, Repeatable Read, and Serializable describe guarantees whose details vary between engines. Serializable aims to make committed execution equivalent to some serial order; applications may still need to retry aborted transactions.
 
@@ -30,8 +30,7 @@ Concurrency bugs can pass sequential tests while violating inventory, quota, or 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Concurrency Control Theory](https://www.youtube.com/watch?v=4y656idl8ZU) — University video · Select anomalies, schedules, and serializability. Full lecture is optional.
@@ -41,14 +40,14 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
+- **Guide:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
 - **Explore:** [PostgreSQL: Explicit locking](https://www.postgresql.org/docs/current/explicit-locking.html) — Guide · Focus on row locks, deadlocks, and SELECT FOR UPDATE.
 - **Explore:** [PostgreSQL: Transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Short tutorial · Try BEGIN, COMMIT, ROLLBACK, and savepoints.
 - **Explore:** [PostgreSQL: Multiversion concurrency control](https://www.postgresql.org/docs/current/mvcc-intro.html) — Short guide · Start with snapshot visibility before studying implementation details.
 
 ### Further reading and reference
 
-- **Reference:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Compare actual isolation guarantees and reproduce anomalies with two sessions; other databases can interpret level names differently. <a class="resource-details" href="/start-here/resource-catalog/#db-isolation-doc" aria-label="Resource details for PostgreSQL: Transaction Isolation">Resource details</a>
+- **Start with this · Reference:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Compare actual isolation guarantees and reproduce anomalies with two sessions; other databases can interpret level names differently. <a class="resource-details" href="/start-here/resource-catalog/#db-isolation-doc" aria-label="Resource details for PostgreSQL: Transaction Isolation">Resource details</a>
 
 ## Practice
 
@@ -62,9 +61,8 @@ Choose an isolation policy from an explicit invariant and demonstrate the anomal
 
 ## Related topics
 
-[Transactions](/technical-foundations/databases-and-storage/transactions/) · [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) · [Constraints](/technical-foundations/databases-and-storage/constraints/)
+- [Transactions](/technical-foundations/databases-and-storage/transactions/)
+- [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/)
+- [Constraints](/technical-foundations/databases-and-storage/constraints/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

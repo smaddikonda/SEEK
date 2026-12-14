@@ -1,11 +1,11 @@
 ---
 title: "Time-series storage"
-description: "A field guide to Time-series storage."
+description: "Telemetry and event platforms need predictable ingestion costs and correct time-based analysis."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Time-series storage organizes measurements or events around time and associated dimensions. Typical workloads ingest continuously and query recent windows, aggregates, or trends. Event time describes when something happened; ingest time describes when the platform received it.
 
@@ -30,8 +30,7 @@ Telemetry and event platforms need predictable ingestion costs and correct time-
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Event time and watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Video · Trace late events and watermark progress; pause at the timeline examples.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Prometheus: Storage](https://prometheus.io/docs/prometheus/latest/storage/) — Concept guide · Study local time-series blocks, retention, and disk planning.
+- **Start with this:** [Prometheus: Storage](https://prometheus.io/docs/prometheus/latest/storage/) — Concept guide · Study local time-series blocks, retention, and disk planning.
 - **Explore:** [Prometheus: Metric types](https://prometheus.io/docs/concepts/metric_types/) — Short tutorial · Distinguish counters, gauges, histograms, and summaries.
 - **Explore:** [Prometheus: Instrumentation best practices](https://prometheus.io/docs/practices/instrumentation/) — Practical guide · Focus on label cardinality and measurement semantics.
 - **Explore:** [Prometheus: Query functions](https://prometheus.io/docs/prometheus/latest/querying/functions/) — Worked reference · Select rate, increase, resets, and aggregation examples.
@@ -62,9 +61,8 @@ Choose a time-series layout and retention policy while defending late-data, card
 
 ## Related topics
 
-[Retention](/technical-foundations/databases-and-storage/retention/) · [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/) · [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/)
+- [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

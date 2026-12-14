@@ -1,11 +1,11 @@
 ---
 title: "APIs"
-description: "A field guide to APIs."
+description: "API decisions shape correctness, coupling, abuse resistance, and the ability to evolve services."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 An API is a contract between independently changing callers and implementations. It defines operations, representations, errors, identity, authorization, and compatibility. In high-level design, the contract should make business semantics and failure behavior understandable without requiring callers to know internal storage or deployment details.
 
@@ -29,9 +29,8 @@ API decisions shape correctness, coupling, abuse resistance, and the ability to 
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Microsoft: Web API design best practices](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design) — Study semantics, resources, errors, pagination, versioning, and long-running work; distinguish HTTP conventions from business invariants. <a class="resource-details" href="/start-here/resource-catalog/#hro-api-design" aria-label="Resource details for Microsoft: Web API design best practices">Resource details</a>
 - **Video:** [ByteByteGo: Good APIs Vs Bad APIs](https://www.youtube.com/watch?v=_gQaygjm_hg) — A short visual introduction to contract design choices.
 - **Video:** [ByteByteGo: APIs Explained in 6 Minutes](https://www.youtube.com/watch?v=hltLrjabkiY) — Review operations, callers, and API interaction styles.
 
@@ -42,7 +41,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Pattern tutorial:** [Microsoft: Asynchronous Request-Reply](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply) — Follow acceptance, polling, status, and completion semantics.
 - **Short guide:** [OWASP: Broken Object Level Authorization](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) — Trace object identity and per-request authorization checks.
 
-- **Primary:** [Microsoft: Web API design best practices](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design) — Study semantics, resources, errors, pagination, versioning, and long-running work; distinguish HTTP conventions from business invariants. <a class="resource-details" href="/start-here/resource-catalog/#hro-api-design" aria-label="Resource details for Microsoft: Web API design best practices">Resource details</a>
 
 ## Practice
 
@@ -56,9 +54,8 @@ Defend an API contract that handles authorization, concurrency, retries, partial
 
 ## Related topics
 
-[Data models](/designing-and-operating-systems/high-level-system-design/data-models/) · [Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/) · [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/)
+- [Data models](/designing-and-operating-systems/high-level-system-design/data-models/)
+- [Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/)
+- [Migration planning](/designing-and-operating-systems/high-level-system-design/migration-planning/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

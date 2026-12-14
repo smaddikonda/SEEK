@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 An elevator pitch is a short introduction to a person, project, or idea that makes its relevance clear to a particular listener. It establishes the problem, the useful change, and why the listener might care, leaving implementation detail for follow-up. Brevity should preserve accuracy and make the next step easy.
 
@@ -26,9 +26,8 @@ A concise opening helps people decide which part of your work they need to under
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **University guide:** [MIT EECS Communication Lab: Elevator Pitch](https://mitcommlab.mit.edu/eecs/commkit/elevator-pitch/) — Connect the problem, audience, approach, and value in plain language.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University guide:** [MIT EECS Communication Lab: Elevator Pitch](https://mitcommlab.mit.edu/eecs/commkit/elevator-pitch/) — Connect the problem, audience, approach, and value in plain language.
 - **University guide:** [MIT CAPD: Develop your elevator pitch](https://capd.mit.edu/resources/develop-your-elevator-pitch/) — Build and rehearse a concise introduction for a specific listener.
 - **Short lesson and exercises:** [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) — Identify what readers need and what they already understand.
 - **Short lesson and exercises:** [Google Technical Writing: Documents](https://developers.google.com/tech-writing/one/documents) — State scope and organize material around the reader’s needs.
@@ -49,8 +48,8 @@ Deliver a short pitch whose listener can restate the problem, value, and useful 
 
 ## Related topics
 
-[Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/) · [Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/) · [Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/)
+- [Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/)
+- [Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/)
+- [Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

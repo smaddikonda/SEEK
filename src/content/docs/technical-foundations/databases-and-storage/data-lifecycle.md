@@ -1,11 +1,11 @@
 ---
 title: "Data lifecycle"
-description: "A field guide to Data lifecycle."
+description: "End-to-end ownership prevents stale copies, ungoverned exports, and lifecycle automation that breaks recovery."
 sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 The data lifecycle follows information from collection through validation, use, transformation, archival, and deletion. It joins technical storage states with ownership and purpose. One source record can create many copies whose security and deletion requirements survive the transformation.
 
@@ -30,16 +30,15 @@ End-to-end ownership prevents stale copies, ungoverned exports, and lifecycle au
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
-- [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
+- **Start with this · Video:** [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
 - [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
 
 ### Read and practice
 
-- **Start here:** [Kimball Group: ETL architecture's 34 subsystems](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/etl-architecture-34-subsystems/) — Original architecture guide · Select extraction, cleansing, conforming, and delivery responsibilities.
+- **Guide:** [Kimball Group: ETL architecture's 34 subsystems](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/etl-architecture-34-subsystems/) — Original architecture guide · Select extraction, cleansing, conforming, and delivery responsibilities.
 - **Explore:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
 - **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
 - **Explore:** [OpenLineage: Object model](https://openlineage.io/docs/spec/object-model/) — Illustrated guide · Trace identifiers, facets, runs, and input/output datasets.
@@ -64,9 +63,8 @@ Describe a dataset from creation to disposal, including failures, derived copies
 
 ## Related topics
 
-[Retention](/technical-foundations/databases-and-storage/retention/) · [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)
+- [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

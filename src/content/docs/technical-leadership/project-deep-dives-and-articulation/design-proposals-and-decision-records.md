@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A design proposal explains a problem, constraints, options, and a recommended implementation for discussion before commitment. A decision record captures a significant accepted choice and its rationale for future readers. Keep proposed and current behavior distinct, and preserve the history when later evidence supersedes a choice.
 
@@ -26,9 +26,8 @@ Reviewers need the reasoning and unresolved questions, while future maintainers 
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Article:** [Malte Ubl: Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) — Read context, goals, alternatives, and the review discussion.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Malte Ubl: Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) — Read context, goals, alternatives, and the review discussion.
 - **Article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use the short context, decision, status, and consequences format.
 - **Open-source template:** [MADR: Architectural Decision Record template](https://github.com/adr/madr/blob/develop/template/adr-template.md) — Practice recording options, decision drivers, and positive and negative consequences.
 - **Selected article:** [Andrew Harmel-Law: Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html) — Read the advice process and supporting decision-record mechanisms.
@@ -49,8 +48,8 @@ Write a proposal someone can evaluate and a record that explains the choice and 
 
 ## Related topics
 
-[Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/) · [Technical writing](/technical-leadership/project-deep-dives-and-articulation/technical-writing/) · [Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/)
+- [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
+- [Technical writing](/technical-leadership/project-deep-dives-and-articulation/technical-writing/)
+- [Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

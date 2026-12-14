@@ -5,7 +5,7 @@ sidebar:
   order: 32
 ---
 
-## Definition
+## What it is
 
 Multi-agent coordination divides work among specialized agents with explicit delegation, state ownership, result contracts, and stopping rules. Adding agents introduces communication and failure costs and should be compared with a single-agent or deterministic baseline.
 
@@ -26,9 +26,8 @@ Parallel agents can duplicate work, lose context, or amplify correlated mistakes
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [LangChain: Multi-agent patterns](https://docs.langchain.com/oss/python/langchain/multi-agent) — Compare subagents, handoffs, and routing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [LangChain: Multi-agent patterns](https://docs.langchain.com/oss/python/langchain/multi-agent) — Compare subagents, handoffs, and routing.
 - **Worked guide:** [Strands: Multi-agent patterns](https://strandsagents.com/docs/user-guide/sdk/multi-agent/multi-agent-patterns/) — Compare workflow, graph, swarm, and agents-as-tools patterns.
 - **Engineering case study:** [Anthropic: Multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) — Read delegation, evaluation, and coordination costs.
 - **Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
@@ -49,8 +48,8 @@ Justify the topology using measured task improvement while showing bounded deleg
 
 ## Related topics
 
-[Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

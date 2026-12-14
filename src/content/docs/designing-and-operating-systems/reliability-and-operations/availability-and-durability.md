@@ -1,11 +1,11 @@
 ---
 title: "Availability and durability"
-description: "A field guide to Availability and durability."
+description: "Separating useful service from preserved data prevents misleading redundancy and recovery claims."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Availability describes whether a service can provide its specified useful behavior when needed. Durability describes whether accepted data remains recoverable under a stated failure model and horizon. A service can be reachable while returning incorrect or stale results, and it can be unavailable while its data remains intact.
 
@@ -29,9 +29,8 @@ Separating useful service from preserved data prevents misleading redundancy and
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
 - **Practitioner article:** [AWS Builders’ Library: Static stability using Availability Zones](https://aws.amazon.com/builders-library/static-stability-using-availability-zones/) — Reserve capacity before a failure occurs.
 - **Open book chapter:** [Google SRE: Data Integrity: What You Read Is What You Wrote](https://sre.google/sre-book/data-integrity/) — Consistency checks and recovery evidence.
 - **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
@@ -53,9 +52,9 @@ Defend availability and durability separately with operation scope, failure assu
 
 ## Related topics
 
-[Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) · [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/) · [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) · [Replication guarantees](/technical-foundations/distributed-systems/replication/)
+- [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/)
+- [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/)
+- [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
+- [Replication guarantees](/technical-foundations/distributed-systems/replication/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

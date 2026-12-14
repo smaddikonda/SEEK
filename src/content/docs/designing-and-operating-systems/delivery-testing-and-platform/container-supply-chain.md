@@ -1,11 +1,11 @@
 ---
 title: "Rootless execution and container supply-chain controls"
-description: "A field guide to Rootless execution and container supply-chain controls."
+description: "A secure image and a constrained runtime are complementary parts of the trust boundary."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Container security combines artifact trust with runtime authority. Rootless runtime operation and running an application as a non-root user are distinct controls. Neither removes the shared-kernel threat model or compensates for broad mounts, network access, or exposed credentials.
 
@@ -29,9 +29,8 @@ A secure image and a constrained runtime are complementary parts of the trust bo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: Docker security](https://docs.docker.com/engine/security/) — Shared kernel, daemon authority, and capabilities.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: Docker security](https://docs.docker.com/engine/security/) — Shared kernel, daemon authority, and capabilities.
 - **Guide:** [Docker: Rootless mode](https://docs.docker.com/engine/security/rootless/) — Differentiate runtime authority from application UID.
 - **Guide:** [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — Secret mounts rather than ARG or copied secret files.
 - **Guide:** [Docker: Docker Scout quickstart](https://docs.docker.com/scout/quickstart/) — Inspect vulnerability evidence and remediation workflow.
@@ -55,9 +54,8 @@ Defend both artifact trust and effective runtime authority with verified control
 
 ## Related topics
 
-[Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/) · [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) · [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
+- [Namespaces, cgroups, and the shared kernel](/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/)
+- [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/)
+- [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

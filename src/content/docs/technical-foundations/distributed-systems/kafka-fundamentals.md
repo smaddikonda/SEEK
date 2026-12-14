@@ -1,11 +1,11 @@
 ---
 title: "Kafka brokers, topics, records, and partitions"
-description: "A field guide to Kafka brokers, topics, records, and partitions."
+description: "Kafka's unit of ordering, storage, parallelism, and recovery is the partition rather than the topic as a whole."
 sidebar:
   order: 23
 ---
 
-## Definition
+## What it is
 
 Apache Kafka is an event-streaming platform that stores records in partitioned logs. Topics group related streams; partitions provide ordered append positions called offsets. Brokers store and serve partition replicas, while producers choose partitions and consumers read records.
 
@@ -29,12 +29,10 @@ Kafka's unit of ordering, storage, parallelism, and recovery is the partition ra
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Confluent: Kafka introduction](https://docs.confluent.io/kafka/introduction.html) — Read events, topics, partitions, keys, and the producer/consumer model.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Illustrated guide:** [Confluent: Kafka introduction](https://docs.confluent.io/kafka/introduction.html) — Read events, topics, partitions, keys, and the producer/consumer model.
 - **Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
 - **Short video lesson and transcript:** [Confluent Kafka 101: Producers](https://developer.confluent.io/courses/apache-kafka/producers/) — Follow record creation, keys, batching, acknowledgements, and producer settings.
 - **Short video lesson and transcript:** [Confluent Kafka 101: Consumers](https://developer.confluent.io/courses/apache-kafka/consumers/) — Read positions, polling, groups, and recovery from the last committed offset.
@@ -58,9 +56,8 @@ Trace one record from producer through partition storage to consumption and stat
 
 ## Related topics
 
-[Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/)
+- [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/)
+- [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
+- [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

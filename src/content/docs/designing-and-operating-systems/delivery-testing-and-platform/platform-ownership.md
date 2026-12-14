@@ -1,11 +1,11 @@
 ---
 title: "Ownership boundaries and support responsibilities"
-description: "A field guide to Ownership boundaries and support responsibilities."
+description: "Shared infrastructure is reliable only when authority and operating responsibility are unambiguous."
 sidebar:
   order: 37
 ---
 
-## Definition
+## What it is
 
 Platform ownership defines who operates shared capabilities and what consuming teams remain responsible for. Service objectives, support expectations, access, incidents, capacity, security, data, upgrades, and retirement all need an accountable boundary. A paved path does not transfer every application responsibility to the platform team.
 
@@ -29,9 +29,8 @@ Shared infrastructure is reliable only when authority and operating responsibili
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
 - **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
 - **Open book chapter:** [Google SRE: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Identify recurring work and choose safe automation.
 - **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
@@ -54,9 +53,9 @@ Show who can detect, change, contain, recover, and retire each capability and ho
 
 ## Related topics
 
-[Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) · [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
+- [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/)
+- [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/)
+- [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/)
+- [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

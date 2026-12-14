@@ -1,11 +1,11 @@
 ---
 title: "Utilization and saturation"
-description: "A field guide to Utilization and saturation."
+description: "Resource evidence explains why more load produces waiting even when aggregate dashboards appear normal."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Utilization measures how busy a resource is over an interval; saturation describes demand waiting or unable to be served. Errors provide another signal about resource health. The USE method examines utilization, saturation, and errors for each relevant resource rather than assuming CPU is always the bottleneck.
 
@@ -29,9 +29,8 @@ Resource evidence explains why more load produces waiting even when aggregate da
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Apply utilization, saturation, and errors to a resource inventory; interpret each counter's units and denominator. <a class="resource-details" href="/start-here/resource-catalog/#pse-use" aria-label="Resource details for Brendan Gregg: The USE Method">Resource details</a>
 - **Video:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Focus on interpreting stack widths, symbols, and off-CPU variants.
 - **Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
 
@@ -41,7 +40,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Practical article:** [HikariCP: About Pool Sizing](https://github.com/brettwooldridge/HikariCP/wiki/About-Pool-Sizing) — Use the sizing example to reason about queues and oversubscribed databases.
 - **Tutorial guide:** [Go: A Guide to the Go Garbage Collector](https://go.dev/doc/gc-guide) — Focus on heap growth, GC CPU, memory limits, and the latency/space tradeoff.
 
-- **Primary:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Apply utilization, saturation, and errors to a resource inventory; interpret each counter's units and denominator. <a class="resource-details" href="/start-here/resource-catalog/#pse-use" aria-label="Resource details for Brendan Gregg: The USE Method">Resource details</a>
 - **Complementary:** [USENIX LISA 2019: Linux Systems Performance — Brendan Gregg](https://www.youtube.com/watch?v=fhBHvsi0Ql0) — Original conference tutorial on methods, tools, profiling, and tuning; commands and kernel/tool details may have changed. <a class="resource-details" href="/start-here/resource-catalog/#pse-systems-video" aria-label="Resource details for USENIX LISA 2019: Linux Systems Performance — Brendan Gregg">Resource details</a>
 
 ## Practice
@@ -56,9 +54,8 @@ Identify resource pressure using utilization, waiting, and errors, with the corr
 
 ## Related topics
 
-[Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/) · [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/)
+- [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/)
+- [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/)
+- [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

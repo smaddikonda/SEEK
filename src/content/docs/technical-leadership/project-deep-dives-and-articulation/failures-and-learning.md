@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 A useful account of failure explains the intended outcome, what happened, your actions, and the contributing conditions. It acknowledges harm and responsibility, then shows the repair and learning that followed. Judge the original decision using available information, and distinguish a lesson stated from an improvement actually tested.
 
@@ -26,9 +26,8 @@ A polished lesson without an owned mistake or verified change gives little evide
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
 - **Worked example:** [Google SRE Workbook: Postmortem Culture](https://sre.google/workbook/postmortem-culture/) — Study the example postmortem and action-item review.
 - **Article:** [Lara Hogan: Acknowledging When You Mess Up](https://larahogan.me/blog/acknowledge-mess-up/) — Correct a mistake across the channels where it spread.
 - **Workshop:** [Atlassian: Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective) — Choose one improvement with an owner and follow-up date.
@@ -49,8 +48,8 @@ Give a factual account of a setback, your role in it, the repair, and a demonstr
 
 ## Related topics
 
-[Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/) · [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/) · [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
+- [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

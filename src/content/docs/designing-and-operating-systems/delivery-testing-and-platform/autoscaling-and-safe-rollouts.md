@@ -1,11 +1,11 @@
 ---
 title: "Autoscaling, rollout, rollback, and safe termination"
-description: "A field guide to Autoscaling, rollout, rollback, and safe termination."
+description: "Capacity and version changes are distributed transitions whose safety depends on more than the desired replica count."
 sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 Autoscaling changes capacity based on observed demand and policy. Rollouts replace workload versions while maintaining the allowed availability and resource envelope. Both interact with startup time, quotas, placement, dependency limits, and control-loop delay.
 
@@ -31,10 +31,9 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
 - **Guide:** [Kubernetes: Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) — Focus on scaling signals, stabilization, and limits.
-- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
 - **Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
 - **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
 - **Guide:** [Kubernetes: Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) — Voluntary disruption versus involuntary loss and budget limitations.
@@ -54,9 +53,8 @@ Defend scaling and rollout policy through delays, resource constraints, mixed st
 
 ## Related topics
 
-[Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) · [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) · [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
+- [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/)
+- [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
+- [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

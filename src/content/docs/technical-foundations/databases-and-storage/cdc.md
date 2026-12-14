@@ -1,11 +1,11 @@
 ---
 title: "Change-data capture (CDC)"
-description: "A field guide to Change-data capture (CDC)."
+description: "CDC powers replication and derived views while introducing lag, replay, and source-log operational responsibilities."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Change-data capture exposes changes from an operational data source for downstream use. Log-based CDC reads committed changes from database logs; alternatives include polling updated rows or explicit application events. A row change describes storage mutation and may not express a meaningful business event.
 
@@ -30,8 +30,7 @@ CDC powers replication and derived views while introducing lag, replay, and sour
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Debezium in action](https://www.youtube.com/watch?v=lkrOllX73ok) — Video · Watch inserts, updates, deletes, and replayable change events in the PostgreSQL demonstration.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Debezium: Tutorial](https://debezium.io/documentation/reference/stable/kc-tutorial.html) — Hands-on tutorial · Capture inserts, updates, and deletes; inspect offsets and event envelopes.
+- **Start with this:** [Debezium: Tutorial](https://debezium.io/documentation/reference/stable/kc-tutorial.html) — Hands-on tutorial · Capture inserts, updates, and deletes; inspect offsets and event envelopes.
 - **Explore:** [PostgreSQL: Logical decoding concepts](https://www.postgresql.org/docs/current/logicaldecoding-explanation.html) — Concept guide · Trace replication slots, retained WAL, and restart positions.
 - **Explore:** [PostgreSQL: Logical replication](https://www.postgresql.org/docs/current/logical-replication.html) — Guide · Focus on publications, subscriptions, and limitations.
 - **Explore:** [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) — Pattern tutorial · Trace commit, publish, duplicate delivery, and consumer idempotency.
@@ -63,9 +62,8 @@ Explain CDC recovery from a crash, including duplicates, deletes, source positio
 
 ## Related topics
 
-[CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) · [Replication](/technical-foundations/databases-and-storage/replication/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
+- [Replication](/technical-foundations/databases-and-storage/replication/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

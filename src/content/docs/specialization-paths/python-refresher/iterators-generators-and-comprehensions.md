@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Iteration separates a source from the process consuming values. Generators and iterator tools produce values lazily; comprehensions can improve clarity while still allocating results or capturing state in surprising ways.
 
@@ -26,9 +26,8 @@ A consumed iterator cannot simply be reused, and a concise pipeline can still ma
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: Functional programming HOWTO](https://docs.python.org/3/howto/functional.html) — Select iterator, generator, and pipeline examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: Functional programming HOWTO](https://docs.python.org/3/howto/functional.html) — Select iterator, generator, and pipeline examples.
 - **Worked documentation:** [Python: itertools](https://docs.python.org/3/library/itertools.html) — Use composable iterator recipes without unnecessary lists.
 - **Worked documentation:** [Python: Control flow and functions](https://docs.python.org/3/tutorial/controlflow.html) — Select loops, functions, defaults, and argument forms.
 - **Worked documentation:** [Python: Classes](https://docs.python.org/3/tutorial/classes.html) — Select scope, attributes, inheritance, and iterators.
@@ -49,8 +48,8 @@ Demonstrate correct one-pass behavior and explain when laziness improves memory 
 
 ## Related topics
 
-[Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/) · [Python asyncio and cancellation](/specialization-paths/python-refresher/asyncio-and-cancellation/) · [Python collections and operation costs](/specialization-paths/python-refresher/collections-and-operation-costs/)
+- [Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/)
+- [Python asyncio and cancellation](/specialization-paths/python-refresher/asyncio-and-cancellation/)
+- [Python collections and operation costs](/specialization-paths/python-refresher/collections-and-operation-costs/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

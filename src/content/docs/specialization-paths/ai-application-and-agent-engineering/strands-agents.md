@@ -5,7 +5,7 @@ sidebar:
   order: 37
 ---
 
-## Definition
+## What it is
 
 Strands Agents is an agent SDK centered on model-driven tool use. Use it to implement a model/tool loop while explicitly configuring state, permissions, operational limits, and evaluation outside assumptions about the model’s competence.
 
@@ -26,9 +26,8 @@ A short agent definition still needs production controls and tests.
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [Strands: Get started](https://strandsagents.com/latest/documentation/docs/user-guide/quickstart/) — Run a small agent with one custom tool.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Strands: Get started](https://strandsagents.com/latest/documentation/docs/user-guide/quickstart/) — Run a small agent with one custom tool.
 - **Worked guide:** [Strands: Agent loop](https://strandsagents.com/docs/user-guide/sdk/agents/agent-loop/) — Trace model calls, tool use, and loop behavior.
 - **Worked guide:** [Strands: Python tools](https://strandsagents.com/docs/user-guide/sdk/tools/custom-tools/) — Define typed tools and inspect execution behavior.
 - **Worked guide:** [Strands: Session management](https://strandsagents.com/docs/user-guide/sdk/agents/session-management/) — Read saved conversation state and lifecycle.
@@ -49,8 +48,8 @@ Demonstrate a version-pinned Strands agent with scoped tools, bounded execution,
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
+- [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

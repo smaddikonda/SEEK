@@ -1,11 +1,11 @@
 ---
 title: "Deterministic testing"
-description: "A field guide to Deterministic testing."
+description: "Trustworthy feedback requires distinguishing a genuine regression from uncontrolled test behavior."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Deterministic testing makes important inputs and scheduling assumptions controllable so a given scenario can be reproduced. Time, randomness, process environment, shared data, network behavior, and asynchronous completion are common sources of accidental variation.
 
@@ -29,13 +29,12 @@ Trustworthy feedback requires distinguishing a genuine regression from uncontrol
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practitioner article:** [Google Testing Blog: Flaky Tests at Google](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html) — Recognize unreliable evidence and remediation tradeoffs.
 - **Open book chapter:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Select test size, fidelity, and confidence sections.
 - **Guide:** [Playwright: Isolation](https://playwright.dev/docs/browser-contexts) — Separate browser state between tests.
 - **Tutorial:** [Playwright: Clock](https://playwright.dev/docs/clock) — Control time and advance deterministic timer scenarios.
 - **Tutorial:** [Hypothesis: Quickstart](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate inputs, shrink failures, and reproduce examples.
-- **Practitioner article:** [Google Testing Blog: Flaky Tests at Google](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html) — Recognize unreliable evidence and remediation tradeoffs.
 - **Guide:** [Playwright: Best practices](https://playwright.dev/docs/best-practices) — Use user-visible behavior, isolation, and resilient waits.
 - **Open book chapter:** [Software Engineering at Google: Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html) — Behavior, maintainability, and clear failures.
 - **Open book chapter:** [Software Engineering at Google: Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html) — Choose real objects, fakes, stubs, and mocks deliberately.
@@ -54,9 +53,8 @@ Reproduce a failing test from its recorded inputs and explain how time, state, r
 
 ## Related topics
 
-[Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) · [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/) · [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
+- [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
+- [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/)
+- [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Extensibility"
-description: "Concepts, resources, and practice for extensibility."
+description: "Supporting expected changes without turning a small design into a framework."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Extensibility is the ability to accommodate selected changes through deliberate variation points. It is useful when those changes are plausible and the extension contract remains understandable.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Short original article:** [Martin Fowler: Yagni](https://martinfowler.com/bliki/Yagni.html) — Weigh speculative extensions against the carrying cost of unused flexibility.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short original article:** [Martin Fowler: Yagni](https://martinfowler.com/bliki/Yagni.html) — Weigh speculative extensions against the carrying cost of unused flexibility.
 - **Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
 - **Open book chapter:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Represent operations as values; compare callbacks, undo, and queueing.
 - **Open book chapter:** [Game Programming Patterns: Observer](https://gameprogrammingpatterns.com/observer.html) — Study event subscribers, lifetime, synchronous notification, and hidden coupling.
@@ -56,9 +55,8 @@ Name the changes the design supports and explain why the extension seam is worth
 
 ## Related topics
 
-[Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/) · [Design patterns and their tradeoffs](/technical-foundations/software-construction-and-lld/design-patterns-and-their-tradeoffs/)
+- [Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Design patterns and their tradeoffs](/technical-foundations/software-construction-and-lld/design-patterns-and-their-tradeoffs/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

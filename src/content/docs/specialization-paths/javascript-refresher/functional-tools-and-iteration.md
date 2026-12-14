@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 JavaScript supports explicit loops and collection transformations alongside extensible iteration protocols. map/filter/reduce/flatMap, iterables, and generators differ in allocation, eagerness, side effects, and how they expose intermediate state.
 
@@ -26,13 +26,12 @@ A compact pipeline may allocate heavily or hide an empty-input and mutation bug.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Interactive lesson:** [JavaScript.info: Array methods](https://javascript.info/array-methods) — Practice searching, sorting, transforming, and iteration.
 - **Selected guide/examples:** [MDN: Iterators and generators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators) — Implement an iterator protocol and a generator.
 - **Selected guide/examples:** [MDN: for...of](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of) — Compare values/iterables with property enumeration.
 - **Selected guide/examples:** [MDN: Array.reduce](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce) — Choose an initial value and inspect empty inputs.
 - **Selected guide/examples:** [MDN: Array.flatMap](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/flatMap) — Read one-level flattening and allocation implications.
-- **Interactive lesson:** [JavaScript.info: Array methods](https://javascript.info/array-methods) — Practice searching, sorting, transforming, and iteration.
 - **Selected guide/examples:** [MDN: Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) — Select parameters, rest arguments, and closure examples.
 - **YouTube video:** [Fun Fun Function: Generators](https://www.youtube.com/watch?v=QOnUcU8U_XE) — Follow suspension, yield, and consumption.
 - **YouTube video:** [Fun Fun Function: Iterators](https://www.youtube.com/watch?v=W4brAobC2Hc) — Build and consume a custom iterator.
@@ -49,8 +48,8 @@ Demonstrate correct iteration over a one-pass source and justify the chosen tran
 
 ## Related topics
 
-[Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/) · [Arrays, objects, Maps, and Sets](/specialization-paths/javascript-refresher/arrays-maps-and-sets/) · [Scope, closures, this, and prototypes](/specialization-paths/javascript-refresher/scope-this-and-prototypes/)
+- [Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/)
+- [Arrays, objects, Maps, and Sets](/specialization-paths/javascript-refresher/arrays-maps-and-sets/)
+- [Scope, closures, this, and prototypes](/specialization-paths/javascript-refresher/scope-this-and-prototypes/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

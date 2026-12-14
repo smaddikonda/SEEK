@@ -1,11 +1,11 @@
 ---
 title: "Domain modeling"
-description: "Concepts, resources, and practice for domain modeling."
+description: "Keeping business rules coherent and making discussions with domain experts more precise."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Domain modeling expresses the concepts, relationships, rules, and language of a problem area. It makes business behavior explicit instead of allowing persistence tables or framework objects to define every abstraction.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
 - **Short original article:** [Martin Fowler: Bounded Context](https://martinfowler.com/bliki/BoundedContext.html) — Separate models when the same term carries different meanings.
 - **Short original article:** [Martin Fowler: Value Object](https://martinfowler.com/bliki/ValueObject.html) — Connect value equality, identity, and immutability in domain objects.
 - **Short original article:** [Martin Fowler: DDD Aggregate](https://martinfowler.com/bliki/DDD_Aggregate.html) — Choose an aggregate boundary around invariants and controlled access.
@@ -57,9 +56,8 @@ Explain the model through business scenarios and show where its rules are enforc
 
 ## Related topics
 
-[Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
+- [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 41
 ---
 
-## Definition
+## What it is
 
 Browser identity and privacy design controls credential storage, external scripts, embedded content, and collected telemetry. Cookie attributes and sandboxing reduce specific risks but do not replace server authorization or data minimization.
 
@@ -26,10 +26,9 @@ A valid session should not expose credentials, private tenant state, or unnecess
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide:** [MDN: Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Compare HttpOnly, Secure, SameSite, and browser storage.
 - **Selected guide:** [OWASP: Session management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Select cookie scope, expiry, and session handling.
-- **Selected guide:** [MDN: Cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Compare HttpOnly, Secure, SameSite, and browser storage.
 - **Selected guide:** [OWASP: CSRF prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) — Compare tokens, origins, and cookie attributes.
 - **Selected guide:** [MDN: iframe](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe) — Read sandbox, permissions, and cross-origin isolation boundaries.
 - **Selected guide:** [OWASP: Third-party JavaScript](https://cheatsheetseries.owasp.org/cheatsheets/Third_Party_Javascript_Management_Cheat_Sheet.html) — Review dependency, tag, and external-script risk.
@@ -49,8 +48,8 @@ Defend credential and third-party boundaries with evidence of scoped access, min
 
 ## Related topics
 
-[Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/) · [Browser security and safe rendering](/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/) · [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
+- [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/)
+- [Browser security and safe rendering](/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/)
+- [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

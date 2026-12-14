@@ -1,11 +1,11 @@
 ---
 title: "Queue operations"
-description: "A field guide to Queue operations."
+description: "Asynchronous acceptance is only useful when work completes safely within the required time and can be recovered."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Queue operations keep asynchronous work timely, recoverable, and bounded. Operators need to distinguish enqueue rate, completion rate, outstanding work, age, attempts, and poison messages. A short queue can still contain one old critical task, and a large queue can be healthy if it drains before its deadlines.
 
@@ -29,9 +29,8 @@ Asynchronous acceptance is only useful when work completes safely within the req
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Practitioner article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Work age, drain rate, and recovery runway.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practitioner article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Work age, drain rate, and recovery runway.
 - **Guide:** [RabbitMQ: Acknowledgements and confirms](https://www.rabbitmq.com/docs/confirms) — Publisher acceptance, consumer completion, and redelivery.
 - **Guide:** [Amazon SQS: Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) — Set retry limits and investigate poison messages.
 - **Guide:** [Amazon SQS: Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html) — Leases, progress, redelivery, and duplicate work.
@@ -52,9 +51,8 @@ Diagnose queue health from age and flow, then execute a bounded recovery without
 
 ## Related topics
 
-[Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/)
+- [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/)
+- [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
+- [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

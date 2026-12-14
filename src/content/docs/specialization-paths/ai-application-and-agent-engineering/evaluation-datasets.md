@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Evaluation datasets are versioned examples that represent application tasks and failure modes. Inputs, expected behavior, rubrics, and metadata make changes assessable across realistic slices.
 
@@ -26,9 +26,8 @@ A convenient test set can conceal the failures users actually encounter.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
 - **Selected guide:** [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) — Select dataset design and continuous evaluation.
 - **Tutorial:** [Inspect: Datasets](https://inspect.aisi.org.uk/datasets.html) — Build samples, targets, and metadata.
 - **Worked article:** [Hamel Husain: LLM-as-a-judge guide](https://hamel.dev/blog/posts/llm-judge/) — Read expert labels and judge validation.
@@ -49,8 +48,10 @@ Produce a versioned dataset with documented sampling, labels, slices, privacy ha
 
 ## Related topics
 
-[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Stack and heap"
-description: "A field guide to stack and heap."
+description: "Reasoning about recursion, object lifetime, resource ownership, and memory failures."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 A call stack records active function invocations, including return information and storage associated with those calls. A heap is a region used for dynamically managed allocations whose lifetimes are not limited to a single call. The exact layout and allocation rules depend on the language and runtime.
 
@@ -33,11 +33,10 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · illustrated book chapter:** [The Rust Book: What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) — Read the stack/heap diagrams and move examples; Rust ownership rules are one implementation, not a universal runtime law.
 - **Watch · YouTube:** [Computerphile: What’s Virtual Memory?](https://www.youtube.com/watch?v=5lFnKYCZT5o) — Build intuition for process address spaces and translation before reading page-table details.
 - **Watch · YouTube:** [Computerphile: Garbage Collection — Mark & Sweep](https://www.youtube.com/watch?v=c32zXYAK7CI) — Trace reachability and reclamation; distinguish unreachable objects from objects merely out of local scope.
-- **Read · illustrated book chapter:** [The Rust Book: What Is Ownership?](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html) — Read the stack/heap diagrams and move examples; Rust ownership rules are one implementation, not a universal runtime law.
 - **Read · guide:** [Go FAQ: How do I know whether a variable is allocated on the heap or the stack?](https://go.dev/doc/faq#stack_or_heap) — Use escape analysis to challenge the idea that allocation location follows source syntax alone.
 - **Read · book chapter:** [The Rust Book: References and Borrowing](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html) — Trace borrowed references and lifetimes as a contrast with GC-managed object lifetime.
 - **Read · guide:** [Node.js: Understanding and Tuning Memory](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory) — Compare heap usage with RSS and external allocations before changing memory flags.
@@ -56,9 +55,8 @@ Explain why returning from a function may leave its objects alive, distinguish s
 
 ## Related topics
 
-[Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
+- [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/)
+- [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
+- [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

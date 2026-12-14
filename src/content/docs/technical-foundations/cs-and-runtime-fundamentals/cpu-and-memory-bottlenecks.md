@@ -1,11 +1,11 @@
 ---
 title: "CPU and memory bottlenecks"
-description: "A field guide to cpu and memory bottlenecks."
+description: "Choosing optimizations and capacity changes based on evidence rather than utilization alone."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A bottleneck is a constrained resource or dependency that limits useful work for a workload. CPU saturation, memory capacity pressure, memory-access latency, and memory bandwidth are distinct constraints and need different evidence.
 
@@ -34,11 +34,10 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · diagnostic method:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Inspect utilization, saturation, and errors per resource; use the checklist to form a falsifiable bottleneck hypothesis.
 - **Watch · YouTube:** [Computerphile: How CPU Memory & Caches Work](https://www.youtube.com/watch?v=SAk-6gVkio0) — Focus on cache lines, locality, and the latency gap between caches and RAM.
 - **Watch · YouTube:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Read width and stack ancestry; sample the CPU and off-CPU examples rather than assuming width means latency.
-- **Read · diagnostic method:** [Brendan Gregg: The USE Method](https://www.brendangregg.com/usemethod.html) — Inspect utilization, saturation, and errors per resource; use the checklist to form a falsifiable bottleneck hypothesis.
 - **Read · original article:** [Brendan Gregg: CPU Utilization is Wrong](https://www.brendangregg.com/blog/2017-05-09/cpu-utilization-is-wrong.html) — Distinguish cycles doing useful work from cycles stalled on memory.
 - **Explore · diagnostic walkthrough:** [Brendan Gregg: Linux Performance Analysis in 60,000 Milliseconds](https://www.brendangregg.com/Articles/Netflix_Linux_Perf_Analysis_60s.pdf) — Walk through vmstat, mpstat, pidstat, iostat, and free; explain the evidence from each command.
 - **Explore · tool tutorial:** [Brendan Gregg: Linux perf Examples](https://www.brendangregg.com/perf.html) — Choose CPU sampling and hardware-counter examples only; treat the rest as optional reference.
@@ -57,9 +56,8 @@ Offer competing explanations for a latency spike and choose measurements that di
 
 ## Related topics
 
-[Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
+- [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/)
+- [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
+- [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

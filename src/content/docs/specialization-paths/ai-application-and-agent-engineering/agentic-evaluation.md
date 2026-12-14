@@ -5,7 +5,7 @@ sidebar:
   order: 31
 ---
 
-## Definition
+## What it is
 
 Agentic evaluation measures whether a tool-using system accomplishes a task within constraints. Evaluate final environment outcomes, execution trajectories, multi-turn behavior, and safety separately; a plausible final message does not establish success.
 
@@ -26,9 +26,8 @@ Agents can claim completion after incorrect tool calls or failed external effect
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Article:** [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — Select outcomes, trajectories, and repeated trials.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Article:** [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — Select outcomes, trajectories, and repeated trials.
 - **Worked guide:** [Strands Evals: How evaluation works](https://strandsagents.com/docs/user-guide/evals-sdk/how-evaluation-works/) — Read cases, tasks, evaluators, and simulators.
 - **Worked guide:** [Strands Evals: Evaluators](https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/) — Select tool-use, task-success, and failure-handling checks.
 - **Selected guide:** [OpenAI: Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) — Select dataset design and continuous evaluation.
@@ -49,8 +48,8 @@ Produce reproducible runs that separate final success, allowed behavior, tool fa
 
 ## Related topics
 
-[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
+- [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

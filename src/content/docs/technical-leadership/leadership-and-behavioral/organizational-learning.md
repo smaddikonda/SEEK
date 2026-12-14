@@ -5,7 +5,7 @@ sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Organizational learning makes useful discoveries persist beyond the people who made them. It combines safe reporting, shared interpretation, accessible knowledge, and changes to tools or routines. A document or presentation helps only when people can find it, apply it, and correct it as circumstances change.
 
@@ -26,9 +26,8 @@ Teams repeat expensive mistakes when experience stays local or lessons never alt
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
 - **Worked example:** [Google SRE Workbook: Postmortem Culture](https://sre.google/workbook/postmortem-culture/) — Study the example postmortem and action-item review.
 - **Workshop:** [Atlassian: Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective) — Choose one improvement with an owner and follow-up date.
 - **Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
@@ -49,8 +48,8 @@ Trace one lesson from evidence through an adopted change to a verified effect.
 
 ## Related topics
 
-[Failure](/technical-leadership/leadership-and-behavioral/failure/) · [Improving standards](/technical-leadership/leadership-and-behavioral/improving-standards/) · [Reflecting on decisions and outcomes](/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/)
+- [Failure](/technical-leadership/leadership-and-behavioral/failure/)
+- [Improving standards](/technical-leadership/leadership-and-behavioral/improving-standards/)
+- [Reflecting on decisions and outcomes](/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

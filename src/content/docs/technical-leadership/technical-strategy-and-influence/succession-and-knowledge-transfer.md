@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Succession and knowledge transfer prepare others to make decisions and operate a system when its current experts move on. They combine clear responsibilities, useful records, guided practice, and independent demonstrations. Durable transfer spreads access to context and authority while establishing who maintains that knowledge afterward.
 
@@ -26,13 +26,12 @@ Documentation without practice can leave a team unable to act when the original 
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Create space for others](https://staffeng.com/guides/create-space-for-others/) — Share opportunities and remove yourself as a bottleneck.
 - **Open book excerpt:** [Software Engineering at Google: Knowledge Sharing](https://abseil.io/resources/swe-book/html/ch03.html) — Read information islands and scaling knowledge across an organization.
 - **Open book excerpt:** [Software Engineering at Google: Documentation](https://abseil.io/resources/swe-book/html/ch10.html) — Read documentation types, audience, and maintaining useful documentation.
 - **Open book excerpt:** [Google SRE: Accelerating SREs to On-Call and Beyond](https://sre.google/sre-book/accelerating-sre-on-call/) — Read the learning path and reverse engineering for operational readiness.
 - **Article and worksheet:** [Lara Hogan: Delegation is an art, not a science](https://larahogan.me/blog/delegation-is-an-art/) — Set outcomes, support, and escalation conditions for a handoff.
-- **Article:** [Will Larson: Create space for others](https://staffeng.com/guides/create-space-for-others/) — Share opportunities and remove yourself as a bottleneck.
 - **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
 - **YouTube talk:** [Tanya Reilly: Being Glue](https://www.youtube.com/watch?v=5cr2Yn_MrKg) — Recognize coordination work and distribute responsibility deliberately.
 - **YouTube interview:** [Lara Hogan: Resilient Management — Building & Managing Highly Functional Teams](https://www.youtube.com/watch?v=d0og0mh799o) — Focus on supporting growth and adapting leadership to people.
@@ -49,8 +48,8 @@ Demonstrate that a successor can operate, change, and explain the system using m
 
 ## Related topics
 
-[Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/) · [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/) · [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/)
+- [Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/)
+- [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
+- [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

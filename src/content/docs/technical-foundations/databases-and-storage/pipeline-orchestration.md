@@ -1,11 +1,11 @@
 ---
 title: "Pipeline orchestration, dependencies, and backfills"
-description: "A field guide to Pipeline orchestration, dependencies, and backfills."
+description: "Dependable scheduling requires interval-aware, repeatable work and protection for both current and historical processing."
 sidebar:
   order: 37
 ---
 
-## Definition
+## What it is
 
 Orchestration schedules and coordinates data work, tracking dependencies, retries, parameters, and execution state. A dependency graph should describe actual data readiness rather than merely which task started first. Logical data intervals are distinct from the wall-clock time a job happens to execute.
 
@@ -30,8 +30,7 @@ Dependable scheduling requires interval-aware, repeatable work and protection fo
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Astronomer: Introduction to Apache Airflow](https://www.youtube.com/watch?v=GIztRAHc3as) — Video · Watch DAGs, tasks, dependencies, and scheduling sections; check newer commands against current docs.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Apache Airflow: DAGs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html) — Tutorial · Focus on dependencies, scheduling, and logical dates.
+- **Start with this:** [Apache Airflow: DAGs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html) — Tutorial · Focus on dependencies, scheduling, and logical dates.
 - **Explore:** [Apache Airflow: Tasks](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/tasks.html) — Concept guide · Trace task states, retries, and timeouts.
 - **Explore:** [Apache Airflow: DAG runs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html) — Focused guide · Trace data intervals, catchup, and reprocessing.
 - **Explore:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
@@ -63,9 +62,8 @@ Present a rerunnable, interval-aware DAG with a bounded backfill plan and data-l
 
 ## Related topics
 
-[CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) · [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
+- [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

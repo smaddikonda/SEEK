@@ -1,11 +1,11 @@
 ---
 title: "BFS and DFS"
-description: "Concepts, resources, and practice for bFS and DFS."
+description: "Traversal underlies most graph, grid, and search problems."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Breadth-first search (BFS) visits nodes in order of distance from a start, using a queue. It finds the shortest path in an unweighted graph and handles problems with levels, such as minimum steps or minimum moves. Depth-first search (DFS) follows one path as far as it goes before backtracking, using recursion or an explicit stack. It suits exploring everything reachable, finding connected components, detecting cycles, and enumerating paths.
 
@@ -37,15 +37,14 @@ Traversal underlies most graph, grid, and search problems.
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [Princeton: Undirected graphs](https://algs4.cs.princeton.edu/41graph/) — Trace queue-based BFS, recursive DFS, connected components, and path reconstruction.
 - **Video · NeetCode:** [Number of Islands](https://www.youtube.com/watch?v=pV2kpPD66nE) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Rotting Oranges](https://www.youtube.com/watch?v=y704fEOx0s0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [Princeton: Undirected graphs](https://algs4.cs.princeton.edu/41graph/) — Trace queue-based BFS, recursive DFS, connected components, and path reconstruction.
 - **Read · tutorial:** [USACO Guide: Flood Fill](https://usaco.guide/silver/flood-fill/) — Turn a grid into an implicit graph and track visited cells.
 - **Worked tutorial · NeetCode:** [Pacific Atlantic Water Flow](https://neetcode.io/solutions/pacific-atlantic-water-flow) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Open the Lock](https://neetcode.io/solutions/open-the-lock) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Breadth First Search — cp-algorithms](https://cp-algorithms.com/graph/breadth-first-search.html) — Study BFS, shortest paths on unweighted graphs, and its applications. <a class="resource-details" href="/start-here/resource-catalog/#cp-bfs" aria-label="Resource details for Breadth First Search — cp-algorithms">Resource details</a>
+- **Resource:** [Breadth First Search — cp-algorithms](https://cp-algorithms.com/graph/breadth-first-search.html) — Study BFS, shortest paths on unweighted graphs, and its applications. <a class="resource-details" href="/start-here/resource-catalog/#cp-bfs" aria-label="Resource details for Breadth First Search — cp-algorithms">Resource details</a>
 - **Complementary:** [Depth First Search — cp-algorithms](https://cp-algorithms.com/graph/depth-first-search.html) — Study DFS, its traversal order, and its applications. <a class="resource-details" href="/start-here/resource-catalog/#cp-dfs" aria-label="Resource details for Depth First Search — cp-algorithms">Resource details</a>
 - **Complementary:** [Algorithms (Jeff Erickson) — Basic Graph Algorithms](https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf) — Read the textbook treatment of graph traversal and its analysis. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-graphs" aria-label="Resource details for Algorithms (Jeff Erickson) — Basic Graph Algorithms">Resource details</a>
 
@@ -96,9 +95,9 @@ Choose between BFS and DFS for a new problem, implement either iteratively, and 
 
 ## Related topics
 
-[Graphs](/technical-foundations/coding-and-problem-solving/graphs/) · [Topological sorting](/technical-foundations/coding-and-problem-solving/topological-sorting/) · [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/) · [Recursion](/technical-foundations/coding-and-problem-solving/recursion/)
+- [Graphs](/technical-foundations/coding-and-problem-solving/graphs/)
+- [Topological sorting](/technical-foundations/coding-and-problem-solving/topological-sorting/)
+- [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/)
+- [Recursion](/technical-foundations/coding-and-problem-solving/recursion/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

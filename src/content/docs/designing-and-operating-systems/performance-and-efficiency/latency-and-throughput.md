@@ -1,11 +1,11 @@
 ---
 title: "Latency and throughput"
-description: "A field guide to Latency and throughput."
+description: "Performance targets are meaningful only when they describe useful work under a specified load."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Latency is the elapsed time for a defined operation; throughput is the rate at which operations complete. Both need an explicit boundary and workload. An HTTP acceptance response, durable job completion, and user-visible rendering are different operations with different timings.
 
@@ -29,19 +29,17 @@ Performance targets are meaningful only when they describe useful work under a s
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and percentile discussion.
 - **Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
 - **Video:** [Jon Moore: Stop Rate Limiting! Capacity Management Done Right](https://www.youtube.com/watch?v=m64SWl9bfvk) — Focus on Little’s Law, concurrency, and isolating callers; evaluate the proposed policy against your workload.
 
-- **Book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and percentile discussion.
 - **Focused tutorial:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Compare quantile aggregation, bucket choice, and estimation error.
 - **Open-source guide:** [HdrHistogram](https://github.com/HdrHistogram/HdrHistogram) — Read percentile recording, interval histograms, and coordinated-omission correction.
 - **Short tutorial:** [Grafana k6: Open and closed models](https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/) — Compare arrival-rate load with response-paced virtual users.
 - **Book chapter:** [Google SRE: Handling Overload](https://sre.google/sre-book/handling-overload/) — Focus on bounded queues, load shedding, and useful work.
 
-- **Primary:** [Google SRE Workbook: Managing Load](https://sre.google/workbook/managing-load/) — Study capacity, load behavior, and resource protection; validate the operating point with representative workloads. <a class="resource-details" href="/start-here/resource-catalog/#hro-load-management" aria-label="Resource details for Google SRE Workbook: Managing Load">Resource details</a>
+- **Resource:** [Google SRE Workbook: Managing Load](https://sre.google/workbook/managing-load/) — Study capacity, load behavior, and resource protection; validate the operating point with representative workloads. <a class="resource-details" href="/start-here/resource-catalog/#hro-load-management" aria-label="Resource details for Google SRE Workbook: Managing Load">Resource details</a>
 - **Complementary:** [ByteByteGo: Latency Numbers Programmer Should Know](https://www.youtube.com/watch?v=FqR5vESuKe0) — A visual introduction to latency scales; historical example numbers are orders of magnitude, not universal current measurements. <a class="resource-details" href="/start-here/resource-catalog/#pse-latency-video" aria-label="Resource details for ByteByteGo: Latency Numbers Programmer Should Know">Resource details</a>
 
 ## Practice
@@ -56,9 +54,8 @@ Explain a load-versus-latency curve using actual work boundaries, errors, and th
 
 ## Related topics
 
-[Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/) · [Utilization and saturation](/designing-and-operating-systems/performance-and-efficiency/utilization-and-saturation/) · [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/)
+- [Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/)
+- [Utilization and saturation](/designing-and-operating-systems/performance-and-efficiency/utilization-and-saturation/)
+- [Queueing fundamentals](/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

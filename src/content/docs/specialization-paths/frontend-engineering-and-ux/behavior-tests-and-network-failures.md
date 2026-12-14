@@ -5,7 +5,7 @@ sidebar:
   order: 42
 ---
 
-## Definition
+## What it is
 
 Frontend behavior tests verify what users can observe and do across component and network boundaries. Appropriate unit, component, integration, and end-to-end coverage gives confidence without coupling every test to internal implementation.
 
@@ -26,9 +26,8 @@ Happy-path clicks do not prove correct behavior under delayed data, errors, or u
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short guide:** [Testing Library: Guiding principles](https://testing-library.com/docs/guiding-principles/) — Test user-facing behavior instead of component internals.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short guide:** [Testing Library: Guiding principles](https://testing-library.com/docs/guiding-principles/) — Test user-facing behavior instead of component internals.
 - **Worked tutorial:** [Testing Library: Queries](https://testing-library.com/docs/queries/about/) — Choose accessible roles/names and asynchronous queries.
 - **Worked tutorial:** [Testing Library: User interactions](https://testing-library.com/docs/user-event/intro/) — Model realistic sequences rather than isolated events.
 - **Worked tutorial:** [MSW: Getting started](https://mswjs.io/docs/quick-start) — Mock network behavior at the request boundary.
@@ -49,8 +48,8 @@ Show a small reliable suite that catches an actual asynchronous or recovery bug 
 
 ## Related topics
 
-[Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/) · [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/) · [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
+- [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/)
+- [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/)
+- [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

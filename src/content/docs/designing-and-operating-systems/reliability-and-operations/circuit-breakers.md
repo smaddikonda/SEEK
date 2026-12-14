@@ -1,11 +1,11 @@
 ---
 title: "Circuit breakers"
-description: "A field guide to Circuit breakers."
+description: "A breaker can protect capacity during dependency failure but can also introduce surprising state and unsafe fallback behavior."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A circuit breaker limits calls to a dependency after evidence suggests continued attempts are likely to fail or cause harm. Common state models distinguish normal operation, rejection while open, and a controlled recovery probe. It is a failure-containment policy, not proof that the dependency is globally unavailable.
 
@@ -29,9 +29,8 @@ A breaker can protect capacity during dependency failure but can also introduce 
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Microsoft: Circuit Breaker pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) — Walk through closed, open, and half-open transitions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Microsoft: Circuit Breaker pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) — Walk through closed, open, and half-open transitions.
 - **Tutorial:** [Resilience4j: CircuitBreaker](https://resilience4j.readme.io/docs/circuitbreaker) — Concrete sliding windows, probes, and failure thresholds.
 - **Tutorial:** [Resilience4j: Bulkhead](https://resilience4j.readme.io/docs/bulkhead) — Compare semaphore limits and bounded worker pools.
 - **Tutorial:** [Resilience4j: Retry](https://resilience4j.readme.io/docs/retry) — Configure exception classes and bounded attempts.
@@ -53,9 +52,8 @@ Defend breaker scope, trip/recovery behavior, and fallback semantics using failu
 
 ## Related topics
 
-[Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/)
+- [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/)
+- [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/)
+- [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Number uses binary floating-point representation, while BigInt represents arbitrary-size integers with different operator and interoperability rules. Number bitwise operations impose 32-bit behavior that may invalidate numeric shortcuts.
 
@@ -26,9 +26,8 @@ Large identifiers, integer boundaries, and bitwise tricks can silently lose info
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected guide/examples:** [MDN: Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) — Select safe integers, floating point, and bounds.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number) — Select safe integers, floating point, and bounds.
 - **Selected guide/examples:** [MDN: BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt) — Read mixed-type restrictions, division, and serialization.
 - **Selected guide/examples:** [MDN: Bitwise AND](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Bitwise_AND) — Read Number coercion to 32-bit integers versus BigInt.
 - **Selected guide/examples:** [MDN: NaN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN) — Distinguish numeric NaN checks and coercion.
@@ -49,8 +48,8 @@ Choose a numeric representation from input bounds and explain precision, convers
 
 ## Related topics
 
-[JavaScript sorting and comparators](/specialization-paths/javascript-refresher/sorting-and-comparators/) · [JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/) · [JavaScript implementation milestone](/specialization-paths/javascript-refresher/implementation-milestone/)
+- [JavaScript sorting and comparators](/specialization-paths/javascript-refresher/sorting-and-comparators/)
+- [JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/)
+- [JavaScript implementation milestone](/specialization-paths/javascript-refresher/implementation-milestone/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

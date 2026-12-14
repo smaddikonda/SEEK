@@ -5,7 +5,7 @@ sidebar:
   order: 48
 ---
 
-## Definition
+## What it is
 
 Frontend technical leadership aligns architecture, usability, accessibility, performance, and delivery with product and team constraints. Shared standards need clear ownership, evidence, migration support, and a practical balance between consistency and local autonomy.
 
@@ -26,9 +26,8 @@ Cross-team improvements fail when their adoption and ongoing responsibilities ar
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short article:** [Michael Nygard: Architecture decision records](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record context, decision, and consequences.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short article:** [Michael Nygard: Architecture decision records](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Record context, decision, and consequences.
 - **Open book chapter:** [Software Engineering at Google: Style guides](https://abseil.io/resources/swe-book/html/ch08.html) — Read consistency, rules, and justified exceptions.
 - **Practical guide:** [Carbon: Contribution](https://www.carbondesignsystem.com/getting-started/contributing/overview) — Compare adoption, contribution, and maintenance responsibilities.
 - **Worked tutorial:** [Storybook: Write stories](https://storybook.js.org/docs/writing-stories) — Document variants, states, and component contracts.
@@ -49,8 +48,8 @@ Defend a cross-team change with user outcomes, measured constraints, accountable
 
 ## Related topics
 
-[Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/) · [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/) · [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
+- [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
+- [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/)
+- [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

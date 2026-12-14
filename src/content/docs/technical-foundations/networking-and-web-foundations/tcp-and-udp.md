@@ -1,11 +1,11 @@
 ---
 title: "TCP and UDP"
-description: "A field guide to TCP and UDP."
+description: "Transport behavior explains latency, connection limits, retransmission, and protocol choices for APIs, media, and realtime systems."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 TCP and UDP are transport protocols used above IP. TCP provides an ordered byte stream with retransmission, flow control, and congestion control. It does not preserve application message boundaries: one write may be read in several pieces, and several writes may arrive together. Applications still need framing and end-to-end success criteria.
 
@@ -33,10 +33,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [PowerCert: TCP vs UDP comparison](https://www.youtube.com/watch?v=uwoD5YsGACg) — Use the animation for transport intuition, then read framing and congestion details.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [PowerCert: TCP vs UDP comparison](https://www.youtube.com/watch?v=uwoD5YsGACg) — Use the animation for transport intuition, then read framing and congestion details.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
 - **Open book chapter:** [Ilya Grigorik: Building Blocks of TCP](https://hpbn.co/building-blocks-of-tcp/) — Read handshake, flow control, congestion control, and head-of-line blocking; skip tuning on a first pass.
 - **Open book chapter:** [Ilya Grigorik: Building Blocks of UDP](https://hpbn.co/building-blocks-of-udp/) — Read datagrams, NAT state, and application responsibilities.
@@ -62,9 +60,8 @@ Explain why a successful TCP write does not establish that a remote business ope
 
 ## Related topics
 
-[TLS](/technical-foundations/networking-and-web-foundations/tls/) · [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [TLS](/technical-foundations/networking-and-web-foundations/tls/)
+- [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

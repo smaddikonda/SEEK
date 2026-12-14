@@ -1,11 +1,11 @@
 ---
 title: "Traffic splitting, routing, retries, and timeouts"
-description: "A field guide to Traffic splitting, routing, retries, and timeouts."
+description: "Transport automation must respect end-to-end semantics and shared dependency capacity."
 sidebar:
   order: 31
 ---
 
-## Definition
+## What it is
 
 Traffic policies decide where requests go and how communication behaves under delay or failure. They can split traffic across versions, choose routes, bound waiting, and attempt recovery. Application libraries, gateways, and mesh proxies may all apply these behaviors simultaneously.
 
@@ -29,9 +29,8 @@ Transport automation must respect end-to-end semantics and shared dependency cap
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Istio: Traffic management](https://istio.io/latest/docs/concepts/traffic-management/) — Routing, timeout, retry, and fault behavior.
 - **Tutorial:** [Istio: Request routing](https://istio.io/latest/docs/tasks/traffic-management/request-routing/) — Apply a route rule and observe selected versions.
 - **Tutorial:** [Istio: Request timeouts](https://istio.io/latest/docs/tasks/traffic-management/request-timeouts/) — Experiment with delays and request deadlines.
 - **Practitioner article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Bound retries with deadlines and a retry budget.
@@ -52,9 +51,9 @@ Defend routing and recovery policy end to end, including business effects, deadl
 
 ## Related topics
 
-[Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/) · [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) · [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
+- [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
+- [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

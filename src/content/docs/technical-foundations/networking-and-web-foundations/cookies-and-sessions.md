@@ -1,11 +1,11 @@
 ---
 title: "Cookies and sessions"
-description: "A field guide to Cookies and sessions."
+description: "Session design influences login security, logout, horizontal scaling, cross-site integration, and incident response."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 A cookie is browser-managed state associated with a server-defined scope and sent with qualifying HTTP requests. Servers set cookies using Set-Cookie; browsers later attach Cookie headers according to domain, path, security, and same-site rules. Cookies can carry a session identifier, preferences, or other state.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [MDN: Using HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Work through scope, expiry, Secure, HttpOnly, and SameSite.
 - **YouTube tutorial:** [Hussein Nasser: HTTP Cookies Crash Course](https://www.youtube.com/watch?v=sovAIX4doOE) — Follow cookie attributes and session security; use the current MDN guide for newer browser restrictions.
 - **YouTube video:** [ByteByteGo: SSL, TLS, HTTPS Explained](https://www.youtube.com/watch?v=j9QmMEWmcfo) — Watch the certificate and key-exchange overview before the packet walkthrough.
-- **Guide:** [MDN: Using HTTP cookies](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies) — Work through scope, expiry, Secure, HttpOnly, and SameSite.
 - **Scoped security guide:** [OWASP: Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Read session ID generation, rotation, expiry, and logout; skip unrelated platform details.
 - **Scoped security guide:** [OWASP: Cross-Site Request Forgery Prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html) — Compare synchronizer tokens, double-submit cookies, and SameSite as defense in depth.
 - **Illustrated article:** [web.dev: SameSite cookies explained](https://web.dev/articles/samesite-cookies-explained) — Distinguish same-site from same-origin and test cross-site cookie behavior.
@@ -57,9 +55,8 @@ Defend a session strategy with clear revocation, CSRF protection, and scaling be
 
 ## Related topics
 
-[TLS](/technical-foundations/networking-and-web-foundations/tls/) · [Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
+- [TLS](/technical-foundations/networking-and-web-foundations/tls/)
+- [Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/)
+- [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

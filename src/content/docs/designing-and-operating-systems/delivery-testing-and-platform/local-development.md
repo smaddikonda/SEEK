@@ -1,11 +1,11 @@
 ---
 title: "Environment consistency and local multi-service development"
-description: "A field guide to Environment consistency and local multi-service development."
+description: "A fast local path helps engineers discover problems early when its limits are explicit."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Local multi-service development assembles application dependencies and configuration into a repeatable environment for building and debugging. Containers and tools such as Compose can reduce setup variance, but they do not reproduce production scheduling, identity, networks, scale, or failure behavior automatically.
 
@@ -29,9 +29,8 @@ A fast local path helps engineers discover problems early when its limits are ex
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: Compose quickstart](https://docs.docker.com/compose/gettingstarted/) — Build a small multi-service development environment.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: Compose quickstart](https://docs.docker.com/compose/gettingstarted/) — Build a small multi-service development environment.
 - **Guide:** [Docker: Control startup order](https://docs.docker.com/compose/how-tos/startup-order/) — Readiness differs from process start; add health checks.
 - **Guide:** [Docker: Develop with containers](https://docs.docker.com/get-started/workshop/06_bind_mounts/) — Practice a local edit/reload loop.
 - **Guide:** [Docker: Sharing local files](https://docs.docker.com/get-started/docker-concepts/running-containers/sharing-local-files/) — Bind mounts and file permissions.
@@ -53,9 +52,8 @@ Enable a new contributor to start, inspect, test, and reset the environment whil
 
 ## Related topics
 
-[Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) · [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) · [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/)
+- [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/)
+- [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
+- [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

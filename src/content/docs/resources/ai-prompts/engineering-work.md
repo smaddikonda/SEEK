@@ -45,7 +45,8 @@ Resolve ambiguous behavior with consumers and run contract tests against the rea
 
 ### Related topics
 
-[API design](/technical-foundations/software-construction-and-lld/api-design/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [API design](/technical-foundations/software-construction-and-lld/api-design/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 
 ## Investigate an incident from evidence
 

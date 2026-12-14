@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Python containers support different access, ordering, and mutation contracts. Lists, tuples, dictionaries, sets, deque, Counter, and defaultdict should be selected by operations and invariants, including their practical complexity.
 
@@ -26,9 +26,8 @@ Short syntax can conceal repeated linear scans or unnecessary copying.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: Data structures](https://docs.python.org/3/tutorial/datastructures.html) — Compare lists, tuples, sets, dictionaries, and queues.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: Data structures](https://docs.python.org/3/tutorial/datastructures.html) — Compare lists, tuples, sets, dictionaries, and queues.
 - **Worked documentation:** [Python: Built-in types](https://docs.python.org/3/library/stdtypes.html) — Select sequences, mappings, sets, and comparison behavior.
 - **Worked documentation:** [Python: collections](https://docs.python.org/3/library/collections.html) — Select deque, Counter, defaultdict, and OrderedDict.
 - **Worked documentation:** [Python: heapq](https://docs.python.org/3/library/heapq.html) — Read priority queues and version notes for max-heaps.
@@ -49,8 +48,8 @@ Choose containers from required operations and identify hidden traversal or copy
 
 ## Related topics
 
-[Python heaps, priorities, and bisect](/specialization-paths/python-refresher/heaps-and-bisect/) · [Python identity, copying, and mutation](/specialization-paths/python-refresher/identity-copying-and-mutation/) · [Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/)
+- [Python heaps, priorities, and bisect](/specialization-paths/python-refresher/heaps-and-bisect/)
+- [Python identity, copying, and mutation](/specialization-paths/python-refresher/identity-copying-and-mutation/)
+- [Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

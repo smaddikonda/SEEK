@@ -1,11 +1,11 @@
 ---
 title: "Injection"
-description: "A field guide to Injection."
+description: "The core defense is preserving the boundary between data and executable structure."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Injection occurs when untrusted data is interpreted as instructions in another language or execution context. SQL, shell commands, templates, directory queries, and expressions have different grammars and require context-appropriate defenses. Escaping one language does not make data safe in another.
 
@@ -29,8 +29,7 @@ The core defense is preserving the boundary between data and executable structur
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Computerphile: Running an SQL injection attack](https://www.youtube.com/watch?v=ciNHn38EyRc) — Video · Trace instruction/data confusion in an educational demonstration; pair with current parameterized APIs.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PortSwigger Academy: SQL injection](https://portswigger.net/web-security/sql-injection) — Tutorial and labs · See how untrusted input changes query structure. Read the explanation, then try one relevant lab.
+- **Start with this:** [PortSwigger Academy: SQL injection](https://portswigger.net/web-security/sql-injection) — Tutorial and labs · See how untrusted input changes query structure. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: OS command injection](https://portswigger.net/web-security/os-command-injection) — Tutorial and labs · Trace shell interpretation and argument separation. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: Template injection](https://portswigger.net/web-security/server-side-template-injection) — Tutorial and labs · Distinguish template source from template data. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: NoSQL injection](https://portswigger.net/web-security/nosql-injection) — Tutorial and labs · Compare operator injection with syntax injection. Read the explanation, then try one relevant lab.
@@ -63,9 +62,8 @@ Demonstrate command/data separation across the full input flow and explain why v
 
 ## Related topics
 
-[Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/) · [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/)
+- [Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

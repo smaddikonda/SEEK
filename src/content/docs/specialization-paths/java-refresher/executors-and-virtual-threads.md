@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Executors separate task submission from execution policy. Futures and completion stages coordinate results and failures; virtual threads change the cost of blocking concurrency without creating unlimited downstream capacity.
 
@@ -26,12 +26,11 @@ Large thread counts cannot remove database limits, CPU limits, cancellation duti
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Virtual threads](https://dev.java/learn/api/virtual-threads/) — Select blocking I/O, scheduling, and resource limits.
 - **Selected API examples:** [Java API: Executors](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/Executors.html) — Compare executor creation and workload control.
 - **Selected API examples:** [Java API: CompletableFuture](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/CompletableFuture.html) — Read composition, exceptions, and execution contexts.
 - **Selected API examples:** [Java API: Thread](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Thread.html) — Select interruption and virtual-thread construction.
-- **Worked guide:** [Dev.java: Virtual threads](https://dev.java/learn/api/virtual-threads/) — Select blocking I/O, scheduling, and resource limits.
 - **Selected API examples:** [Java API: ReentrantLock](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/locks/ReentrantLock.html) — Read try/finally release and lock semantics.
 - **Selected API examples:** [Java API: ConcurrentHashMap](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ConcurrentHashMap.html) — Select atomic per-key operations and visibility guarantees.
 - **YouTube video:** [Java: Virtual-thread deep dive](https://www.youtube.com/watch?v=6dpHdo-UnCg) — Compare concurrency with parallelism and resource limits; use current runtime guidance.
@@ -49,8 +48,8 @@ Demonstrate bounded work, propagated failures, cooperative cancellation, and an 
 
 ## Related topics
 
-[Java concurrency and memory visibility](/specialization-paths/java-refresher/concurrency-and-memory-model/) · [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/) · [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
+- [Java concurrency and memory visibility](/specialization-paths/java-refresher/concurrency-and-memory-model/)
+- [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
+- [JVM memory and diagnostics](/specialization-paths/java-refresher/jvm-diagnostics/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

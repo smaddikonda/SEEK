@@ -1,11 +1,11 @@
 ---
 title: "Practical implementation exercises"
-description: "Concepts, resources, and practice for practical implementation exercises."
+description: "Checking whether design concepts survive implementation and realistic requirement changes."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Implementation exercises bring design reasoning into working code. They require translating requirements into contracts, state, tests, and failure behavior rather than stopping at a diagram.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Cosmic Python: Domain Modeling](https://www.cosmicpython.com/book/chapter_01_domain_model.html) — Build entities, value objects, and business behavior from a concrete allocation problem.
 - **Open book chapter:** [Cosmic Python: Repository Pattern](https://www.cosmicpython.com/book/chapter_02_repository.html) — Separate domain behavior from storage through a focused interface.
 - **Open book chapter:** [Game Programming Patterns: Command](https://gameprogrammingpatterns.com/command.html) — Represent operations as values; compare callbacks, undo, and queueing.
 - **Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
@@ -56,9 +55,8 @@ Demonstrate working behavior and explain how a changed requirement affected cont
 
 ## Related topics
 
-[Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/)
+- [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

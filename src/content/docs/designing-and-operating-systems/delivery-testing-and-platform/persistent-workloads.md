@@ -1,11 +1,11 @@
 ---
 title: "Persistent volumes and stateful workload tradeoffs"
-description: "A field guide to Persistent volumes and stateful workload tradeoffs."
+description: "State turns simple process replacement into a storage, consistency, and recovery problem."
 sidebar:
   order: 23
 ---
 
-## Definition
+## What it is
 
 Persistent workload design separates process lifetime from data ownership and recovery. Kubernetes volumes, claims, storage classes, and provisioners connect workloads to storage under particular topology, access, performance, and reclaim rules. Persistence alone does not provide replication, backup, or application-consistent recovery.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Persistent volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) — PVC binding, access modes, reclaim policies, and lifecycle.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Persistent volumes](https://kubernetes.io/docs/concepts/storage/persistent-volumes/) — PVC binding, access modes, reclaim policies, and lifecycle.
 - **Guide:** [Kubernetes: Volumes](https://kubernetes.io/docs/concepts/storage/volumes/) — Select ephemeral versus persistent storage and mount behavior.
 - **Guide:** [Kubernetes: Storage classes](https://kubernetes.io/docs/concepts/storage/storage-classes/) — Provisioning, topology, and binding mode.
 - **Guide:** [Kubernetes: StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) — Stable identity, ordering, storage association, and update limits.
@@ -54,9 +53,9 @@ Explain data survival and recovery under process, node, and zone failure without
 
 ## Related topics
 
-[Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) · [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/) · [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
+- [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/)
+- [Requests, limits, quotas, placement, and disruption budgets](/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/)
+- [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/)
+- [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

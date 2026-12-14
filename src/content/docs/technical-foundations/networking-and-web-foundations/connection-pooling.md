@@ -1,11 +1,11 @@
 ---
 title: "Connection pooling"
-description: "A field guide to Connection pooling."
+description: "Many latency and availability problems come from pool waits, connection leaks, or aggregate limits rather than slow application code."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Connection pooling reuses a bounded set of connections across operations. It amortizes setup work and controls access to a remote service. A pool usually tracks idle and busy connections, enforces limits, and decides how callers wait when capacity is exhausted. HTTP/2 can multiplex requests, so pool size and request concurrency are not necessarily equal.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Compare short-lived, persistent, and pipelined connections.
 - **YouTube selected chapter:** [Hussein Nasser: Optimizing Communication and Networking in Database Systems](https://www.youtube.com/watch?v=ixuSv0k-jWU&t=890s) — Start at Connection Pooling, 14:50; compare setup costs, bounded concurrency, and multiplexing with HTTP pools.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
-- **Guide:** [MDN: Connection management in HTTP/1.x](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Connection_management_in_HTTP_1.x) — Compare short-lived, persistent, and pipelined connections.
 - **Scoped API documentation:** [Node.js: HTTP Agent](https://nodejs.org/api/http.html#class-httpagent) — Read keepAlive, maxSockets, free sockets, queued requests, and destroy; requires basic Node.js.
 - **Scoped API documentation:** [Undici: Pool](https://undici.nodejs.org/#/docs/api/Pool) — Examine connections, pipelining, dispatch, and pool lifecycle for one origin.
 - **Hands-on guide:** [Requests: Advanced Usage](https://requests.readthedocs.io/en/latest/user/advanced/) — Read Session Objects, Keep-Alive, Body Content Workflow, and Timeouts; basic Python required.
@@ -58,9 +56,8 @@ Diagnose whether rising latency comes from pool acquisition, connection setup, o
 
 ## Related topics
 
-[Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
+- [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+- [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
+- [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

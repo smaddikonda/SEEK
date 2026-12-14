@@ -1,11 +1,11 @@
 ---
 title: "Dependency and supply-chain risks"
-description: "A field guide to Dependency and supply-chain risks."
+description: "The system's trust boundary extends through its build and delivery inputs, not only its runtime code."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Software supply-chain risk includes the code, artifacts, tools, identities, and services used to build and deliver a system. A vulnerable package is one case; compromised maintainers, build steps, plugins, credentials, or artifact substitution can affect an otherwise correct application.
 
@@ -29,8 +29,7 @@ The system's trust boundary extends through its build and delivery inputs, not o
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Practical software supply chain security solutions](https://www.youtube.com/watch?v=GHJWTLJmf6I) — Video · Select inventory, build authority, provenance, and verification examples.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [SLSA: About](https://slsa.dev/) — Illustrated overview · Identify provenance, build trust, and verification responsibilities.
+- **Start with this:** [SLSA: About](https://slsa.dev/) — Illustrated overview · Identify provenance, build trust, and verification responsibilities.
 - **Explore:** [GitHub: About supply chain security](https://docs.github.com/en/code-security/supply-chain-security/understanding-your-software-supply-chain/about-supply-chain-security) — Concept guide · Compare dependency inventory, advisories, updates, and SBOMs.
 - **Explore:** [GitHub: Security hardening for GitHub Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) — Practical guide · Select token scope, untrusted input, pinned dependencies, and build secrets.
 - **Explore:** [SLSA: Verifying artifacts](https://slsa.dev/spec/v1.0/verifying-artifacts) — Worked guide · Check provenance against expected source and builder rather than only signature presence.
@@ -64,9 +63,8 @@ Demonstrate artifact and dependency traceability with verified trust policy, bou
 
 ## Related topics
 
-[Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

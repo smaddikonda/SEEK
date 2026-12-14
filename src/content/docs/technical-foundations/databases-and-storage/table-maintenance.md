@@ -1,11 +1,11 @@
 ---
 title: "Snapshots, schema evolution, and table maintenance"
-description: "A field guide to Snapshots, schema evolution, and table maintenance."
+description: "Without maintenance, table metadata and file counts grow; unsafe cleanup can destroy recoverable history or active data."
 sidebar:
   order: 33
 ---
 
-## Definition
+## What it is
 
 A transactional table snapshot identifies a coherent table state through metadata and referenced files. Readers can often continue using an older snapshot while new commits publish changes. Historical reads remain possible only while the required metadata and data files are retained.
 
@@ -30,8 +30,7 @@ Without maintenance, table metadata and file counts grow; unsafe cleanup can des
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Apache Iceberg: Spark procedure examples](https://github.com/apache/iceberg/blob/main/docs/docs/spark-procedures.md) — Source documentation · Select rewrite-data-files, snapshot expiry, and orphan cleanup; align examples with the installed version.
+- **Guide:** [Apache Iceberg: Spark procedure examples](https://github.com/apache/iceberg/blob/main/docs/docs/spark-procedures.md) — Source documentation · Select rewrite-data-files, snapshot expiry, and orphan cleanup; align examples with the installed version.
 - **Explore:** [Apache Iceberg: Reliability](https://iceberg.apache.org/docs/latest/reliability/) — Concept guide · Trace optimistic commits, retries, and concurrent writers.
 - **Explore:** [Apache Iceberg: Performance](https://iceberg.apache.org/docs/latest/performance/) — Focused guide · Study metadata pruning and hidden partitioning.
 - **Explore:** [Delta Lake: Optimizations](https://docs.delta.io/optimizations-oss/) — Practical guide · Select compaction, data skipping, and clustering tradeoffs.
@@ -48,7 +47,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Further reading and reference
 
-- **Reference:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Study snapshot expiry, orphan-file cleanup, and file/manifest rewrites with their safety assumptions. <a class="resource-details" href="/start-here/resource-catalog/#db-maintenance-doc" aria-label="Resource details for Apache Iceberg: Maintenance">Resource details</a>
+- **Start with this · Reference:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Study snapshot expiry, orphan-file cleanup, and file/manifest rewrites with their safety assumptions. <a class="resource-details" href="/start-here/resource-catalog/#db-maintenance-doc" aria-label="Resource details for Apache Iceberg: Maintenance">Resource details</a>
 - **Reference:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Study field identity, schema changes, and partition evolution; validate every reader's support. <a class="resource-details" href="/start-here/resource-catalog/#db-evolution-doc" aria-label="Resource details for Apache Iceberg: Evolution">Resource details</a>
 
 ## Practice
@@ -63,9 +62,8 @@ Define maintenance that bounds storage growth without deleting files needed by a
 
 ## Related topics
 
-[Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) · [Retention](/technical-foundations/databases-and-storage/retention/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

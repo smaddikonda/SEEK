@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Explaining complexity introduces a usable mental model before adding the detail needed for a task or decision. Start from the listener’s existing knowledge, use a concrete example, and separate the essential mechanism from exceptions. Analogies can help, provided their limits are clear and they do not conceal important behavior.
 
@@ -26,13 +26,12 @@ More detail can reduce understanding when the listener has no structure to attac
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University interview and transcript:** [Stanford GSB: How to Make Complex Ideas More Accessible](https://www.gsb.stanford.edu/insights/how-make-complex-ideas-more-accessible) — Focus on audience needs, accessible explanations, and concision.
 - **Short lesson and exercises:** [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) — Identify what readers need and what they already understand.
 - **Short lesson and exercises:** [Google Technical Writing: Documents](https://developers.google.com/tech-writing/one/documents) — State scope and organize material around the reader’s needs.
 - **Selected lesson:** [Google Technical Writing: Organizing large documents](https://developers.google.com/tech-writing/two/large-docs) — Read outlines and progressive disclosure; keep deeper detail discoverable.
 - **Short lesson and exercises:** [Google Technical Writing: Illustrating](https://developers.google.com/tech-writing/two/illustrations) — Simplify a diagram and add captions that explain its purpose.
-- **University interview and transcript:** [Stanford GSB: How to Make Complex Ideas More Accessible](https://www.gsb.stanford.edu/insights/how-make-complex-ideas-more-accessible) — Focus on audience needs, accessible explanations, and concision.
 - **Selected guide:** [Diátaxis: Explanation](https://diataxis.fr/explanation/) — Read how conceptual explanation supplies context and connections.
 - **YouTube talk:** [Melissa Marshall: Talk nerdy to me](https://www.youtube.com/watch?v=y66YKWz_sf0) — Explain technical significance without losing the audience in jargon.
 - **YouTube talk:** [Dominic Walliman: Quantum Physics for 7 Year Olds](https://www.youtube.com/watch?v=ARWBdfWpDyc) — Study the explanation techniques and audience checks; physics is the example.
@@ -49,8 +48,8 @@ Help a listener correctly apply the concept to a new example and identify one im
 
 ## Related topics
 
-[Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/) · [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/) · [Diagrams](/technical-leadership/project-deep-dives-and-articulation/diagrams/)
+- [Adapting explanations to different audiences](/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/)
+- [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/)
+- [Diagrams](/technical-leadership/project-deep-dives-and-articulation/diagrams/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

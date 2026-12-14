@@ -1,11 +1,11 @@
 ---
 title: "SLIs, SLOs, and SLAs"
-description: "A field guide to SLIs, SLOs, and SLAs."
+description: "Explicit service goals make reliability work measurable and connect engineering signals to user experience."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 A service-level indicator measures an aspect of service behavior, such as the fraction of eligible requests that complete correctly within a latency bound. A service-level objective sets a target for that indicator over a defined window. A service-level agreement is an agreement whose obligations and consequences depend on its actual terms.
 
@@ -29,14 +29,13 @@ Explicit service goals make reliability work measurable and connect engineering 
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE) — Start with indicators, objectives, and agreements; then define an example for your service.
 - **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
 - **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
 - **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
 - **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
 - **Open book chapter:** [Google SRE: Monitoring](https://sre.google/workbook/monitoring/) — Choose useful signals and investigate gaps.
-- **YouTube video:** [Google Cloud Tech: SLIs, SLOs, SLAs, oh my!](https://www.youtube.com/watch?v=tEylFyxbDLE) — Start with indicators, objectives, and agreements; then define an example for your service.
 - **YouTube video:** [SREcon: Service Levels and Error Budgets](https://www.youtube.com/watch?v=iOoxtpVBQ4I) — Connect reliability targets with product decisions.
 - **YouTube video:** [SREcon: Error Budgets and Risks](https://www.youtube.com/watch?v=zmhjJmHD8x4) — Reason about reliability investment and acceptable risk.
 
@@ -52,9 +51,8 @@ Write an SLI/SLO specification that two independent implementations could measur
 
 ## Related topics
 
-[Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/) · [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/) · [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/)
+- [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/)
+- [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/)
+- [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

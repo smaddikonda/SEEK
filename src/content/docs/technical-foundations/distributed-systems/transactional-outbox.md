@@ -1,11 +1,11 @@
 ---
 title: "Transactional outbox"
-description: "A field guide to Transactional outbox."
+description: "Reliable event publication needs a durable bridge between database state and asynchronous delivery."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A transactional outbox writes a business change and an event record in one local database transaction. A separate relay publishes committed outbox records to a broker or downstream system. This removes the unsafe gap between committing data and independently attempting to publish its corresponding event.
 
@@ -29,12 +29,10 @@ Reliable event publication needs a durable bridge between database state and asy
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
 - **YouTube implementation tutorial:** [Thorben Janssen: Implementing the Outbox Pattern with Debezium](https://www.youtube.com/watch?v=6nU9i022yeY) — Follow a business transaction plus outbox record and CDC publication; basic SQL and Java help.
 - **YouTube selected demonstration:** [Quarkus Insights: CDC, Debezium and the outbox pattern](https://www.youtube.com/watch?v=DJTtGaPsSYY) — Use the outbox demonstration to inspect the producer/relay boundary; skip framework setup if already familiar.
-- **Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
 - **Hands-on implementation guide:** [Debezium: Outbox Event Router](https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html) — Study the outbox record shape, event ID, aggregate key, payload, and routing.
 - **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
 - **Example-led guide:** [PostgreSQL: Transaction Isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Trace concurrent-update anomalies and isolation boundaries with two local sessions.
@@ -53,9 +51,9 @@ Demonstrate no missing committed events and safe duplicate delivery without clai
 
 ## Related topics
 
-[Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Sagas](/technical-foundations/distributed-systems/sagas/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [CDC](/technical-foundations/databases-and-storage/cdc/)
+- [Deduplication](/technical-foundations/distributed-systems/deduplication/)
+- [Sagas](/technical-foundations/distributed-systems/sagas/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [CDC](/technical-foundations/databases-and-storage/cdc/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

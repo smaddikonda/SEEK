@@ -1,11 +1,11 @@
 ---
 title: "WebSockets"
-description: "A field guide to WebSockets."
+description: "Chat, collaborative editing, and interactive dashboards need explicit decisions about duplex traffic, state, recovery, and backpressure."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 WebSocket provides a persistent, bidirectional channel between a client and server. After establishing the connection, both peers can exchange framed messages without issuing a new HTTP request for every application message. Browser clients use a WebSocket API; secure connections normally use the wss scheme.
 
@@ -33,10 +33,8 @@ Everyone should explain the tradeoffs; implement this topic when building stream
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube tutorial:** [Hussein Nasser: WebSockets Crash Course](https://www.youtube.com/watch?v=2Nt-ZrNP22A) — Watch 5:40–14:30 for handshake and use cases, then 14:30–36:40 for the local code example.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube tutorial:** [Hussein Nasser: WebSockets Crash Course](https://www.youtube.com/watch?v=2Nt-ZrNP22A) — Watch 5:40–14:30 for handshake and use cases, then 14:30–36:40 for the local code example.
 - **YouTube selected chapters:** [Hussein Nasser: Scaling and Securing WebSockets](https://www.youtube.com/watch?v=XgFzHXOk8IQ&t=7993s) — Watch Scaling WebSockets at 2:13:13 and Securing WebSockets at 2:33:30; skip the earlier HTTP introduction.
 - **Hands-on tutorial:** [MDN: Writing WebSocket client applications](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications) — Build a client with open/message/error/close handlers and inspect bufferedAmount.
 - **Implementation tutorial:** [MDN: Writing WebSocket servers](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_servers) — Study handshakes, origin checks, framing, ping/pong, and connection closure.
@@ -62,9 +60,8 @@ Choose WebSocket or SSE for a scenario and demonstrate a reconnect protocol with
 
 ## Related topics
 
-[Server-sent events](/technical-foundations/networking-and-web-foundations/server-sent-events/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
+- [Server-sent events](/technical-foundations/networking-and-web-foundations/server-sent-events/)
+- [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+- [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

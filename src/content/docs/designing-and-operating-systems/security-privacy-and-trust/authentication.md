@@ -1,11 +1,11 @@
 ---
 title: "Authentication"
-description: "A field guide to Authentication."
+description: "An account is only as protected as its weakest enrollment, recovery, session, or service-identity path."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Authentication establishes confidence that a claimant controls an identity or authenticator within a defined context. It differs from authorization, which decides what that identity may do. Passwords, passkeys, multifactor methods, and service credentials have different resistance to phishing, theft, replay, and recovery abuse.
 
@@ -29,8 +29,7 @@ An account is only as protected as its weakest enrollment, recovery, session, or
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Computerphile: How NOT to store passwords](https://www.youtube.com/watch?v=8ZtInClXe1Q) — Short video · Build intuition for hashes and salts; use current OWASP parameter guidance.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) — Practical guide · Read enumeration defenses, MFA, recovery, and reauthentication.
+- **Start with this:** [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) — Practical guide · Read enumeration defenses, MFA, recovery, and reauthentication.
 - **Explore:** [OWASP: Multifactor authentication](https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html) — Practical guide · Compare recovery, phishing resistance, and account takeover risks.
 - **Explore:** [OWASP: Forgot password](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html) — Practical guide · Trace reset-token lifecycle and account enumeration defenses.
 - **Explore:** [OWASP: Session management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) — Practical guide · Follow creation, rotation, expiry, revocation, and cookie controls.
@@ -61,9 +60,9 @@ Explain how identity assurance survives enrollment, login, session use, and reco
 
 ## Related topics
 
-[Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/) · [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

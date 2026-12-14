@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Résumé evidence connects a relevant claim about your capabilities to a specific contribution, its context, and an outcome you can explain.
 
@@ -26,9 +26,8 @@ A list of technologies or duties gives little evidence of engineering judgment.
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Practical guide:** [MIT CAPD: Resumes](https://capd.mit.edu/resources/resumes/) — Use the five steps and tailoring checklist.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Practical guide:** [MIT CAPD: Resumes](https://capd.mit.edu/resources/resumes/) — Use the five steps and tailoring checklist.
 - **Worked examples:** [MIT CAPD: Writing about your skills](https://capd.mit.edu/resources/resumes-writing-about-your-skills/) — Turn duties into project, action, and result statements.
 - **Article and template:** [Julia Evans: Write a brag document](https://jvns.ca/blog/brag-documents/) — Collect evidence of contributions before polishing claims.
 - **Worksheet:** [MIT CAPD: STAR worksheet](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Separate context, individual actions, and outcomes.
@@ -49,8 +48,9 @@ Defend every major claim with a concrete example and explain how the tailored r�
 
 ## Related topics
 
-[LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/) · [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) · [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/) · [Career narrative](/technical-leadership/project-deep-dives-and-articulation/career-narrative/)
+- [LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/)
+- [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/)
+- [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/)
+- [Career narrative](/technical-leadership/project-deep-dives-and-articulation/career-narrative/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

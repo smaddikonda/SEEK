@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Delegation gives another person ownership of a bounded outcome and the authority to make relevant decisions. Effective delegation states constraints, success criteria, support, and escalation conditions while leaving room to choose the method. The delegator remains accountable for providing a workable assignment and appropriate oversight.
 
@@ -26,9 +26,8 @@ Unsupported handoffs fail; retaining every decision prevents growth and creates 
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Article and worksheet:** [Lara Hogan: Delegation is an art, not a science](https://larahogan.me/blog/delegation-is-an-art/) — Set outcomes, support, and escalation conditions for a handoff.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article and worksheet:** [Lara Hogan: Delegation is an art, not a science](https://larahogan.me/blog/delegation-is-an-art/) — Set outcomes, support, and escalation conditions for a handoff.
 - **Article:** [Lara Hogan: When to delegate, when to say no](https://larahogan.me/blog/when-to-delegate-when-to-say-no/) — Separate urgency, importance, and work others can own.
 - **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
 - **Open book excerpt:** [Ryan Singer: Map the Scopes](https://basecamp.com/shapeup/3.3-chapter-12) — Read integrated scopes and the language of project progress.
@@ -49,8 +48,8 @@ Create a handoff the recipient can explain back, including when to decide, ask, 
 
 ## Related topics
 
-[Ownership](/technical-leadership/leadership-and-behavioral/ownership/) · [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/) · [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
+- [Ownership](/technical-leadership/leadership-and-behavioral/ownership/)
+- [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
+- [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

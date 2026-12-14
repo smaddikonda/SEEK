@@ -1,11 +1,11 @@
 ---
 title: "Service mesh purpose and operational costs"
-description: "A field guide to Service mesh purpose and operational costs."
+description: "Communication consistency can be valuable, but the added dependency and policy surface must justify its cost."
 sidebar:
   order: 27
 ---
 
-## Definition
+## What it is
 
 A service mesh supplies communication capabilities for a collection of workloads through a managed traffic-processing layer. It may provide workload identity, encryption, routing, policy, and telemetry without embedding every feature separately in each application. Those capabilities still need application semantics and operational ownership.
 
@@ -29,9 +29,8 @@ Communication consistency can be valuable, but the added dependency and policy s
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
 - **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
 - **Tutorial:** [Istio: Bookinfo application](https://istio.io/latest/docs/examples/bookinfo/) — Use the example to follow mesh request paths.
 - **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
@@ -53,9 +52,8 @@ Explain the benefit and added operating burden of a mesh without attributing bus
 
 ## Related topics
 
-[Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) · [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/) · [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
+- [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/)
+- [Sidecar and sidecarless or ambient approaches](/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/)
+- [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

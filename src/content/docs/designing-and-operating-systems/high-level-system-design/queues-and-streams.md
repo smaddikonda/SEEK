@@ -1,11 +1,11 @@
 ---
 title: "Queues and streams"
-description: "A field guide to Queues and streams."
+description: "Messaging is an architectural contract with recovery obligations rather than a box that automatically decouples everything."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Queues and streams provide asynchronous boundaries for tasks or events. Work queues commonly assign tasks to competing workers; retained logs support independent readers and replay within a retention horizon. Products combine these patterns, so selection depends on actual delivery, ownership, and recovery contracts.
 
@@ -29,9 +29,8 @@ Messaging is an architectural contract with recovery obligations rather than a b
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [AWS Compute Blog: Choosing between messaging services for serverless applications](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/) — Compare messaging needs through product examples; historical product details require current verification. <a class="resource-details" href="/start-here/resource-catalog/#ds-queue-choice" aria-label="Resource details for AWS Compute Blog: Choosing between messaging services for serverless applications">Resource details</a>
 - **Video:** [ByteByteGo: Why is Kafka fast?](https://www.youtube.com/watch?v=UNUz1-msbOM) — A brief illustration of sequential I/O and batching.
 - **Video:** [Martin Kleppmann: Event Sourcing and Stream Processing at Scale](https://www.youtube.com/watch?v=avi-TZI9t2I) — Focus on derived state, streams, and keeping copies synchronized.
 
@@ -40,7 +39,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Pattern article:** [Microservices.io: Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace atomic business updates and subsequent message publication.
 - **Engineering article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Read backlog age, drain time, and workload isolation examples.
 
-- **Primary:** [AWS Compute Blog: Choosing between messaging services for serverless applications](https://aws.amazon.com/blogs/compute/choosing-between-messaging-services-for-serverless-applications/) — Compare messaging needs through product examples; historical product details require current verification. <a class="resource-details" href="/start-here/resource-catalog/#ds-queue-choice" aria-label="Resource details for AWS Compute Blog: Choosing between messaging services for serverless applications">Resource details</a>
 - **Complementary:** [Apache Kafka: Introduction](https://kafka.apache.org/intro) — Study records, partitions, subscriptions, and replay; use version-matched docs for deployment details. <a class="resource-details" href="/start-here/resource-catalog/#ds-kafka-intro" aria-label="Resource details for Apache Kafka: Introduction">Resource details</a>
 
 ## Practice
@@ -55,9 +53,9 @@ Defend a messaging boundary with explicit order, delivery, retention, recovery, 
 
 ## Related topics
 
-[Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/) · [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/) · [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/) · [Messaging patterns](/technical-foundations/distributed-systems/messaging-patterns/)
+- [Synchronous versus asynchronous workflows](/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/)
+- [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/)
+- [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/)
+- [Messaging patterns](/technical-foundations/distributed-systems/messaging-patterns/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

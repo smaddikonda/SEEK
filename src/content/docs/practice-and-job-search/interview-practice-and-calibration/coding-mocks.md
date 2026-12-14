@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 A coding mock is a partner-led rehearsal on an unfamiliar problem, with a fixed duration, a shared editor, and an evidence-based debrief.
 
@@ -26,9 +26,8 @@ Solo solving rarely exposes communication gaps or dependence on hints.
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
 - **Guide:** [Tech Interview Handbook: Coding interview techniques](https://www.techinterviewhandbook.org/coding-interview-techniques/) — Compare a baseline with a justified optimization.
 - **Guide:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, reasoning, implementation, and testing.
 - **Guide:** [Tech Interview Handbook: Interviewer cheatsheet](https://www.techinterviewhandbook.org/interviewer-cheatsheet/) — Standardize hints, timing notes, and follow-ups.
@@ -49,8 +48,8 @@ Produce working, tested code and a clear complexity argument on a fresh prompt. 
 
 ## Related topics
 
-[Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/) · [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/) · [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
+- [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

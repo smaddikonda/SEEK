@@ -1,11 +1,11 @@
 ---
 title: "CQRS"
-description: "A field guide to CQRS."
+description: "Read optimization creates correctness and user-experience obligations when derived state is delayed or unavailable."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Command-query responsibility segregation separates the model used to accept changes from the model used to answer reads. Separation can be logical within one application and database or physical across independently updated stores. CQRS does not require event sourcing, asynchronous messaging, or microservices.
 
@@ -31,12 +31,10 @@ Understand the tradeoffs broadly; go to the stated depth when your application u
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short author article:** [Martin Fowler: CQRS](https://martinfowler.com/bliki/CQRS.html) — Compare separate read/write models with simpler CRUD and examine the complexity warning.
 - **YouTube author talk:** [Chris Richardson: Not Just Events, Developing Asynchronous Microservices](https://www.youtube.com/watch?v=kyNL7yCvQQc) — Focus on the saga and CQRS case studies, separating transaction steps from query projections.
 - **YouTube author talk:** [Greg Young: CQRS and Event Sourcing](https://www.youtube.com/watch?v=JHGkaShoyNs) — Compare command/query models and event history; watch the CQRS introduction before implementation detail.
-- **Short author article:** [Martin Fowler: CQRS](https://martinfowler.com/bliki/CQRS.html) — Compare separate read/write models with simpler CRUD and examine the complexity warning.
 - **Illustrated guide:** [Microsoft: CQRS pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs) — Study independent read/write models, synchronization, lag, and access control.
 - **Short author article:** [Martin Fowler: What do you mean by Event-Driven?](https://martinfowler.com/articles/201701-event-driven.html) — Separate notification, event-carried state transfer, event sourcing, and CQRS.
 - **Author tutorial:** [Martin Fowler: Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) — Read reconstruction, temporal queries, external queries, and replay side effects.
@@ -55,9 +53,8 @@ Explain command acceptance separately from read-model visibility and demonstrate
 
 ## Related topics
 
-[Event sourcing](/technical-foundations/distributed-systems/event-sourcing/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
+- [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

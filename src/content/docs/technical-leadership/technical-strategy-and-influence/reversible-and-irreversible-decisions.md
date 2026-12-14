@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Reversibility is the practical ability to change a decision after learning more. It depends on data, interfaces, contracts, operations, and people as well as code. Assess the cost and harm of reversal, then adjust investigation, safeguards, and approval accordingly. Some decisions become less reversible as adoption grows.
 
@@ -26,9 +26,8 @@ Assuming that a rollback makes a choice harmless can hide permanent data or cust
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use the short context, decision, status, and consequences format.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use the short context, decision, status, and consequences format.
 - **Article:** [Martin Fowler: Yagni](https://martinfowler.com/bliki/Yagni.html) — Examine speculative capability, carrying cost, and preserving changeability.
 - **Short article:** [Danilo Sato: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Use expand, migrate, and contract phases for compatible interface changes.
 - **Workshop:** [Atlassian: Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) — Negotiate which constraints can move and which must hold.
@@ -49,8 +48,8 @@ Justify a decision’s scrutiny and speed using concrete reversal costs, harm li
 
 ## Related topics
 
-[Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/) · [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/) · [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
+- [Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/)
+- [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
+- [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

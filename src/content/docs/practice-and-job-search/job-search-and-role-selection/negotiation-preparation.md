@@ -5,7 +5,7 @@ sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Negotiation preparation identifies your priorities, evidence, realistic alternatives, and a reasoned request before discussing an offer’s terms.
 
@@ -26,9 +26,8 @@ A coherent discussion is easier when you know what matters and what you can trut
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Selected guide sections:** [MIT CAPD: Negotiate job offers](https://capd.mit.edu/channels/negotiate-job-offers/) — Read the ten-step preparation and discussion guidance.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected guide sections:** [MIT CAPD: Negotiate job offers](https://capd.mit.edu/channels/negotiate-job-offers/) — Read the ten-step preparation and discussion guidance.
 - **Worksheet:** [MIT CAPD: Choosing between job offers](https://capd.mit.edu/resources/choosing-between-job-offers/) — Use weights to expose your own trade-offs.
 - **Decision guide:** [MIT CAPD: Four factors for evaluating offers](https://capd.mit.edu/resources/four-factors-to-consider-when-evaluating-a-job-offer/) — Compare career goals, work, organization, and compensation.
 - **Worked explanation:** [Harvard PON: Find your best alternative](https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/) — Compare an alternative with the proposed agreement.
@@ -49,8 +48,8 @@ Explain your desired outcome, truthful alternative, and response to a refusal. I
 
 ## Related topics
 
-[Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/) · [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/) · [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
+- [Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/)
+- [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/)
+- [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

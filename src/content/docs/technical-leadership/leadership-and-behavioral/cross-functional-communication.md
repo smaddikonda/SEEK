@@ -5,7 +5,7 @@ sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 Cross-functional communication helps people with different expertise understand the same situation and act together. It connects technical details to the audience’s goals, makes assumptions and requests explicit, and checks understanding. The best channel depends on urgency, complexity, and the need for a durable record.
 
@@ -26,9 +26,8 @@ A technically correct message can fail if its audience cannot see the consequenc
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Article and template:** [Lara Hogan: Week in Review Leadership Comms](https://larahogan.me/blog/week-in-review/) — Share context, unresolved questions, and next steps in writing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article and template:** [Lara Hogan: Week in Review Leadership Comms](https://larahogan.me/blog/week-in-review/) — Share context, unresolved questions, and next steps in writing.
 - **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Article:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Check direction and surface risks before commitments diverge.
 - **Workshop:** [Atlassian: Working agreements](https://www.atlassian.com/team-playbook/plays/working-agreements) — Agree communication and collaboration norms, then revisit them.
@@ -49,8 +48,8 @@ Produce an audience-appropriate message that the recipient can turn into a clear
 
 ## Related topics
 
-[Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/) · [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
+- [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

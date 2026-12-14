@@ -1,11 +1,11 @@
 ---
 title: "Quorums"
-description: "A field guide to Quorums."
+description: "Quorum arithmetic is useful only alongside the protocol and failure assumptions that make the responses meaningful."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 A quorum is a set of participants whose responses satisfy a protocol's decision rule. Intersecting quorums can ensure that relevant read, write, or election decisions share participants. Majority quorums are one common construction, not the only possible one.
 
@@ -29,10 +29,8 @@ Quorum arithmetic is useful only alongside the protocol and failure assumptions 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
 - **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
 - **University notes, selected sections:** [Cambridge: Replication and quorums](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=48) — Read section 5 and work through the remote-state and quorum examples.
 - **Illustrated model guide:** [Jepsen: Consistency Models](https://jepsen.io/consistency) — Compare the hierarchy and follow only the models required by your invariant.
@@ -58,9 +56,8 @@ Defend quorum choices with membership, durability, concurrency, and read-selecti
 
 ## Related topics
 
-[Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/) · [Replication](/technical-foundations/distributed-systems/replication/) · [Consistency models](/technical-foundations/distributed-systems/consistency-models/)
+- [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
+- [Replication](/technical-foundations/distributed-systems/replication/)
+- [Consistency models](/technical-foundations/distributed-systems/consistency-models/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

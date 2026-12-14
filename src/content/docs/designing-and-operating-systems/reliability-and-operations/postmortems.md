@@ -1,11 +1,11 @@
 ---
 title: "Postmortems"
-description: "A field guide to Postmortems."
+description: "Learning becomes operational improvement only when evidence leads to owned, validated changes."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 A postmortem records a consequential incident so an organization can learn and reduce future harm. It includes user impact, the timeline, detection and response, contributing conditions, and prioritized follow-up. A blameless approach examines decisions in their context while retaining clear ownership of improvement work.
 
@@ -29,9 +29,8 @@ Learning becomes operational improvement only when evidence leads to owned, vali
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
 - **Open book chapter:** [Google SRE: Postmortem Culture in Practice](https://sre.google/workbook/postmortem-culture/) — Action quality, review, and organizational adoption.
 - **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
@@ -52,9 +51,8 @@ Deliver a concise incident account and prioritized actions whose completion can 
 
 ## Related topics
 
-[Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/) · [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
+- [Root-cause analysis](/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/)
+- [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

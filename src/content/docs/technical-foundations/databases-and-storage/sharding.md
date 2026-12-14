@@ -1,11 +1,11 @@
 ---
 title: "Sharding"
-description: "A field guide to Sharding."
+description: "Sharding trades operational simplicity for capacity and failure isolation; choosing it prematurely adds lasting complexity."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Sharding distributes data across independently operated storage partitions, usually using a shard key. It expands capacity beyond one node but introduces routing, placement, and cross-shard coordination. Hashing, ranges, and directories make different tradeoffs for locality, rebalancing, and hotspot control.
 
@@ -30,8 +30,7 @@ Sharding trades operational simplicity for capacity and failure isolation; choos
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Illustrated pattern · Compare routing choices, hot partitions, and cross-shard work.
+- **Start with this:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Illustrated pattern · Compare routing choices, hot partitions, and cross-shard work.
 - **Explore:** [MongoDB: Shard keys](https://www.mongodb.com/docs/manual/core/sharding-shard-key/) — Focused guide · Evaluate cardinality, frequency, monotonicity, and routing.
 - **Explore:** [MongoDB: Balancer](https://www.mongodb.com/docs/manual/core/sharding-balancer-administration/) — Operational guide · Trace chunk movement and balancing costs.
 - **Explore:** [DynamoDB: Best practices for partition keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html) — Worked guide · Identify uneven access and hot-key risks.
@@ -62,9 +61,8 @@ Defend the need for sharding and explain routing, rebalancing, and cross-shard c
 
 ## Related topics
 
-[Partitioning](/technical-foundations/databases-and-storage/partitioning/) · [Replication](/technical-foundations/databases-and-storage/replication/) · [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/)
+- [Partitioning](/technical-foundations/databases-and-storage/partitioning/)
+- [Replication](/technical-foundations/databases-and-storage/replication/)
+- [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

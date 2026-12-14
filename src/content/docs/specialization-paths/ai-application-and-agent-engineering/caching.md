@@ -5,7 +5,7 @@ sidebar:
   order: 23
 ---
 
-## Definition
+## What it is
 
 AI caching reuses prior work at distinct layers: retrieval results, prompt-prefix computation, or complete responses. Each layer needs appropriate identity, freshness, isolation, and invalidation rules.
 
@@ -26,9 +26,8 @@ Unsafe reuse can return stale or unauthorized answers even when it saves compute
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked documentation:** [Anthropic: Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) — Read cache keys, boundaries, and invalidation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked documentation:** [Anthropic: Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) — Read cache keys, boundaries, and invalidation.
 - **Worked guide:** [OpenAI: Prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching) — Read exact prefix reuse and usage metrics.
 - **Worked guide:** [vLLM: Automatic prefix caching](https://docs.vllm.ai/en/latest/features/automatic_prefix_caching/) — Read reuse conditions and performance limits.
 - **Tutorial:** [Redis: Semantic caching](https://redis.io/docs/latest/develop/ai/redisvl/user_guide/how_to_guides/llmcache/) — Compare similarity thresholds and stale answers.
@@ -49,8 +48,10 @@ Demonstrate correct invalidation and tenant isolation, then report savings along
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
+- [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
+- [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
+- [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

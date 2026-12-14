@@ -1,11 +1,11 @@
 ---
 title: "Standard collections"
-description: "Concepts, resources, and practice for standard collections."
+description: "Choosing suitable structures and writing clear code without rebuilding dependable library functionality."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Standard collections are library implementations for organizing and accessing groups of values. Lists, sets, maps, queues, deques, heaps, and ordered collections support different operations and guarantees.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Tutorial:** [Python Tutorial: Data Structures](https://docs.python.org/3/tutorial/datastructures.html) — Practice lists, sets, dictionaries, queues, and safe iteration choices.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Tutorial:** [Python Tutorial: Data Structures](https://docs.python.org/3/tutorial/datastructures.html) — Practice lists, sets, dictionaries, queues, and safe iteration choices.
 - **Guide:** [MDN: Keyed Collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) — Compare Map, Set, WeakMap, and WeakSet; inspect identity and lifetime implications.
 - **Hands-on guide:** [Python: Sorting Techniques](https://docs.python.org/3/howto/sorting.html) — Work key functions, stable sorting, multi-field order, and comparator conversion.
 - **University reading:** [MIT Software Construction: Equality](https://web.mit.edu/6.031/www/sp21/classes/15-equality/) — Compare identity, observational equality, hashing, and mutable-key hazards.
@@ -55,9 +54,8 @@ Select and use the relevant APIs without basic lookups, explain operation costs,
 
 ## Related topics
 
-[Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Sorting and comparators](/technical-foundations/programming-language-fluency/sorting-and-comparators/)
+- [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/)
+- [Mutability](/technical-foundations/programming-language-fluency/mutability/)
+- [Sorting and comparators](/technical-foundations/programming-language-fluency/sorting-and-comparators/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

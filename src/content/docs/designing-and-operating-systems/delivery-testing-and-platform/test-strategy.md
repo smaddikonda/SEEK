@@ -1,11 +1,11 @@
 ---
 title: "Test pyramids and alternatives"
-description: "A field guide to Test pyramids and alternatives."
+description: "A useful portfolio catches consequential regressions quickly without becoming an unreliable delivery bottleneck."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 A test strategy assigns confidence checks across scopes according to risk, speed, fidelity, diagnosability, and maintenance cost. A test pyramid emphasizes many small checks and fewer broad ones; alternatives such as integration-heavy strategies can fit different architectures. The shape is a heuristic rather than a required ratio.
 
@@ -29,9 +29,8 @@ A useful portfolio catches consequential regressions quickly without becoming an
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Tutorial article:** [Martin Fowler: Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Select test scope, doubles, and integration examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Tutorial article:** [Martin Fowler: Practical Test Pyramid](https://martinfowler.com/articles/practical-test-pyramid.html) — Select test scope, doubles, and integration examples.
 - **Open book chapter:** [Software Engineering at Google: Testing Overview](https://abseil.io/resources/swe-book/html/ch11.html) — Select test size, fidelity, and confidence sections.
 - **Open book chapter:** [Software Engineering at Google: Unit Testing](https://abseil.io/resources/swe-book/html/ch12.html) — Behavior, maintainability, and clear failures.
 - **Open book chapter:** [Software Engineering at Google: Test Doubles](https://abseil.io/resources/swe-book/html/ch13.html) — Choose real objects, fakes, stubs, and mocks deliberately.
@@ -55,9 +54,9 @@ Defend a test portfolio by the faults it detects and the confidence gaps it deli
 
 ## Related topics
 
-[Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) · [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) · [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) · [Coding tests](/technical-foundations/coding-and-problem-solving/testing/)
+- [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
+- [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/)
+- [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
+- [Coding tests](/technical-foundations/coding-and-problem-solving/testing/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

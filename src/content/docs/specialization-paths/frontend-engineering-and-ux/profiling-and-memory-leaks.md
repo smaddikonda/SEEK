@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Profiling collects evidence about CPU, rendering, and memory behavior under a representative workload. Memory-leak analysis identifies objects retained beyond their useful lifetime rather than treating every heap increase as a leak.
 
@@ -26,9 +26,8 @@ Unmeasured optimizations can miss the bottleneck or move it elsewhere.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Hands-on guide:** [Chrome DevTools: Performance panel](https://developer.chrome.com/docs/devtools/performance) — Record and interpret a trace for one interaction.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on guide:** [Chrome DevTools: Performance panel](https://developer.chrome.com/docs/devtools/performance) — Record and interpret a trace for one interaction.
 - **Hands-on guide:** [Chrome DevTools: Memory problems](https://developer.chrome.com/docs/devtools/memory-problems) — Compare heap snapshots and allocation evidence.
 - **Hands-on guide:** [Chrome DevTools: Heap snapshots](https://developer.chrome.com/docs/devtools/memory-problems/heap-snapshots) — Find retainers and distinguish retained from shallow size.
 - **Hands-on guide:** [Chrome DevTools: Coverage](https://developer.chrome.com/docs/devtools/coverage) — Identify unused shipped code and its limits.
@@ -49,8 +48,8 @@ Show reproducible trace and heap evidence linking a specific lifetime error to t
 
 ## Related topics
 
-[Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/) · [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/) · [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/)
+- [Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/)
+- [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/)
+- [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Freshness, completeness, and cost"
-description: "A field guide to Freshness, completeness, and cost."
+description: "Reliable data products need observable output guarantees and cost controls, not only green task dashboards."
 sidebar:
   order: 41
 ---
 
-## Definition
+## What it is
 
 Data-platform operations measure whether datasets arrive on time, contain the expected information, and consume acceptable resources. Job success, event arrival, and query success are partial signals. Freshness can be measured from event time, source commit time, or publication time, and those choices answer different questions.
 
@@ -30,8 +30,7 @@ Reliable data products need observable output guarantees and cost controls, not 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Checkpoints and recovery](https://www.youtube.com/watch?v=zkWa2ZDjwb4) — Video · Trace state snapshots, restart, and sink/source recovery boundaries.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
+- **Guide:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
 - **Explore:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
 - **Explore:** [Apache Airflow: Best practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) — Practical guide · Select transaction-like tasks, partitions, and repeatable output.
 - **Explore:** [Apache Airflow: DAG runs](https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dag-run.html) — Focused guide · Trace data intervals, catchup, and reprocessing.
@@ -49,7 +48,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Further reading and reference
 
-- **Reference:** [Google SRE Workbook: Data Processing Pipelines](https://sre.google/workbook/data-processing/) — Study correctness, freshness, monitoring, and operational tradeoffs for data pipelines; adapt objectives to consumers. <a class="resource-details" href="/start-here/resource-catalog/#db-data-slo-doc" aria-label="Resource details for Google SRE Workbook: Data Processing Pipelines">Resource details</a>
+- **Start with this · Reference:** [Google SRE Workbook: Data Processing Pipelines](https://sre.google/workbook/data-processing/) — Study correctness, freshness, monitoring, and operational tradeoffs for data pipelines; adapt objectives to consumers. <a class="resource-details" href="/start-here/resource-catalog/#db-data-slo-doc" aria-label="Resource details for Google SRE Workbook: Data Processing Pipelines">Resource details</a>
 - **Reference:** [BigQuery: Estimate and control query costs](https://cloud.google.com/bigquery/docs/best-practices-costs) — Concrete examples of scan estimates, query limits, and cost controls; pricing and billing modes are product-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-cost-doc" aria-label="Resource details for BigQuery: Estimate and control query costs">Resource details</a>
 
 ## Practice
@@ -64,9 +63,8 @@ Present dataset-level objectives, actionable alerts, a recovery runbook, and a c
 
 ## Related topics
 
-[Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) · [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/) · [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/)
+- [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Fact tables, dimensions, and slowly changing dimensions"
-description: "A field guide to Fact tables, dimensions, and slowly changing dimensions."
+description: "A clear grain and history policy prevent persuasive dashboards from presenting incorrect business results."
 sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Dimensional modeling structures analytical data around measurable business events and descriptive context. A fact table has a declared grain, such as one order line; dimension tables describe entities such as customers or products. A star schema joins facts to dimensions through keys.
 
@@ -30,8 +30,7 @@ A clear grain and history policy prevent persuasive dashboards from presenting i
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Kimball Group: Grain](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/) — Short original explanation · Declare what one fact row represents before choosing measures.
+- **Start with this:** [Kimball Group: Grain](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/) — Short original explanation · Declare what one fact row represents before choosing measures.
 - **Explore:** [Kimball Group: Slowly changing dimensions, Type 2](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/type-2/) — Short original explanation · Trace surrogate keys and historical versions.
 - **Explore:** [dbt: Snapshots](https://docs.getdbt.com/docs/build/snapshots) — Tutorial · Trace historical versions and slowly changing dimensions.
 - **Explore:** [PostgreSQL: Joins between tables](https://www.postgresql.org/docs/current/tutorial-join.html) — Short tutorial · Work through inner and outer joins before optimizer internals.
@@ -61,9 +60,8 @@ Defend a star schema's grain and history model and verify aggregates against the
 
 ## Related topics
 
-[Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/) · [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/)
+- [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

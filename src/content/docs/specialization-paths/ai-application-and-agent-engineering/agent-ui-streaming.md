@@ -5,7 +5,7 @@ sidebar:
   order: 36
 ---
 
-## Definition
+## What it is
 
 Agent–UI streaming connects agent execution to an interactive application through lifecycle, message, tool, and state events. AG-UI provides a common event contract; A2UI can describe interface content carried through an integration.
 
@@ -26,9 +26,8 @@ A streaming chat demo can conceal lost state, incomplete tools, and failed or du
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [AG-UI: Overview](https://docs.ag-ui.com/introduction) — Start with the event-based application/agent boundary.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [AG-UI: Overview](https://docs.ag-ui.com/introduction) — Start with the event-based application/agent boundary.
 - **Worked guide:** [AG-UI: Architecture](https://docs.ag-ui.com/concepts/architecture) — Follow agent, transport, and frontend responsibilities.
 - **Worked guide:** [AG-UI: Events](https://docs.ag-ui.com/concepts/events) — Select run, message, tool, and state events.
 - **Worked guide:** [AG-UI: Tools](https://docs.ag-ui.com/concepts/tools) — Read frontend tool execution and result flow.
@@ -49,8 +48,8 @@ Demonstrate event-driven UI updates with explicit error, disconnect, cancellatio
 
 ## Related topics
 
-[A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+- [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

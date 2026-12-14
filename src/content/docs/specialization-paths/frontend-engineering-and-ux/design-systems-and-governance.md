@@ -5,7 +5,7 @@ sidebar:
   order: 35
 ---
 
-## Definition
+## What it is
 
 A design system combines reusable visual decisions, components, interaction patterns, documentation, and contribution practices. Stable contracts and adoption support make consistency maintainable across multiple products and teams.
 
@@ -26,15 +26,14 @@ A shared component library without ownership or upgrade paths can become another
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube talk:** [Brad Frost: Atomic Design](https://www.youtube.com/watch?v=84LZyZsTiaA) — Select reusable component systems, documentation, and organizational adoption.
 - **Worked tutorial:** [Storybook: Write stories](https://storybook.js.org/docs/writing-stories) — Document variants, states, and component contracts.
 - **Worked tutorial:** [Storybook: Interaction tests](https://storybook.js.org/docs/writing-tests/interaction-testing) — Exercise behavior in isolated component states.
 - **Optional reference examples:** [Design Tokens Community Group: Format examples](https://www.designtokens.org/tr/drafts/format/) — Select token groups, types, and alias examples.
 - **Practical guide:** [Carbon: Contribution](https://www.carbondesignsystem.com/getting-started/contributing/overview) — Compare adoption, contribution, and maintenance responsibilities.
 - **Short lesson:** [web.dev: Custom properties](https://web.dev/learn/css/custom-properties) — Build reusable tokens and scoped themes.
 - **Practical tutorial:** [WAI: Accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/) — Distinguish a visible label, name, and description.
-- **YouTube talk:** [Brad Frost: Atomic Design](https://www.youtube.com/watch?v=84LZyZsTiaA) — Select reusable component systems, documentation, and organizational adoption.
 - **YouTube video:** [Chrome: The art of labeling](https://www.youtube.com/watch?v=8dCUzOiMRy4) — Follow accessible-name computation examples.
 
 ## Practice
@@ -49,8 +48,8 @@ Demonstrate a usable documented component contract with accessibility checks, ow
 
 ## Related topics
 
-[Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/) · [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/) · [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
+- [Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/)
+- [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/)
+- [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

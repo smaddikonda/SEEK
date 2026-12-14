@@ -5,7 +5,7 @@ sidebar:
   order: 38
 ---
 
-## Definition
+## What it is
 
 CrewAI organizes specialized agents and tasks into crews and uses Flows for explicit orchestration and state. Distinguish model-driven collaboration inside a crew from application-controlled transitions around it.
 
@@ -26,9 +26,8 @@ Role descriptions alone do not define reliable coordination or recovery.
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [CrewAI: Quickstart](https://docs.crewai.com/en/quickstart) — Follow a Flow-first example with a contained crew.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [CrewAI: Quickstart](https://docs.crewai.com/en/quickstart) — Follow a Flow-first example with a contained crew.
 - **Worked guide:** [CrewAI: Agents](https://docs.crewai.com/en/concepts/agents) — Select roles, tools, and execution settings.
 - **Worked guide:** [CrewAI: Tasks](https://docs.crewai.com/en/concepts/tasks) — Read expected outputs, context, and task dependencies.
 - **Worked guide:** [CrewAI: Crews](https://docs.crewai.com/en/concepts/crews) — Compare team configuration and process choices.
@@ -49,8 +48,8 @@ Show a tested Flow/crew boundary with explicit state, validated outputs, bounded
 
 ## Related topics
 
-[Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
+- [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Web Workers execute JavaScript outside the main UI thread using message-based communication. Moving work changes data ownership, cancellation, serialization, and coordination costs; workers cannot directly manipulate the DOM.
 
@@ -26,9 +26,8 @@ Heavy computation should not make typing and navigation unresponsive.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Off-main-thread work](https://web.dev/articles/off-main-thread) — Compare messaging cost with responsiveness benefits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Off-main-thread work](https://web.dev/articles/off-main-thread) — Compare messaging cost with responsiveness benefits.
 - **Selected guide:** [MDN: Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers) — Implement messages, errors, and termination.
 - **Selected guide:** [MDN: Transferable objects](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Transferable_objects) — Transfer ownership instead of copying large payloads.
 - **Code examples:** [Comlink: Worker examples](https://github.com/GoogleChromeLabs/comlink#examples) — Compare direct messaging with an RPC wrapper.
@@ -49,8 +48,8 @@ Show improved interaction responsiveness while accounting for worker startup, co
 
 ## Related topics
 
-[Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/) · [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/) · [Virtualization, search, and autocomplete](/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/)
+- [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/)
+- [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/)
+- [Virtualization, search, and autocomplete](/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

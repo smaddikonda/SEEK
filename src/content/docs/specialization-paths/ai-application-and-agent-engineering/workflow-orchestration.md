@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Workflow orchestration coordinates model calls, tools, and deterministic steps. Explicit control flow can be easier to inspect and recover than allowing a model to choose every transition.
 
@@ -26,9 +26,8 @@ Retries and partial failures must preserve the intended business process.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
 - **Tutorial:** [LangGraph: Workflows and agents](https://docs.langchain.com/oss/python/langgraph/workflows-agents) — Select routing, parallelization, and evaluator workflows.
 - **Worked guide:** [LangGraph: Persistence and durable execution](https://docs.langchain.com/oss/python/langgraph/persistence) — Read replay, persistence, and side-effect boundaries.
 - **Tutorial:** [LangGraph: Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) — Implement pause, review, and resume.
@@ -49,8 +48,10 @@ Resume a failed workflow from a checkpoint without duplicating a committed effec
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [LangChain and LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/) · [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/)
+- [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
+- [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/)
+- [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+- [LangChain and LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/)
+- [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

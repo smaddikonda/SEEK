@@ -1,11 +1,11 @@
 ---
 title: "Caching"
-description: "A field guide to Caching."
+description: "Caching trades repeated work for consistency and recovery responsibilities at a new boundary."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Caching stores reusable results closer to a consumer or cheaper access path. It can reduce latency and origin demand, but introduces another state whose freshness, authority, capacity, and failure behavior must be defined. Cache-aside, read-through, write-through, and write-behind have different update contracts.
 
@@ -29,10 +29,8 @@ Caching trades repeated work for consistency and recovery responsibilities at a 
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [ByteByteGo: Caching Pitfalls Every Developer Should Know](https://www.youtube.com/watch?v=wh98s0XhMmQ) — Start with stampedes, misses, and freshness pitfalls.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [ByteByteGo: Caching Pitfalls Every Developer Should Know](https://www.youtube.com/watch?v=wh98s0XhMmQ) — Start with stampedes, misses, and freshness pitfalls.
 - **Video:** [ByteByteGo: Cache Systems Every Developer Should Know](https://www.youtube.com/watch?v=dGAgxozNWFE) — Compare cache locations before selecting a strategy.
 
 - **Focused documentation:** [Redis: Key eviction](https://redis.io/docs/latest/develop/reference/eviction/) — Compare eviction policies and memory limits.
@@ -40,7 +38,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Engineering article:** [Cloudflare: Sometimes I cache](https://blog.cloudflare.com/sometimes-i-cache/) — Follow request coalescing and probabilistic cache revalidation examples.
 - **API example:** [Go: singleflight](https://pkg.go.dev/golang.org/x/sync/singleflight) — Read the example for suppressing duplicate in-flight loads.
 
-- **Primary:** [Microsoft: Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) — Study cache population, invalidation, lifetime, and consistency; test concurrency and source load on misses. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-aside" aria-label="Resource details for Microsoft: Cache-Aside pattern">Resource details</a>
+- **Resource:** [Microsoft: Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) — Study cache population, invalidation, lifetime, and consistency; test concurrency and source load on misses. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-aside" aria-label="Resource details for Microsoft: Cache-Aside pattern">Resource details</a>
 - **Complementary:** [AWS Builders' Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Study cache failure, freshness, cold starts, and dependency protection from production examples. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-challenges" aria-label="Resource details for AWS Builders' Library: Caching challenges and strategies">Resource details</a>
 
 ## Practice
@@ -55,9 +53,9 @@ Defend cache keys, freshness, write behavior, and a safe miss path during expiry
 
 ## Related topics
 
-[Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) · [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/) · [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) · [HTTP caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/)
+- [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/)
+- [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
+- [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
+- [HTTP caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

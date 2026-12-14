@@ -1,11 +1,11 @@
 ---
 title: "Configuration, ConfigMaps, Secrets, and access controls"
-description: "A field guide to Configuration, ConfigMaps, Secrets, and access controls."
+description: "Configuration is a production change surface and an authority boundary, not merely a collection of startup values."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Configuration supplies environment-specific behavior without rebuilding the application artifact. Kubernetes ConfigMaps and Secrets expose different intended data classes, but a Secret object is not automatically encrypted simply because values are encoded. Protection depends on storage encryption, access policy, delivery path, and runtime use.
 
@@ -29,10 +29,9 @@ Configuration is a production change surface and an authority boundary, not mere
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) — Delivery and access; base64 is not encryption.
 - **Guide:** [Kubernetes: ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/) — Compare environment variables and mounted-file refresh.
-- **Guide:** [Kubernetes: Secrets](https://kubernetes.io/docs/concepts/configuration/secret/) — Delivery and access; base64 is not encryption.
 - **Guide:** [Kubernetes: Good practices for Secrets](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) — Least privilege, encryption, and secret exposure.
 - **Guide:** [OWASP: Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Rotation, lifecycle, logging, and exposure handling.
 - **Open book chapter:** [Google SRE: Configuration Design](https://sre.google/workbook/configuration-design/) — Validation, interfaces, and change safety.
@@ -53,9 +52,9 @@ Explain configuration identity, propagation, access, validation, and recovery, i
 
 ## Related topics
 
-[Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) · [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) · [Secrets management](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
+- [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/)
+- [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)
+- [Secrets management](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

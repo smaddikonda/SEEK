@@ -1,11 +1,11 @@
 ---
 title: "SQL"
-description: "A field guide to SQL."
+description: "SQL fluency turns business questions into correct, inspectable data operations and avoids common boundary-case bugs."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 SQL is a declarative language for defining, querying, and modifying data in relational systems. A query describes the required result; the engine chooses a physical execution plan. Correctness depends on set and bag behavior, three-valued logic with NULL, grouping, and an explicit definition of which rows belong in the result.
 
@@ -30,8 +30,7 @@ SQL fluency turns business questions into correct, inspectable data operations a
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Modern SQL](https://www.youtube.com/watch?v=MzigBKf84aY) — University video · Watch the sections matching joins, grouping, and windows; use a local SQL shell. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
+- **Start with this:** [SQLBolt: Interactive SQL lessons](https://sqlbolt.com/) — Interactive tutorial · Use the query, NULL, join, and aggregate exercises relevant to this checklist.
 - **Explore:** [SQLZoo: SELECT within SELECT](https://sqlzoo.net/wiki/SELECT_within_SELECT_Tutorial) — Interactive tutorial · Practice subqueries and compare them with joins.
 - **Explore:** [PostgreSQL: Comparison functions and operators](https://www.postgresql.org/docs/current/functions-comparison.html) — Focused guide · Test NULL, IS DISTINCT FROM, and three-valued comparisons.
 - **Explore:** [PostgreSQL: WITH queries](https://www.postgresql.org/docs/current/queries-with.html) — Tutorial · Practice CTEs and understand materialization choices.
@@ -82,9 +81,8 @@ Produce a correct query for an unfamiliar schema, explain edge cases, and keep u
 
 ## Related topics
 
-[Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) · [Query plans](/technical-foundations/databases-and-storage/query-plans/) · [Constraints](/technical-foundations/databases-and-storage/constraints/)
+- [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/)
+- [Query plans](/technical-foundations/databases-and-storage/query-plans/)
+- [Constraints](/technical-foundations/databases-and-storage/constraints/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

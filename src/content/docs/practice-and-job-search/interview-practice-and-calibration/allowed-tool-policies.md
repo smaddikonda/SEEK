@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 An allowed-tool policy specifies which assistance, documentation, editors, packages, and collaboration are permitted in a particular assessment.
 
@@ -26,11 +26,10 @@ An available editor feature does not establish permission to use it.
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Employer policy example:** [Anthropic: Candidate AI guidance](https://www.anthropic.com/candidate-ai-guidance) — Compare rules for applications, assessments, and live interviews.
 - **Employer policy example:** [Greenhouse: AI interviewing guidelines](https://www.greenhouse.com/guidelines-for-using-ai-in-our-interviewing-process) — Distinguish preparation, live interviews, and work assessments.
 - **Employer policy example:** [Persona: AI policy for candidates](https://withpersona.com/careers/ai-policy) — Read explicit exceptions and responsibility for submitted work.
-- **Employer policy example:** [Anthropic: Candidate AI guidance](https://www.anthropic.com/candidate-ai-guidance) — Compare rules for applications, assessments, and live interviews.
 - **Scoped documentation:** [CoderPad: AI tools for Interview](https://coderpad.io/resources/docs/interview/pads/interview-ai-assist/) — Understand interviewer-controlled AI access and shared visibility.
 - **Scoped documentation:** [CoderPad: Interview preparation guide](https://coderpad.io/resources/docs/for-candidates/interview-preparation-guide/) — Rehearse the shared editor and runtime controls.
 - **Employer explanation:** [Monzo: Backend engineering interviews](https://monzo.com/blog/demystifying-the-backend-engineering-interview-process) — Read practical exercise and system-design sections.
@@ -49,8 +48,8 @@ Explain the confirmed rules for each round, configure your environment according
 
 ## Related topics
 
-[Take-home assignments](/practice-and-job-search/interview-practice-and-calibration/take-homes/) · [Practical coding and debugging rounds](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/) · [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)
+- [Take-home assignments](/practice-and-job-search/interview-practice-and-calibration/take-homes/)
+- [Practical coding and debugging rounds](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/)
+- [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

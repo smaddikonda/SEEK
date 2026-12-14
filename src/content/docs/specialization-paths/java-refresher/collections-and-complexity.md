@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Java collection interfaces describe access and ordering contracts; implementations provide different complexity and mutation behavior. Select the structure from required operations rather than memorizing a single default container.
 
@@ -26,9 +26,8 @@ An inappropriate queue or ordered map can change both correctness and performanc
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Collection organization](https://dev.java/learn/api/collections-and-streams/collections-framework/organization/) — Compare List, Set, Queue, and Map contracts.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Collection organization](https://dev.java/learn/api/collections-and-streams/collections-framework/organization/) — Compare List, Set, Queue, and Map contracts.
 - **Worked guide:** [Dev.java: Lists](https://dev.java/learn/api/collections-and-streams/collections-framework/lists/) — Select access, insertion, and traversal behavior.
 - **Worked guide:** [Dev.java: Sets](https://dev.java/learn/api/collections-and-streams/collections-framework/sets/) — Compare uniqueness, ordering, and sorted sets.
 - **Worked guide:** [Dev.java: Stacks and queues](https://dev.java/learn/api/collections-and-streams/collections-framework/stacks-queues/) — Use deque operations rather than legacy Stack.
@@ -49,8 +48,8 @@ Choose structures by operation requirements and implement them with correct orde
 
 ## Related topics
 
-[Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/) · [Java equality, hashing, and mutation](/specialization-paths/java-refresher/equality-hashing-and-mutation/) · [Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/)
+- [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/)
+- [Java equality, hashing, and mutation](/specialization-paths/java-refresher/equality-hashing-and-mutation/)
+- [Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Questions for a hiring manager uncover the problem behind the opening, the authority and support of the role, and how success will be judged.
 
@@ -26,10 +26,9 @@ An interview is also an opportunity to test whether the work and operating envir
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Question bank:** [Julia Evans: Questions I am asking in interviews](https://jvns.ca/blog/2013/12/30/questions-im-asking-in-interviews/) — Choose concrete questions about technical work and team behavior.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Use questions to research the role and prepare your own.
-- **Question bank:** [Julia Evans: Questions I am asking in interviews](https://jvns.ca/blog/2013/12/30/questions-im-asking-in-interviews/) — Choose concrete questions about technical work and team behavior.
 - **Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
 - **Article:** [Will Larson: What Staff engineers actually do](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Map day-to-day responsibilities to role expectations.
 - **Research-based explanation:** [DORA: Generative organizational culture](https://dora.dev/capabilities/generative-organizational-culture/) — Look for information flow, cooperation, and learning.
@@ -49,8 +48,8 @@ Summarize the role’s expected outcomes and decision boundaries using the manag
 
 ## Related topics
 
-[Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/) · [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/) · [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
+- [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/)
+- [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/)
+- [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

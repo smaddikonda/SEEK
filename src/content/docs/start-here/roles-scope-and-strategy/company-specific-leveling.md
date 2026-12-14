@@ -1,11 +1,11 @@
 ---
 title: "Company-specific leveling"
-description: "Concepts, resources, and practice for company-specific leveling."
+description: "Comparing offers, avoiding down-leveling surprises, and deciding whether a role offers the scope you want."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Every company defines its own ladder. One company’s level 5 may be another’s level 6, and a single title can span several internal levels with different pay and expectations. Leveling therefore affects scope, compensation, and promotion prospects at least as much as the title you see on a posting.
 
@@ -32,7 +32,7 @@ Comparing offers, avoiding down-leveling surprises, and deciding whether a role 
 
 ## Learn
 
-- **Primary:** [Levels.fyi](https://www.levels.fyi/) — Look up two companies you are considering and compare their level structures. <a class="resource-details" href="/start-here/resource-catalog/#levels-fyi" aria-label="Resource details for Levels.fyi">Resource details</a>
+- **Start with this:** [Levels.fyi](https://www.levels.fyi/) — Look up two companies you are considering and compare their level structures. <a class="resource-details" href="/start-here/resource-catalog/#levels-fyi" aria-label="Resource details for Levels.fyi">Resource details</a>
 - **Complementary:** [Dropbox Engineering Career Framework](https://dropbox.github.io/dbx-career-framework/) — Read one full ladder to see how expectations scale by level. <a class="resource-details" href="/start-here/resource-catalog/#dropbox-framework" aria-label="Resource details for Dropbox Engineering Career Framework">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Take a posting or offer and state its likely internal level, the evidence for th
 
 ## Related topics
 
-[Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/) · [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/) · [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
+- [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/)
+- [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/)
+- [Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

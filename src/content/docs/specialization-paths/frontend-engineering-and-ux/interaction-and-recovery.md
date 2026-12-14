@@ -5,7 +5,7 @@ sidebar:
   order: 33
 ---
 
-## Definition
+## What it is
 
 Interaction design makes available actions, system state, and recovery paths understandable. Good feedback distinguishes loading, empty, error, partial success, and completion while preserving user control and work.
 
@@ -26,9 +26,8 @@ Ambiguous states cause duplicate submissions, abandoned tasks, and avoidable dat
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Illustrated article:** [Nielsen Norman Group: Ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) — Select status visibility, error prevention, and user control.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated article:** [Nielsen Norman Group: Ten usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) — Select status visibility, error prevention, and user control.
 - **Worked pattern:** [GOV.UK: Error messages](https://design-system.service.gov.uk/components/error-message/) — Write errors that explain how to recover.
 - **Worked pattern:** [GOV.UK: Buttons](https://design-system.service.gov.uk/components/button/) — Compare primary actions and destructive-action safeguards.
 - **Practical tutorial:** [WAI: User notifications in forms](https://www.w3.org/WAI/tutorials/forms/notifications/) — Show and associate actionable validation errors.
@@ -49,8 +48,8 @@ Demonstrate a clear task flow in which users can understand status, correct erro
 
 ## Related topics
 
-[Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/) · [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/) · [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/)
+- [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/)
+- [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/)
+- [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

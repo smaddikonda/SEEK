@@ -1,11 +1,11 @@
 ---
 title: "OCI image/runtime concepts and container registries"
-description: "A field guide to OCI image/runtime concepts and container registries."
+description: "Packaging standards reduce coupling while registry policy determines whether artifacts can be trusted and retrieved."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Open Container Initiative specifications describe interoperable image, runtime, and distribution interfaces. Image format, process execution, and artifact distribution are separate responsibilities. Compatible tooling can use common artifacts without implying identical runtime, security, or operating behavior.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: What is a registry?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/) — Repository, registry, and tag distinctions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: What is a registry?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/) — Repository, registry, and tag distinctions.
 - **Guide:** [Docker: Build, tag, and publish an image](https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/) — Artifact names, publication, and registry workflow.
 - **Guide:** [Docker: What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/) — Immutable image versus running process.
 - **Guide:** [Docker: Understanding image layers](https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/) — Visual introduction to layered filesystems.
@@ -58,9 +57,8 @@ Separate artifact, runtime, and distribution contracts and defend trusted promot
 
 ## Related topics
 
-[Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) · [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
+- [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/)
+- [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)
+- [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

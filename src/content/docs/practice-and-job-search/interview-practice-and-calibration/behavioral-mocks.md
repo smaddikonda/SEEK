@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 A behavioral mock tests how clearly truthful past experience demonstrates a competency when a partner asks unpredictable follow-up questions.
 
@@ -26,9 +26,8 @@ A polished opening can conceal unclear ownership, weak evidence, or unexamined m
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Tech Interview Handbook: Behavioral interviews](https://www.techinterviewhandbook.org/behavioral-interview/) — Prepare truthful examples and practice follow-up questions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Tech Interview Handbook: Behavioral interviews](https://www.techinterviewhandbook.org/behavioral-interview/) — Prepare truthful examples and practice follow-up questions.
 - **Guide:** [Tech Interview Handbook: Behavioral interview rubrics](https://www.techinterviewhandbook.org/behavioral-interview-rubrics/) — Compare evidence of ownership, collaboration, and learning.
 - **Worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Separate context, personal actions, and measured results.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Choose unfamiliar prompts for a partner-led mock.
@@ -49,8 +48,8 @@ Handle an unexpected probe with consistent facts, acknowledge your part in a fai
 
 ## Related topics
 
-[Project deep-dive rehearsals](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/) · [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/) · [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Project deep-dive rehearsals](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/)
+- [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

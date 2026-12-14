@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Hybrid search combines lexical and semantic retrieval. Each channel contributes complementary candidates; fusion must account for incompatible scores, duplicates, filters, and the queries each channel handles well.
 
@@ -26,9 +26,8 @@ Exact identifiers and paraphrases often need different retrieval signals.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Selected documentation:** [Pinecone: Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search) — Read dense/sparse combination and score handling.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected documentation:** [Pinecone: Hybrid search](https://docs.pinecone.io/guides/search/hybrid-search) — Read dense/sparse combination and score handling.
 - **Article:** [Elastic: Practical BM25, part 2](https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables) — Read term frequency, document length, and IDF.
 - **Worked documentation:** [Elastic: Reciprocal rank fusion](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reciprocal-rank-fusion) — Follow the rank-fusion example.
 - **Tutorial:** [Sentence Transformers: Sparse encoder usage](https://www.sbert.net/docs/sparse_encoder/usage/usage.html) — Compare sparse representations and similarity.
@@ -49,8 +48,10 @@ Show which query slices improve with hybrid search and account for fusion latenc
 
 ## Related topics
 
-[Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/) · [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/)
+- [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

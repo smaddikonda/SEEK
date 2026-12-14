@@ -1,11 +1,11 @@
 ---
 title: "Encapsulation"
-description: "Concepts, resources, and practice for encapsulation."
+description: "Protecting valid state and limiting the spread of implementation knowledge."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Encapsulation groups state and behavior behind a boundary that controls how changes occur. It protects an abstraction’s rules while hiding details callers do not need.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Abstract Data Types](https://web.mit.edu/6.031/www/sp21/classes/10-abstract-data-types/) — Separate operations from representations and compare mutable and immutable types.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Abstract Data Types](https://web.mit.edu/6.031/www/sp21/classes/10-abstract-data-types/) — Separate operations from representations and compare mutable and immutable types.
 - **University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
 - **University reading:** [MIT Software Construction: Mutability and Immutability](https://web.mit.edu/6.031/www/sp21/classes/08-immutability/) — Trace aliasing, mutation, and defensive-copy boundaries with snapshot diagrams.
 - **Worked catalog entry:** [Refactoring: Encapsulate Collection](https://refactoring.com/catalog/encapsulateCollection.html) — Protect collection mutation through intentional operations.
@@ -57,9 +56,8 @@ Show that callers cannot bypass the intended rules and explain why each public o
 
 ## Related topics
 
-[Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Mutability](/technical-foundations/programming-language-fluency/mutability/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Mutability](/technical-foundations/programming-language-fluency/mutability/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

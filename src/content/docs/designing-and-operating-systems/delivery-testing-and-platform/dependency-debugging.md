@@ -1,11 +1,11 @@
 ---
 title: "Dependency isolation, telemetry, and cross-service debugging"
-description: "A field guide to Dependency isolation, telemetry, and cross-service debugging."
+description: "Added connectivity infrastructure helps only if engineers can localize its failures and control propagation."
 sidebar:
   order: 32
 ---
 
-## Definition
+## What it is
 
 Cross-service diagnosis traces a user symptom through application, routing, identity, connection, and resource boundaries. Service-level metrics, proxy evidence, logs, and traces each reveal different parts of the path. A proxy-generated error does not prove that the application received the request.
 
@@ -29,9 +29,8 @@ Added connectivity infrastructure helps only if engineers can localize its failu
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Guide:** [Kubernetes: Debugging DNS resolution](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) — Use the step-by-step investigation rather than guessing at DNS.
 - **Guide:** [Kubernetes: Debug Services](https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/) — Trace selectors, endpoints, ports, and reachability.
 - **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
@@ -53,9 +52,9 @@ Localize a cross-service failure with evidence and demonstrate containment witho
 
 ## Related topics
 
-[Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) · [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) · [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) · [Observability](/designing-and-operating-systems/reliability-and-operations/observability/)
+- [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/)
+- [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/)
+- [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/)
+- [Observability](/designing-and-operating-systems/reliability-and-operations/observability/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

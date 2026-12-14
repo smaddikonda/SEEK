@@ -5,7 +5,7 @@ sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Probing questions test reasoning, evidence, details, or apparent inconsistencies in an explanation. Listen to the actual question, clarify genuine ambiguity, and answer the main point before adding support. Correct a mistaken premise or your own earlier error respectfully, and distinguish recall limits from information you never had.
 
@@ -26,9 +26,8 @@ An explanation becomes more credible when it stays coherent under scrutiny and a
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **University interview and transcript:** [Stanford GSB: Think Fast — You Asked, We Answered](https://www.gsb.stanford.edu/insights/think-fast-you-asked-we-answered) — Read about interruptions, power differences, and responding in conversation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University interview and transcript:** [Stanford GSB: Think Fast — You Asked, We Answered](https://www.gsb.stanford.edu/insights/think-fast-you-asked-we-answered) — Read about interruptions, power differences, and responding in conversation.
 - **University question bank:** [MIT CAPD: Sample Interview Questions](https://capd.mit.edu/resources/sample-interview-questions/) — Test story coverage against different questions and follow-ups.
 - **University guide and worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Structure truthful examples and identify your personal contribution.
 - **Article:** [Will Larson: Present to executives](https://staffeng.com/guides/present-to-executives/) — Clarify the decision, supporting evidence, and audience expectations.
@@ -49,8 +48,8 @@ Answer unfamiliar follow-ups consistently, acknowledge a real limit, and identif
 
 ## Related topics
 
-[Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/) · [Handling uncertainty](/technical-leadership/project-deep-dives-and-articulation/handling-uncertainty/) · [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
+- [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/)
+- [Handling uncertainty](/technical-leadership/project-deep-dives-and-articulation/handling-uncertainty/)
+- [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

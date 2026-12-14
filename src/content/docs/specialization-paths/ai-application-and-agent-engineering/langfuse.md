@@ -5,7 +5,7 @@ sidebar:
   order: 40
 ---
 
-## Definition
+## What it is
 
 Langfuse is an observability, evaluation, and prompt-management platform. Instrumented traces, versioned prompts, datasets, and experiment scores connect application behavior to evidence; instrumentation does not automatically make the evaluation trustworthy.
 
@@ -26,9 +26,8 @@ A platform dashboard must support concrete diagnosis and release decisions.
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [Langfuse: Start tracing](https://langfuse.com/docs/observability/get-started) — Instrument a small request and inspect nested observations.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Langfuse: Start tracing](https://langfuse.com/docs/observability/get-started) — Instrument a small request and inspect nested observations.
 - **Worked guide:** [Langfuse: Evaluation overview](https://langfuse.com/docs/evaluation/overview) — Compare production evaluation and dataset experiments.
 - **Worked guide:** [Langfuse: Datasets](https://langfuse.com/docs/evaluation/experiments/datasets) — Create cases from reviewed examples.
 - **Worked guide:** [Langfuse: Compare experiments](https://langfuse.com/docs/evaluation/experiments/compare-experiments) — Inspect regressions at individual-case level.
@@ -49,8 +48,8 @@ Use traces and case-level experiment results to explain a regression, justify a 
 
 ## Related topics
 
-[Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

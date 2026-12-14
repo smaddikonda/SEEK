@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 The cascade resolves competing declarations before values become rendered boxes. Origin, importance, layers, specificity, inheritance, and sizing explain most apparently inconsistent CSS behavior.
 
@@ -26,9 +26,8 @@ Understanding precedence avoids fragile overrides and layout fixes that fail in 
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Cascade](https://web.dev/learn/css/the-cascade) — Resolve origin, importance, layers, and order.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Cascade](https://web.dev/learn/css/the-cascade) — Resolve origin, importance, layers, and order.
 - **Short lesson:** [web.dev: Specificity](https://web.dev/learn/css/specificity) — Compare selector weights without escalating selectors.
 - **Short lesson:** [web.dev: Box model](https://web.dev/learn/css/box-model) — Measure content, padding, borders, and sizing.
 - **Short lesson:** [web.dev: Inheritance](https://web.dev/learn/css/inheritance) — Identify inherited values and explicit resets.
@@ -49,8 +48,8 @@ Predict computed values and box dimensions, then justify a small maintainable co
 
 ## Related topics
 
-[Positioning and stacking contexts](/specialization-paths/frontend-engineering-and-ux/positioning-and-stacking/) · [Flexbox and Grid](/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/) · [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/)
+- [Positioning and stacking contexts](/specialization-paths/frontend-engineering-and-ux/positioning-and-stacking/)
+- [Flexbox and Grid](/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/)
+- [Typography, tokens, and themes](/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

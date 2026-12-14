@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Evidence and metrics make claims about work assessable. Give the measure’s definition, baseline, time window, population, and source, then explain what the observation does and does not establish. Combine quantitative measures with relevant qualitative evidence. Distinguish observed improvement from a causal claim about your contribution.
 
@@ -26,9 +26,8 @@ A large percentage can mislead when its denominator, comparison, or attribution 
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Practical guide:** [DORA: Software delivery performance metrics](https://dora.dev/guides/dora-metrics/) — Read throughput, instability, and the advice on using metrics well.
 - **Research overview:** [Forsgren and colleagues: The SPACE of Developer Productivity](https://www.microsoft.com/en-us/research/publication/the-space-of-developer-productivity-theres-more-to-it-than-you-think/) — Start with the overview; follow the paper’s dimensions when needed.
 - **Government guide:** [GOV.UK: Measuring the success of your service](https://www.gov.uk/service-manual/measuring-success/measuring-the-success-of-your-service) — Define service outcomes and use performance evidence to guide improvement.
@@ -49,8 +48,8 @@ Present a traceable claim with its assumptions, uncertainty, and a defensible li
 
 ## Related topics
 
-[Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/) · [Handling uncertainty](/technical-leadership/project-deep-dives-and-articulation/handling-uncertainty/) · [Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/)
+- [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/)
+- [Handling uncertainty](/technical-leadership/project-deep-dives-and-articulation/handling-uncertainty/)
+- [Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

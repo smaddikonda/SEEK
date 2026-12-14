@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 heapq maintains heap order over a list; bisect finds insertion boundaries in sorted sequences. Heap orientation, stable tie-breakers, comparable entries, and list insertion cost must be handled explicitly.
 
@@ -26,9 +26,8 @@ Priority and sorted-search APIs do not provide interchangeable ordering or compl
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: heapq](https://docs.python.org/3/library/heapq.html) — Read priority queues and version notes for max-heaps.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: heapq](https://docs.python.org/3/library/heapq.html) — Read priority queues and version notes for max-heaps.
 - **Worked documentation:** [Python: bisect](https://docs.python.org/3/library/bisect.html) — Distinguish logarithmic search from linear list insertion.
 - **Worked documentation:** [Python: collections](https://docs.python.org/3/library/collections.html) — Select deque, Counter, defaultdict, and OrderedDict.
 - **Worked documentation:** [Python: Sorting HOWTO](https://docs.python.org/3/howto/sorting.html) — Read keys, stable ordering, and multi-stage sorting.
@@ -49,8 +48,8 @@ Demonstrate correct priorities and duplicate boundaries using APIs available in 
 
 ## Related topics
 
-[Python sorting and key functions](/specialization-paths/python-refresher/sorting-and-key-functions/) · [Python equality and hashability](/specialization-paths/python-refresher/equality-and-hashability/) · [Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/)
+- [Python sorting and key functions](/specialization-paths/python-refresher/sorting-and-key-functions/)
+- [Python equality and hashability](/specialization-paths/python-refresher/equality-and-hashability/)
+- [Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Delivery semantics"
-description: "A field guide to Delivery semantics."
+description: "Without a boundary, delivery labels can conceal either silent loss or duplicated business actions."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Delivery semantics describe when a system may lose, repeat, or apply a message relative to a specified boundary. At-most-once behavior can lose work; at-least-once behavior permits repeats. Exactly-once claims require an explicit definition of which state changes and acknowledgements participate.
 
@@ -29,12 +29,10 @@ Without a boundary, delivery labels can conceal either silent loss or duplicated
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
 - **YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
 - **Scoped guide:** [RabbitMQ: Consumer Acknowledgements and Publisher Confirms](https://www.rabbitmq.com/docs/confirms) — Separate broker acceptance from consumer completion and examine redelivery.
 - **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
 - **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
@@ -53,9 +51,8 @@ Explain a redelivery without treating it as an anomaly and design observable, sa
 
 ## Related topics
 
-[Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Deduplication](/technical-foundations/distributed-systems/deduplication/)
+- [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

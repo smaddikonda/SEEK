@@ -1,11 +1,11 @@
 ---
 title: "Partition pruning, file sizing, and compaction"
-description: "A field guide to Partition pruning, file sizing, and compaction."
+description: "Good layout controls both query latency and the cost of maintaining an ingest-heavy dataset."
 sidebar:
   order: 30
 ---
 
-## Definition
+## What it is
 
 Analytical layout determines which files a query must inspect and how much useful work each read performs. Partition pruning excludes partitions from metadata and predicates; statistics can skip additional files or row groups. Layout must match common filters without creating an unmanageable number of tiny partitions.
 
@@ -30,8 +30,7 @@ Good layout controls both query latency and the cost of maintaining an ingest-he
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
@@ -39,9 +38,9 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [DuckDB: File formats performance guide](https://duckdb.org/docs/stable/guides/performance/file_formats) — Practical guide · Test file sizes, row groups, parallelism, and compression.
+- **Guide:** [DuckDB: File formats performance guide](https://duckdb.org/docs/stable/guides/performance/file_formats) — Practical guide · Test file sizes, row groups, parallelism, and compression.
 - **Explore:** [DuckDB: Querying Parquet files](https://duckdb.org/docs/stable/data/parquet/overview) — Hands-on tutorial · Inspect projection/filter pushdown and row-group metadata.
-- **Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
+- **Start with this · Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
 - **Explore:** [Apache Iceberg: Spark procedure examples](https://github.com/apache/iceberg/blob/main/docs/docs/spark-procedures.md) — Source documentation · Select rewrite-data-files, snapshot expiry, and orphan cleanup; align examples with the installed version.
 - **Explore:** [Delta Lake: Optimizations](https://docs.delta.io/optimizations-oss/) — Practical guide · Select compaction, data skipping, and clustering tradeoffs.
 - **Explore:** [Apache Parquet: File format](https://parquet.apache.org/docs/file-format/) — Illustrated guide · Study row groups, column chunks, pages, and metadata.
@@ -63,9 +62,8 @@ Diagnose a scan-heavy or small-file workload and justify a measured layout and m
 
 ## Related topics
 
-[Partitioning](/technical-foundations/databases-and-storage/partitioning/) · [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) · [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
+- [Partitioning](/technical-foundations/databases-and-storage/partitioning/)
+- [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/)
+- [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Tries"
-description: "Concepts, resources, and practice for tries."
+description: "Prefix and dictionary problems are common, and a trie can prune a search that would otherwise explore every word."
 sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 A trie, or prefix tree, stores strings as paths from a root. Each node represents a prefix, each edge adds one character, and a flag on a node marks the end of a stored word. Inserting, searching, and checking a prefix each take time proportional to the length of the word, regardless of how many words are stored.
 
@@ -36,15 +36,14 @@ Prefix and dictionary problems are common, and a trie can prune a search that wo
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Implement Trie Prefix Tree](https://www.youtube.com/watch?v=oobqoCJlHA0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Implement Trie Prefix Tree](https://www.youtube.com/watch?v=oobqoCJlHA0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Design Add and Search Words Data Structure](https://www.youtube.com/watch?v=BTf05gs_8iU) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [cp-algorithms: Trie construction for Aho–Corasick](https://cp-algorithms.com/string/aho_corasick.html) — Read only the opening trie construction and insertion sections; automaton failure links are an optional extension.
 - **Read · tutorial:** [Open Data Structures: BinaryTrie](https://opendatastructures.org/ods-python/13_1_BinaryTrie_digital_sea.html) — Trace bitwise paths, node representation, and memory tradeoffs.
 - **Worked tutorial · NeetCode:** [Word Search II](https://neetcode.io/solutions/word-search-ii) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Extra Characters in a String](https://neetcode.io/solutions/extra-characters-in-a-string) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 5.2 Tries](https://algs4.cs.princeton.edu/52trie/) — Study tries and string symbol tables, including prefix operations. <a class="resource-details" href="/start-here/resource-catalog/#algs4-tries" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 5.2 Tries">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 5.2 Tries](https://algs4.cs.princeton.edu/52trie/) — Study tries and string symbol tables, including prefix operations. <a class="resource-details" href="/start-here/resource-catalog/#algs4-tries" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 5.2 Tries">Resource details</a>
 - **Reference implementation · NeetCode:** [Implement Trie Prefix Tree in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0208-implement-trie-prefix-tree.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -86,9 +85,8 @@ Implement a trie from scratch, explain the memory trade-off, and decide between 
 
 ## Related topics
 
-[Hashing](/technical-foundations/coding-and-problem-solving/hashing/) · [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/) · [Bit manipulation](/technical-foundations/coding-and-problem-solving/bit-manipulation/)
+- [Hashing](/technical-foundations/coding-and-problem-solving/hashing/)
+- [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/)
+- [Bit manipulation](/technical-foundations/coding-and-problem-solving/bit-manipulation/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

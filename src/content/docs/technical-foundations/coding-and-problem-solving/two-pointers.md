@@ -1,11 +1,11 @@
 ---
 title: "Two pointers"
-description: "Concepts, resources, and practice for two pointers."
+description: "It cuts quadratic scans to linear time and many in-place rewrites to constant space."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 The two-pointer technique keeps two indices into a sequence and moves them according to a rule, replacing a nested loop with a single pass. It appears in three common forms. Opposite ends: one pointer starts at each end and they move toward each other, as in checking a palindrome or finding a pair in a sorted array. Same direction: a fast pointer scans and a slow pointer marks where the next result goes, as in removing duplicates in place. Two sequences: one pointer per input, as in merging sorted arrays.
 
@@ -33,15 +33,14 @@ It cuts quadratic scans to linear time and many in-place rewrites to constant sp
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [USACO Guide — Two Pointers](https://usaco.guide/silver/two-pointers/) — Work through the explanation and examples of the technique. <a class="resource-details" href="/start-here/resource-catalog/#usaco-two-pointers" aria-label="Resource details for USACO Guide — Two Pointers">Resource details</a>
 - **Video · NeetCode:** [Two Sum II Input Array Is Sorted](https://www.youtube.com/watch?v=cQ1Oz4ckceM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Container With Most Water](https://www.youtube.com/watch?v=UuiTKBwPgAo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Princeton: Analysis of Algorithms](https://algs4.cs.princeton.edu/14analysis/) — Read the 3-sum discussion to compare brute force, sorting, and pointer-based improvements.
 - **Read · tutorial:** [Python: itertools.pairwise](https://docs.python.org/3/library/itertools.html#itertools.pairwise) — Contrast fixed adjacent pairs with a two-pointer window whose bounds move independently.
 - **Worked tutorial · NeetCode:** [3Sum](https://neetcode.io/solutions/3sum) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Remove Duplicates From Sorted Array](https://neetcode.io/solutions/remove-duplicates-from-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [USACO Guide — Two Pointers](https://usaco.guide/silver/two-pointers/) — Work through the explanation and examples of the technique. <a class="resource-details" href="/start-here/resource-catalog/#usaco-two-pointers" aria-label="Resource details for USACO Guide — Two Pointers">Resource details</a>
 - **Reference implementation · NeetCode:** [Two Sum II Input Array Is Sorted in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0167-two-sum-ii-input-array-is-sorted.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -87,9 +86,8 @@ For a new problem, identify whether two pointers apply, state the rule for movin
 
 ## Related topics
 
-[Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/) · [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/) · [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/)
+- [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/)
+- [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/)
+- [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

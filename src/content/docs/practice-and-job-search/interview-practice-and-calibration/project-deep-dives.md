@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 A project deep-dive rehearsal is a timed examination of one real project’s context, architecture, decisions, ownership, and results.
 
@@ -26,10 +26,9 @@ Interviewers need evidence of judgment at the target scope, including what you w
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Identify ambiguity, decisions, and organizational impact.
 - **Article and template:** [Julia Evans: Write a brag document](https://jvns.ca/blog/brag-documents/) — Collect concrete contributions and corroborating evidence.
-- **Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Identify ambiguity, decisions, and organizational impact.
 - **Article:** [Will Larson: Interviewing for Staff-plus roles](https://staffeng.com/guides/interviewing-staff-plus-roles/) — Read preparation and scope-sensitive experience discussion.
 - **Worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Separate context, personal actions, and measured results.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Choose unfamiliar prompts for a partner-led mock.
@@ -49,8 +48,8 @@ Defend two consequential decisions, identify one mistake, and explain your own c
 
 ## Related topics
 
-[Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/) · [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/) · [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
+- [Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/)
+- [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
+- [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

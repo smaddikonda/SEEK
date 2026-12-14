@@ -1,11 +1,11 @@
 ---
 title: "Lakehouses and transactional table formats"
-description: "A field guide to Lakehouses and transactional table formats."
+description: "Transactional metadata makes shared-file tables more dependable, but product names do not establish identical guarantees."
 sidebar:
   order: 32
 ---
 
-## Definition
+## What it is
 
 A lakehouse combines lake-style shared storage with table-management features used in analytical databases. Formats such as Apache Iceberg, Delta Lake, and Apache Hudi coordinate table metadata, data files, snapshots or timeline state, and changes. Their capabilities and interoperability depend on format and engine versions.
 
@@ -30,8 +30,7 @@ Transactional metadata makes shared-file tables more dependable, but product nam
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Apache Hudi: Understanding the basics of the table format](https://www.youtube.com/watch?v=tUmQi6FKUfw) — Video · Focus on timeline, metadata, and data-file relationships.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Delta Lake: Introduction](https://docs.delta.io/) — Concept guide · Compare transaction-log guarantees with plain Parquet files.
+- **Start with this:** [Delta Lake: Introduction](https://docs.delta.io/) — Concept guide · Compare transaction-log guarantees with plain Parquet files.
 - **Explore:** [Apache Hudi: Concepts](https://hudi.apache.org/docs/concepts/) — Illustrated guide · Compare timeline, copy-on-write, merge-on-read, and table services.
 - **Explore:** [Apache Iceberg: Reliability](https://iceberg.apache.org/docs/latest/reliability/) — Concept guide · Trace optimistic commits, retries, and concurrent writers.
 - **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
@@ -65,9 +64,8 @@ Defend a table format using specific engine compatibility, transaction boundarie
 
 ## Related topics
 
-[Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/) · [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/) · [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
+- [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/)
+- [File formats: Parquet, ORC, and Avro](/technical-foundations/databases-and-storage/file-formats/)
+- [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Incident response"
-description: "A field guide to Incident response."
+description: "Operational effectiveness depends on coordinated decisions and communication as well as technical diagnosis."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Incident response coordinates detection, assessment, mitigation, communication, and recovery during harmful production behavior. Its immediate purpose is to reduce impact while keeping actions and evidence understandable. A shared severity model helps choose urgency and participation.
 
@@ -29,9 +29,8 @@ Operational effectiveness depends on coordinated decisions and communication as 
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
 - **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
 - **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
@@ -52,9 +51,8 @@ Lead a short incident simulation with coordinated mitigation, useful updates, a 
 
 ## Related topics
 
-[Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) · [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/)
+- [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/)
+- [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/)
+- [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Ownership means making sure an outcome has a clear path to completion, including risks and work between team boundaries. It includes asking for help, assigning responsibility explicitly, and following through after launch. Sustainable ownership leaves others able to operate and improve the work.
 
@@ -26,9 +26,8 @@ Unowned dependencies and incomplete handoffs turn local progress into customer p
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
 - **Article and worksheet:** [Lara Hogan: Delegation is an art, not a science](https://larahogan.me/blog/delegation-is-an-art/) — Set outcomes, support, and escalation conditions for a handoff.
 - **Open book chapter:** [Google SRE: Communication and Collaboration](https://sre.google/sre-book/communication-and-collaboration/) — Select the sections on collaboration and production responsibilities.
 - **Open book excerpt:** [Ryan Singer: Map the Scopes](https://basecamp.com/shapeup/3.3-chapter-12) — Read integrated scopes and the language of project progress.
@@ -49,8 +48,8 @@ Show an outcome, unresolved risks, named owners, and a handoff that survives you
 
 ## Related topics
 
-[Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/) · [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/) · [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
+- [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/)
+- [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
+- [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

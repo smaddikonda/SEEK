@@ -1,11 +1,11 @@
 ---
 title: "Dynamic programming"
-description: "Concepts, resources, and practice for dynamic programming."
+description: "DP appears in many optimization and counting problems, and it is the hardest topic to learn by memorizing solutions."
 sidebar:
   order: 24
 ---
 
-## Definition
+## What it is
 
 Dynamic programming (DP) solves a problem by combining answers to smaller subproblems, storing each answer so it is computed only once. It applies when the problem has optimal substructure, meaning the best answer is built from best answers to subproblems, and overlapping subproblems, meaning the same subproblems occur repeatedly.
 
@@ -37,15 +37,14 @@ DP appears in many optimization and counting problems, and it is the hardest top
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Introduction to Dynamic Programming — cp-algorithms](https://cp-algorithms.com/dynamic_programming/intro-to-dp.html) — Study the method on introductory problems, with state and transition clearly separated. <a class="resource-details" href="/start-here/resource-catalog/#cp-intro-dp" aria-label="Resource details for Introduction to Dynamic Programming — cp-algorithms">Resource details</a>
 - **Video · NeetCode:** [Climbing Stairs](https://www.youtube.com/watch?v=Y0lT9Fck7qI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Coin Change](https://www.youtube.com/watch?v=H9bfqozjoqs) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [USACO Guide: Knapsack](https://usaco.guide/gold/knapsack/) — Compare 0/1 and unbounded transitions and why loop direction matters.
 - **Read · tutorial:** [cp-algorithms: Knapsack](https://cp-algorithms.com/dynamic_programming/knapsack.html) — Study state compression and the invariant behind one-dimensional updates.
 - **Worked tutorial · NeetCode:** [Longest Common Subsequence](https://neetcode.io/solutions/longest-common-subsequence) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Edit Distance](https://neetcode.io/solutions/edit-distance) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Introduction to Dynamic Programming — cp-algorithms](https://cp-algorithms.com/dynamic_programming/intro-to-dp.html) — Study the method on introductory problems, with state and transition clearly separated. <a class="resource-details" href="/start-here/resource-catalog/#cp-intro-dp" aria-label="Resource details for Introduction to Dynamic Programming — cp-algorithms">Resource details</a>
 - **Complementary:** [Algorithms (Jeff Erickson) — Dynamic Programming](https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) — Read the textbook chapter on dynamic programming, with many worked recurrences. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-dp" aria-label="Resource details for Algorithms (Jeff Erickson) — Dynamic Programming">Resource details</a>
 - **Complementary:** [Longest increasing subsequence — cp-algorithms](https://cp-algorithms.com/dynamic_programming/longest_increasing_subsequence.html) — See how a classic DP problem improves from quadratic to O(n log n). <a class="resource-details" href="/start-here/resource-catalog/#cp-lis" aria-label="Resource details for Longest increasing subsequence — cp-algorithms">Resource details</a>
 
@@ -108,9 +107,9 @@ Given a new problem, state the DP state, transition, base cases, and evaluation 
 
 ## Related topics
 
-[Recursion](/technical-foundations/coding-and-problem-solving/recursion/) · [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/) · [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/) · [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/)
+- [Recursion](/technical-foundations/coding-and-problem-solving/recursion/)
+- [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/)
+- [Greedy algorithms](/technical-foundations/coding-and-problem-solving/greedy-algorithms/)
+- [Binary search](/technical-foundations/coding-and-problem-solving/binary-search/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 JavaScript’s default array sort compares string representations unless supplied a comparator. Sorting mutates the original array, while copying alternatives require runtime support; comparator consistency and stable tie policies remain essential.
 
@@ -26,9 +26,8 @@ Numeric arrays can appear correctly sorted on small examples while failing on or
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected guide/examples:** [MDN: Array.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — Read default string ordering, stability, and comparator rules.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Array.sort](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) — Read default string ordering, stability, and comparator rules.
 - **Selected guide/examples:** [MDN: Array.toSorted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/toSorted) — Compare copying sort with in-place mutation; check support.
 - **Interactive lesson:** [JavaScript.info: Array methods](https://javascript.info/array-methods) — Practice searching, sorting, transforming, and iteration.
 - **Interactive lesson:** [JavaScript.info: Object references and copying](https://javascript.info/object-copy) — Distinguish aliasing, shallow copies, and identity.
@@ -49,8 +48,8 @@ Demonstrate correct deterministic ordering and the intended mutation behavior on
 
 ## Related topics
 
-[JavaScript numbers, BigInt, and bitwise operations](/specialization-paths/javascript-refresher/numbers-bigint-and-bitwise/) · [JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/) · [JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/)
+- [JavaScript numbers, BigInt, and bitwise operations](/specialization-paths/javascript-refresher/numbers-bigint-and-bitwise/)
+- [JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/)
+- [JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

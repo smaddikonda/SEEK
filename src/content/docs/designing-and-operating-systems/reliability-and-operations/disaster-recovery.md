@@ -1,11 +1,11 @@
 ---
 title: "Disaster recovery"
-description: "A field guide to Disaster recovery."
+description: "Recovery capability is an end-to-end, rehearsed process rather than a second deployment drawn on a diagram."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Disaster recovery restores critical service and data after a disruption beyond ordinary local recovery. It includes people, dependencies, infrastructure, data, credentials, routing, and verification. Strategies range from restoring backups into fresh capacity to warm standby and active regional deployments.
 
@@ -29,10 +29,9 @@ Recovery capability is an end-to-end, rehearsed process rather than a second dep
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [AWS Well-Architected: Use defined recovery strategies](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp02.html) — Compare recovery strategies against objectives.
 - **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
-- **Guide:** [AWS Well-Architected: Use defined recovery strategies](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp02.html) — Compare recovery strategies against objectives.
 - **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
 - **Guide:** [PostgreSQL: Backup and Restore](https://www.postgresql.org/docs/current/backup.html) — Choose one backup method and perform its matching restore.
 - **Guide:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — WAL chain, recovery point, and restore prerequisites.
@@ -54,9 +53,8 @@ Demonstrate a recovery sequence that meets objectives and remains executable whe
 
 ## Related topics
 
-[Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/) · [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/) · [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/)
+- [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/)
+- [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
+- [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

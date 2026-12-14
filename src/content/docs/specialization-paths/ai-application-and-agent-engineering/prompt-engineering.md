@@ -5,7 +5,7 @@ sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Prompt engineering specifies a task, context, examples, constraints, and output expectations so model behavior can be evaluated and improved. Treat a prompt as a versioned application artifact rather than a collection of magic phrases.
 
@@ -26,9 +26,8 @@ Clear instructions need evidence of improvement, not confidence in a preferred w
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [Anthropic: Prompting overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Start with goals, success criteria, and prompt iteration.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Anthropic: Prompting overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — Start with goals, success criteria, and prompt iteration.
 - **Interactive tutorial:** [Anthropic: Prompt engineering exercises](https://github.com/anthropics/prompt-eng-interactive-tutorial) — Select clear instructions, examples, and output-format exercises.
 - **Worked guide:** [Google: Prompt design strategies](https://ai.google.dev/gemini-api/docs/prompting-strategies) — Compare examples, instructions, and context organization.
 - **Selected guide:** [Anthropic: Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Read examples and delimiters; formatting does not enforce a trust boundary.
@@ -49,8 +48,8 @@ Demonstrate a measurable task improvement and identify which prompt change cause
 
 ## Related topics
 
-[Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/) · [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
+- [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
+- [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/)
+- [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

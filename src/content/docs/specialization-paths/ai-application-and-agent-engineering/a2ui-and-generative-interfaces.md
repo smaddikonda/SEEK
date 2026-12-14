@@ -5,7 +5,7 @@ sidebar:
   order: 35
 ---
 
-## Definition
+## What it is
 
 A2UI describes agent-generated interfaces as structured data that a host renders using supported components. The UI description, transport, and application action handlers are separate concerns. Rendering trusted components does not authorize a consequential action.
 
@@ -26,9 +26,8 @@ A useful agent interface must preserve application security, accessibility, and 
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [A2UI: How it works](https://a2ui.org/concepts/overview/) — Follow agent output through a native renderer.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [A2UI: How it works](https://a2ui.org/concepts/overview/) — Follow agent output through a native renderer.
 - **Worked guide:** [A2UI: Step-by-step walkthrough](https://a2ui.org/quickstart/step-by-step/) — Run the minimal app and inspect UI surfaces.
 - **Worked guide:** [A2UI: Catalogs](https://a2ui.org/concepts/catalogs/) — Read how supported components are declared.
 - **Worked guide:** [A2UI: Data binding](https://a2ui.org/concepts/data-binding/) — Trace updates between data and component properties.
@@ -49,8 +48,8 @@ Demonstrate a compatible UI payload and native rendering with safe action handli
 
 ## Related topics
 
-[Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/) · [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+- [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
+- [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/)
+- [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

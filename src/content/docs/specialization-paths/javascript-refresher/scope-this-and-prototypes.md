@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Lexical scope determines which bindings a function can access; this depends on invocation form except for arrows’ lexical capture. Prototype chains provide property lookup and underlie class syntax.
 
@@ -26,9 +26,8 @@ Passing a method as a callback can change behavior even when the function body i
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected guide/examples:** [MDN: Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures) — Trace lexical captures and loop binding.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures) — Trace lexical captures and loop binding.
 - **Selected guide/examples:** [MDN: this](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) — Compare call sites, bind, methods, and arrows.
 - **Selected guide/examples:** [MDN: Prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain) — Follow property lookup and class/prototype relationships.
 - **Selected guide/examples:** [MDN: Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) — Select parameters, rest arguments, and closure examples.
@@ -49,8 +48,8 @@ Explain binding and lookup for a callback example without relying on a framework
 
 ## Related topics
 
-[JavaScript syntax, functions, and modules](/specialization-paths/javascript-refresher/syntax-functions-and-modules/) · [Functional tools, iterators, and generators](/specialization-paths/javascript-refresher/functional-tools-and-iteration/) · [JavaScript runtime, memory, and workers](/specialization-paths/javascript-refresher/runtime-memory-and-workers/)
+- [JavaScript syntax, functions, and modules](/specialization-paths/javascript-refresher/syntax-functions-and-modules/)
+- [Functional tools, iterators, and generators](/specialization-paths/javascript-refresher/functional-tools-and-iteration/)
+- [JavaScript runtime, memory, and workers](/specialization-paths/javascript-refresher/runtime-memory-and-workers/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

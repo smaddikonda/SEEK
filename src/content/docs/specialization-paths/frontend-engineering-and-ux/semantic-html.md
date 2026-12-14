@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Semantic HTML expresses the meaning and relationships of content through native elements. Document structure, headings, landmarks, links, controls, and text alternatives create a foundation browsers and assistive technologies can interpret.
 
@@ -26,9 +26,8 @@ Native meaning makes navigation and interaction more reliable across devices and
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Semantic HTML](https://web.dev/learn/html/semantic-html) — Compare native elements and document meaning.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Semantic HTML](https://web.dev/learn/html/semantic-html) — Compare native elements and document meaning.
 - **Short lesson:** [web.dev: Document structure](https://web.dev/learn/html/document-structure) — Read document metadata and structural elements.
 - **Short lesson:** [web.dev: Headings and sections](https://web.dev/learn/html/headings-and-sections) — Build a meaningful outline and landmarks.
 - **Practical tutorial:** [WAI: Page structure](https://www.w3.org/WAI/tutorials/page-structure/) — Select headings, regions, and bypass links.
@@ -49,8 +48,8 @@ Demonstrate a meaningful document that remains understandable and operable when 
 
 ## Related topics
 
-[Accessible names and ARIA](/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/) · [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/) · [Progressive enhancement](/specialization-paths/frontend-engineering-and-ux/progressive-enhancement/)
+- [Accessible names and ARIA](/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/)
+- [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/)
+- [Progressive enhancement](/specialization-paths/frontend-engineering-and-ux/progressive-enhancement/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

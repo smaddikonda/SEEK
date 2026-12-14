@@ -1,11 +1,11 @@
 ---
 title: "Memory efficiency"
-description: "A field guide to Memory efficiency."
+description: "Memory choices influence latency, capacity, crash behavior, and the cost per unit of work."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Memory efficiency concerns how much memory useful work requires and how allocation, retention, layout, and access patterns affect performance. Heap size, resident memory, live objects, allocation rate, and native or off-heap memory are distinct measurements.
 
@@ -29,10 +29,8 @@ Memory choices influence latency, capacity, crash behavior, and the cost per uni
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [ByteByteGo: How the Garbage Collector Works in Java, Python, and Go](https://www.youtube.com/watch?v=3Kqal7QaCCM) — A short visual introduction to reachability and collector tradeoffs.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [ByteByteGo: How the Garbage Collector Works in Java, Python, and Go](https://www.youtube.com/watch?v=3Kqal7QaCCM) — A short visual introduction to reachability and collector tradeoffs.
 - **Video:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Focus on interpreting stack widths, symbols, and off-CPU variants.
 
 - **Tutorial guide:** [Go: A Guide to the Go Garbage Collector](https://go.dev/doc/gc-guide) — Focus on heap growth, GC CPU, memory limits, and the latency/space tradeoff.
@@ -40,7 +38,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Practical tutorial:** [Node.js: Don’t Block the Event Loop](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) — Identify expensive callbacks, worker-pool contention, and partitioning CPU work.
 - **Focused documentation:** [Redis: Key eviction](https://redis.io/docs/latest/develop/reference/eviction/) — Compare eviction policies and memory limits.
 
-- **Primary:** [Node.js: Understanding and Tuning Memory](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory) — A concrete runtime example of heap, resident memory, allocation, garbage collection, and diagnostics; configuration and collection behavior depend on Node.js/V8 version. <a class="resource-details" href="/start-here/resource-catalog/#pse-memory-doc" aria-label="Resource details for Node.js: Understanding and Tuning Memory">Resource details</a>
+- **Resource:** [Node.js: Understanding and Tuning Memory](https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory) — A concrete runtime example of heap, resident memory, allocation, garbage collection, and diagnostics; configuration and collection behavior depend on Node.js/V8 version. <a class="resource-details" href="/start-here/resource-catalog/#pse-memory-doc" aria-label="Resource details for Node.js: Understanding and Tuning Memory">Resource details</a>
 - **Complementary:** [OpenJDK: JDK Flight Recorder](https://openjdk.org/jeps/328) — Read the design and event-recording model; use the installed JDK's tooling documentation for current commands and event support. <a class="resource-details" href="/start-here/resource-catalog/#pse-jfr" aria-label="Resource details for OpenJDK: JDK Flight Recorder">Resource details</a>
 
 ## Practice
@@ -55,9 +53,8 @@ Explain measured memory growth or pressure and validate an optimization with bou
 
 ## Related topics
 
-[Profiling](/designing-and-operating-systems/performance-and-efficiency/profiling/) · [Batching](/designing-and-operating-systems/performance-and-efficiency/batching/) · [Caching](/designing-and-operating-systems/performance-and-efficiency/caching/)
+- [Profiling](/designing-and-operating-systems/performance-and-efficiency/profiling/)
+- [Batching](/designing-and-operating-systems/performance-and-efficiency/batching/)
+- [Caching](/designing-and-operating-systems/performance-and-efficiency/caching/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

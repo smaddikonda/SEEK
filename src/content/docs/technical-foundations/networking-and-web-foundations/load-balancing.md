@@ -1,11 +1,11 @@
 ---
 title: "Load balancing"
-description: "A field guide to Load balancing."
+description: "Routing choices determine availability, hotspot behavior, failover speed, and whether added capacity helps."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Load balancing distributes work across eligible backends. A layer-4 balancer makes decisions using transport-level information; a layer-7 balancer can route using application information such as HTTP paths, hosts, or headers. Eligibility and selection are separate: a backend must first be considered healthy, then chosen by an algorithm.
 
@@ -33,10 +33,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [PowerCert: Load Balancer Explained](https://www.youtube.com/watch?v=1fN2UDbtGDQ) — Compare balancing strategies visually before examining health and draining.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [PowerCert: Load Balancer Explained](https://www.youtube.com/watch?v=1fN2UDbtGDQ) — Compare balancing strategies visually before examining health and draining.
 - **YouTube video:** [ByteByteGo: Reverse Proxy vs API Gateway vs Load Balancer](https://www.youtube.com/watch?v=RqfaTIWc3LQ) — Separate routing, traffic distribution, and API policy responsibilities.
 - **Tutorial:** [NGINX: HTTP load balancing](https://nginx.org/en/docs/http/load_balancing.html) — Compare round-robin, least-connections, affinity, weights, and passive failure detection.
 - **Scoped documentation:** [Envoy: Health checking](https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/health_checking) — Compare active checks with traffic-derived failure signals.
@@ -57,9 +55,8 @@ Defend a routing and health-check design for a mixed HTTP and streaming service,
 
 ## Related topics
 
-[Proxies](/technical-foundations/networking-and-web-foundations/proxies/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [Proxies](/technical-foundations/networking-and-web-foundations/proxies/)
+- [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

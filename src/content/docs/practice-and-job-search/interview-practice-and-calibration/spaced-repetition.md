@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Spaced repetition distributes retrieval attempts over time; transfer checks whether the underlying idea can be applied to a different problem.
 
@@ -26,10 +26,9 @@ Remembering an answer immediately after reading it can be mistaken for durable u
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Illustrated guide:** [Learning Scientists: Spaced practice](https://www.learningscientists.org/spaced-practice) — Spread repeated attempts across separate sessions.
 - **Illustrated guide:** [Learning Scientists: Retrieval practice](https://www.learningscientists.org/retrieval-practice) — Recall first, then check and correct your answer.
-- **Illustrated guide:** [Learning Scientists: Spaced practice](https://www.learningscientists.org/spaced-practice) — Spread repeated attempts across separate sessions.
 - **Illustrated guide:** [Learning Scientists: Interleaving](https://www.learningscientists.org/interleaving) — Mix problem types to practice choosing strategies.
 - **Article:** [Learning Scientists: How to study using spaced practice](https://www.learningscientists.org/blog/2016/7/21-1) — Use the scheduling examples rather than cramming.
 - **Article:** [Learning Scientists: How to study using retrieval practice](https://www.learningscientists.org/blog/2016/6/23-1) — Compare closed-book recall with passive rereading.
@@ -49,8 +48,8 @@ Demonstrate delayed recall and correct application to an unfamiliar prompt. Expl
 
 ## Related topics
 
-[Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/) · [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/) · [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
+- [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
+- [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/)
+- [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

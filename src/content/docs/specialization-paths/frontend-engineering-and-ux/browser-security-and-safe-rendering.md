@@ -5,7 +5,7 @@ sidebar:
   order: 40
 ---
 
-## Definition
+## What it is
 
 Browser security depends on origin boundaries and correct treatment of untrusted input. Safe rendering, output encoding, request controls, and restrictive policies must match the actual sink and threat rather than relying on frontend validation alone.
 
@@ -26,9 +26,8 @@ A harmless-looking string can become executable code or an unintended authentica
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Selected guide:** [OWASP: XSS prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — Use output-context-specific encoding and safe sinks.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide:** [OWASP: XSS prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) — Use output-context-specific encoding and safe sinks.
 - **Selected guide:** [OWASP: DOM XSS prevention](https://cheatsheetseries.owasp.org/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.html) — Trace dangerous client-side HTML and script sinks.
 - **Short lesson:** [web.dev: Strict CSP](https://web.dev/articles/strict-csp) — Read nonce/hash policies and report-only rollout.
 - **Selected guide:** [MDN: CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) — Separate cross-origin response access from authentication.
@@ -49,8 +48,8 @@ Demonstrate safe rendering and server-enforced request defenses while distinguis
 
 ## Related topics
 
-[Runtime validation at boundaries](/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/) · [Sessions, third parties, and privacy](/specialization-paths/frontend-engineering-and-ux/sessions-third-parties-and-privacy/) · [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/)
+- [Runtime validation at boundaries](/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/)
+- [Sessions, third parties, and privacy](/specialization-paths/frontend-engineering-and-ux/sessions-third-parties-and-privacy/)
+- [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

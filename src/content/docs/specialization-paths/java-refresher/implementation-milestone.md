@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A language milestone demonstrates that familiar algorithmic ideas can be translated into correct, tested code using the chosen runtime and containers. The objective is fluent implementation with explicit invariants, not memorized library signatures.
 
@@ -26,9 +26,8 @@ Language familiarity becomes useful when it survives edge cases and time pressur
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Stacks and queues](https://dev.java/learn/api/collections-and-streams/collections-framework/stacks-queues/) — Use deque operations rather than legacy Stack.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Stacks and queues](https://dev.java/learn/api/collections-and-streams/collections-framework/stacks-queues/) — Use deque operations rather than legacy Stack.
 - **Selected API examples:** [Java API: PriorityQueue](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/PriorityQueue.html) — Read ordering, offer/poll, and iteration guarantees.
 - **Selected API examples:** [Java API: Comparator](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Comparator.html) — Select comparing, thenComparing, and reversed.
 - **Selected API examples:** [Java API: LinkedHashMap](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/LinkedHashMap.html) — Read access order and bounded-cache examples.
@@ -49,8 +48,8 @@ Implement all four tasks without basic API lookups; explain complexity, ownershi
 
 ## Related topics
 
-[Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/) · [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/) · [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
+- [Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/)
+- [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/)
+- [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

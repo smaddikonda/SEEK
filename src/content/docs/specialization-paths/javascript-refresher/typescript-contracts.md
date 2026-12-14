@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 TypeScript adds structural static analysis to JavaScript without changing its runtime semantics. Narrowing, generics, discriminated unions, unknown, and explicit validation express useful contracts while exposing the limits of assertions and any.
 
@@ -26,9 +26,8 @@ A compiled program can still receive invalid JSON or violate an asserted type.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked handbook section:** [TypeScript: Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) — Read control flow and discriminated unions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked handbook section:** [TypeScript: Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) — Read control flow and discriminated unions.
 - **Worked handbook section:** [TypeScript: Generics](https://www.typescriptlang.org/docs/handbook/2/generics.html) — Preserve relationships across reusable functions.
 - **Worked handbook section:** [TypeScript: Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html) — Read structural typing and unsoundness boundaries.
 - **Code tutorial:** [Zod: Basics](https://zod.dev/basics) — Validate unknown external data before trusting types.
@@ -49,8 +48,8 @@ Demonstrate meaningful static checks alongside runtime rejection of invalid exte
 
 ## Related topics
 
-[JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/) · [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/) · [JavaScript syntax, functions, and modules](/specialization-paths/javascript-refresher/syntax-functions-and-modules/)
+- [JavaScript equality, coercion, and mutation](/specialization-paths/javascript-refresher/equality-coercion-and-mutation/)
+- [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
+- [JavaScript syntax, functions, and modules](/specialization-paths/javascript-refresher/syntax-functions-and-modules/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

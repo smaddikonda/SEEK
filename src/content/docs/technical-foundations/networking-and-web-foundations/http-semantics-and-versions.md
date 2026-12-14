@@ -1,11 +1,11 @@
 ---
 title: "HTTP semantics and versions"
-description: "A field guide to HTTP semantics and versions."
+description: "Correct API behavior, retries, caching, and performance analysis all depend on HTTP semantics and the negotiated transport."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 HTTP defines how clients and servers exchange requests and responses: methods, status codes, headers, representations, and semantics such as safety and idempotency. Those semantics are distinct from the way messages travel over a connection. A retry policy depends on the operation's behavior, not simply the HTTP version.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Trace requests, responses, intermediaries, and HTTP's extensibility.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
 - **YouTube video:** [ByteByteGo: How does a browser load a URL?](https://www.youtube.com/watch?v=AlkDbnbv7dk) — Watch the DNS, transport, TLS, and HTTP sequence before tracing it in DevTools.
-- **Guide:** [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) — Trace requests, responses, intermediaries, and HTTP's extensibility.
 - **Focused reference:** [MDN: HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods) — Compare safe and idempotent methods, especially POST, PUT, and PATCH.
 - **Focused reference:** [MDN: HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status) — Read 304, 401/403, 429, and 502/503/504; distinguish origin and intermediary failures.
 - **Guide with examples:** [MDN: Cross-Origin Resource Sharing](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) — Work through simple requests, preflights, and credentialed requests.
@@ -57,9 +55,8 @@ Explain an API request from method selection through error handling, including w
 
 ## Related topics
 
-[Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/) · [RPC](/technical-foundations/networking-and-web-foundations/rpc/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
+- [Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/)
+- [RPC](/technical-foundations/networking-and-web-foundations/rpc/)
+- [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

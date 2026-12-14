@@ -5,7 +5,7 @@ sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 Keyboard accessibility provides a predictable path through interactive content. Focus management must explain where interaction begins, how composite controls work, and where users return after a dialog or navigation change.
 
@@ -26,9 +26,8 @@ An interface can look complete while trapping or losing users who do not use a p
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Practical tutorial:** [WAI: Keyboard interface](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/) — Read tab order and composite-widget arrow navigation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical tutorial:** [WAI: Keyboard interface](https://www.w3.org/WAI/ARIA/apg/practices/keyboard-interface/) — Read tab order and composite-widget arrow navigation.
 - **Practical tutorial:** [WAI: Modal dialog pattern](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/) — Select initial focus, trapping, escape, and return focus.
 - **Selected guide:** [MDN: dialog element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog) — Use showModal and native dismissal semantics.
 - **Short lesson:** [web.dev: Keyboard focus](https://web.dev/learn/accessibility/focus) — Keep focus visible and predictably ordered.
@@ -49,8 +48,8 @@ Demonstrate a keyboard-complete journey with visible focus and predictable retur
 
 ## Related topics
 
-[Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/) · [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/) · [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
+- [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
+- [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
+- [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

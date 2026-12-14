@@ -5,7 +5,7 @@ sidebar:
   order: 44
 ---
 
-## Definition
+## What it is
 
 Agent deployment packages the application for authenticated, observable, recoverable execution. Managed agent runtimes such as Amazon Bedrock AgentCore and container services solve hosting problems; they do not replace application authorization or evaluation.
 
@@ -26,9 +26,8 @@ An agent that works locally can fail under concurrent sessions, expired credenti
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [AWS: AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html) — Read runtime, session isolation, and invocation lifecycle.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [AWS: AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html) — Read runtime, session isolation, and invocation lifecycle.
 - **Worked guide:** [AWS: Deploy to AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-getting-started.html) — Follow the minimal deployment; clean up billable resources.
 - **Worked guide:** [AWS: AgentCore Identity](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/identity.html) — Separate inbound callers from outbound delegated access.
 - **Worked guide:** [AWS: AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html) — Trace sessions, tools, and model calls.
@@ -49,8 +48,8 @@ Show an authenticated deployment with session isolation, scoped outbound access,
 
 ## Related topics
 
-[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+- [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

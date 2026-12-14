@@ -1,11 +1,11 @@
 ---
 title: "Catalogs, schemas, and metadata management"
-description: "A field guide to Catalogs, schemas, and metadata management."
+description: "Reliable metadata is necessary for multi-engine queries, understandable datasets, and safe discovery."
 sidebar:
   order: 31
 ---
 
-## Definition
+## What it is
 
 A data catalog helps users and engines discover and interpret datasets. Technical metadata can include names, locations, schemas, owners, partitions, and table snapshots. Business metadata adds definitions, sensitivity, and intended use. Different platforms use catalog and schema to describe different namespace levels.
 
@@ -30,8 +30,7 @@ Reliable metadata is necessary for multi-engine queries, understandable datasets
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS Glue: Data Catalog](https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html) — Concept guide · Trace metadata, crawlers, ownership, and discovery.
+- **Start with this:** [AWS Glue: Data Catalog](https://docs.aws.amazon.com/glue/latest/dg/catalog-and-crawler.html) — Concept guide · Trace metadata, crawlers, ownership, and discovery.
 - **Explore:** [Apache Iceberg: Catalog configuration](https://github.com/apache/iceberg/blob/main/docs/docs/spark-configuration.md) — Source documentation · Select catalog configuration and identify who owns atomic table metadata commits.
 - **Explore:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
 - **Explore:** [OpenLineage: Object model](https://openlineage.io/docs/spec/object-model/) — Illustrated guide · Trace identifiers, facets, runs, and input/output datasets.
@@ -65,9 +64,8 @@ Explain how an engine resolves a table and how a person discovers its meaning, o
 
 ## Related topics
 
-[Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) · [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
+- [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/)
+- [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)
+- [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

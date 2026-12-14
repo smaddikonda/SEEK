@@ -1,11 +1,11 @@
 ---
 title: "Identity federation"
-description: "A field guide to Identity federation."
+description: "Federation centralizes identity capabilities while adding explicit issuer, lifecycle, and mapping dependencies."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Identity federation lets a system rely on identity information from another trusted authority rather than maintaining an independent login for every user. A relying party accepts assertions under a defined trust relationship, protocol, issuer, audience, and subject-mapping policy. Federation does not delegate every authorization decision to the identity provider.
 
@@ -29,8 +29,7 @@ Federation centralizes identity capabilities while adding explicit issuer, lifec
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Okta: An illustrated guide to OAuth and OpenID Connect](https://www.youtube.com/watch?v=t18YB3xDfXI) — Video · Start with roles and code flow; compare historical flow advice with current PKCE guidance.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Okta: OAuth 2.0 and OpenID Connect overview](https://developer.okta.com/docs/concepts/oauth-openid/) — Illustrated guide · Compare access tokens, ID tokens, scopes, and code flow.
+- **Start with this:** [Okta: OAuth 2.0 and OpenID Connect overview](https://developer.okta.com/docs/concepts/oauth-openid/) — Illustrated guide · Compare access tokens, ID tokens, scopes, and code flow.
 - **Explore:** [Auth0: SAML protocol](https://auth0.com/docs/authenticate/protocols/saml) — Concept guide · Trace identity provider, service provider, assertions, and trust.
 - **Explore:** [Auth0: User account linking](https://auth0.com/docs/manage-users/user-accounts/user-account-linking) — Worked guide · Treat proof of account control and stable subject mapping separately from email matching.
 - **Explore:** [Auth0: Identity providers](https://auth0.com/docs/authenticate/identity-providers) — Concept guide · Compare federation providers and the application's trust boundary.
@@ -62,9 +61,8 @@ Defend the trust and subject-mapping rules from provider onboarding through depr
 
 ## Related topics
 
-[OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/) · [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/) · [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
+- [OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/)
+- [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/)
+- [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

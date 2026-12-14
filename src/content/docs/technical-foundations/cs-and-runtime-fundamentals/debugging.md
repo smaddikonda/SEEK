@@ -1,11 +1,11 @@
 ---
 title: "Debugging"
-description: "A field guide to debugging."
+description: "Resolving unfamiliar failures systematically and communicating the limits of a diagnosis."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Debugging is the process of identifying why observed behavior differs from expected behavior. It combines reproduction, hypotheses, targeted observations, and experiments that distinguish competing explanations.
 
@@ -34,11 +34,10 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Explore · university tutorial:** [MIT Missing Semester: Debugging and Profiling — notes](https://missing.csail.mit.edu/2020/debugging-profiling/) — Choose one debugger, CPU profiler, or memory exercise; explanations include practical commands.
 - **Watch · YouTube:** [Greg Law: Give me 15 minutes & I’ll change your view of GDB](https://www.youtube.com/watch?v=PorfLSr3DDI) — Try source layout, inspection, and reverse-debugging demonstrations on a small local program.
 - **Watch · YouTube:** [MIT Missing Semester: Debugging and Profiling](https://www.youtube.com/watch?v=l812pUnKxME) — Choose debugging or profiling sections for your current gap, then attempt the corresponding exercise.
-- **Explore · university tutorial:** [MIT Missing Semester: Debugging and Profiling — notes](https://missing.csail.mit.edu/2020/debugging-profiling/) — Choose one debugger, CPU profiler, or memory exercise; explanations include practical commands.
 - **Read · guide:** [Python: pdb debugger](https://docs.python.org/3/library/pdb.html) — Use the introductory session to practice breakpoints, stepping, stack navigation, and variable inspection.
 - **Read · guide:** [Stack Overflow: How to create a Minimal, Reproducible Example](https://stackoverflow.com/help/minimal-reproducible-example) — Reduce a failure while keeping the triggering condition; this is a debugging exercise as well as a reporting guide.
 - **Read · guide:** [Clang: AddressSanitizer](https://clang.llvm.org/docs/AddressSanitizer.html) — Run the small use-after-free example and read the first error report; requires a local C/C++ toolchain.
@@ -58,9 +57,8 @@ Explain the causal mechanism, rejected hypotheses, and why the fix addresses the
 
 ## Related topics
 
-[Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
+- [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/)
+- [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
+- [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

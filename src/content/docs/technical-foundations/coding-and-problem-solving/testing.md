@@ -1,11 +1,11 @@
 ---
 title: "Testing"
-description: "Concepts, resources, and practice for testing."
+description: "Verifying a solution, and finding your own bugs methodically, is part of what interviewers assess."
 sidebar:
   order: 27
 ---
 
-## Definition
+## What it is
 
 Testing a solution means running it on inputs chosen to expose mistakes. In an interview or a contest you rarely have a test framework, so the skill is to select a small set of informative cases and trace them by hand or run them quickly.
 
@@ -36,11 +36,10 @@ Verifying a solution, and finding your own bugs methodically, is part of what in
 
 ## Learn
 
-Use the short guides as a checklist, then apply them in one deliberate practice session. The mock interviews show concrete behavior; they do not establish a universal hiring rubric.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · university tutorial:** [MIT Missing Semester: Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read assertions and debugger use, then reduce a failing example before inspecting it.
 - **Video · MIT:** [Testing, Debugging, Exceptions, and Assertions](https://www.youtube.com/watch?v=9H6muyZjms0) — Choose the testing and debugging sections; compare partition-based tests with accidental examples.
 - **Video · Greg Law:** [Give me 15 minutes & I’ll change your view of GDB](https://www.youtube.com/watch?v=PorfLSr3DDI) — Use stepping and state inspection to locate the first incorrect transition in a small C/C++ solution.
-- **Read · university tutorial:** [MIT Missing Semester: Debugging and Profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read assertions and debugger use, then reduce a failing example before inspecting it.
 - **Explore · official tutorial:** [Hypothesis: Quick start guide](https://hypothesis.readthedocs.io/en/latest/quickstart.html) — Generate inputs, specify a property, and observe how shrinking finds a smaller counterexample.
 - **Explore · official tutorial:** [pytest: Parametrizing tests](https://docs.pytest.org/en/stable/how-to/parametrize.html) — Turn empty, singleton, duplicate, negative, and boundary cases into a compact repeatable table.
 - **Read · guide:** [Stack Overflow: Minimal, Reproducible Example](https://stackoverflow.com/help/minimal-reproducible-example) — Reduce a failure while preserving its trigger; distinguish essential input from noise.
@@ -84,9 +83,8 @@ For a solution you wrote, list the edge cases, trace at least three by hand, and
 
 ## Related topics
 
-[Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/) · [Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/)
+- [Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Error budgets"
-description: "A field guide to Error budgets."
+description: "A shared budget converts vague reliability disputes into explicit policies and measurable priorities."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 An error budget is the amount of bad service behavior permitted by an SLO within its window. For a good-event fraction objective, the allowed bad fraction is one minus the target. The budget is a decision tool for balancing reliability improvement with product change, not permission to ignore affected users.
 
@@ -29,9 +29,8 @@ A shared budget converts vague reliability disputes into explicit policies and m
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Error Budget Policy](https://sre.google/workbook/error-budget-policy/) — Adapt the sample decision policy and escalation rules.
 - **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
 - **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
 - **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
@@ -52,9 +51,8 @@ Derive budget and burn rate from an SLI and use an explicit policy to justify a 
 
 ## Related topics
 
-[SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/) · [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/) · [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
+- [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/)
+- [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/)
+- [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Metrics, logs, and traces"
-description: "A field guide to Metrics, logs, and traces."
+description: "Correct instrumentation and aggregation prevent dashboards from creating false evidence during an incident."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Metrics record numerical observations or aggregates over time. Logs record selected events and associated context. Traces represent related operations as spans with timing and parent or link relationships. Their value comes from complementary questions rather than treating them as interchangeable storage formats.
 
@@ -29,9 +29,8 @@ Correct instrumentation and aggregation prevent dashboards from creating false e
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [OpenTelemetry: Traces](https://opentelemetry.io/docs/concepts/signals/traces/) — Spans, parent relationships, and asynchronous links.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [OpenTelemetry: Traces](https://opentelemetry.io/docs/concepts/signals/traces/) — Spans, parent relationships, and asynchronous links.
 - **Guide:** [OpenTelemetry: Metrics](https://opentelemetry.io/docs/concepts/signals/metrics/) — Counters, gauges, and histograms.
 - **Guide:** [OpenTelemetry: Logs](https://opentelemetry.io/docs/concepts/signals/logs/) — Structured event context and correlation.
 - **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
@@ -53,9 +52,8 @@ Instrument and correlate a multi-step operation and explain the aggregation, con
 
 ## Related topics
 
-[Observability](/designing-and-operating-systems/reliability-and-operations/observability/) · [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/) · [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/)
+- [Observability](/designing-and-operating-systems/reliability-and-operations/observability/)
+- [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/)
+- [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

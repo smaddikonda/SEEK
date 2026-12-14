@@ -1,11 +1,11 @@
 ---
 title: "Choosing libraries, gateways, or a mesh"
-description: "A field guide to Choosing libraries, gateways, or a mesh."
+description: "The simplest adequate boundary is often easier to reason about, secure, and recover."
 sidebar:
   order: 33
 ---
 
-## Definition
+## What it is
 
 Connectivity selection assigns communication responsibilities to application code, shared libraries, gateways, infrastructure, or a mesh. Libraries can express application semantics closely but require language and rollout coordination. Gateways centralize entry policies; meshes can standardize east-west communication across workloads at additional operating cost.
 
@@ -29,9 +29,8 @@ The simplest adequate boundary is often easier to reason about, secure, and reco
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [TechWorld with Nana: Istio and service mesh](https://www.youtube.com/watch?v=16fgzklcF7Y) — Visual introduction to proxies, communication policy, and mesh responsibilities; an older overview.
 - **YouTube video:** [TechWorld with Nana: Istio setup tutorial](https://www.youtube.com/watch?v=voAyroDb6xk) — Follow the demo selectively to see mesh components and request paths; check current installation instructions.
 - **Guide:** [Microsoft: API gateways](https://learn.microsoft.com/en-us/azure/architecture/microservices/design/gateway) — North-south aggregation and gateway tradeoffs.
 - **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
@@ -53,9 +52,8 @@ Defend a connectivity approach against simpler alternatives using semantics, req
 
 ## Related topics
 
-[Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) · [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/) · [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/)
+- [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/)
+- [Traffic splitting, routing, retries, and timeouts](/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/)
+- [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

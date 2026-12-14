@@ -1,11 +1,11 @@
 ---
 title: "Security incident considerations"
-description: "A field guide to Security incident considerations."
+description: "A service can be available again while its identities, artifacts, or data remain untrustworthy."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Security incident handling adds adversarial uncertainty, evidence protection, credential or key compromise, and exposure assessment to ordinary operational response. Restoring availability is important, but may not remove attacker access or establish the scope of affected data. Investigation and containment need coordinated authority and an auditable timeline.
 
@@ -29,8 +29,7 @@ A service can be available again while its identities, artifacts, or data remain
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Getting started with Security Incident Response](https://www.youtube.com/watch?v=-GfiHIbfGfI) — Video · Focus on investigation, containment, and recovery workflow; managed-service enrollment is optional.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Google SRE: Managing incidents](https://sre.google/sre-book/managing-incidents/) — Open book chapter · Select command roles, communication, and operational coordination.
+- **Start with this:** [Google SRE: Managing incidents](https://sre.google/sre-book/managing-incidents/) — Open book chapter · Select command roles, communication, and operational coordination.
 - **Explore:** [AWS: Incident response guide for CloudTrail investigations](https://aws.amazon.com/blogs/security/incident-response-guide-for-aws-cloudtrail-investigations-part-1/) — Original engineering walkthrough · Trace active access, affected data, blast radius, and investigation queries.
 - **Explore:** [AWS: Prepare forensic capabilities](https://docs.aws.amazon.com/wellarchitected/latest/framework/fnd05-bp10.html) — Focused guide · Prepare isolated investigation environments and preserve evidence integrity.
 - **Explore:** [AWS: Manage IAM access keys securely](https://repost.aws/en/knowledge-center/manage-iam-access-keys-securely) — Practical guide · Select the compromised-key response steps, activity review, and credential replacement.
@@ -64,9 +63,9 @@ Present a coordinated containment and clean-recovery plan that addresses continu
 
 ## Related topics
 
-[Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/) · [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/) · [Production incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
+- [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/)
+- [Production incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

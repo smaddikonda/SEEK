@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Interview logistics makes the timing, environment, access, tools, accommodations, and contact arrangements for an assessment explicit and reliable.
 
@@ -26,9 +26,8 @@ Avoidable setup failures consume attention that should go toward demonstrating y
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **University guide:** [MIT CAPD: Three steps to prepare for interviewing](https://capd.mit.edu/resources/interviewing/) — Research the employer and rehearse your evidence.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · University guide:** [MIT CAPD: Three steps to prepare for interviewing](https://capd.mit.edu/resources/interviewing/) — Research the employer and rehearse your evidence.
 - **Employer example:** [Google: How we hire](https://www.google.com/about/careers/applications/how-we-hire/) — Read stages and logistics; confirm your specific process.
 - **Platform tutorial:** [CoderPad: Interview preparation guide](https://coderpad.io/resources/docs/for-candidates/interview-preparation-guide/) — Test the editor and supported runtime in advance.
 - **Employer example:** [Microsoft: Technical interviewing](https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interviewing.html) — Read format, testing, and accommodations guidance.
@@ -49,8 +48,9 @@ Complete a mock connection and environment check, explain the permitted tools fo
 
 ## Related topics
 
-[Application tracking and search feedback](/practice-and-job-search/job-search-and-role-selection/application-tracking/) · [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/) · [Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/) · [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/)
+- [Application tracking and search feedback](/practice-and-job-search/job-search-and-role-selection/application-tracking/)
+- [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/)
+- [Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/)
+- [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

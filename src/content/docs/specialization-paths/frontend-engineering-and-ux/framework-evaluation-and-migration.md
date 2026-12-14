@@ -5,7 +5,7 @@ sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 Framework evaluation compares application requirements with rendering, state, delivery, accessibility, tooling, and operational constraints. Incremental migration preserves useful behavior behind compatibility boundaries while replacing implementation in measured steps.
 
@@ -26,9 +26,8 @@ A framework change is valuable only when it improves the actual system and remai
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
 - **Illustrated guide:** [Vue: Rendering mechanism](https://vuejs.org/guide/extras/rendering-mechanism.html) — Compare virtual DOM, compilation, and runtime behavior.
 - **Illustrated guide:** [Astro: Islands architecture](https://docs.astro.build/en/concepts/islands/) — Read independently hydrated interactive regions.
 - **Short article:** [Martin Fowler: Strangler Fig Application](https://martinfowler.com/bliki/StranglerFigApplication.html) — Plan incremental replacement through stable boundaries.
@@ -49,8 +48,8 @@ Recommend a migration based on measured constraints and show a staged plan that 
 
 ## Related topics
 
-[Client, server, and static rendering](/specialization-paths/frontend-engineering-and-ux/rendering-strategies/) · [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/) · [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
+- [Client, server, and static rendering](/specialization-paths/frontend-engineering-and-ux/rendering-strategies/)
+- [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/)
+- [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

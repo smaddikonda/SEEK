@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Quality measurement turns application requirements into observable outcomes and evaluation procedures. Deterministic checks, human review, and model judges provide different evidence and have different failure modes.
 
@@ -26,9 +26,8 @@ An attractive aggregate score can hide severe errors or unreliable judging.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked article:** [Hamel Husain: Your AI product needs evals](https://hamel.dev/blog/posts/evals/) — Start with traces, error analysis, and task criteria.
 - **Worked article:** [Hamel Husain: LLM-as-a-judge guide](https://hamel.dev/blog/posts/llm-judge/) — Read expert labels and judge validation.
 - **Article:** [Eugene Yan: Evaluating LLM systems](https://eugeneyan.com/writing/llm-evaluators) — Read task-specific evaluation and evaluator limitations.
 - **Tutorial:** [Inspect: Scorers](https://inspect.aisi.org.uk/scorers.html) — Compare deterministic and model-graded scoring.
@@ -49,8 +48,10 @@ Defend a release decision using task outcomes, validated grading, failure slices
 
 ## Related topics
 
-[Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
+- [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
+- [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

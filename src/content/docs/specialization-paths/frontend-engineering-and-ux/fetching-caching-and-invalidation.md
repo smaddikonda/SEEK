@@ -5,7 +5,7 @@ sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 Server-state management coordinates asynchronous reads with freshness, identity, and update policies. Cache keys describe dependencies; invalidation and reconciliation keep displayed data aligned with authoritative server state.
 
@@ -26,9 +26,8 @@ A fast cached response can still be wrong for the user, tenant, or current query
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Worked example:** [TanStack Query: Important defaults](https://tanstack.com/query/latest/docs/framework/react/guides/important-defaults) — Read freshness, retries, and refetch behavior.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked example:** [TanStack Query: Important defaults](https://tanstack.com/query/latest/docs/framework/react/guides/important-defaults) — Read freshness, retries, and refetch behavior.
 - **Worked example:** [TanStack Query: Invalidation](https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation) — Invalidate scoped data after a mutation.
 - **Worked example:** [TanStack Query: Query keys](https://tanstack.com/query/latest/docs/framework/react/guides/query-keys) — Represent all data dependencies in the cache key.
 - **Selected guide:** [MDN: Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) — Handle HTTP errors, credentials, and abort signals.
@@ -49,8 +48,8 @@ Demonstrate correct freshness and invalidation behavior under mutation, reconnec
 
 ## Related topics
 
-[Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/) · [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/) · [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
+- [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/)
+- [Optimistic updates and recovery](/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/)
+- [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

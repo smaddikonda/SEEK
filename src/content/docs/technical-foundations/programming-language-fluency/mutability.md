@@ -1,11 +1,11 @@
 ---
 title: "Mutability"
-description: "Concepts, resources, and practice for mutability."
+description: "Controlling side effects and making ownership and shared-state behavior explicit."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Mutability describes whether observable state can change after creation. An immutable binding, an immutable object, and a read-only view are different guarantees. A container may prevent replacement of entries while the objects inside remain mutable.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Mutability and Immutability](https://web.mit.edu/6.031/www/sp21/classes/08-immutability/) — Trace aliasing, mutation, and defensive-copy boundaries with snapshot diagrams.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Mutability and Immutability](https://web.mit.edu/6.031/www/sp21/classes/08-immutability/) — Trace aliasing, mutation, and defensive-copy boundaries with snapshot diagrams.
 - **Worked reference:** [MDN: const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const) — Separate immutable bindings from mutable referenced objects.
 - **Worked reference:** [MDN: Object.freeze](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze) — Study shallow freezing, nested mutation, and the deep-freeze example.
 - **Focused documentation:** [Python: copy — Shallow and Deep Copy Operations](https://docs.python.org/3/library/copy.html) — Use the examples to distinguish rebinding, shallow copying, and recursive copying.
@@ -58,9 +57,8 @@ Predict mutation through aliases and explain exactly what protection a type or A
 
 ## Related topics
 
-[Value and reference semantics](/technical-foundations/programming-language-fluency/value-and-reference-semantics/) · [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
+- [Value and reference semantics](/technical-foundations/programming-language-fluency/value-and-reference-semantics/)
+- [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/)
+- [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

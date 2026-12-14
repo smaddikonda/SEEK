@@ -44,7 +44,8 @@ Verify consistency with your résumé and real events; make sure you can explain
 
 ### Related topics
 
-[Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/) · [Story bank worksheet](/practice-and-job-search/templates/#story-bank-entry)
+- [Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/)
+- [Story bank worksheet](/practice-and-job-search/templates/#story-bank-entry)
 
 ## Find gaps in my story bank
 

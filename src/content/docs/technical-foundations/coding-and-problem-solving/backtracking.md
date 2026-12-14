@@ -1,11 +1,11 @@
 ---
 title: "Backtracking"
-description: "Concepts, resources, and practice for backtracking."
+description: "Constraint and enumeration problems are common, and backtracking is the standard approach."
 sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 Backtracking builds a solution one decision at a time and abandons a partial solution as soon as it cannot lead to a valid one. It explores a tree of choices by depth-first search: choose an option, recurse to make the next decision, and then undo the choice before trying the next option. The undo step is what lets one shared structure represent every path.
 
@@ -36,15 +36,14 @@ Constraint and enumeration problems are common, and backtracking is the standard
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Subsets](https://www.youtube.com/watch?v=REOH22Xwdkk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Subsets](https://www.youtube.com/watch?v=REOH22Xwdkk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Permutations](https://www.youtube.com/watch?v=s7AvT7cGdSo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Stanford CS106B: Backtracking](https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1252/lectures/11-backtracking1/) — Follow the choose/explore/unchoose structure, state restoration, and search trees.
 - **Read · tutorial:** [Python itertools: permutations and combinations](https://docs.python.org/3/library/itertools.html#itertools.permutations) — Compare generated order, result copying, and output-size lower bounds.
 - **Worked tutorial · NeetCode:** [Combination Sum II](https://neetcode.io/solutions/combination-sum-ii) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Word Search](https://neetcode.io/solutions/word-search) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms (Jeff Erickson) — Backtracking](https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf) — Study backtracking, with worked examples and analysis. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-backtracking" aria-label="Resource details for Algorithms (Jeff Erickson) — Backtracking">Resource details</a>
+- **Resource:** [Algorithms (Jeff Erickson) — Backtracking](https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf) — Study backtracking, with worked examples and analysis. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-backtracking" aria-label="Resource details for Algorithms (Jeff Erickson) — Backtracking">Resource details</a>
 - **Reference implementation · NeetCode:** [Subsets in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0078-subsets.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -90,9 +89,8 @@ Write the backtracking template for a new problem, add pruning and duplicate han
 
 ## Related topics
 
-[Recursion](/technical-foundations/coding-and-problem-solving/recursion/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) · [Tries](/technical-foundations/coding-and-problem-solving/tries/)
+- [Recursion](/technical-foundations/coding-and-problem-solving/recursion/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Tries](/technical-foundations/coding-and-problem-solving/tries/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

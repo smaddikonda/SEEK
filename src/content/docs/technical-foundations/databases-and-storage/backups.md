@@ -1,11 +1,11 @@
 ---
 title: "Backups"
-description: "A field guide to Backups."
+description: "A backup strategy is only useful if it can restore correct data within the business's recovery limits."
 sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 A backup is a recoverable copy of data and the metadata needed to restore it. Full, incremental, physical, and logical backups support different recovery paths. Point-in-time recovery usually combines a base backup with a continuous change-log history.
 
@@ -30,8 +30,7 @@ A backup strategy is only useful if it can restore correct data within the busin
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Database Recovery](https://www.youtube.com/watch?v=yVpzHdAP0TY) — University video · Select redo/undo and checkpoint examples. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
+- **Start with this:** [Google SRE: Data integrity](https://sre.google/sre-book/data-integrity/) — Open book chapter · Focus on recovery, restore tests, and corruption detection.
 - **Explore:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — Hands-on guide · Follow backup prerequisites and recovery-target examples.
 - **Explore:** [PostgreSQL: pg_dump](https://www.postgresql.org/docs/current/app-pgdump.html) — Tool tutorial · Focus on format, consistency, restore scope, and version compatibility.
 - **Explore:** [PostgreSQL: pg_restore](https://www.postgresql.org/docs/current/app-pgrestore.html) — Tool guide · Practice restoring a disposable database and checking the result.
@@ -61,9 +60,8 @@ Demonstrate a restore and show measured evidence that RPO/RTO and data validatio
 
 ## Related topics
 
-[Replication](/technical-foundations/databases-and-storage/replication/) · [Retention](/technical-foundations/databases-and-storage/retention/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
+- [Replication](/technical-foundations/databases-and-storage/replication/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

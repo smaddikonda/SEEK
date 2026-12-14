@@ -5,7 +5,7 @@ sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Shared goals establish the outcome a team is trying to achieve. Working agreements define practical norms for communication, decisions, review, focus time, and support. Useful agreements are negotiated, observable, and revisited when membership or circumstances change.
 
@@ -26,9 +26,8 @@ Unspoken expectations produce friction even among capable, well-intentioned team
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Workshop:** [Atlassian: Working agreements](https://www.atlassian.com/team-playbook/plays/working-agreements) — Agree communication and collaboration norms, then revisit them.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Working agreements](https://www.atlassian.com/team-playbook/plays/working-agreements) — Agree communication and collaboration norms, then revisit them.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Workshop:** [Atlassian: Roles and responsibilities](https://www.atlassian.com/team-playbook/plays/roles-and-responsibilities) — Identify gaps and overlaps in shared responsibilities.
 - **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
@@ -49,8 +48,8 @@ Facilitate agreement on a shared goal and norms that teammates can explain and e
 
 ## Related topics
 
-[Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/) · [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
+- [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

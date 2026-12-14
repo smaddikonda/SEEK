@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 The browser turns markup, styles, and script changes into pixels through parsing, style calculation, layout, painting, and compositing. Main-thread scheduling determines when interactions and rendering can make progress.
 
@@ -26,9 +26,8 @@ A small script or style change can trigger expensive work across a large page.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Rendering performance](https://web.dev/articles/rendering-performance) — Trace style, layout, paint, and compositing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Rendering performance](https://web.dev/articles/rendering-performance) — Trace style, layout, paint, and compositing.
 - **Short lesson:** [web.dev: Avoid layout thrashing](https://web.dev/articles/avoid-large-complex-layouts-and-layout-thrashing) — Batch reads and writes and inspect layout work.
 - **Short lesson:** [web.dev: Optimize long tasks](https://web.dev/articles/optimize-long-tasks) — Break work into useful scheduling boundaries.
 - **Short lesson:** [web.dev: Efficient script loading](https://web.dev/articles/efficiently-load-third-party-javascript) — Read defer, async, and main-thread costs.
@@ -49,8 +48,8 @@ Use a trace to identify the rendering stage dominating an interaction and verify
 
 ## Related topics
 
-[Profiling and memory leaks](/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/) · [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/) · [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
+- [Profiling and memory leaks](/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/)
+- [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/)
+- [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Standardization establishes shared technologies, interfaces, or practices where consistency creates value. Benefits can include easier support, reuse, security, and mobility between teams. Costs include migration effort, reduced choice, and concentration of risk. A sound standard has an owner, adoption support, and an explicit way to challenge or replace it.
 
@@ -26,9 +26,8 @@ A common default only helps when its benefits exceed its adoption and operating 
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Article:** [Will Larson: Magnitudes of exploration](https://lethain.com/magnitudes-of-exploration/) — Compare standardization with bounded experiments in new technology.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Magnitudes of exploration](https://lethain.com/magnitudes-of-exploration/) — Compare standardization with bounded experiments in new technology.
 - **Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
 - **Open book excerpt:** [Software Engineering at Google: Style Guides and Rules](https://abseil.io/resources/swe-book/html/ch08.html) — Read Creating the Rules and Changing the Rules; assess exception costs.
 - **Java tutorial, selected sections:** [ArchUnit: Getting Started and What to Check](https://www.archunit.org/userguide/html/000_Index.html#_getting_started) — Read sections 3–4 for executable architecture constraints; Java-specific examples.
@@ -49,8 +48,8 @@ Defend a shared default with costs, an owner, a proportionate conformance check,
 
 ## Related topics
 
-[Architecture governance](/technical-leadership/technical-strategy-and-influence/architecture-governance/) · [Adoption strategy](/technical-leadership/technical-strategy-and-influence/adoption-strategy/) · [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
+- [Architecture governance](/technical-leadership/technical-strategy-and-influence/architecture-governance/)
+- [Adoption strategy](/technical-leadership/technical-strategy-and-influence/adoption-strategy/)
+- [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

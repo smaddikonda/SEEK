@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Delivering results connects planning and execution to measurable benefit. It requires managing dependencies, discovering problems early, adapting scope, and validating what changed after release. Completion includes quality and operational readiness as well as the intended customer or organizational outcome.
 
@@ -26,9 +26,8 @@ Activity, shipped code, and a launch date are incomplete measures of success.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Open book excerpt:** [Ryan Singer: Map the Scopes](https://basecamp.com/shapeup/3.3-chapter-12) — Read integrated scopes and the language of project progress.
 - **Open book excerpt:** [Ryan Singer: Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) — Read appetite and narrowing the problem; adapt the process.
 - **Workshop:** [Atlassian: Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) — Negotiate which constraints can move and which must hold.
@@ -49,8 +48,8 @@ Show the original goal, delivery tradeoffs, measured outcome, and remaining foll
 
 ## Related topics
 
-[Ownership](/technical-leadership/leadership-and-behavioral/ownership/) · [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
+- [Ownership](/technical-leadership/leadership-and-behavioral/ownership/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

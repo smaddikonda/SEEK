@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Architecture governance defines how significant technical decisions are proposed, reviewed, recorded, and revisited. It combines decision rights, shared principles, proportionate risk review, and feedback from implementation. Effective governance improves decisions and preserves accountability without routing every change through a central committee.
 
@@ -26,10 +26,9 @@ Unbounded autonomy creates incompatibility; excessive central review becomes a d
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use the short context, decision, status, and consequences format.
 - **Selected article:** [Andrew Harmel-Law: Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html) — Read the advice process and supporting decision-record mechanisms.
-- **Article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use the short context, decision, status, and consequences format.
 - **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
 - **Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
 - **Java tutorial, selected sections:** [ArchUnit: Getting Started and What to Check](https://www.archunit.org/userguide/html/000_Index.html#_getting_started) — Read sections 3–4 for executable architecture constraints; Java-specific examples.
@@ -49,8 +48,8 @@ Defend a governance process that addresses material risks and explain how you wo
 
 ## Related topics
 
-[Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/) · [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/) · [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
+- [Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/)
+- [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/)
+- [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

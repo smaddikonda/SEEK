@@ -1,11 +1,11 @@
 ---
 title: "Event loops"
-description: "A field guide to event loops."
+description: "Understanding responsiveness, callback ordering, and latency in event-driven services and interfaces."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 An event loop coordinates queued work and events, allowing a runtime to resume application logic when timers, I/O, or other events become ready. A callback runs according to the runtime’s scheduling rules, so long-running application code can delay unrelated callbacks.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
 - **Watch · YouTube:** [Jake Archibald: In The Loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0) — Browser-focused: compare tasks, microtasks, and rendering. Transfer the queue model, not browser phases, to Node.js.
 - **Read · illustrated original article:** [Jake Archibald: Tasks, microtasks, queues and schedules](https://jakearchibald.com/2015/tasks-microtasks-queues-and-schedules/) — Run the animated ordering examples and predict callbacks before advancing each step.
 - **Read · guide:** [MDN: Using microtasks in JavaScript with queueMicrotask](https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide) — Read task versus microtask order and why recursively adding microtasks can starve other work.
@@ -56,9 +55,8 @@ Explain why an async function can still block the loop and why a timer fires lat
 
 ## Related topics
 
-[Synchronous and asynchronous I/O](/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
+- [Synchronous and asynchronous I/O](/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/)
+- [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
+- [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

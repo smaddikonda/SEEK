@@ -1,11 +1,11 @@
 ---
 title: "Retention"
-description: "A field guide to Retention."
+description: "Unclear retention creates unnecessary cost, privacy exposure, and surprising gaps in investigation or recovery."
 sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 Retention defines how long different classes of data remain available and when they become eligible for archival or deletion. It applies to operational tables, events, derived datasets, logs, snapshots, and backups. Business needs, privacy obligations, incident response, and cost can require different policies for each class.
 
@@ -30,16 +30,15 @@ Unclear retention creates unnecessary cost, privacy exposure, and surprising gap
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
-- [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
+- **Start with this · Video:** [AWS: Understanding Amazon S3 lifecycle management policies](https://www.youtube.com/watch?v=c5PKWc_n2Kc) — Video · Follow transition and expiration rules; distinguish storage cleanup from application-level deletion.
 - [Confluent: Iceberg table maintenance](https://www.youtube.com/watch?v=DrqhimHIs08) — Video · Focus on compaction, metadata cleanup, and maintenance automation; Tableflow setup is optional.
 
 ### Read and practice
 
-- **Start here:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
+- **Guide:** [Amazon S3: Using versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html) — Guide · Trace version IDs, delete markers, and recovery.
 - **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
 - **Explore:** [Apache Iceberg: Maintenance](https://iceberg.apache.org/docs/latest/maintenance/) — Practical guide · Select snapshot expiry, orphan cleanup, and compaction safety.
 - **Explore:** [PostgreSQL: Table partitioning](https://www.postgresql.org/docs/current/ddl-partitioning.html) — Guide · Try range partitions, pruning, and partition maintenance.
@@ -63,9 +62,8 @@ Explain when a record disappears from each relevant copy and which evidence demo
 
 ## Related topics
 
-[Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/) · [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/) · [Backups](/technical-foundations/databases-and-storage/backups/)
+- [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
+- [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/)
+- [Backups](/technical-foundations/databases-and-storage/backups/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

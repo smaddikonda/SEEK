@@ -1,11 +1,11 @@
 ---
 title: "Image layers, caching, multi-stage builds, tags, and digests"
-description: "A field guide to Image layers, caching, multi-stage builds, tags, and digests."
+description: "Artifact identity and layer behavior affect release traceability, build speed, and accidental disclosure."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Container images are assembled from content-addressed layers plus configuration and manifest metadata. Build caching can reuse unchanged work, while multi-stage builds separate compilation tools from runtime contents. Cache reuse is an optimization, not evidence that a dependency is current or trusted.
 
@@ -29,9 +29,8 @@ Artifact identity and layer behavior affect release traceability, build speed, a
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: Understanding image layers](https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/) — Visual introduction to layered filesystems.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: Understanding image layers](https://docs.docker.com/get-started/docker-concepts/building-images/understanding-image-layers/) — Visual introduction to layered filesystems.
 - **Guide:** [Docker: Build cache](https://docs.docker.com/get-started/docker-concepts/building-images/using-the-build-cache/) — Observe cache reuse and invalidation.
 - **Guide:** [Docker: Multi-stage builds](https://docs.docker.com/build/building/multi-stage/) — Separate build tools from runtime contents.
 - **Guide:** [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — Secret mounts rather than ARG or copied secret files.
@@ -55,9 +54,8 @@ Produce a small, traceable image and explain cache invalidation, platform identi
 
 ## Related topics
 
-[Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) · [OCI image/runtime concepts and container registries](/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)
+- [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/)
+- [OCI image/runtime concepts and container registries](/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/)
+- [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

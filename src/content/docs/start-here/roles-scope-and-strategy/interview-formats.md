@@ -1,11 +1,11 @@
 ---
 title: "Interview formats"
-description: "Concepts, resources, and practice for interview formats."
+description: "Planning preparation time, setting expectations, and avoiding surprises on interview day."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Interview loops for experienced engineers combine several kinds of conversations. Common ones are a recruiter or hiring-manager screen, one or more coding rounds, a system or architecture design round, a behavioral or leadership round, and sometimes a deep dive into your past projects. Some companies add a practical round such as debugging, code review, or a take-home exercise, and some run a final set of conversations on one day, often called a loop or onsite.
 
@@ -32,7 +32,7 @@ Planning preparation time, setting expectations, and avoiding surprises on inter
 
 ## Learn
 
-- **Primary:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Compare the process described with what you expect from your target company. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
+- **Start with this:** [Our hiring process — Google Careers](https://www.google.com/about/careers/applications/how-we-hire/) — Compare the process described with what you expect from your target company. <a class="resource-details" href="/start-here/resource-catalog/#google-hire" aria-label="Resource details for Our hiring process — Google Careers">Resource details</a>
 - **Complementary:** [Preparing for Your Full Loop Interview at Meta — Meta Careers](https://www.metacareers.com/swe-prep-onsite/) — See how another company splits its full loop into conversations. <a class="resource-details" href="/start-here/resource-catalog/#meta-loop" aria-label="Resource details for Preparing for Your Full Loop Interview at Meta — Meta Careers">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Describe each round in a loop, what it measures, and how you will prepare for it
 
 ## Related topics
 
-[Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/) · [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) · [Interview-environment constraints](/technical-foundations/programming-language-fluency/interview-environment-constraints/)
+- [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/)
+- [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
+- [Interview-environment constraints](/technical-foundations/programming-language-fluency/interview-environment-constraints/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -74,5 +74,3 @@ Optional companions for deeper study; every topic has a free learning route.
 - [Stanford GSB: Think Fast, Talk Smart](https://www.gsb.stanford.edu/insights/think-fast-talk-smart-podcast) — Free interviews and transcripts on audience, structure, listening, and speaking under pressure.
 
 Communication quality is observable in what the listener understands and can do. Use feedback to improve the explanation, while keeping the facts, limitations, and credit consistent across formats.
-
-_Resources reviewed: December 12, 2026._

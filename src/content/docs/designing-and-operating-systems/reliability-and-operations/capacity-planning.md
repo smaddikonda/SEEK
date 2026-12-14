@@ -1,11 +1,11 @@
 ---
 title: "Capacity planning"
-description: "A field guide to Capacity planning."
+description: "Production reliability requires capacity before a bottleneck or failure makes it urgently necessary."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Capacity planning maintains enough usable resources to meet service goals under expected demand and specified failures. It combines workload forecasts, measured limits, headroom, deployment constraints, and procurement or provisioning lead times. It continues after the initial design estimate.
 
@@ -29,9 +29,8 @@ Production reliability requires capacity before a bottleneck or failure makes it
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Managing Load](https://sre.google/workbook/managing-load/) — Capacity, overload, and controlled degradation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Managing Load](https://sre.google/workbook/managing-load/) — Capacity, overload, and controlled degradation.
 - **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
 - **Guide:** [Kubernetes: Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) — Focus on scaling signals, stabilization, and limits.
 - **Open book chapter:** [Google SRE: Reliable Product Launches at Scale](https://sre.google/sre-book/reliable-product-launches/) — Read launch readiness and dependency planning.
@@ -53,9 +52,8 @@ Present a capacity plan tied to measured limits, uncertainty, failure headroom, 
 
 ## Related topics
 
-[Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
+- [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
+- [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
+- [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

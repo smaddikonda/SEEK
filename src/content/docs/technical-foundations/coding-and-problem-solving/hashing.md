@@ -1,11 +1,11 @@
 ---
 title: "Hashing"
-description: "Concepts, resources, and practice for hashing."
+description: "Hash tables turn many quadratic searches into linear passes, and they appear in most interviews."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 A hash table maps keys to values by computing a hash code that selects a bucket. Lookups, inserts, and deletes take constant time on average when the hash function spreads keys evenly and the table resizes as it fills. Collisions, where two keys share a bucket, are resolved by chaining or open addressing. In the worst case, operations degrade to linear time.
 
@@ -35,15 +35,14 @@ Hash tables turn many quadratic searches into linear passes, and they appear in 
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Two Sum](https://www.youtube.com/watch?v=KLlXCFG5TnA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Group Anagrams](https://www.youtube.com/watch?v=vzdNOK2oB2E) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Python: Mapping Types — dict](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict) — Read the hashable-key requirement and dictionary operations before implementing counts and groups.
 - **Read · tutorial:** [Open Data Structures: ChainedHashTable](https://opendatastructures.org/ods-python/5_1_ChainedHashTable_Hashin.html) — Trace collisions, load factor, and resizing in a concrete implementation.
 - **Worked tutorial · NeetCode:** [Design HashMap](https://neetcode.io/solutions/design-hashmap) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Longest Consecutive Sequence](https://neetcode.io/solutions/longest-consecutive-sequence) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.4 Hash Tables](https://algs4.cs.princeton.edu/34hash/) — Study how hash tables work, including collisions and resizing. <a class="resource-details" href="/start-here/resource-catalog/#algs4-hash" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.4 Hash Tables">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.4 Hash Tables](https://algs4.cs.princeton.edu/34hash/) — Study how hash tables work, including collisions and resizing. <a class="resource-details" href="/start-here/resource-catalog/#algs4-hash" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.4 Hash Tables">Resource details</a>
 - **Reference implementation · NeetCode:** [Two Sum in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0001-two-sum.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -92,9 +91,8 @@ Choose between a set, a map, and an array for a new problem, justify the choice,
 
 ## Related topics
 
-[Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/) · [Prefix sums](/technical-foundations/coding-and-problem-solving/prefix-sums/) · [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/)
+- [Equality and hashing](/technical-foundations/programming-language-fluency/equality-and-hashing/)
+- [Prefix sums](/technical-foundations/coding-and-problem-solving/prefix-sums/)
+- [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

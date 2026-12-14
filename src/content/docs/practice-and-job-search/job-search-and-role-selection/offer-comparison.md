@@ -5,7 +5,7 @@ sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Offer comparison evaluates written terms, likely work, uncertainty, and personal priorities across realistic scenarios instead of comparing headline compensation alone.
 
@@ -26,9 +26,8 @@ One attractive total can conceal vesting, repayment, workload, or scope differen
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Decision guide:** [MIT CAPD: Four factors for evaluating offers](https://capd.mit.edu/resources/four-factors-to-consider-when-evaluating-a-job-offer/) — Compare career goals, work, organization, and compensation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Decision guide:** [MIT CAPD: Four factors for evaluating offers](https://capd.mit.edu/resources/four-factors-to-consider-when-evaluating-a-job-offer/) — Compare career goals, work, organization, and compensation.
 - **Worksheet:** [MIT CAPD: Choosing between job offers](https://capd.mit.edu/resources/choosing-between-job-offers/) — Use weights to expose your own trade-offs.
 - **Selected guide sections:** [MIT CAPD: Negotiate job offers](https://capd.mit.edu/channels/negotiate-job-offers/) — Read the ten-step preparation and discussion guidance.
 - **Scoped public guidance:** [U.S. DOL: Make your health benefits work for you](https://www.dol.gov/node/63389) — Use the coverage and plan-information questions, for U.S. roles.
@@ -49,8 +48,8 @@ Defend the comparison using written terms and explicit scenarios, distinguish gu
 
 ## Related topics
 
-[Negotiation preparation](/practice-and-job-search/job-search-and-role-selection/negotiation-preparation/) · [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/) · [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/)
+- [Negotiation preparation](/practice-and-job-search/job-search-and-role-selection/negotiation-preparation/)
+- [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/)
+- [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

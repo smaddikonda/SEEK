@@ -1,11 +1,11 @@
 ---
 title: "Telemetry cardinality"
-description: "A field guide to Telemetry cardinality."
+description: "Telemetry can exhaust capacity, inflate cost, or silently drop useful evidence if dimensions are not designed deliberately."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Telemetry cardinality is the number of distinct attribute or label combinations represented in a signal. In a labeled metric, each unique label set typically creates a separate time series. A field with bounded values can become expensive when combined with several other dimensions; unbounded identifiers can create explosive growth.
 
@@ -29,9 +29,8 @@ Telemetry can exhaust capacity, inflate cost, or silently drop useful evidence i
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Prometheus: Instrumentation best practices](https://prometheus.io/docs/practices/instrumentation/) — Choose bounded labels and useful event counters.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Prometheus: Instrumentation best practices](https://prometheus.io/docs/practices/instrumentation/) — Choose bounded labels and useful event counters.
 - **Guide:** [Prometheus: Metric naming](https://prometheus.io/docs/practices/naming/) — Units, naming consistency, and cardinality warnings.
 - **Guide:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Compare quantiles, aggregation, and bucket cost.
 - **Guide:** [OpenTelemetry: Metrics](https://opentelemetry.io/docs/concepts/signals/metrics/) — Counters, gauges, and histograms.
@@ -53,9 +52,8 @@ Audit an instrumentation proposal for cardinality, churn, privacy, and loss whil
 
 ## Related topics
 
-[Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) · [Observability](/designing-and-operating-systems/reliability-and-operations/observability/) · [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
+- [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/)
+- [Observability](/designing-and-operating-systems/reliability-and-operations/observability/)
+- [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

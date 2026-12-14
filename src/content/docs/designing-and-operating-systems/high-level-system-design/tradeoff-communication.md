@@ -1,11 +1,11 @@
 ---
 title: "Tradeoff communication"
-description: "A field guide to Tradeoff communication."
+description: "Senior design work includes aligning people around explicit priorities and making uncertainty actionable."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Tradeoff communication makes a design decision understandable to people who did not make it. It states the problem, constraints, plausible alternatives, choice, consequences, and evidence. A decision record captures context at the time so a later team can know when the reasoning no longer applies.
 
@@ -29,9 +29,8 @@ Senior design work includes aligning people around explicit priorities and makin
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Original short decision-record guidance; capture context, alternatives, consequences, and evolving status. <a class="resource-details" href="/start-here/resource-catalog/#hro-adr" aria-label="Resource details for Michael Nygard: Documenting Architecture Decisions">Resource details</a>
 - **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Start with models, options, and explaining decisions; use the chapters relevant to your gap.
 - **Video:** [Martin Fowler: Microservices](https://www.youtube.com/watch?v=2yko4TbC8cI) — Watch the component boundaries and operational tradeoffs discussion.
 
@@ -40,7 +39,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Focused guide:** [FinOps Foundation: Unit economics](https://www.finops.org/framework/capabilities/unit-economics/) — Define business units, cost per unit, and decision context.
 - **Guide with examples:** [arc42: Quality Requirements](https://docs.arc42.org/section-10/) — Write concrete quality scenarios rather than adjectives.
 
-- **Primary:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Original short decision-record guidance; capture context, alternatives, consequences, and evolving status. <a class="resource-details" href="/start-here/resource-catalog/#hro-adr" aria-label="Resource details for Michael Nygard: Documenting Architecture Decisions">Resource details</a>
 - **Complementary:** [C4 model: Diagrams](https://c4model.com/diagrams) — Choose context/container/component views for the audience; do not confuse a C4 container with an operating-system container. <a class="resource-details" href="/start-here/resource-catalog/#hro-c4" aria-label="Resource details for C4 model: Diagrams">Resource details</a>
 
 ## Practice
@@ -55,9 +53,8 @@ Explain a design choice, its strongest alternative, evidence, uncertainty, and t
 
 ## Related topics
 
-[Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/) · [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/) · [Architecture evolution](/designing-and-operating-systems/high-level-system-design/architecture-evolution/)
+- [Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/)
+- [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/)
+- [Architecture evolution](/designing-and-operating-systems/high-level-system-design/architecture-evolution/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

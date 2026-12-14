@@ -1,11 +1,11 @@
 ---
 title: "Quality attributes"
-description: "A field guide to Quality attributes."
+description: "Measurable quality scenarios connect architecture choices to evidence and competing product priorities."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Quality attributes describe how well a system behaves under particular conditions: performance, availability, modifiability, security, usability, and others. A useful attribute is a scenario with a stimulus, environment, affected part, response, and measurable response target.
 
@@ -29,13 +29,11 @@ Measurable quality scenarios connect architecture choices to evidence and compet
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide with examples:** [arc42: Quality Requirements](https://docs.arc42.org/section-10/) — Write concrete quality scenarios rather than adjectives.
 - **Video:** [Gregor Hohpe: Thinking Like an Architect](https://www.youtube.com/watch?v=xtxfrxf0mfE) — Start with models, options, and explaining decisions; use the chapters relevant to your gap.
 - **Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
 
-- **Guide with examples:** [arc42: Quality Requirements](https://docs.arc42.org/section-10/) — Write concrete quality scenarios rather than adjectives.
 - **Open book chapter:** [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Read the user-journey and SLI specification examples first.
 - **Short guide:** [arc42: Introduction and Goals](https://docs.arc42.org/section-1/) — Capture stakeholders, requirements, and the few quality goals that drive decisions.
 - **Short article:** [Michael Nygard: Documenting Architecture Decisions](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) — Use context, decision, status, and consequences to record a tradeoff.
@@ -55,9 +53,8 @@ Rank quality scenarios and explain which architectural choice satisfies each one
 
 ## Related topics
 
-[Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/) · [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) · [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
+- [Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/)
+- [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
+- [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 An error log records the observable failure, its likely cause, a corrective exercise, and the result of a later independent attempt.
 
@@ -26,9 +26,8 @@ Counting solved questions can hide the same unresolved failure across many sessi
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Worked lesson:** [MIT Missing Semester: Debugging and profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read debugging and logging; reproduce one defect.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked lesson:** [MIT Missing Semester: Debugging and profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read debugging and logging; reproduce one defect.
 - **Open book section:** [Git: Debugging with Git](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git) — Use bisect to narrow a reproducible regression.
 - **Guide:** [Tech Interview Handbook: Coding interview techniques](https://www.techinterviewhandbook.org/coding-interview-techniques/) — Compare a baseline with a justified optimization.
 - **Illustrated guide:** [Learning Scientists: Retrieval practice](https://www.learningscientists.org/retrieval-practice) — Recall first, then check and correct your answer.
@@ -49,8 +48,8 @@ Trace one recurring failure from evidence through repair to a successful delayed
 
 ## Related topics
 
-[Spaced repetition and transfer](/practice-and-job-search/interview-practice-and-calibration/spaced-repetition/) · [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/) · [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
+- [Spaced repetition and transfer](/practice-and-job-search/interview-practice-and-calibration/spaced-repetition/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Readiness reviews](/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

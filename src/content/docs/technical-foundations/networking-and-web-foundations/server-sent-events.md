@@ -1,11 +1,11 @@
 ---
 title: "Server-sent events"
-description: "A field guide to Server-sent events."
+description: "Notifications, progress updates, and token streaming often need a simpler server-to-browser channel with explicit recovery."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Server-sent events deliver a stream of text events from a server to a client over HTTP, conventionally using the text/event-stream media type. In browsers, EventSource consumes the stream and supports reconnection behavior. The channel is server-to-client; clients can still send commands through separate HTTP requests.
 
@@ -33,12 +33,10 @@ Everyone should explain the tradeoffs; implement this topic when building stream
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on guide:** [MDN: Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — Implement data/event/id/retry framing and inspect reconnection behavior.
 - **YouTube tutorial:** [Hussein Nasser: Server-Sent Events Crash Course](https://www.youtube.com/watch?v=4HlNv1qpZFY) — Follow the protocol and local client/server demonstration; basic HTTP and JavaScript help.
 - **YouTube demonstration:** [Hussein Nasser: Wiresharking Server-Sent Events](https://www.youtube.com/watch?v=FUL_Buud7jY) — Inspect event-stream responses on the wire and connect framing to browser behavior.
-- **Hands-on guide:** [MDN: Using server-sent events](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events) — Implement data/event/id/retry framing and inspect reconnection behavior.
 - **Open book chapter:** [Ilya Grigorik: Server-Sent Events](https://hpbn.co/server-sent-events-sse/) — Study EventSource reconnects, IDs, and event-stream framing.
 - **Author tutorial:** [Martin Fowler: Event Sourcing](https://martinfowler.com/eaaDev/EventSourcing.html) — Read reconstruction, temporal queries, external queries, and replay side effects.
 - **Hands-on tutorial:** [MDN: Using readable streams](https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams) — Read fetch response bodies incrementally and cancel a reader.
@@ -57,9 +55,8 @@ Demonstrate a resumable stream and explain why automatic reconnection alone cann
 
 ## Related topics
 
-[WebSockets](/technical-foundations/networking-and-web-foundations/websockets/) · [Proxies](/technical-foundations/networking-and-web-foundations/proxies/) · [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
+- [WebSockets](/technical-foundations/networking-and-web-foundations/websockets/)
+- [Proxies](/technical-foundations/networking-and-web-foundations/proxies/)
+- [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

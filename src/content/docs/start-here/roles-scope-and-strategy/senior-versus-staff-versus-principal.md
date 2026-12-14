@@ -1,11 +1,11 @@
 ---
 title: "Senior versus Staff versus Principal"
-description: "Concepts, resources, and practice for senior versus Staff versus Principal."
+description: "Choosing a target level, judging whether a job description fits your experience, and framing your evidence in interviews and promotion discussions."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Senior, Staff, and Principal describe increasing scope of responsibility more than increasing coding speed. A Senior engineer typically owns substantial work end to end, makes sound design decisions with little direction, and raises the quality of the team around them. A Staff engineer typically works on problems that cross team boundaries, sets technical direction for an area, and is judged partly by what they enable others to do. A Principal engineer typically addresses problems at the scale of an organization or company, shaping long-term strategy and standards, often without formal authority over the people involved.
 
@@ -30,7 +30,7 @@ Choosing a target level, judging whether a job description fits your experience,
 
 ## Learn
 
-- **Primary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Compare the archetypes with the work you have actually done. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
+- **Start with this:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Compare the archetypes with the work you have actually done. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 - **Complementary:** [On Being A Senior Engineer (John Allspaw)](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) — Test your habits against the traits of a senior engineer. <a class="resource-details" href="/start-here/resource-catalog/#senior-engineer" aria-label="Resource details for On Being A Senior Engineer (John Allspaw)">Resource details</a>
 
 ### More ways to learn
@@ -56,9 +56,8 @@ Describe the scope expected at each level without relying on titles, and place y
 
 ## Related topics
 
-[Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/) · [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/) · [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
+- [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/)
+- [Team versus organization scope](/start-here/roles-scope-and-strategy/team-versus-organization-scope/)
+- [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

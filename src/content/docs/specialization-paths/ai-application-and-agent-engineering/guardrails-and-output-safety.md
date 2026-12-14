@@ -5,7 +5,7 @@ sidebar:
   order: 45
 ---
 
-## Definition
+## What it is
 
 Guardrails constrain or inspect inputs, outputs, and actions using schema validation, deterministic policy, classifiers, and review. These layers have different false-positive and false-negative behavior; model-based checks are not authorization controls.
 
@@ -26,9 +26,8 @@ A syntactically valid response can become dangerous when rendered or executed do
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked risk examples:** [OWASP: Improper output handling](https://genai.owasp.org/llm2026/llm102026-improper-output-handling/) — Trace generated output into HTML, code, and database sinks.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked risk examples:** [OWASP: Improper output handling](https://genai.owasp.org/llm2026/llm102026-improper-output-handling/) — Trace generated output into HTML, code, and database sinks.
 - **Selected guide:** [OWASP: Prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — Select indirect injection, tool checks, and defense in depth.
 - **Selected guide:** [OWASP: AI agent security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) — Read least privilege, isolation, and human approval.
 - **Worked documentation:** [Pydantic: Validators](https://pydantic.dev/docs/validation/latest/concepts/validators/) — Add domain checks beyond output shape.
@@ -49,8 +48,8 @@ Demonstrate policy enforcement outside the model and measure both missed violati
 
 ## Related topics
 
-[Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/) · [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/)
+- [Structured outputs](/specialization-paths/ai-application-and-agent-engineering/structured-outputs/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

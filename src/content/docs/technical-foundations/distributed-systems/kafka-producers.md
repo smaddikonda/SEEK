@@ -1,11 +1,11 @@
 ---
 title: "Kafka producers, batching, and idempotent writes"
-description: "A field guide to Kafka producers, batching, and idempotent writes."
+description: "Producer settings change latency, ordering, failure visibility, and the meaning of successful publication."
 sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 Kafka producers serialize records, select partitions, batch data, and send requests to brokers. Batching and compression can improve throughput while adding waiting or CPU costs. Retries and delivery timeouts determine how a producer handles uncertain responses.
 
@@ -29,12 +29,10 @@ Producer settings change latency, ordering, failure visibility, and the meaning 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short video lesson and transcript:** [Confluent Kafka 101: Producers](https://developer.confluent.io/courses/apache-kafka/producers/) — Follow record creation, keys, batching, acknowledgements, and producer settings.
 - **YouTube lesson:** [Confluent: Producers, Kafka 101](https://www.youtube.com/watch?v=abzdPZlIf88) — Follow a producer example, serialization, keys, batching, and acknowledgement configuration.
 - **YouTube lesson:** [Confluent: Kafka Transactions, Delivery and Exactly-Once Semantics](https://www.youtube.com/watch?v=Ki2D2o9aVl8) — Follow atomic Kafka updates, transaction scope, and the relationship to delivery guarantees.
-- **Short video lesson and transcript:** [Confluent Kafka 101: Producers](https://developer.confluent.io/courses/apache-kafka/producers/) — Follow record creation, keys, batching, acknowledgements, and producer settings.
 - **Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
 - **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
 - **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
@@ -57,9 +55,8 @@ Configure a producer from latency and durability requirements and explain its ti
 
 ## Related topics
 
-[Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/) · [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/)
+- [Kafka replication, acknowledgements, and durability](/technical-foundations/distributed-systems/kafka-durability/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Hot partitions and throughput/latency tradeoffs](/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

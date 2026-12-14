@@ -1,11 +1,11 @@
 ---
 title: "Consistency models"
-description: "A field guide to Consistency models."
+description: "Designs need specific observable guarantees rather than vague labels such as strong or eventually consistent."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 A consistency model defines which histories of reads and writes a system permits. Linearizability makes each operation appear to take effect atomically between invocation and response. Serializability concerns equivalence to a serial transaction order; it does not alone require real-time ordering. Session guarantees and eventual consistency describe different, usually weaker, promises.
 
@@ -29,12 +29,10 @@ Designs need specific observable guarantees rather than vague labels such as str
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated model guide:** [Jepsen: Consistency Models](https://jepsen.io/consistency) — Compare the hierarchy and follow only the models required by your invariant.
 - **YouTube lecture:** [Martin Kleppmann: Linearizability](https://www.youtube.com/watch?v=noUNH3jDLC0) — Trace operation histories and the real-time constraint.
 - **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
-- **Illustrated model guide:** [Jepsen: Consistency Models](https://jepsen.io/consistency) — Compare the hierarchy and follow only the models required by your invariant.
 - **Short model guide:** [Jepsen: Linearizability](https://jepsen.io/consistency/models/linearizable) — Check real-time ordering and examples of allowed and disallowed histories.
 - **Short model guide:** [Jepsen: Serializability](https://jepsen.io/consistency/models/serializable) — Compare transaction histories with a serial execution, without assuming real-time order.
 - **Short model guide:** [Jepsen: Strict Serializability](https://jepsen.io/consistency/models/strict-serializable) — Combine transaction serial order with the real-time constraint.
@@ -57,9 +55,9 @@ Defend the minimum consistency needed for an invariant and explain what clients 
 
 ## Related topics
 
-[Quorums](/technical-foundations/distributed-systems/quorums/) · [Replication](/technical-foundations/distributed-systems/replication/) · [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/) · [Transaction isolation](/technical-foundations/databases-and-storage/isolation/)
+- [Quorums](/technical-foundations/distributed-systems/quorums/)
+- [Replication](/technical-foundations/distributed-systems/replication/)
+- [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
+- [Transaction isolation](/technical-foundations/databases-and-storage/isolation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

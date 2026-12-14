@@ -1,11 +1,11 @@
 ---
 title: "Recursion"
-description: "Concepts, resources, and practice for recursion."
+description: "It is the basis of tree, graph, backtracking, and divide-and-conquer solutions."
 sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 A recursive function solves a problem by calling itself on a smaller version of the same problem. Every recursive solution needs a base case that returns directly, and a recursive step that moves toward the base case. Correctness follows from induction: if the call is correct for smaller inputs, the combination step makes it correct for the current one.
 
@@ -36,15 +36,14 @@ It is the basis of tree, graph, backtracking, and divide-and-conquer solutions.
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [Princeton: Recursion](https://introcs.cs.princeton.edu/java/23recursion/) — Identify the base case, decreasing argument, call tree, and stack cost.
 - **Video · NeetCode:** [Maximum Depth of Binary Tree](https://www.youtube.com/watch?v=hTM3phVI6YQ) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Pow(x, n)](https://www.youtube.com/watch?v=g9YQyYi4IQQ) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [Princeton: Recursion](https://introcs.cs.princeton.edu/java/23recursion/) — Identify the base case, decreasing argument, call tree, and stack cost.
 - **Read · tutorial:** [Runestone: The Three Laws of Recursion](https://runestone.academy/ns/books/published/pythonds3/Recursion/TheThreeLawsofRecursion.html) — Use a small Python example to separate the result of a call from its local state.
 - **Worked tutorial · NeetCode:** [Generate Parentheses](https://neetcode.io/solutions/generate-parentheses) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Subsets](https://neetcode.io/solutions/subsets) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms (Jeff Erickson) — Recursion](https://jeffe.cs.illinois.edu/teaching/algorithms/book/01-recursion.pdf) — Study recursion and divide and conquer with worked examples. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-recursion" aria-label="Resource details for Algorithms (Jeff Erickson) — Recursion">Resource details</a>
+- **Resource:** [Algorithms (Jeff Erickson) — Recursion](https://jeffe.cs.illinois.edu/teaching/algorithms/book/01-recursion.pdf) — Study recursion and divide and conquer with worked examples. <a class="resource-details" href="/start-here/resource-catalog/#jeffe-recursion" aria-label="Resource details for Algorithms (Jeff Erickson) — Recursion">Resource details</a>
 - **Reference implementation · NeetCode:** [Maximum Depth of Binary Tree in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0104-maximum-depth-of-binary-tree.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -86,9 +85,8 @@ Write the contract, base case, and recursive step for a new problem, state the c
 
 ## Related topics
 
-[Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/) · [Trees and BSTs](/technical-foundations/coding-and-problem-solving/trees-and-bsts/)
+- [Backtracking](/technical-foundations/coding-and-problem-solving/backtracking/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Trees and BSTs](/technical-foundations/coding-and-problem-solving/trees-and-bsts/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

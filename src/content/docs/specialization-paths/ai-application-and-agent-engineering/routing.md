@@ -5,7 +5,7 @@ sidebar:
   order: 24
 ---
 
-## Definition
+## What it is
 
 Routing selects a model, workflow, or deployment for a request. Task-based policy, learned selection, load balancing, and failover solve different problems and require separate evaluation.
 
@@ -26,9 +26,8 @@ A route that reduces cost can silently harm difficult or sensitive requests.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked article:** [LMSYS: RouteLLM](https://www.lmsys.org/blog/2024-07-01-routellm/) — Read quality/cost curves and routing thresholds.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked article:** [LMSYS: RouteLLM](https://www.lmsys.org/blog/2024-07-01-routellm/) — Read quality/cost curves and routing thresholds.
 - **Code tutorial:** [RouteLLM: Serving and evaluation](https://github.com/lm-sys/RouteLLM#evaluation) — Select router evaluation and threshold calibration.
 - **Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
 - **Tutorial:** [LangGraph: Workflows and agents](https://docs.langchain.com/oss/python/langgraph/workflows-agents) — Select routing, parallelization, and evaluator workflows.
@@ -49,8 +48,10 @@ Show routing gains on held-out traffic with selection overhead, failure paths, a
 
 ## Related topics
 
-[Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/)
+- [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/)
+- [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
+- [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

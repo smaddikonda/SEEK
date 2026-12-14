@@ -1,11 +1,11 @@
 ---
 title: "Profiling"
-description: "A field guide to profiling."
+description: "Locating expensive behavior and validating whether an optimization improves the workload."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Profiling gathers measurements that attribute execution cost to code paths, allocations, waiting, or runtime events. Sampling observes the program at intervals; instrumentation records selected events or durations. Both approaches have overhead and can miss or distort behavior.
 
@@ -34,9 +34,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Read width and stack ancestry; sample the CPU and off-CPU examples rather than assuming width means latency.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Brendan Gregg: Visualizing Performance with Flame Graphs](https://www.youtube.com/watch?v=D53T1Ejig1Q) — Read width and stack ancestry; sample the CPU and off-CPU examples rather than assuming width means latency.
 - **Watch · YouTube:** [MIT Missing Semester: Debugging and Profiling](https://www.youtube.com/watch?v=l812pUnKxME) — Choose debugging or profiling sections for your current gap, then attempt the corresponding exercise.
 - **Read · visual tutorial:** [Brendan Gregg: CPU Flame Graphs](https://www.brendangregg.com/FlameGraphs/cpuflamegraphs.html) — Read stack width, sampling, and symbol requirements; do not treat the x-axis as elapsed time.
 - **Read · original guide:** [Brendan Gregg: Off-CPU Analysis](https://www.brendangregg.com/offcpuanalysis.html) — Compare time spent running with time blocked or waiting; choose the stack-based examples.
@@ -58,9 +57,8 @@ Explain what your profile measures and omits. Support a recommendation with both
 
 ## Related topics
 
-[CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/) · [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/) · [Debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/)
+- [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
+- [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
+- [Debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

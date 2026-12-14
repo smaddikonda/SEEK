@@ -44,7 +44,8 @@ Run the code and edge cases yourself. Compare the debrief with a human mock or t
 
 ### Related topics
 
-[Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/) · [Feedback rubrics](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/)
+- [Feedback rubrics](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
 
 ## Review my code with counterexamples
 

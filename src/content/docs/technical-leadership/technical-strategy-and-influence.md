@@ -70,5 +70,3 @@ Optional deeper companions; the topic resources provide a free route.
 - [Atlassian Team Playbook](https://www.atlassian.com/team-playbook) — Free workshops for dependency mapping, decision roles, goals, and tradeoffs; tools can be adapted without Atlassian software.
 
 Apply frameworks with judgment. Team structures, governance, and shared standards should fit the problem and constraints, and remain open to revision when evidence changes.
-
-_Resources reviewed: December 12, 2026._

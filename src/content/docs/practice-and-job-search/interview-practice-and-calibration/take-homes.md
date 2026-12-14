@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 A take-home is an independently completed work sample delivered with enough context for a reviewer to run, evaluate, and discuss it.
 
@@ -26,9 +26,8 @@ The artifact must demonstrate prioritization and correctness within an agreed ef
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Employer explanation:** [Monzo: Backend engineering interviews](https://monzo.com/blog/demystifying-the-backend-engineering-interview-process) — Read practical exercise and system-design sections.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Employer explanation:** [Monzo: Backend engineering interviews](https://monzo.com/blog/demystifying-the-backend-engineering-interview-process) — Read practical exercise and system-design sections.
 - **Scoped documentation:** [GitHub: About READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) — Document setup, execution, assumptions, and limitations.
 - **Scoped documentation:** [pytest: Good integration practices](https://docs.pytest.org/en/stable/explanation/goodpractices.html) — Use test discovery and a reproducible project layout.
 - **Worked tutorial:** [GitHub: Building and testing Python](https://docs.github.com/en/actions/how-tos/writing-workflows/building-and-testing/building-and-testing-python) — Study the example test workflow; adapt to your stack.
@@ -49,8 +48,8 @@ A reviewer can reproduce your result from the documented commands. You can justi
 
 ## Related topics
 
-[Practical coding and debugging rounds](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/) · [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/) · [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
+- [Practical coding and debugging rounds](/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/)
+- [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/)
+- [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

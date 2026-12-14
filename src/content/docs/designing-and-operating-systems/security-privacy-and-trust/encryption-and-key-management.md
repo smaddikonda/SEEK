@@ -1,11 +1,11 @@
 ---
 title: "Encryption and key management"
-description: "A field guide to Encryption and key management."
+description: "Data protection depends on keys, identities, and plaintext paths as much as the chosen algorithm."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Encryption protects confidentiality under a defined threat model; authenticated encryption also detects unauthorized modification. Hashing, password hashing, signatures, and encryption serve different purposes and are not interchangeable. Protection in transit, at rest, and during processing has different boundaries.
 
@@ -29,8 +29,7 @@ Data protection depends on keys, identities, and plaintext paths as much as the 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Computerphile: Public key cryptography](https://www.youtube.com/watch?v=GSIDS_lvRv4) — Video · Build intuition for asymmetric encryption; implementation requires maintained cryptographic libraries.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS KMS: Envelope encryption](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#enveloping) — Illustrated section · Trace data keys, wrapping keys, and plaintext lifetimes.
+- **Start with this:** [AWS KMS: Envelope encryption](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html#enveloping) — Illustrated section · Trace data keys, wrapping keys, and plaintext lifetimes.
 - **Explore:** [AWS KMS: Encryption context](https://docs.aws.amazon.com/kms/latest/developerguide/encrypt_context.html) — Worked guide · Bind ciphertext use to authenticated contextual metadata.
 - **Explore:** [AWS KMS: Rotate keys](https://docs.aws.amazon.com/kms/latest/developerguide/rotate-keys.html) — Practical guide · Distinguish key-material rotation from re-encrypting existing data.
 - **Explore:** [Libsodium: Secret-key authenticated encryption](https://doc.libsodium.org/secret-key_cryptography/secretbox) — Library tutorial · Study nonce uniqueness, authentication, and API use.
@@ -62,9 +61,8 @@ Defend encryption boundaries and the entire key lifecycle without assuming encry
 
 ## Related topics
 
-[Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) · [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
+- [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

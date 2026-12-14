@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Java programs use explicit types, control flow, methods, and classes to express behavior. Arrays, strings, primitive values, and references have different storage and mutation semantics that matter during fast implementation.
 
@@ -26,9 +26,8 @@ Basic API and semantic mistakes can obscure an otherwise correct algorithm.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Language basics](https://dev.java/learn/language/constructs/basics/) — Select variables, control flow, and arrays.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Language basics](https://dev.java/learn/language/constructs/basics/) — Select variables, control flow, and arrays.
 - **Worked guide:** [Dev.java: Numbers and strings](https://dev.java/learn/language/constructs/numbers-strings/) — Read numeric types and immutable text.
 - **Worked guide:** [Dev.java: Classes and objects](https://dev.java/learn/language/oop/classes-objects/) — Read constructors, fields, methods, and object identity.
 - **Worked guide:** [Dev.java: Interfaces](https://dev.java/learn/language/oop/interfaces/) — Use explicit behavior contracts and implementations.
@@ -49,8 +48,8 @@ Implement a short problem fluently and explain value/reference behavior and fail
 
 ## Related topics
 
-[Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/) · [Java numbers, overflow, and boxing](/specialization-paths/java-refresher/numbers-overflow-and-boxing/) · [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
+- [Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/)
+- [Java numbers, overflow, and boxing](/specialization-paths/java-refresher/numbers-overflow-and-boxing/)
+- [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

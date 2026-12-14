@@ -1,11 +1,11 @@
 ---
 title: "Consensus fundamentals"
-description: "A field guide to Consensus fundamentals."
+description: "Consensus underpins metadata, coordination, and replicated state whose conflicting decisions would violate invariants."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Consensus protocols let participants agree on decisions despite specified failures. A replicated log commonly turns agreement on ordered entries into a state-machine history. Safety requires that participants do not decide conflicting values; liveness requires progress under the protocol's timing and failure conditions.
 
@@ -29,12 +29,10 @@ Consensus underpins metadata, coordination, and replicated state whose conflicti
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
 - **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
 - **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
-- **Interactive tutorial:** [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Step through leader election, log replication, and a network partition.
 - **Implementation tutorial:** [Jon Gjengset: Students' Guide to Raft](https://thesquareplanet.com/blog/students-guide-to-raft/) — Read recurring election, replication, and persistence mistakes after the animation.
 - **University notes, selected sections:** [Cambridge: Consensus and Raft](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=57) — Read section 6; draw terms, votes, committed entries, and crash recovery.
 - **Interactive tutorial:** [Raft: Interactive visualization and learning materials](https://raft.github.io/) — Use RaftScope to inspect elections and logs; follow the paper only for protocol details.
@@ -57,9 +55,8 @@ Explain how a consensus log preserves committed history through a leader change 
 
 ## Related topics
 
-[Leader election](/technical-foundations/distributed-systems/leader-election/) · [Quorums](/technical-foundations/distributed-systems/quorums/) · [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/)
+- [Leader election](/technical-foundations/distributed-systems/leader-election/)
+- [Quorums](/technical-foundations/distributed-systems/quorums/)
+- [Distributed coordination](/technical-foundations/distributed-systems/distributed-coordination/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

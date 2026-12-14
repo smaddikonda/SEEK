@@ -1,11 +1,11 @@
 ---
 title: "Failure analysis"
-description: "A field guide to Failure analysis."
+description: "Reliability must be traceable from failure scenarios to verified user-visible behavior."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Failure analysis examines how a design behaves when components, dependencies, or assumptions fail. It asks which user outcomes are affected, what state may become uncertain, and which mechanisms contain or recover the damage. It should cover degraded and slow behavior as well as complete outages.
 
@@ -29,10 +29,8 @@ Reliability must be traceable from failure scenarios to verified user-visible be
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [ByteByteGo: 8 Tips for Designing Fault-Tolerant Systems](https://www.youtube.com/watch?v=3Lis4w4_bBc) — A short introduction to replication, failover, and graceful degradation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [ByteByteGo: 8 Tips for Designing Fault-Tolerant Systems](https://www.youtube.com/watch?v=3Lis4w4_bBc) — A short introduction to replication, failover, and graceful degradation.
 - **Video:** [Martin Fowler: Microservices](https://www.youtube.com/watch?v=2yko4TbC8cI) — Watch the component boundaries and operational tradeoffs discussion.
 
 - **Book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/) — Read the overload cascade and recovery examples.
@@ -42,7 +40,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Illustrated pattern:** [Microsoft: Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate pools to constrain failure propagation.
 - **Illustrated pattern:** [Microsoft: Circuit Breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) — Trace open, half-open, and closed states and recovery probes.
 
-- **Primary:** [Microsoft: Failure mode analysis](https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis) — Study structured failure discovery, impact, mitigations, and review; validate the most consequential assumptions with controlled tests. <a class="resource-details" href="/start-here/resource-catalog/#hro-risk-analysis" aria-label="Resource details for Microsoft: Failure mode analysis">Resource details</a>
+- **Resource:** [Microsoft: Failure mode analysis](https://learn.microsoft.com/en-us/azure/well-architected/reliability/failure-mode-analysis) — Study structured failure discovery, impact, mitigations, and review; validate the most consequential assumptions with controlled tests. <a class="resource-details" href="/start-here/resource-catalog/#hro-risk-analysis" aria-label="Resource details for Microsoft: Failure mode analysis">Resource details</a>
 - **Complementary:** [AWS Well-Architected: Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html) — Study foundations, change management, and failure management; AWS implementations illustrate broader reliability requirements. <a class="resource-details" href="/start-here/resource-catalog/#hro-reliable-product" aria-label="Resource details for AWS Well-Architected: Reliability Pillar">Resource details</a>
 
 ## Practice
@@ -57,9 +55,8 @@ Present the five most consequential failure scenarios with detection, containmen
 
 ## Related topics
 
-[Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/) · [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) · [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/)
+- [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/)
+- [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/)
+- [Mitigation](/designing-and-operating-systems/reliability-and-operations/mitigation/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

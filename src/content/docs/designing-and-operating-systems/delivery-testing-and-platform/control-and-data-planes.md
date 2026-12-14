@@ -1,11 +1,11 @@
 ---
 title: "Control plane versus data plane"
-description: "A field guide to Control plane versus data plane."
+description: "Separating configuration authority from live execution clarifies failure scope and recovery dependencies."
 sidebar:
   order: 28
 ---
 
-## Definition
+## What it is
 
 A control plane defines or distributes desired configuration, policy, identity, and topology. A data plane performs the live traffic or workload actions governed by that information. The distinction is useful across orchestration, gateways, meshes, networking, and cloud services, but exact boundaries vary.
 
@@ -29,9 +29,8 @@ Separating configuration authority from live execution clarifies failure scope a
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
 - **Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
 - **Guide:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Follow desired state, observed state, and reconciliation.
 - **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
@@ -52,9 +51,8 @@ Explain what continues, becomes stale, or fails when either plane is unavailable
 
 ## Related topics
 
-[Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) · [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
+- [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/)
+- [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/)
+- [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Distributed transactions"
-description: "A field guide to Distributed transactions."
+description: "Cross-resource invariants require a real protocol or a business recovery model, not an assumed shared rollback."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 A distributed transaction coordinates changes across multiple resource managers. Two-phase commit separates preparation from a final decision so participants can agree to commit or abort under the protocol. Prepared participants may retain locks and require recovery when the coordinator fails.
 
@@ -29,12 +29,10 @@ Cross-resource invariants require a real protocol or a business recovery model, 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University notes, selected section:** [Cambridge: Two-phase commit](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=67) — Read section 7.1 only; trace the durable prepare/decision records and blocking cases.
 - **YouTube author talk:** [Chris Richardson: Managing data consistency using Sagas (microXchg 2018)](https://www.youtube.com/watch?v=7dy5WPSv2DQ) — Follow a multi-service business transaction, compensation, and orchestration/choreography choices; examples use the author's framework.
 - **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
-- **University notes, selected section:** [Cambridge: Two-phase commit](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=67) — Read section 7.1 only; trace the durable prepare/decision records and blocking cases.
 - **Short implementation guide:** [PostgreSQL: Two-Phase Transactions](https://www.postgresql.org/docs/current/two-phase.html) — Learn prepared transaction scope and the external transaction manager's recovery duty.
 - **Short pattern article:** [Chris Richardson: Saga](https://microservices.io/patterns/data/saga.html) — Compare choreography and orchestration with local transactions and compensation.
 - **Illustrated guide:** [Microsoft: Saga distributed transactions pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) — Study compensable, pivot, and retryable transactions and recovery tradeoffs.
@@ -57,9 +55,8 @@ Defend a cross-resource consistency strategy and describe the in-doubt state wit
 
 ## Related topics
 
-[Sagas](/technical-foundations/distributed-systems/sagas/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) · [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
+- [Sagas](/technical-foundations/distributed-systems/sagas/)
+- [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/)
+- [Consensus fundamentals](/technical-foundations/distributed-systems/consensus-fundamentals/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

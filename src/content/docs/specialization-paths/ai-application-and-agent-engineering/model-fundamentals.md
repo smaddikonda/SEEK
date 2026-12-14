@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Language models learn statistical patterns during training and generate continuations during inference. Instruction tuning changes behavior, but neither fluent output nor model scale establishes factual correctness.
 
@@ -26,9 +26,8 @@ A realistic model mental model prevents unsuitable tasks and unsupported trust.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Illustrated lesson:** [3Blue1Brown: Transformers](https://www.3blue1brown.com/lessons/gpt/) — Visual introduction; read embeddings and next-token prediction.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Illustrated lesson:** [3Blue1Brown: Transformers](https://www.3blue1brown.com/lessons/gpt/) — Visual introduction; read embeddings and next-token prediction.
 - **Course lesson:** [Hugging Face: How Transformers work](https://huggingface.co/learn/llm-course/en/chapter1/4) — Read language modeling and transfer learning.
 - **Worked lesson:** [Hugging Face: Behind the pipeline](https://huggingface.co/learn/llm-course/en/chapter2/2) — Trace preprocessing, inference, and postprocessing.
 - **Illustrated lesson:** [3Blue1Brown: Attention](https://www.3blue1brown.com/lessons/attention/) — Follow how context changes token representations.
@@ -49,8 +48,10 @@ Explain why a fluent answer can be wrong, then choose a model using task evidenc
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/) · [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
+- [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
+- [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Model selection and adaptation](/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/)
+- [Multimodal applications](/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

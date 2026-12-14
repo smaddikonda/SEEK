@@ -1,11 +1,11 @@
 ---
 title: "Ordering guarantees"
-description: "A field guide to Ordering guarantees."
+description: "A statement that messages are ordered is incomplete without scope, concurrency, and recovery rules."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Ordering is meaningful only after naming the events and scope: a producer, key, partition, session, or entire system. Causal order, transport order, log order, and business sequence are different contracts. A total log order can include concurrent business actions without making one causally precede the other.
 
@@ -29,10 +29,8 @@ A statement that messages are ordered is incomplete without scope, concurrency, 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lecture:** [Martin Kleppmann: Logical time](https://www.youtube.com/watch?v=x-D8iFU1d-o) — Compute Lamport timestamps and vector clocks on a small event diagram.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lecture:** [Martin Kleppmann: Logical time](https://www.youtube.com/watch?v=x-D8iFU1d-o) — Compute Lamport timestamps and vector clocks on a small event diagram.
 - **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
 - **University notes, selected sections:** [Cambridge: Clocks and logical time](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=25) — Read sections 3–4 on physical clocks, monotonic time, causality, and logical timestamps; skip other chapters.
 - **Short model guide:** [Jepsen: Causal Consistency](https://jepsen.io/consistency/models/causal) — Trace causally related operations and concurrent updates.
@@ -58,9 +56,8 @@ State an ordering contract precisely and show that producer, broker, consumer, a
 
 ## Related topics
 
-[Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Clocks and ordering](/technical-foundations/distributed-systems/clocks-and-ordering/) · [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
+- [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
+- [Clocks and ordering](/technical-foundations/distributed-systems/clocks-and-ordering/)
+- [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

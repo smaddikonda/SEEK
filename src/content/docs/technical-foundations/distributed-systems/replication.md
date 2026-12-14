@@ -1,11 +1,11 @@
 ---
 title: "Replication"
-description: "A field guide to Replication."
+description: "Copies improve some failure outcomes only when acknowledgement, conflict, and failover rules are explicit."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Replication maintains copies of state across nodes. A leader-based system routes updates through a leader; leaderless and multi-leader systems require other rules for coordinating or merging updates. Synchronous and asynchronous acknowledgements change latency, availability, and the data-loss window.
 
@@ -29,10 +29,8 @@ Copies improve some failure outcomes only when acknowledgement, conflict, and fa
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
 - **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
 - **University notes, selected sections:** [Cambridge: Replication and quorums](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=48) — Read section 5 and work through the remote-state and quorum examples.
 - **Author engineering article:** [Werner Vogels: Eventually Consistent](https://www.allthingsdistributed.com/2008/12/eventually_consistent.html) — Compare client-centric consistency guarantees, inconsistency windows, and availability tradeoffs through the original production perspective.
@@ -53,9 +51,9 @@ Explain the guarantees of a replicated write through failure, promotion, and sub
 
 ## Related topics
 
-[Quorums](/technical-foundations/distributed-systems/quorums/) · [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Database replication](/technical-foundations/databases-and-storage/replication/)
+- [Quorums](/technical-foundations/distributed-systems/quorums/)
+- [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Database replication](/technical-foundations/databases-and-storage/replication/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

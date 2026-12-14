@@ -1,11 +1,11 @@
 ---
 title: "Secrets"
-description: "A field guide to Secrets."
+description: "Credential lifecycle failures can bypass otherwise correct application controls and prolong incident exposure."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Secrets are values whose disclosure enables unauthorized access or action, such as credentials, tokens, signing material, and private keys. They need controlled creation, distribution, use, rotation, revocation, and retirement. A secret manager centralizes some controls but does not prevent exposure in source, build artifacts, logs, memory, or client code.
 
@@ -29,8 +29,7 @@ Credential lifecycle failures can bypass otherwise correct application controls 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [HashiCorp: Introduction to Vault](https://www.youtube.com/watch?v=eA_9WwYwXp0) — Video · Focus on centralized secret custody, controlled access, rotation, and dynamic credentials.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [AWS Secrets Manager: Rotate secrets](https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html) — Tutorial · Trace rotation steps, overlapping credentials, and adoption verification.
+- **Start with this:** [AWS Secrets Manager: Rotate secrets](https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html) — Tutorial · Trace rotation steps, overlapping credentials, and adoption verification.
 - **Explore:** [AWS Secrets Manager: Best practices](https://docs.aws.amazon.com/secretsmanager/latest/userguide/best-practices.html) — Practical guide · Select access scope, caching, rotation, and monitoring.
 - **Explore:** [GitHub: About secret scanning](https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning) — Concept guide · Connect detection with revocation and remediation.
 - **Explore:** [HashiCorp Vault: Lease, renew, and revoke](https://developer.hashicorp.com/vault/docs/concepts/lease) — Illustrated guide · Trace dynamic secret lifetimes and revocation.
@@ -62,9 +61,8 @@ Show how a secret is delivered, rotated, revoked, and recovered without uncontro
 
 ## Related topics
 
-[Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) · [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/)
+- [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

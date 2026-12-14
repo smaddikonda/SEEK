@@ -1,11 +1,11 @@
 ---
 title: "Build-versus-buy and platform operating cost"
-description: "A field guide to Build-versus-buy and platform operating cost."
+description: "Platform investment should follow demonstrated value and an affordable long-term ownership model."
 sidebar:
   order: 38
 ---
 
-## Definition
+## What it is
 
 Build-versus-buy compares implementing a capability, adopting open-source software, using a managed service, or choosing a simpler workflow. The decision includes integration, security, reliability, compliance needs, staffing, upgrades, support, portability, and exit cost rather than only license price or initial coding effort.
 
@@ -29,9 +29,8 @@ Platform investment should follow demonstrated value and an affordable long-term
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open white paper, selected sections:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Read the user needs and platform-as-product sections first.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open white paper, selected sections:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Read the user needs and platform-as-product sections first.
 - **Guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — User outcomes, adoption, and platform responsibilities.
 - **Guide:** [Backstage: What is Backstage?](https://backstage.io/docs/overview/what-is-backstage/) — Portal, catalog, and templates as a concrete example.
 - **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
@@ -55,9 +54,9 @@ Defend a platform investment with validated requirements, lifecycle cost, owners
 
 ## Related topics
 
-[Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/) · [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) · [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/) · [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
+- [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
+- [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/)
+- [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/)
+- [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

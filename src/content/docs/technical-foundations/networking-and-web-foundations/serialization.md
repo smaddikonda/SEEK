@@ -1,11 +1,11 @@
 ---
 title: "Serialization"
-description: "A field guide to Serialization."
+description: "Wire contracts outlive implementations and affect cross-language correctness, rolling upgrades, performance, and security."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Serialization converts structured in-memory data into a representation that can be stored or transmitted; deserialization reconstructs values from that representation. Formats such as JSON and Protocol Buffers make different choices about readability, size, schema, numeric types, and tooling.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Scoped tutorial:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Read field numbers, defaults, reserved fields, and updating a message type.
 - **YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
-- **Scoped tutorial:** [Protocol Buffers: Proto3 language guide](https://protobuf.dev/programming-guides/proto3/) — Read field numbers, defaults, reserved fields, and updating a message type.
 - **Illustrated guide:** [Protocol Buffers: Encoding](https://protobuf.dev/programming-guides/encoding/) — Trace tags, varints, lengths, and unknown fields through one small message.
 - **Hands-on tutorial:** [Protocol Buffers: Python tutorial](https://protobuf.dev/getting-started/pythontutorial/) — Define, generate, write, and read a small address-book message; basic Python helps.
 - **Focused reference:** [Protocol Buffers: ProtoJSON Format](https://protobuf.dev/programming-guides/json/) — Compare numeric representation, null values, presence, and JSON compatibility hazards.
@@ -58,9 +56,8 @@ Demonstrate a compatible schema migration and explain why parsing successfully i
 
 ## Related topics
 
-[RPC](/technical-foundations/networking-and-web-foundations/rpc/) · [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [RPC](/technical-foundations/networking-and-web-foundations/rpc/)
+- [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

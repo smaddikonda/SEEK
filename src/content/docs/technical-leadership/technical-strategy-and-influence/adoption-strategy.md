@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Adoption strategy explains how intended users will discover, evaluate, integrate, and keep using a new capability or practice. It addresses their incentives and migration costs, provides support and feedback channels, and measures successful use. Installation, sign-up, or a mandate alone provides weak evidence of realized value.
 
@@ -26,11 +26,10 @@ An excellent capability can remain unused when teams lack time, confidence, or a
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Migrations: the sole scalable fix to tech debt](https://lethain.com/migrations/) — Study de-risking, enablement, and finishing a multi-team migration.
 - **Research-based guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — Connect user-centered platforms, feedback, and adoption to delivery outcomes.
 - **Open book case studies:** [Google SRE Workbook: Organizational Change Management](https://sre.google/workbook/organizational-change/) — Select one case study and examine sponsorship and resistance to change.
-- **Article:** [Will Larson: Migrations: the sole scalable fix to tech debt](https://lethain.com/migrations/) — Study de-risking, enablement, and finishing a multi-team migration.
 - **Open book excerpt:** [Software Engineering at Google: Large-Scale Changes](https://abseil.io/resources/swe-book/html/ch22.html) — Read the change process and who handles migrations; Google-specific examples.
 - **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
@@ -49,8 +48,8 @@ Show an adoption plan with user evidence, support ownership, measurable benefit,
 
 ## Related topics
 
-[Standardization](/technical-leadership/technical-strategy-and-influence/standardization/) · [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/) · [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
+- [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/)
+- [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
+- [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

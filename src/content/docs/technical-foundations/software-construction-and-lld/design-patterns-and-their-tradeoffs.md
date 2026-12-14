@@ -1,11 +1,11 @@
 ---
 title: "Design patterns and their tradeoffs"
-description: "Concepts, resources, and practice for design patterns and their tradeoffs."
+description: "Recognizing useful structures while avoiding design by pattern count."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 A design pattern names a recurring arrangement of responsibilities used to solve a class of problems. Patterns provide vocabulary and starting points, not requirements to introduce extra classes.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
 - **Open book chapter:** [Game Programming Patterns: Observer](https://gameprogrammingpatterns.com/observer.html) — Study event subscribers, lifetime, synchronous notification, and hidden coupling.
 - **Open book chapter:** [Game Programming Patterns: Component](https://gameprogrammingpatterns.com/component.html) — Compare composition with inheritance and examine coordination costs.
 - **Open book chapter:** [Game Programming Patterns: Subclass Sandbox](https://gameprogrammingpatterns.com/subclass-sandbox.html) — Inspect the benefits and coupling costs of a deliberately limited inheritance interface.
@@ -56,9 +55,8 @@ Explain the concrete problem solved and the new costs introduced by the pattern.
 
 ## Related topics
 
-[Extensibility](/technical-foundations/software-construction-and-lld/extensibility/) · [Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/) · [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+- [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
+- [Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/)
+- [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

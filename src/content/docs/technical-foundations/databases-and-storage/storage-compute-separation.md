@@ -1,11 +1,11 @@
 ---
 title: "Separation of storage and compute"
-description: "A field guide to Separation of storage and compute."
+description: "Independent scaling creates useful isolation options but can hide shared bottlenecks and duplicated work."
 sidebar:
   order: 27
 ---
 
-## Definition
+## What it is
 
 Separating storage and compute allows persistent data to outlive independently allocated query or processing workers. Multiple compute groups can share a dataset while scaling or pausing independently. This is an architectural pattern used by many warehouses and lake platforms, not a promise that all resources scale without limits.
 
@@ -30,8 +30,7 @@ Independent scaling creates useful isolation options but can hide shared bottlen
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Distributed OLAP Database Systems](https://www.youtube.com/watch?v=L6E75IyBgpk) — University video · Select distributed scans, shuffles, and analytical execution. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Snowflake: Virtual warehouses](https://docs.snowflake.com/en/user-guide/warehouses) — Guide · Select workload isolation, sizing, and lifecycle behavior.
+- **Guide:** [Snowflake: Virtual warehouses](https://docs.snowflake.com/en/user-guide/warehouses) — Guide · Select workload isolation, sizing, and lifecycle behavior.
 - **Explore:** [Snowflake: Persisted query results](https://docs.snowflake.com/en/user-guide/querying-persisted-results) — Focused guide · Distinguish cached results from active compute.
 - **Explore:** [Snowflake: Understanding compute cost](https://docs.snowflake.com/en/user-guide/cost-understanding-compute) — Practical guide · Trace warehouse billing and attribution.
 - **Explore:** [Amazon S3: Data consistency model](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel) — Focused section · Identify the object-level consistency boundary.
@@ -47,7 +46,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Further reading and reference
 
-- **Reference:** [Snowflake: Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) — Study independent storage, compute, and cloud services; caching and resource behavior are product-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-separation-doc" aria-label="Resource details for Snowflake: Architecture">Resource details</a>
+- **Start with this · Reference:** [Snowflake: Architecture](https://docs.snowflake.com/en/user-guide/intro-key-concepts) — Study independent storage, compute, and cloud services; caching and resource behavior are product-specific. <a class="resource-details" href="/start-here/resource-catalog/#db-separation-doc" aria-label="Resource details for Snowflake: Architecture">Resource details</a>
 
 ## Practice
 
@@ -61,9 +60,8 @@ Defend independent scaling and isolation while identifying the storage, metadata
 
 ## Related topics
 
-[Object storage](/technical-foundations/databases-and-storage/object-storage/) · [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/) · [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
+- [Object storage](/technical-foundations/databases-and-storage/object-storage/)
+- [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/)
+- [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

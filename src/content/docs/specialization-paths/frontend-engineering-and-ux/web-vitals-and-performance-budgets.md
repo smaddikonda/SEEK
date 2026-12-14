@@ -5,7 +5,7 @@ sidebar:
   order: 44
 ---
 
-## Definition
+## What it is
 
 User-centric performance metrics describe loading, responsiveness, and visual stability. Performance budgets translate user goals into measurable constraints; field distributions and controlled lab traces provide complementary evidence.
 
@@ -26,9 +26,8 @@ An excellent local benchmark can conceal poor experiences on real devices or par
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Web Vitals](https://web.dev/articles/vitals) — Use LCP, INP, and CLS with field distributions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Web Vitals](https://web.dev/articles/vitals) — Use LCP, INP, and CLS with field distributions.
 - **Short lesson:** [web.dev: INP](https://web.dev/articles/inp) — Read interaction latency and representative field measurement.
 - **Short lesson:** [web.dev: LCP](https://web.dev/articles/lcp) — Identify the critical content element and load phases.
 - **Short lesson:** [web.dev: CLS](https://web.dev/articles/cls) — Investigate unexpected layout movement.
@@ -49,8 +48,8 @@ Present a defensible performance budget and a measured improvement supported by 
 
 ## Related topics
 
-[Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/) · [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/) · [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
+- [Browser rendering pipeline](/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/)
+- [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/)
+- [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

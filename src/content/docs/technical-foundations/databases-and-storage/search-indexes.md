@@ -1,11 +1,11 @@
 ---
 title: "Search indexes"
-description: "A field guide to Search indexes."
+description: "Search quality and correctness depend on indexing choices and synchronization, not just query syntax."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 A search index transforms source documents into structures suited to retrieval, often using inverted indexes that map terms to matching documents. Analyzers tokenize and normalize text; mappings decide which fields support full-text search, exact matching, sorting, or aggregation.
 
@@ -30,8 +30,7 @@ Search quality and correctness depend on indexing choices and synchronization, n
 Everyone should explain the model and tradeoffs; take it to the stated depth when your role uses this kind of platform.
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Indexes & Filters I](https://www.youtube.com/watch?v=scUtG_6M_lU) — University video · Select B+ tree operations and access-pattern examples. Full lecture is optional.
@@ -39,8 +38,8 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PostgreSQL: Index types](https://www.postgresql.org/docs/current/indexes-types.html) — Short guide · Compare B-tree, hash, GiST, GIN, and BRIN by workload.
-- **Explore:** [Elasticsearch: Text analysis](https://www.elastic.co/docs/manage-data/data-store/text-analysis) — Illustrated guide · Trace tokenization and analyzer choice.
+- **Guide:** [PostgreSQL: Index types](https://www.postgresql.org/docs/current/indexes-types.html) — Short guide · Compare B-tree, hash, GiST, GIN, and BRIN by workload.
+- **Start with this · Explore:** [Elasticsearch: Text analysis](https://www.elastic.co/docs/manage-data/data-store/text-analysis) — Illustrated guide · Trace tokenization and analyzer choice.
 - **Explore:** [Elasticsearch: Near real-time search](https://www.elastic.co/docs/manage-data/data-store/near-real-time-search) — Short guide · Distinguish refresh visibility from durability.
 - **Explore:** [Elasticsearch: Reindex documents](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reindex-indices) — Tutorial · Rebuild into a new index and plan alias cutover.
 - **Explore:** [Elasticsearch: Paginate search results](https://www.elastic.co/docs/reference/elasticsearch/rest-apis/paginate-search-results) — Tutorial · Compare search_after, point-in-time, and result-window costs.
@@ -61,9 +60,8 @@ Explain relevance and freshness separately and design a rebuildable search view 
 
 ## Related topics
 
-[Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) · [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/)
+- [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -45,7 +45,8 @@ Confirm the posting is current and ask the actual hiring team about the decision
 
 ### Related topics
 
-[Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/) · [Company and role research brief](/practice-and-job-search/templates/#company-and-role-research-brief)
+- [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/)
+- [Company and role research brief](/practice-and-job-search/templates/#company-and-role-research-brief)
 
 ## Improve my résumé without inventing experience
 

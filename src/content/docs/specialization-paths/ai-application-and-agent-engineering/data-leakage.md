@@ -5,7 +5,7 @@ sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Data leakage exposes protected information through prompts, retrieval, outputs, traces, caches, or external calls. Controls must follow sensitive data across the complete application path.
 
@@ -26,9 +26,8 @@ A private datastore provides little protection if its contents enter an unrestri
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Short article:** [Simon Willison: The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) — Read private data, untrusted content, and exfiltration.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Short article:** [Simon Willison: The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) — Read private data, untrusted content, and exfiltration.
 - **Selected guide:** [OWASP: Prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — Select indirect injection, tool checks, and defense in depth.
 - **Selected guide:** [OWASP: Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — Read data exclusion, access control, and retention.
 - **Selected guide:** [OWASP: Secrets management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) — Select short-lived credentials and secret lifecycle.
@@ -49,8 +48,10 @@ Demonstrate a data-flow review and leakage tests covering retrieval, tools, logs
 
 ## Related topics
 
-[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+- [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/)
+- [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
+- [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

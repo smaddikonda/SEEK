@@ -1,11 +1,11 @@
 ---
 title: "Generics and types"
-description: "Concepts, resources, and practice for generics and types."
+description: "Designing reusable APIs that preserve useful guarantees and expose fewer invalid states."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Types describe permitted values and operations; generics express relationships that remain valid across multiple types. A type parameter can preserve the relationship between inputs and outputs instead of discarding information through untyped values or broad casts.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **YouTube tutorial:** [Coding with John: Generics in Java](https://www.youtube.com/watch?v=K1iu1kXkVoA) — Build a generic class and method before tackling wildcards and erasure.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube tutorial:** [Coding with John: Generics in Java](https://www.youtube.com/watch?v=K1iu1kXkVoA) — Build a generic class and method before tackling wildcards and erasure.
 - **Tutorial:** [Dev.java: Generics](https://dev.java/learn/generics/) — Work bounded types, wildcards, inference, and erasure examples.
 - **Tutorial:** [TypeScript Handbook: Narrowing](https://www.typescriptlang.org/docs/handbook/2/narrowing.html) — Read discriminated unions, exhaustive checks, and nullability examples.
 - **Guide:** [TypeScript Handbook: Type Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html) — Study structural assignability and the documented unsoundness boundaries.
@@ -56,9 +55,8 @@ Explain which errors the compiler prevents, which remain at runtime, and why a g
 
 ## Related topics
 
-[Error handling](/technical-foundations/programming-language-fluency/error-handling/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Error models](/technical-foundations/software-construction-and-lld/error-models/)
+- [Error handling](/technical-foundations/programming-language-fluency/error-handling/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Trees and BSTs"
-description: "Concepts, resources, and practice for trees and BSTs."
+description: "Trees model hierarchies and sorted data, and tree recursion is a core interview skill."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A tree is a connected structure of nodes with no cycles, and a rooted tree gives each node a parent and children. A binary tree allows at most two children per node. A binary search tree (BST) keeps smaller values in the left subtree and larger values in the right, which makes search, insert, and delete take time proportional to the height. A balanced tree keeps the height logarithmic, and an unbalanced one can degrade to a list.
 
@@ -36,15 +36,14 @@ Trees model hierarchies and sorted data, and tree recursion is a core interview 
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [VisuAlgo: Binary Search Tree](https://visualgo.net/en/bst) — Trace search, insertion, deletion, predecessor, and balancing.
 - **Video · NeetCode:** [Validate Binary Search Tree](https://www.youtube.com/watch?v=s6ATEkipzow) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Binary Tree Level Order Traversal](https://www.youtube.com/watch?v=6ZnyEApgFYg) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [VisuAlgo: Binary Search Tree](https://visualgo.net/en/bst) — Trace search, insertion, deletion, predecessor, and balancing.
 - **Read · tutorial:** [cp-algorithms: Lowest Common Ancestor — Binary Lifting](https://cp-algorithms.com/graph/lca_binary_lifting.html) — Optional extension: contrast one-off recursive LCA with preprocessing many queries.
 - **Worked tutorial · NeetCode:** [Delete Node in a BST](https://neetcode.io/solutions/delete-node-in-a-bst) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Serialize and Deserialize Binary Tree](https://neetcode.io/solutions/serialize-and-deserialize-binary-tree) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees](https://algs4.cs.princeton.edu/32bst/) — Study binary search trees, including ordered operations and deletion. <a class="resource-details" href="/start-here/resource-catalog/#algs4-bst" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees](https://algs4.cs.princeton.edu/32bst/) — Study binary search trees, including ordered operations and deletion. <a class="resource-details" href="/start-here/resource-catalog/#algs4-bst" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.2 Binary Search Trees">Resource details</a>
 - **Complementary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 3.3 Balanced Search Trees](https://algs4.cs.princeton.edu/33balanced/) — See how balanced trees keep operations logarithmic. <a class="resource-details" href="/start-here/resource-catalog/#algs4-balanced" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 3.3 Balanced Search Trees">Resource details</a>
 
 ## Practice
@@ -105,9 +104,8 @@ Solve a new tree problem by stating what each recursive call receives and return
 
 ## Related topics
 
-[Recursion](/technical-foundations/coding-and-problem-solving/recursion/) · [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) · [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
+- [Recursion](/technical-foundations/coding-and-problem-solving/recursion/)
+- [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/)
+- [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

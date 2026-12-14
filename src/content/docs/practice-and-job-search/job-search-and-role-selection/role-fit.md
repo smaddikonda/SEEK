@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Role fit compares a specific opportunity with the work, growth, constraints, and trade-offs you want over the next stage of your career.
 
@@ -26,9 +26,8 @@ A prestigious title or employer can still produce a poor match with your strengt
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
 - **Worked career examples:** [Will Larson: Staff archetypes](https://staffeng.com/guides/staff-archetypes/) — Compare tech lead, architect, solver, and right-hand work.
 - **Article:** [Will Larson: What Staff engineers actually do](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Map day-to-day responsibilities to role expectations.
 - **Article:** [Gergely Orosz: Product-minded engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — Compare customer, business, and delivery responsibilities.
@@ -49,8 +48,8 @@ Defend a shortlist using evidence about the actual work and your priorities, wit
 
 ## Related topics
 
-[Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/) · [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/) · [Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/)
+- [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/)
+- [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
+- [Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

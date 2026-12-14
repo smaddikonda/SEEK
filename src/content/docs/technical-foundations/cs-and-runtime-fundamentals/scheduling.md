@@ -1,11 +1,11 @@
 ---
 title: "Scheduling"
-description: "A field guide to scheduling."
+description: "Explaining queueing latency, choosing pool sizes, and diagnosing CPU contention."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Scheduling decides which runnable work receives CPU time and when. An operating system schedules threads; a runtime or executor can add another scheduling layer for application tasks. Work waiting for I/O or a lock differs from work that is ready to run but waiting for CPU time.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Neso Academy: Introduction to CPU Scheduling](https://www.youtube.com/watch?v=EWkQl0n0w5M) — Build the ready-queue model and distinguish CPU bursts from I/O waits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Neso Academy: Introduction to CPU Scheduling](https://www.youtube.com/watch?v=EWkQl0n0w5M) — Build the ready-queue model and distinguish CPU bursts from I/O waits.
 - **Watch · YouTube:** [Neso Academy: Round Robin Scheduling — worked timing example](https://www.youtube.com/watch?v=7TpxxTNrcTg) — Trace preemption and calculate waiting and turnaround times.
 - **Read · book chapter:** [OSTEP: Multi-level Feedback Queue](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf) — Work through the rules, starvation, and priority boosting; advanced tuning is optional.
 - **Read · book chapter:** [OSTEP: Proportional Share Scheduling](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-lottery.pdf) — Compare proportional-share fairness with turnaround and responsiveness goals.
@@ -56,9 +55,8 @@ Explain why a runnable task may wait and why a blocked task is different. Defend
 
 ## Related topics
 
-[Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/) · [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
+- [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/)
+- [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/)
+- [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

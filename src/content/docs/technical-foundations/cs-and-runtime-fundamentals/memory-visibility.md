@@ -1,11 +1,11 @@
 ---
 title: "Memory visibility"
-description: "A field guide to memory visibility."
+description: "Publishing initialized state safely and explaining concurrency bugs that ordinary tests may miss."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Memory visibility concerns which writes one execution flow is allowed to observe from another. A language memory model defines legal observations and ordering guarantees; reasoning only from the apparent order of source statements is insufficient for shared-memory programs.
 
@@ -33,11 +33,10 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · guide:** [Oracle Java tutorial: Memory Consistency Errors](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Start with the short happens-before example before formal ordering rules.
 - **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model Pragmatics (English)](https://www.youtube.com/watch?v=TxqsKzxyySo) — Advanced talk: choose the happens-before, volatile, and publication sections; stop between sections and trace each example.
 - **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model — Unlearning Experience](https://www.youtube.com/watch?v=TK-7GCCDF_I) — Advanced follow-up: examine counterexamples to intuitive ordering assumptions; use after the short written introduction.
-- **Read · guide:** [Oracle Java tutorial: Memory Consistency Errors](https://docs.oracle.com/javase/tutorial/essential/concurrency/memconsist.html) — Start with the short happens-before example before formal ordering rules.
 - **Read · original technical article:** [Aleksey Shipilëv: Safe Publication and Safe Initialization](https://shipilev.net/blog/2014/safe-public-construction/) — Read the safe-publication overview and compare volatile, synchronization, and final-field initialization.
 - **Read · expert FAQ:** [JSR-133 FAQ: volatile, synchronization, and final fields](https://www.cs.umd.edu/~pugh/java/memoryModel/jsr-133-faq.html) — Choose the questions on the memory model, volatile, and final fields; leave the historical discussion optional.
 - **Read · guide:** [Oracle Java tutorial: Synchronized Methods](https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html) — Follow mutual exclusion and visibility guarantees with a minimal Java class.
@@ -56,9 +55,8 @@ Explain why the consumer can trust the payload after publication, why a volatile
 
 ## Related topics
 
-[Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/) · [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
+- [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/)
+- [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)
+- [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

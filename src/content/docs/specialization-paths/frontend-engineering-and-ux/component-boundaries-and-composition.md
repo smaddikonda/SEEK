@@ -5,7 +5,7 @@ sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Components package rendering and behavior behind explicit contracts. Composition combines smaller responsibilities, while rendering and lifecycle rules determine when computation, effects, and cleanup should occur.
 
@@ -26,9 +26,8 @@ Reusable components need understandable ownership and behavior rather than only 
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Worked tutorial:** [React: Thinking in React](https://react.dev/learn/thinking-in-react) — Derive component boundaries and minimal state.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked tutorial:** [React: Thinking in React](https://react.dev/learn/thinking-in-react) — Derive component boundaries and minimal state.
 - **Worked tutorial:** [React: Passing JSX as children](https://react.dev/learn/passing-props-to-a-component) — Select composition and read-only props.
 - **Worked tutorial:** [React: Render and commit](https://react.dev/learn/render-and-commit) — Separate rendering calculations from DOM updates.
 - **Worked tutorial:** [React: Synchronizing with effects](https://react.dev/learn/synchronizing-with-effects) — Read subscriptions, cleanup, and dependencies.
@@ -49,8 +48,8 @@ Defend component boundaries and demonstrate predictable rendering, state identit
 
 ## Related topics
 
-[State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/) · [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/) · [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/)
+- [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
+- [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/)
+- [Design systems and component contracts](/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

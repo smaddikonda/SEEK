@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Failure is an outcome that falls short of an intended goal. A useful response first limits harm, communicates clearly, and then examines the conditions and choices that produced it. Blameless investigation supports learning while preserving responsibility for repair, follow-through, and deliberate misconduct.
 
@@ -26,9 +26,8 @@ Hiding failures or attributing them only to individuals leaves the underlying ri
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
 - **Worked example:** [Google SRE Workbook: Postmortem Culture](https://sre.google/workbook/postmortem-culture/) — Study the example postmortem and action-item review.
 - **Article:** [Lara Hogan: Acknowledging When You Mess Up](https://larahogan.me/blog/acknowledge-mess-up/) — Correct a mistake across the channels where it spread.
 - **Workshop:** [Atlassian: Retrospective](https://www.atlassian.com/team-playbook/plays/retrospective) — Choose one improvement with an owner and follow-up date.
@@ -49,8 +48,8 @@ Produce a factual account, acknowledge your contribution, and demonstrate a veri
 
 ## Related topics
 
-[Improving standards](/technical-leadership/leadership-and-behavioral/improving-standards/) · [Organizational learning](/technical-leadership/leadership-and-behavioral/organizational-learning/) · [Reflecting on decisions and outcomes](/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/)
+- [Improving standards](/technical-leadership/leadership-and-behavioral/improving-standards/)
+- [Organizational learning](/technical-leadership/leadership-and-behavioral/organizational-learning/)
+- [Reflecting on decisions and outcomes](/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

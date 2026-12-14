@@ -1,11 +1,11 @@
 ---
 title: "Feature flags, deployment strategies, and compatibility"
-description: "A field guide to Feature flags, deployment strategies, and compatibility."
+description: "Safe releases depend on transition semantics and evidence, not only automated traffic switching."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Deployment changes running software; release exposes behavior to users. Feature flags can separate those events and support staged enablement or emergency disablement. Rolling, blue-green, and canary strategies distribute change differently, each with capacity, routing, and recovery assumptions.
 
@@ -29,9 +29,8 @@ Safe releases depend on transition semantics and evidence, not only automated tr
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Practitioner article:** [Martin Fowler: Feature Toggles](https://martinfowler.com/articles/feature-toggles.html) — Select categories, testing, and toggle retirement.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practitioner article:** [Martin Fowler: Feature Toggles](https://martinfowler.com/articles/feature-toggles.html) — Select categories, testing, and toggle retirement.
 - **Short article:** [Martin Fowler: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Expand, migrate, contract across mixed versions.
 - **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
 - **Practitioner article:** [AWS Builders’ Library: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) — Mixed versions, durable state, and reversible changes.
@@ -53,9 +52,9 @@ Defend a staged release and its safe recovery path through mixed code, configura
 
 ## Related topics
 
-[CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) · [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) · [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
+- [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
+- [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

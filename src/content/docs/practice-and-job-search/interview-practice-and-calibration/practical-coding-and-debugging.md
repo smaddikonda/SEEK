@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Practical rounds assess changing an existing codebase, integrating an API, or diagnosing a defect with runnable evidence.
 
@@ -26,11 +26,10 @@ Algorithm fluency alone does not establish repository navigation, diagnosis, or 
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked lesson:** [MIT Missing Semester: Debugging and profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read debugging and logging; reproduce one defect.
 - **Employer explanation:** [Monzo: Backend engineering interviews](https://monzo.com/blog/demystifying-the-backend-engineering-interview-process) — Read practical exercise and system-design sections.
 - **Scoped documentation:** [CoderPad: Interview preparation guide](https://coderpad.io/resources/docs/for-candidates/interview-preparation-guide/) — Rehearse the shared editor and runtime controls.
-- **Worked lesson:** [MIT Missing Semester: Debugging and profiling](https://missing.csail.mit.edu/2020/debugging-profiling/) — Read debugging and logging; reproduce one defect.
 - **Open book section:** [Git: Debugging with Git](https://git-scm.com/book/en/v2/Git-Tools-Debugging-with-Git) — Use bisect to narrow a reproducible regression.
 - **Scoped documentation:** [pytest: Good integration practices](https://docs.pytest.org/en/stable/explanation/goodpractices.html) — Use test discovery and a reproducible project layout.
 - **Guide:** [Hello Interview: Low-level design delivery](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/delivery) — Translate requirements into objects and executable behavior.
@@ -49,8 +48,8 @@ Show the failing case before the fix, a passing regression test afterward, and t
 
 ## Related topics
 
-[Take-home assignments](/practice-and-job-search/interview-practice-and-calibration/take-homes/) · [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/) · [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
+- [Take-home assignments](/practice-and-job-search/interview-practice-and-calibration/take-homes/)
+- [Allowed tools and AI policies](/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/)
+- [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

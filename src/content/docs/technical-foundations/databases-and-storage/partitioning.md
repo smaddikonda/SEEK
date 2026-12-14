@@ -1,11 +1,11 @@
 ---
 title: "Partitioning"
-description: "A field guide to Partitioning."
+description: "Partition design affects query cost, ingest balance, retention, and maintenance as datasets grow."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Partitioning divides a logical dataset into subsets using a key, range, list, or hash rule. Within a database, table partitions can improve pruning and lifecycle operations while remaining under one database's control. Distribution across independent nodes is a separate concern commonly called sharding.
 
@@ -30,8 +30,7 @@ Partition design affects query cost, ingest balance, retention, and maintenance 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Introduction to Distributed Databases](https://www.youtube.com/watch?v=o7bjRUcDMx0) — University video · Select partitioning, routing, and failure boundaries. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Illustrated pattern · Compare routing choices, hot partitions, and cross-shard work.
+- **Start with this:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Illustrated pattern · Compare routing choices, hot partitions, and cross-shard work.
 - **Explore:** [MongoDB: Shard keys](https://www.mongodb.com/docs/manual/core/sharding-shard-key/) — Focused guide · Evaluate cardinality, frequency, monotonicity, and routing.
 - **Explore:** [Use The Index, Luke: The WHERE clause](https://use-the-index-luke.com/sql/where-clause) — Open book chapter · Study equality, ranges, and multicolumn index order.
 - **Explore:** [Apache Iceberg: Evolution](https://iceberg.apache.org/docs/latest/evolution/) — Worked guide · Trace field identity and partition evolution.
@@ -61,9 +60,8 @@ Choose a partition key from access and lifecycle requirements, and verify which 
 
 ## Related topics
 
-[Sharding](/technical-foundations/databases-and-storage/sharding/) · [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/) · [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Sharding](/technical-foundations/databases-and-storage/sharding/)
+- [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

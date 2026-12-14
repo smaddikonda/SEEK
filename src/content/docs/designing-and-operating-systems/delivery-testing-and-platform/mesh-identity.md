@@ -1,11 +1,11 @@
 ---
 title: "Workload identity, mutual TLS, and certificate lifecycle"
-description: "A field guide to Workload identity, mutual TLS, and certificate lifecycle."
+description: "Encrypted traffic can still be unauthorized, and an untested identity lifecycle can become an outage dependency."
 sidebar:
   order: 30
 ---
 
-## Definition
+## What it is
 
 Workload identity names and authenticates a running service under a trust domain and issuance policy. Mutual TLS can authenticate both communication peers while protecting transport confidentiality and integrity. It does not automatically establish what an end user may do or whether a particular workload is authorized for an operation.
 
@@ -31,10 +31,9 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
 - **Guide:** [SPIFFE: Overview](https://spiffe.io/docs/latest/spiffe-about/overview/) — Trust domains and workload identity documents.
-- **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
 - **Tutorial:** [Istio: Authentication policy](https://istio.io/latest/docs/tasks/security/authentication/authn-policy/) — Test permissive and strict peer authentication.
 - **Guide:** [Kubernetes: Good practices for Secrets](https://kubernetes.io/docs/concepts/security/secrets-good-practices/) — Least privilege, encryption, and secret exposure.
 - **Tutorial:** [Istio: Bookinfo application](https://istio.io/latest/docs/examples/bookinfo/) — Use the example to follow mesh request paths.
@@ -54,9 +53,8 @@ Verify peer identity, permission, and certificate lifecycle separately across ev
 
 ## Related topics
 
-[Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) · [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
+- [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/)
+- [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
+- [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

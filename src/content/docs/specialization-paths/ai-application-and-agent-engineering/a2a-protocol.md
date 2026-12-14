@@ -5,7 +5,7 @@ sidebar:
   order: 34
 ---
 
-## Definition
+## What it is
 
 A2A supports communication between independently implemented agent services. Agent Cards advertise capabilities; messages, tasks, and artifacts represent collaboration without requiring agents to share their internal orchestration framework.
 
@@ -26,10 +26,9 @@ Interoperable delegation still needs identity, lifecycle management, and a contr
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [A2A: Key concepts](https://a2a-protocol.org/latest/topics/key-concepts/) — Compare Agent Cards, messages, tasks, and artifacts.
 - **Worked guide:** [A2A: What is A2A?](https://a2a-protocol.org/latest/topics/what-is-a2a/) — Start with communication between independent agent services.
-- **Worked guide:** [A2A: Key concepts](https://a2a-protocol.org/latest/topics/key-concepts/) — Compare Agent Cards, messages, tasks, and artifacts.
 - **Worked guide:** [A2A: Life of a task](https://a2a-protocol.org/latest/topics/life-of-a-task/) — Follow task states, input requests, and completion.
 - **Worked guide:** [A2A: Streaming and asynchronous operations](https://a2a-protocol.org/latest/topics/streaming-and-async/) — Compare polling, streaming, and notifications.
 - **Worked guide:** [A2A: Enterprise readiness](https://a2a-protocol.org/latest/topics/enterprise-ready/) — Select authentication and authorization responsibilities.
@@ -49,8 +48,8 @@ Demonstrate cross-service delegation with observable task state, result artifact
 
 ## Related topics
 
-[Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/) · [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
+- [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/)
+- [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
+- [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

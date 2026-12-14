@@ -1,11 +1,11 @@
 ---
 title: "Percentiles"
-description: "A field guide to Percentiles."
+description: "Poor aggregation can make an apparently healthy dashboard conceal a severe user-facing tail."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 A latency percentile describes a threshold below which a specified fraction of observed durations falls. A p99 is not the mean of the slowest one percent, and a percentile is meaningful only with its observation population, interval, and sample size.
 
@@ -29,10 +29,8 @@ Poor aggregation can make an apparently healthy dashboard conceal a severe user-
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [Gil Tene: How NOT to Measure Latency](https://www.youtube.com/watch?v=lJ8ydIuPFeU) — Use the measurement and coordinated-omission examples; a conference talk rather than a short primer.
 - **University video:** [Lindsey Kuper: CSE138 L14 — tail latency](https://www.youtube.com/watch?v=9KX2wvAgVSo) — Watch the tail-latency section near the end, after the Dynamo and quorum material.
 
 - **Short tutorial:** [Grafana k6: Open and closed models](https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/) — Compare arrival-rate load with response-paced virtual users.
@@ -40,7 +38,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Hands-on tutorial:** [Vegeta](https://github.com/tsenart/vegeta) — Run a rate-driven HTTP load and inspect latency distribution and errors.
 - **Open book chapter:** [Google SRE Workbook: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Read the user-journey and SLI specification examples first.
 
-- **Primary:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Study distribution representation, aggregation, and quantile limits; account for classic/native histogram differences. <a class="resource-details" href="/start-here/resource-catalog/#hro-prom-histograms" aria-label="Resource details for Prometheus: Histograms and summaries">Resource details</a>
+- **Resource:** [Prometheus: Histograms and summaries](https://prometheus.io/docs/practices/histograms/) — Study distribution representation, aggregation, and quantile limits; account for classic/native histogram differences. <a class="resource-details" href="/start-here/resource-catalog/#hro-prom-histograms" aria-label="Resource details for Prometheus: Histograms and summaries">Resource details</a>
 - **Complementary:** [HdrHistogram: High Dynamic Range Histogram](https://github.com/HdrHistogram/HdrHistogram) — Study latency recording, distribution precision, and coordinated-omission discussion; measurement design still determines what is observed. <a class="resource-details" href="/start-here/resource-catalog/#pse-hdr" aria-label="Resource details for HdrHistogram: High Dynamic Range Histogram">Resource details</a>
 
 ## Practice
@@ -55,9 +53,8 @@ Compute or estimate a service percentile from suitable raw observations or aggre
 
 ## Related topics
 
-[Latency and throughput](/designing-and-operating-systems/performance-and-efficiency/latency-and-throughput/) · [Tail amplification](/designing-and-operating-systems/performance-and-efficiency/tail-amplification/) · [Benchmarking](/designing-and-operating-systems/performance-and-efficiency/benchmarking/)
+- [Latency and throughput](/designing-and-operating-systems/performance-and-efficiency/latency-and-throughput/)
+- [Tail amplification](/designing-and-operating-systems/performance-and-efficiency/tail-amplification/)
+- [Benchmarking](/designing-and-operating-systems/performance-and-efficiency/benchmarking/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

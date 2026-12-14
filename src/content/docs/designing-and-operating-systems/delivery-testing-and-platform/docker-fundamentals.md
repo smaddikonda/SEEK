@@ -1,11 +1,11 @@
 ---
 title: "Docker images, containers, Dockerfiles, and build contexts"
-description: "A field guide to Docker images, containers, Dockerfiles, and build contexts."
+description: "Basic artifact and process literacy makes container failures much easier to diagnose."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Docker tooling builds images and runs containers from them. A Dockerfile describes build steps; the build context provides files available to those steps. An image is a reusable artifact, while a container adds runtime state, configuration, and a writable layer.
 
@@ -29,9 +29,8 @@ Basic artifact and process literacy makes container failures much easier to diag
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: Writing a Dockerfile](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/) — Build a small image before reading the full reference.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: Writing a Dockerfile](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/) — Build a small image before reading the full reference.
 - **Guide:** [Docker: Build context](https://docs.docker.com/build/concepts/context/) — Local inputs, COPY scope, and ignore rules.
 - **Guide:** [Docker: What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/) — Immutable image versus running process.
 - **Guide:** [Docker: Publishing and exposing ports](https://docs.docker.com/engine/network/port-publishing/) — Bind addresses and host/container port boundaries.
@@ -53,9 +52,8 @@ Build and run an inspectable service image with deliberate context, configuratio
 
 ## Related topics
 
-[Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) · [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) · [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
+- [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/)
+- [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/)
+- [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

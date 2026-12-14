@@ -1,11 +1,11 @@
 ---
 title: "Container networking, ports, volumes, and persistent data"
-description: "A field guide to Container networking, ports, volumes, and persistent data."
+description: "Network and data lifecycle assumptions are frequent sources of local-versus-production failures."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Container networking connects isolated process network environments through host/runtime networking mechanisms. A port exposed in image metadata is different from a host-published or routed endpoint. Addressing, name resolution, listen interfaces, and firewall rules determine actual reachability.
 
@@ -29,9 +29,8 @@ Network and data lifecycle assumptions are frequent sources of local-versus-prod
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Docker: Networking overview](https://docs.docker.com/engine/network/) — Container DNS, networks, and reachability.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Docker: Networking overview](https://docs.docker.com/engine/network/) — Container DNS, networks, and reachability.
 - **Guide:** [Docker: Publishing and exposing ports](https://docs.docker.com/engine/network/port-publishing/) — Bind addresses and host/container port boundaries.
 - **Guide:** [Docker: Persisting container data](https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/) — Hands-on named-volume lifecycle.
 - **Guide:** [Docker: Sharing local files](https://docs.docker.com/get-started/docker-concepts/running-containers/sharing-local-files/) — Bind mounts and file permissions.
@@ -53,9 +52,8 @@ Demonstrate intended reachability and data survival across container replacement
 
 ## Related topics
 
-[Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/) · [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) · [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/)
+- [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/)
+- [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/)
+- [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

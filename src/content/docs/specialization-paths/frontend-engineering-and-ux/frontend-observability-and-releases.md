@@ -5,7 +5,7 @@ sidebar:
   order: 46
 ---
 
-## Definition
+## What it is
 
 Frontend observability connects user-visible failures to route, release, browser, network, and performance evidence. Safe release practices use privacy-aware telemetry, synthetic checks, and rollback signals to limit the impact of regressions.
 
@@ -26,9 +26,8 @@ A successful deployment and server health dashboard can coexist with a broken cl
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Selected integration guide:** [Sentry: Frontend error monitoring](https://docs.sentry.io/platforms/javascript/) — Select error capture, release identity, and privacy configuration.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected integration guide:** [Sentry: Frontend error monitoring](https://docs.sentry.io/platforms/javascript/) — Select error capture, release identity, and privacy configuration.
 - **Hands-on guide:** [Chrome DevTools: Source maps](https://developer.chrome.com/docs/devtools/javascript/source-maps) — Debug original source while controlling artifact access.
 - **Worked tutorial:** [OpenTelemetry: Browser instrumentation](https://opentelemetry.io/docs/languages/js/getting-started/browser/) — Trace a browser request and understand scope limits.
 - **Short lesson:** [web.dev: Field measurement](https://web.dev/articles/vitals-measurement-getting-started) — Collect real-user signals and interpret lab differences.
@@ -49,8 +48,8 @@ Use minimized telemetry and a synthetic journey to identify a release regression
 
 ## Related topics
 
-[Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/) · [Behavior tests and network failures](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/) · [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/)
+- [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
+- [Behavior tests and network failures](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/)
+- [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

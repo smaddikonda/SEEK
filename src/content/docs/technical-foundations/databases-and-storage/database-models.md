@@ -1,11 +1,11 @@
 ---
 title: "Key-value, document, wide-column, and graph models"
-description: "A field guide to Key-value, document, wide-column, and graph models."
+description: "Understanding model families helps engineers predict access-path limitations before committing to a product."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Database models organize data and make particular operations natural. Key-value stores retrieve by key; document stores group structured fields in documents; wide-column stores commonly organize query-oriented rows by partition and clustering keys; graph stores represent entities and relationships for traversal.
 
@@ -30,8 +30,7 @@ Understanding model families helps engineers predict access-path limitations bef
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [DynamoDB: Data modeling building blocks](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html) — Worked examples · Select composite sort keys, sparse indexes, and multitenancy.
+- **Start with this:** [DynamoDB: Data modeling building blocks](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html) — Worked examples · Select composite sort keys, sparse indexes, and multitenancy.
 - **Explore:** [DynamoDB: Best practices for partition keys](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html) — Worked guide · Identify uneven access and hot-key risks.
 - **Explore:** [MongoDB: Embedded data models](https://www.mongodb.com/docs/manual/data-modeling/concepts/embedding-vs-references/) — Worked guide · Compare embedding and references using update and query patterns.
 
@@ -61,9 +60,8 @@ Match each model family to a workload and identify one query or invariant it han
 
 ## Related topics
 
-[SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/) · [Sharding](/technical-foundations/databases-and-storage/sharding/) · [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/)
+- [SQL versus NoSQL](/technical-foundations/databases-and-storage/sql-versus-nosql/)
+- [Sharding](/technical-foundations/databases-and-storage/sharding/)
+- [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

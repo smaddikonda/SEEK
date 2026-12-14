@@ -1,11 +1,11 @@
 ---
 title: "Kafka replication, acknowledgements, and durability"
-description: "A field guide to Kafka replication, acknowledgements, and durability."
+description: "Durability must be defended from actual acknowledgements and failure assumptions, not a configured copy count."
 sidebar:
   order: 24
 ---
 
-## Definition
+## What it is
 
 Kafka replicates topic partitions and elects a leader for each partition. Followers that meet the protocol's requirements belong to the in-sync replica set. Producer acknowledgement settings and the minimum in-sync replica policy affect when writes succeed or fail.
 
@@ -29,12 +29,10 @@ Durability must be defended from actual acknowledgements and failure assumptions
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Scoped design guide:** [Confluent: Kafka replication](https://docs.confluent.io/kafka/design/replication.html) — Read leaders, followers, ISR, high watermarks, and failure cases.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lecture:** [Martin Kleppmann: Quorums](https://www.youtube.com/watch?v=uNxl3BFcKSA) — Work through quorum intersection and stale-read examples.
-- **Scoped design guide:** [Confluent: Kafka replication](https://docs.confluent.io/kafka/design/replication.html) — Read leaders, followers, ISR, high watermarks, and failure cases.
 - **Scoped design guide:** [Confluent: Kafka message delivery guarantees](https://docs.confluent.io/kafka/design/delivery-semantics.html) — Separate producer retry guarantees, consumer progress, and transactional effect scope.
 - **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
 - **Scoped reference:** [Apache Kafka: Topic configs](https://kafka.apache.org/44/configuration/topic-configs/) — Read cleanup.policy, retention, min.insync.replicas, and delete.retention.ms for the chosen topic.
@@ -57,9 +55,8 @@ Explain which failures an acknowledged record survives under a specified configu
 
 ## Related topics
 
-[Replication](/technical-foundations/distributed-systems/replication/) · [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/) · [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/)
+- [Replication](/technical-foundations/distributed-systems/replication/)
+- [Kafka producers, batching, and idempotent writes](/technical-foundations/distributed-systems/kafka-producers/)
+- [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

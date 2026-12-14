@@ -1,11 +1,11 @@
 ---
 title: "RPC"
-description: "A field guide to RPC."
+description: "Service boundaries need contracts that remain understandable under failures, version skew, and changing client populations."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Remote procedure call lets a program invoke an operation exposed by another process through a request/response interface. Frameworks can provide interface definitions, generated clients, serialization, transport, and error handling. gRPC is one implementation, commonly using Protocol Buffers and HTTP/2 with unary and streaming call patterns.
 
@@ -33,10 +33,8 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
 - **Guide:** [gRPC: Core concepts, architecture and lifecycle](https://grpc.io/docs/what-is-grpc/core-concepts/) — Compare all four call shapes, metadata, statuses, deadlines, and cancellation.
 - **Hands-on tutorial:** [gRPC: Node quick start](https://grpc.io/docs/languages/node/quickstart/) — Run a generated client/server locally, modify the service, and regenerate stubs.
@@ -58,9 +56,8 @@ Defend an RPC contract, including deadline propagation, version compatibility, a
 
 ## Related topics
 
-[Serialization](/technical-foundations/networking-and-web-foundations/serialization/) · [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [Serialization](/technical-foundations/networking-and-web-foundations/serialization/)
+- [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

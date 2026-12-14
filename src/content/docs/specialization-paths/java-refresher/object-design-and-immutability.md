@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Object design separates stable contracts from implementation and state ownership. Interfaces, composition, immutable values, and injected dependencies make behavior easier to test and change without exposing mutable internals.
 
@@ -26,12 +26,11 @@ Tightly coupled classes and shared mutable values make small changes unexpectedl
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Records](https://dev.java/learn/language/oop/records/) — Read generated methods and shallow immutability.
 - **Worked guide:** [Dev.java: Interfaces](https://dev.java/learn/language/oop/interfaces/) — Use explicit behavior contracts and implementations.
 - **Worked guide:** [Dev.java: Classes and objects](https://dev.java/learn/language/oop/classes-objects/) — Read constructors, fields, methods, and object identity.
 - **Worked guide:** [Dev.java: Inheritance](https://dev.java/learn/language/oop/inheritance/) — Select overriding and composition tradeoffs.
-- **Worked guide:** [Dev.java: Records](https://dev.java/learn/language/oop/records/) — Read generated methods and shallow immutability.
 - **Worked guide:** [Dev.java: Collection factory methods](https://dev.java/learn/api/collections-and-streams/collections-framework/factory-methods/) — Compare unmodifiable factories and mutable copies.
 - **Selected API examples:** [Java API: Object equality and hashing](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Object.html) — Read equals/hashCode contracts and their relationship.
 - **YouTube video:** [Coding with John: Records](https://www.youtube.com/watch?v=gJ9DYC-jswo) — Read value-like data design and generated methods.
@@ -49,8 +48,8 @@ Demonstrate enforced invariants, controlled ownership, and a testable object bou
 
 ## Related topics
 
-[Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/) · [Records, patterns, and modern Java](/specialization-paths/java-refresher/records-patterns-and-modern-java/) · [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
+- [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
+- [Records, patterns, and modern Java](/specialization-paths/java-refresher/records-patterns-and-modern-java/)
+- [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

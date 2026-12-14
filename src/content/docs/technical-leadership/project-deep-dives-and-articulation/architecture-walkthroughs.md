@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 An architecture walkthrough guides a listener from system purpose and boundaries through the components and interactions relevant to a question. Use a normal request, an important failure, and the rationale for key choices. Distinguish the system as built from a proposal or later redesign.
 
@@ -26,9 +26,8 @@ A collection of boxes or product names does not show how a system behaves or why
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Illustrated guide:** [Simon Brown: System context diagram](https://c4model.com/diagrams/system-context) — Show users, system scope, and external dependencies before internals.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Simon Brown: System context diagram](https://c4model.com/diagrams/system-context) — Show users, system scope, and external dependencies before internals.
 - **Illustrated guide:** [Simon Brown: Container diagram](https://c4model.com/diagrams/container) — Show application and data-store responsibilities at a consistent level.
 - **Illustrated guide:** [Simon Brown: Dynamic diagram](https://c4model.com/diagrams/dynamic) — Trace one runtime collaboration through a concrete use case.
 - **Checklist:** [Simon Brown: Software architecture diagram review checklist](https://c4model.com/diagrams/checklist) — Check whether the diagram can be understood without its author.
@@ -49,8 +48,8 @@ Use a diagram and trace to explain behavior, ownership, and one consequential tr
 
 ## Related topics
 
-[Diagrams](/technical-leadership/project-deep-dives-and-articulation/diagrams/) · [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/) · [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
+- [Diagrams](/technical-leadership/project-deep-dives-and-articulation/diagrams/)
+- [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
+- [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

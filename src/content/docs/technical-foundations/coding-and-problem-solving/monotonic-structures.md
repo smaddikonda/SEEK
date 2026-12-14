@@ -1,11 +1,11 @@
 ---
 title: "Monotonic structures"
-description: "Concepts, resources, and practice for monotonic structures."
+description: "Many “nearest larger or smaller” and window-extreme problems drop from quadratic to linear time."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 A monotonic stack keeps its elements in increasing or decreasing order. When a new element arrives, you pop every element that would break the order before pushing it. Each element is pushed and popped at most once, so a whole pass takes linear time, even though a single step may pop many elements.
 
@@ -35,9 +35,8 @@ Many “nearest larger or smaller” and window-extreme problems drop from quadr
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Daily Temperatures](https://www.youtube.com/watch?v=cTBiBSnjO3c) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Daily Temperatures](https://www.youtube.com/watch?v=cTBiBSnjO3c) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Sliding Window Maximum](https://www.youtube.com/watch?v=DfljaUwZsOk) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [cp-algorithms: Minimum Stack / Minimum Queue](https://cp-algorithms.com/data_structures/stack_queue_modification.html) — Derive the monotonic queue and amortized argument rather than memorizing a template.
 - **Read · tutorial:** [USACO Guide: Sliding Window](https://usaco.guide/gold/sliding-window/) — Contrast monotonic deque minima/maxima with ordered-set windows.
@@ -87,9 +86,8 @@ For a “next greater” style problem, state what the stack holds, when element
 
 ## Related topics
 
-[Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/) · [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/) · [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/)
+- [Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/)
+- [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/)
+- [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

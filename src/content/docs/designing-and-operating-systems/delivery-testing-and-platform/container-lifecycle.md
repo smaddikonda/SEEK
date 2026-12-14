@@ -1,11 +1,11 @@
 ---
 title: "Resource limits, signals, and graceful shutdown"
-description: "A field guide to Resource limits, signals, and graceful shutdown."
+description: "Process lifecycle design prevents dropped work, shutdown hangs, and resource-related surprises during deployments."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 A container runs processes whose lifecycle includes startup, readiness, signals, child handling, and termination. CPU/memory limits and host scheduling affect behavior independently of application logic. The entrypoint determines whether signals reach the intended process and whether children are reaped correctly.
 
@@ -29,10 +29,9 @@ Process lifecycle design prevents dropped work, shutdown hangs, and resource-rel
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
 - **Guide:** [Docker: Run multiple processes](https://docs.docker.com/engine/containers/multi-service_container/) — PID 1, signals, and child-process handling.
-- **Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
 - **Guide:** [Docker: Resource constraints](https://docs.docker.com/engine/containers/resource_constraints/) — CPU and memory accounting, limits, and failure.
 - **Guide:** [Kubernetes: Configure probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) — Try startup, liveness, and readiness independently in the examples.
 - **Practitioner article:** [AWS Builders’ Library: Implementing health checks](https://aws.amazon.com/builders-library/implementing-health-checks/) — Avoid fleet-wide restarts from dependency checks.
@@ -52,9 +51,9 @@ Demonstrate bounded termination without relying on cleanup code to make unfinish
 
 ## Related topics
 
-[Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) · [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) · [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/) · [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
+- [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/)
+- [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
+- [Container networking, ports, volumes, and persistent data](/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/)
+- [Connection management](/technical-foundations/networking-and-web-foundations/connection-management/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

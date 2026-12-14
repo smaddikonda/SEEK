@@ -1,11 +1,11 @@
 ---
 title: "Timed practice"
-description: "Concepts, resources, and practice for timed practice."
+description: "Performance under time pressure is a skill of its own, and early signs of weakness show up here before an interview does."
 sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 Knowing a technique and applying it within about 45 minutes, while explaining your thinking, are different skills, and timed practice builds the second. It trains you to choose an approach quickly, write correct code on the first attempt, and recover when something goes wrong.
 
@@ -36,11 +36,10 @@ Performance under time pressure is a skill of its own, and early signs of weakne
 
 ## Learn
 
-Use the short guides as a checklist, then apply them in one deliberate practice session. The mock interviews show concrete behavior; they do not establish a universal hiring rubric.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · Tech Interview Handbook:** [Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Build a repeatable schedule and alternate topic practice with mixed sets.
 - **Video · Life at Google:** [How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Time the clarification, approach, and implementation phases; compare the allocation with your own practice.
 - **Video · NeetCode:** [Mock Google Coding Interview with a Meta Intern](https://www.youtube.com/watch?v=46dZH7LDbf8) — Watch the time-pressure decisions and debrief, then try an unseen problem under a similar constraint.
-- **Read · Tech Interview Handbook:** [Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Build a repeatable schedule and alternate topic practice with mixed sets.
 - **Read · Tech Interview Handbook:** [Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Reserve time for test cases and use a short, repeatable round checklist.
 - **Read · employer guidance:** [Amazon: Online assessment](https://www.amazon.jobs/content/en/how-we-hire/university-roles/sde) — Read the current assessment format for this hiring route; tailor practice duration to your actual invitation.
 - **Explore · timed practice:** [CSES Problem Set](https://cses.fi/problemset/) — Choose an unseen task from a different topic each session; log the cause of errors and re-solve without notes. Submissions require an account.
@@ -91,9 +90,8 @@ Complete a set of unseen problems under a real time limit, with tested code, on 
 
 ## Related topics
 
-[Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/) · [Testing](/technical-foundations/coding-and-problem-solving/testing/) · [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
+- [Explaining solutions](/technical-foundations/coding-and-problem-solving/explaining-solutions/)
+- [Testing](/technical-foundations/coding-and-problem-solving/testing/)
+- [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

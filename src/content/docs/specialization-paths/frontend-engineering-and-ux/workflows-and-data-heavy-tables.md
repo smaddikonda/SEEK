@@ -5,7 +5,7 @@ sidebar:
   order: 36
 ---
 
-## Definition
+## What it is
 
 Complex interfaces coordinate task progress, permissions, large datasets, and changing server state. Tables and interactive grids have different semantics and interaction requirements; explicit data identity and workflow transitions preserve user context.
 
@@ -26,9 +26,8 @@ A dense interface becomes unreliable when selection, permissions, or unsaved wor
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Practical tutorial:** [WAI: Tables tutorial](https://www.w3.org/WAI/tutorials/tables/) — Associate headers and captions with data.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical tutorial:** [WAI: Tables tutorial](https://www.w3.org/WAI/tutorials/tables/) — Associate headers and captions with data.
 - **Practical tutorial:** [WAI: Grid pattern](https://www.w3.org/WAI/ARIA/apg/patterns/grid/) — Distinguish a data table from an interactive grid.
 - **Worked guide:** [TanStack Table: Overview](https://tanstack.com/table/latest/docs/overview) — Read headless responsibilities and data/column modeling.
 - **Worked guide:** [TanStack Table: Rows](https://tanstack.com/table/latest/docs/guide/rows) — Preserve stable row identity across filtering and pagination.
@@ -49,8 +48,8 @@ Demonstrate a task-preserving workflow and data view under paging, permission ch
 
 ## Related topics
 
-[State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/) · [Virtualization, search, and autocomplete](/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/) · [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
+- [State ownership and transitions](/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/)
+- [Virtualization, search, and autocomplete](/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/)
+- [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

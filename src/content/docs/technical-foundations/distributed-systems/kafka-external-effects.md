@@ -1,11 +1,11 @@
 ---
 title: "Duplicate processing and external side effects"
-description: "A field guide to Duplicate processing and external side effects."
+description: "The difficult correctness boundary is often outside Kafka, where business side effects become visible."
 sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 A Kafka consumer may update a database, invoke an API, or send a notification before recording its progress. A crash in that interval can repeat the record. Committing first reverses the risk and can skip an effect that never completed.
 
@@ -29,12 +29,10 @@ The difficult correctness boundary is often outside Kafka, where business side e
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
 - **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
-- **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
 - **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **Short API guide:** [Stripe: Idempotent requests](https://docs.stripe.com/api/idempotent_requests) — Read key reuse, parameter matching, replayed results, and retention in a real payment API.
 - **Scoped implementation tutorial:** [Stripe: Webhooks](https://docs.stripe.com/webhooks) — Read duplicate events, event ordering, retries, signature verification, and local testing.
@@ -53,9 +51,8 @@ Demonstrate correct business effects across crashes and redelivery without assum
 
 ## Related topics
 
-[Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/) · [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/)
+- [Deduplication](/technical-foundations/distributed-systems/deduplication/)
+- [Transactions and exactly-once boundaries](/technical-foundations/distributed-systems/kafka-exactly-once/)
+- [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

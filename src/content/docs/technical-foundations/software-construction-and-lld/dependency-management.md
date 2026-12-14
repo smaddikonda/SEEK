@@ -1,11 +1,11 @@
 ---
 title: "Dependency management"
-description: "Concepts, resources, and practice for dependency management."
+description: "Keeping policy independent of infrastructure and making test seams explicit."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Dependency management in software design concerns how collaborators are obtained, what abstractions they depend on, and where construction occurs. It is distinct from package-version management, though both affect maintainability.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Original blog post:** [Mark Seemann: Composition Root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/) — Put construction at the entry point and reason about dependency ownership.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Original blog post:** [Mark Seemann: Composition Root](https://blog.ploeh.dk/2011/07/28/CompositionRoot/) — Put construction at the entry point and reason about dependency ownership.
 - **Original blog post:** [Mark Seemann: Service Locator Is an Anti-Pattern](https://blog.ploeh.dk/2010/02/03/ServiceLocatorisanAnti-Pattern/) — Trace hidden dependencies and delayed runtime failure in a concrete example.
 - **Original blog post:** [Mark Seemann: DI-Friendly Framework](https://blog.ploeh.dk/2014/05/19/di-friendly-framework/) — Compare constructor constraints with composable dependency creation and extension contracts.
 - **Open book chapter:** [Cosmic Python: Dependency Injection](https://www.cosmicpython.com/book/chapter_13_dependency_injection.html) — Wire dependencies explicitly in a bootstrap function; Python examples.
@@ -56,9 +55,8 @@ Explain who constructs, owns, and releases collaborators without introducing int
 
 ## Related topics
 
-[Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/) · [Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Resource ownership](/technical-foundations/software-construction-and-lld/resource-ownership/)
+- [Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -714,3 +714,29 @@
 	letter-spacing: normal;
 	text-transform: none;
 }
+
+/* "Start with this" pick in the Learn section */
+.sl-markdown-content li[data-pick] {
+	@apply my-3 list-none rounded-xl px-4 py-3;
+	background: rgb(253 211 90 / 0.2);
+	border: 1.5px solid var(--seek-ink);
+	box-shadow: 0 2px 0 var(--seek-ink);
+}
+:root[data-theme='dark'] .sl-markdown-content li[data-pick] {
+	background: rgb(253 211 90 / 0.1);
+}
+.sl-markdown-content li[data-pick] > strong:first-child {
+	@apply mb-1 mr-1 inline-block rounded-full px-2.5 py-0.5 align-middle font-mono text-xs font-bold uppercase tracking-wider;
+	background: var(--color-highlight);
+	color: #171717;
+}
+:root[data-theme='dark'] .sl-markdown-content li[data-pick] > strong:first-child {
+	color: #fff;
+}
+
+/* Link verification note at the end of each topic page */
+.sl-markdown-content p.verification-note {
+	@apply mt-8 border-t pt-3 text-xs;
+	border-color: var(--sl-color-hairline);
+	color: var(--sl-color-gray-3);
+}

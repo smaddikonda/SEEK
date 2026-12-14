@@ -5,7 +5,7 @@ sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 Behavioral interviews use past actions as evidence of how a candidate approaches work. Prepare examples that show context, your actual responsibility, alternatives, results, and learning. Use a structure such as situation, task, action, and result to organize facts, while adapting to the question and protecting confidential information.
 
@@ -26,9 +26,8 @@ Polished generalities provide little evidence of contribution, judgment, or grow
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Employer guide:** [Amazon: Interview tips from a recruiting manager](https://www.aboutamazon.com/news/workplace/amazon-interview-best-tips) — Study STAR structure and evidence; confirm your actual interview format.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Employer guide:** [Amazon: Interview tips from a recruiting manager](https://www.aboutamazon.com/news/workplace/amazon-interview-best-tips) — Study STAR structure and evidence; confirm your actual interview format.
 - **Employer reference:** [Amazon: Leadership Principles](https://www.aboutamazon.com/about-us/leadership-principles) — One company-specific example; translate values into observable behaviors.
 - **Article:** [Will Larson: Interviewing for Staff-plus roles](https://staffeng.com/guides/interviewing-staff-plus-roles/) — Read preparation and examples of scope-sensitive interview evidence.
 - **Article and worksheet:** [Lara Hogan: Tools for Introspection](https://larahogan.me/blog/team-introspection/) — Compare your leadership intentions with the experience of others.
@@ -52,5 +51,3 @@ Answer an unfamiliar prompt with a relevant true example that remains coherent u
 
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

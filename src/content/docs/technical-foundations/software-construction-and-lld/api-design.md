@@ -1,11 +1,11 @@
 ---
 title: "API design"
-description: "Concepts, resources, and practice for api design."
+description: "Providing understandable operations that callers can use correctly and evolve safely."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 API design shapes the surface through which callers request behavior. Local library APIs and network APIs share concerns about naming, consistency, errors, and contracts, but have different latency and compatibility costs.
 
@@ -31,10 +31,9 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Original engineering article:** [AWS Builders’ Library: Making Retries Safe with Idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Trace request identifiers and uncertain completion; read the concrete retry example.
 - **Focused design guide:** [Google AIP-158: Pagination](https://google.aip.dev/158) — Define page tokens and stable caller expectations for collection APIs.
-- **Original engineering article:** [AWS Builders’ Library: Making Retries Safe with Idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Trace request identifiers and uncertain completion; read the concrete retry example.
 - **Focused design guide:** [Google AIP-193: Errors](https://google.aip.dev/193) — Provide stable status categories, machine-readable details, and safe messages.
 - **University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
 - **YouTube conference talk:** [Joshua Bloch: A Brief, Opinionated History of the API](https://www.youtube.com/watch?v=LzMp6uQbmns) — Compare API examples and their user-facing contracts; historical context complements the practical guides.
@@ -56,9 +55,8 @@ Walk through successful and failed calls and defend compatibility choices from t
 
 ## Related topics
 
-[Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Error models](/technical-foundations/software-construction-and-lld/error-models/) · [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Error models](/technical-foundations/software-construction-and-lld/error-models/)
+- [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

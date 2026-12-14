@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 A technical blog publishes useful explanations, experiments, and engineering decisions for a defined audience while making their assumptions and evidence inspectable.
 
@@ -26,9 +26,8 @@ Writing can reveal reasoning and attract relevant conversations beyond the peopl
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Article:** [Julia Evans: Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) — Choose an audience without waiting to be an expert.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Article:** [Julia Evans: Some blogging myths](https://jvns.ca/blog/2023/06/05/some-blogging-myths/) — Choose an audience without waiting to be an expert.
 - **Article:** [Julia Evans: Tactics for writing in public](https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public/) — Choose scope and invite useful discussion.
 - **Worked lesson:** [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) — State what readers know and need to learn.
 - **Worked tutorial:** [Astro: Create your first blog post](https://docs.astro.build/en/tutorial/2-pages/2/) — Build one Markdown post before adding features.
@@ -49,8 +48,9 @@ A reader can reproduce the example, understand its limits, and find your related
 
 ## Related topics
 
-[Google SEO for professional discoverability](/practice-and-job-search/job-search-and-role-selection/google-seo/) · [GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/) · [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) · [Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/)
+- [Google SEO for professional discoverability](/practice-and-job-search/job-search-and-role-selection/google-seo/)
+- [GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/)
+- [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/)
+- [Documentation and knowledge transfer](/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

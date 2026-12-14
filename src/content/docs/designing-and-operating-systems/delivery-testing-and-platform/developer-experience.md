@@ -1,11 +1,11 @@
 ---
 title: "Developer experience, self-service, and paved paths"
-description: "A field guide to Developer experience, self-service, and paved paths."
+description: "A platform creates value when it removes recurring friction without obscuring responsibility or necessary control."
 sidebar:
   order: 34
 ---
 
-## Definition
+## What it is
 
 Developer experience describes how effectively engineers can understand, change, test, deliver, and operate software. Self-service workflows let teams complete common tasks through supported interfaces. Paved paths provide well-supported defaults with documented boundaries rather than forcing every team through one inflexible implementation.
 
@@ -29,10 +29,9 @@ A platform creates value when it removes recurring friction without obscuring re
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — User outcomes, adoption, and platform responsibilities.
 - **Open white paper, selected sections:** [CNCF: Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) — Read the user needs and platform-as-product sections first.
-- **Guide:** [DORA: Platform engineering](https://dora.dev/capabilities/platform-engineering/) — User outcomes, adoption, and platform responsibilities.
 - **Guide:** [Backstage: What is Backstage?](https://backstage.io/docs/overview/what-is-backstage/) — Portal, catalog, and templates as a concrete example.
 - **Guide:** [Backstage: Software Templates](https://backstage.io/docs/features/software-templates/) — Scaffold workflows while identifying ongoing lifecycle gaps.
 - **Guide:** [Backstage: TechDocs](https://backstage.io/docs/features/techdocs/) — Task-oriented docs near the code and service catalog.
@@ -54,9 +53,8 @@ Show that a platform workflow improves real developer outcomes while retaining c
 
 ## Related topics
 
-[Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/) · [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/)
+- [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/)
+- [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/)
+- [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

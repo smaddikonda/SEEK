@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Level calibration compares your demonstrated scope with the expectations, authority, and support attached to a specific company’s role.
 
@@ -26,9 +26,8 @@ Identical titles can imply different work, and a higher title may lack the manda
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Selected framework sections:** [Dropbox: Engineering career framework](https://dropbox.github.io/dbx-career-framework/) — Compare two adjacent levels using scope and impact.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected framework sections:** [Dropbox: Engineering career framework](https://dropbox.github.io/dbx-career-framework/) — Compare two adjacent levels using scope and impact.
 - **Article:** [Will Larson: Does the title even matter?](https://staffeng.com/guides/does-the-title-even-matter/) — Separate titles, access, accountability, and actual work.
 - **Worked career examples:** [Will Larson: Staff archetypes](https://staffeng.com/guides/staff-archetypes/) — Compare tech lead, architect, solver, and right-hand work.
 - **Article:** [Will Larson: What Staff engineers actually do](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Map day-to-day responsibilities to role expectations.
@@ -49,8 +48,9 @@ Explain why your evidence matches the role’s scope and identify the mandate, s
 
 ## Related topics
 
-[Résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/) · [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/) · [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/) · [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/)
+- [Résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/)
+- [Recruiter conversations](/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/)
+- [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/)
+- [Company-specific leveling](/start-here/roles-scope-and-strategy/company-specific-leveling/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

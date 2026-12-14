@@ -1,11 +1,11 @@
 ---
 title: "Linked lists"
-description: "Concepts, resources, and practice for linked lists."
+description: "Pointer manipulation tests precision, and linked lists underpin queues, caches, and many interview classics."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 A linked list stores elements in nodes that each hold a value and a pointer to the next node. A doubly linked list also stores a pointer to the previous node. Inserting or removing a node is constant time once you have a reference to it, but reaching a position takes linear time, and there is no indexed access.
 
@@ -35,15 +35,14 @@ Pointer manipulation tests precision, and linked lists underpin queues, caches, 
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Reverse Linked List](https://www.youtube.com/watch?v=G0_I-ZF0S38) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Reverse Linked List](https://www.youtube.com/watch?v=G0_I-ZF0S38) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Linked List Cycle](https://www.youtube.com/watch?v=gBTe7lFR3vc) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Open Data Structures: Singly Linked Lists](https://opendatastructures.org/ods-python/3_1_SLList_Singly_Linked_Li.html) — Trace head and tail pointers, insertion, removal, and the empty-list boundary case.
 - **Read · tutorial:** [Open Data Structures: Doubly Linked Lists](https://opendatastructures.org/ods-python/3_2_DLList_Doubly_Linked_Li.html) — Study bidirectional pointers, a dummy node, and constant-time removal when a node is known.
 - **Worked tutorial · NeetCode:** [Merge Two Sorted Lists](https://neetcode.io/solutions/merge-two-sorted-lists) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [LRU Cache](https://neetcode.io/solutions/lru-cache) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks](https://algs4.cs.princeton.edu/13stacks/) — Study linked lists as the building block for bags, queues, and stacks. <a class="resource-details" href="/start-here/resource-catalog/#algs4-stacks" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks](https://algs4.cs.princeton.edu/13stacks/) — Study linked lists as the building block for bags, queues, and stacks. <a class="resource-details" href="/start-here/resource-catalog/#algs4-stacks" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.3 Bags, Queues, and Stacks">Resource details</a>
 - **Reference implementation · NeetCode:** [Reverse Linked List in Python](https://github.com/neetcode-gh/leetcode/blob/main/python/0206-reverse-linked-list.py) — Trace variable updates on empty/minimal and adversarial inputs; justify each boundary rather than copying the implementation.
 
 ## Practice
@@ -95,9 +94,8 @@ Reverse, merge, and detect cycles in a list on a whiteboard without losing a nod
 
 ## Related topics
 
-[Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/) · [Hashing](/technical-foundations/coding-and-problem-solving/hashing/) · [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
+- [Stacks and queues](/technical-foundations/coding-and-problem-solving/stacks-and-queues/)
+- [Hashing](/technical-foundations/coding-and-problem-solving/hashing/)
+- [Heaps](/technical-foundations/coding-and-problem-solving/heaps/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

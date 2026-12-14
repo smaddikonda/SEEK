@@ -1,11 +1,11 @@
 ---
 title: "Runbooks"
-description: "A field guide to Runbooks."
+description: "A tested procedure reduces cognitive load and inconsistent actions when time and information are limited."
 sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 A runbook is an operational procedure for recognizing a condition, choosing a safe action, validating the result, and escalating when needed. It should state scope, prerequisites, permissions, commands or decision steps, risks, stop conditions, and recovery or rollback options.
 
@@ -29,11 +29,10 @@ A tested procedure reduces cognitive load and inconsistent actions when time and
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
 - **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
 - **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
-- **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
 - **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
 - **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
@@ -52,9 +51,8 @@ Enable an unfamiliar on-call engineer to diagnose and mitigate a defined conditi
 
 ## Related topics
 
-[Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/) · [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
+- [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/)
+- [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

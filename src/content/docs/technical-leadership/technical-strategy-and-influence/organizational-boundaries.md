@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Organizational boundaries divide responsibilities, decision rights, and operational ownership between teams. They influence communication costs and system design while system dependencies also constrain team independence. Evaluate boundaries through actual workflows, cognitive load, and coordination needs; a reorganization alone does not remove technical coupling.
 
@@ -26,9 +26,8 @@ Boundaries that fight the work produce handoffs, duplicated effort, and unclear 
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Illustrated guide:** [Team Topologies: Key Concepts](https://teamtopologies.com/key-concepts) — Focus on cognitive load, team types, and interaction modes.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Team Topologies: Key Concepts](https://teamtopologies.com/key-concepts) — Focus on cognitive load, team types, and interaction modes.
 - **Open-source worksheet:** [Team Topologies: Team API template](https://github.com/TeamTopologies/Team-API-template) — Describe team responsibilities, interfaces, service expectations, and interaction modes.
 - **Short article:** [Martin Fowler: Bounded Context](https://martinfowler.com/bliki/BoundedContext.html) — Identify boundaries where models and terminology need explicit translation.
 - **Article:** [Martin Fowler: Conway’s Law](https://martinfowler.com/bliki/ConwaysLaw.html) — Connect communication structures to system boundaries and coordination costs.
@@ -49,8 +48,8 @@ Defend a boundary using workflow evidence, ownership clarity, expected interacti
 
 ## Related topics
 
-[Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/) · [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/) · [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
+- [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/)
+- [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/)
+- [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

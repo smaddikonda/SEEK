@@ -5,7 +5,7 @@ sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 Observability connects a user-visible outcome to the retrieval, model, tool, and workflow events that produced it. Traces, metrics, and reviewed examples support diagnosis without indiscriminate capture of private content.
 
@@ -26,9 +26,8 @@ A successful HTTP response can still contain a failed task or unsupported answer
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked guide:** [Langfuse: Tracing](https://langfuse.com/docs/observability/overview) — Read traces, observations, and session correlation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Langfuse: Tracing](https://langfuse.com/docs/observability/overview) — Read traces, observations, and session correlation.
 - **Worked guide:** [Arize Phoenix: Tracing](https://arize.com/docs/phoenix/tracing/llm-traces) — Inspect model, retriever, and tool spans.
 - **Illustrated guide:** [OpenTelemetry: Traces](https://opentelemetry.io/docs/concepts/signals/traces/) — Read spans, context propagation, and trace structure.
 - **Guide:** [OpenTelemetry: Sampling](https://opentelemetry.io/docs/concepts/sampling/) — Compare head and tail sampling.
@@ -49,8 +48,10 @@ Use a redacted trace to locate a failure and connect it to configuration, latenc
 
 ## Related topics
 
-[Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/) · [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/)
+- [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
+- [Langfuse](/specialization-paths/ai-application-and-agent-engineering/langfuse/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

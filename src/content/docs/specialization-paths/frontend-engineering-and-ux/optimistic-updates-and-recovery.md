@@ -5,7 +5,7 @@ sidebar:
   order: 23
 ---
 
-## Definition
+## What it is
 
 Optimistic updates predict a successful server mutation to provide immediate feedback. They require an explicit rollback or reconciliation policy for rejection, concurrent changes, duplicate actions, and partial success.
 
@@ -26,9 +26,8 @@ Immediate feedback must not silently turn an unconfirmed operation into an appar
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Worked example:** [TanStack Query: Optimistic updates](https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates) — Snapshot, update, rollback, and reconcile.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked example:** [TanStack Query: Optimistic updates](https://tanstack.com/query/latest/docs/framework/react/guides/optimistic-updates) — Snapshot, update, rollback, and reconcile.
 - **Worked example:** [TanStack Query: Invalidation](https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation) — Invalidate scoped data after a mutation.
 - **Worked example:** [TanStack Query: Query keys](https://tanstack.com/query/latest/docs/framework/react/guides/query-keys) — Represent all data dependencies in the cache key.
 - **Worked tutorial:** [React: Reducers and context](https://react.dev/learn/scaling-up-with-reducer-and-context) — Keep transitions explicit and scopes understandable.
@@ -49,8 +48,8 @@ Demonstrate responsive updates and truthful recovery under rejection, concurrenc
 
 ## Related topics
 
-[Real-time updates and collaborative interfaces](/specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration/) · [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/) · [Offline behavior and synchronization](/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/)
+- [Real-time updates and collaborative interfaces](/specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration/)
+- [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
+- [Offline behavior and synchronization](/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

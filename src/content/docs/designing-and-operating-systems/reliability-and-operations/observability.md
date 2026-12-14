@@ -1,11 +1,11 @@
 ---
 title: "Observability"
-description: "A field guide to Observability."
+description: "Useful observability shortens diagnosis by making questions answerable before the precise failure is known."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Observability is the ability to infer useful internal behavior from a system's outputs and instrumentation. In software operations it helps engineers explain an unfamiliar failure, connect a user symptom to dependencies, and test competing hypotheses. Monitoring known conditions is one use of telemetry, not the whole capability.
 
@@ -29,9 +29,8 @@ Useful observability shortens diagnosis by making questions answerable before th
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Connect diagnostic questions with the right signals.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [OpenTelemetry: Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — Connect diagnostic questions with the right signals.
 - **Guide:** [OpenTelemetry: Signals](https://opentelemetry.io/docs/concepts/signals/) — Choose trace, metric, log, or baggage purpose.
 - **Guide:** [OpenTelemetry: Context propagation](https://opentelemetry.io/docs/concepts/context-propagation/) — Track one operation across process and queue boundaries.
 - **Guide:** [OpenTelemetry: Sampling](https://opentelemetry.io/docs/concepts/sampling/) — Read head/tail sampling and evidence limitations.
@@ -52,9 +51,9 @@ Investigate an unfamiliar failure using correlated evidence while explaining sam
 
 ## Related topics
 
-[Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/) · [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/) · [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
+- [Metrics, logs, and traces](/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/)
+- [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/)
+- [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

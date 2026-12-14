@@ -1,11 +1,11 @@
 ---
 title: "Partitioning"
-description: "A field guide to Partitioning."
+description: "Partition boundaries define both scaling ceilings and the cross-boundary work a design must handle."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Partitioning divides data or work according to an ownership rule so subsets can scale or fail independently. Range, hash, directory, tenant, and geographic schemes trade locality against balance and operational complexity. Table partitioning, application sharding, and stream partitions have different scopes.
 
@@ -29,9 +29,8 @@ Partition boundaries define both scaling ceilings and the cross-boundary work a 
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Study shard keys, routing, skew, movement, and query boundaries; partitioning scope depends on the store. <a class="resource-details" href="/start-here/resource-catalog/#hro-sharding-pattern" aria-label="Resource details for Microsoft: Sharding pattern">Resource details</a>
 - **Video:** [ByteByteGo: Consistent Hashing](https://www.youtube.com/watch?v=UF9Iqmg94tk) — Use the ring and virtual-node examples to reason about placement and skew.
 - **Video:** [ByteByteGo: Scalability Simply Explained in 10 Minutes](https://www.youtube.com/watch?v=EWS_CIxttVw) — Connect bottlenecks, workload growth, caching, and partitioning.
 
@@ -42,7 +41,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Optional paper:** [DynamoDB paper](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf) — Read sections 4.1–4.3 for consistent hashing, placement, and replication.
 - **Engineering article:** [AWS Builders’ Library: Workload isolation using shuffle-sharding](https://aws.amazon.com/builders-library/workload-isolation-using-shuffle-sharding/) — Use the diagrams to reason about tenant blast radius.
 
-- **Primary:** [Microsoft: Sharding pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/sharding) — Study shard keys, routing, skew, movement, and query boundaries; partitioning scope depends on the store. <a class="resource-details" href="/start-here/resource-catalog/#hro-sharding-pattern" aria-label="Resource details for Microsoft: Sharding pattern">Resource details</a>
 
 ## Practice
 
@@ -56,9 +54,9 @@ Defend a key and ownership scheme through skew, growth, failure, and rebalancing
 
 ## Related topics
 
-[Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/) · [Multi-tenancy](/designing-and-operating-systems/high-level-system-design/multi-tenancy/) · [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/) · [Sharding](/technical-foundations/databases-and-storage/sharding/)
+- [Hot spots](/designing-and-operating-systems/high-level-system-design/hot-spots/)
+- [Multi-tenancy](/designing-and-operating-systems/high-level-system-design/multi-tenancy/)
+- [Geographic distribution](/designing-and-operating-systems/high-level-system-design/geographic-distribution/)
+- [Sharding](/technical-foundations/databases-and-storage/sharding/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

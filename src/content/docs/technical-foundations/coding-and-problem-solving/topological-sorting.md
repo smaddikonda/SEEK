@@ -1,11 +1,11 @@
 ---
 title: "Topological sorting"
-description: "Concepts, resources, and practice for topological sorting."
+description: "Build systems, course prerequisites, and task scheduling all reduce to dependency ordering."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 A topological order lists the nodes of a directed acyclic graph so that every edge points from an earlier node to a later one. It models dependencies: you need each prerequisite before the task that depends on it. A directed graph has such an order exactly when it has no cycle, so finding an order also detects impossible dependencies.
 
@@ -35,11 +35,10 @@ Build systems, course prerequisites, and task scheduling all reduce to dependenc
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [cp-algorithms: Topological Sorting](https://cp-algorithms.com/graph/topological-sort.html) — Read reverse finishing order, DAG assumptions, and cycle handling.
 - **Video · NeetCode:** [Course Schedule](https://www.youtube.com/watch?v=EgI5nU9etnU) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Course Schedule II](https://www.youtube.com/watch?v=Akt3glAwyfY) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [cp-algorithms: Topological Sorting](https://cp-algorithms.com/graph/topological-sort.html) — Read reverse finishing order, DAG assumptions, and cycle handling.
 - **Read · tutorial:** [USACO Guide: Topological Sort](https://usaco.guide/gold/toposort/) — Compare indegree-based Kahn traversal with DFS ordering.
 - **Worked tutorial · NeetCode:** [Alien Dictionary](https://neetcode.io/solutions/alien-dictionary) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Course Schedule IV](https://neetcode.io/solutions/course-schedule-iv) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
@@ -78,9 +77,8 @@ Detect a cycle and produce an order with both Kahn’s algorithm and DFS, and ad
 
 ## Related topics
 
-[Graphs](/technical-foundations/coding-and-problem-solving/graphs/) · [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Graphs](/technical-foundations/coding-and-problem-solving/graphs/)
+- [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

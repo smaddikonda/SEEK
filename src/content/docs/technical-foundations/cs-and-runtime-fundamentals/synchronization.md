@@ -1,11 +1,11 @@
 ---
 title: "Synchronization"
-description: "A field guide to synchronization."
+description: "Preventing data races and preserving multi-step invariants without unnecessary contention."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Synchronization coordinates access and ordering among concurrent execution flows. It protects invariants when multiple operations must behave as one unit and provides mechanisms for waiting until a condition becomes true.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Computerphile: Race Conditions on a Human Scale](https://www.youtube.com/watch?v=W0jPTqIo5oE) — Use the human-scale examples to distinguish shared-state races from progress failures such as deadlock.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Computerphile: Race Conditions on a Human Scale](https://www.youtube.com/watch?v=W0jPTqIo5oE) — Use the human-scale examples to distinguish shared-state races from progress failures such as deadlock.
 - **Watch · YouTube:** [Computerphile: Atomic Operations](https://www.youtube.com/watch?v=BHOw09O3ZsI) — Trace atomic increments and ticket locks; consider fairness and contention costs.
 - **Read · guide:** [Oracle Java tutorial: Synchronized Methods](https://docs.oracle.com/javase/tutorial/essential/concurrency/syncmeth.html) — Follow mutual exclusion and visibility guarantees with a minimal Java class.
 - **Read · guide:** [Oracle Java tutorial: Guarded Blocks](https://docs.oracle.com/javase/tutorial/essential/concurrency/guardmeth.html) — Read the while-loop predicate and wait/notify example; reason about spurious wake-ups and missed conditions.
@@ -57,9 +56,8 @@ State the queue invariant, identify its synchronization boundary, and explain wh
 
 ## Related topics
 
-[Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) · [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/) · [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/)
+- [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/)
+- [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/)
+- [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

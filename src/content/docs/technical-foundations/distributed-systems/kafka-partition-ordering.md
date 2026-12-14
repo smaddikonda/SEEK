@@ -1,11 +1,11 @@
 ---
 title: "Per-partition versus global ordering"
-description: "A field guide to Per-partition versus global ordering."
+description: "Partition ordering is valuable only when every relevant producer and processing path preserves the required entity sequence."
 sidebar:
   order: 28
 ---
 
-## Definition
+## What it is
 
 Kafka assigns an append order within each partition. It does not provide a single topic-wide order across multiple partitions. The order observed by one consumer can still be changed by parallel processing, retry topics, or application code that merges several partitions.
 
@@ -29,12 +29,10 @@ Partition ordering is valuable only when every relevant producer and processing 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
 - **Illustrated design guide:** [Confluent: Kafka producer design](https://docs.confluent.io/kafka/design/producer-design.html) — Study batching, buffering, compression, partitioning, and request flow.
 - **Scoped reference:** [Apache Kafka: Producer configs](https://kafka.apache.org/44/configuration/producer-configs/) — Read acks, enable.idempotence, retries, max.in.flight, linger.ms, and delivery.timeout.ms; match your client version.
 - **Illustrated design guide:** [Confluent: Kafka consumer design](https://docs.confluent.io/kafka/design/consumer-design.html) — Trace group assignment, pull/fetch behavior, offsets, and failure recovery.
@@ -57,9 +55,8 @@ Defend per-entity ordering through partition changes, producer retries, concurre
 
 ## Related topics
 
-[Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/) · [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/) · [Dead-letter handling, poison records, and safe replay](/technical-foundations/distributed-systems/dead-letter-handling/)
+- [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/)
+- [Consumer groups, assignment, and rebalancing](/technical-foundations/distributed-systems/kafka-consumer-groups/)
+- [Dead-letter handling, poison records, and safe replay](/technical-foundations/distributed-systems/dead-letter-handling/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

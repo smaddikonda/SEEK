@@ -1,11 +1,11 @@
 ---
 title: "Tail amplification"
-description: "A field guide to Tail amplification."
+description: "A component's good-looking p99 does not establish the tail behavior of a composed user journey."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Tail amplification occurs when an end-to-end operation becomes slow because it depends on one or more slow suboperations. In parallel fan-out, completion may wait for the slowest required branch; in a chain, waits accumulate. Even infrequent stragglers can affect many user requests at large fan-out.
 
@@ -29,11 +29,9 @@ A component's good-looking p99 does not establish the tail behavior of a compose
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [Jeff Dean: Taming Latency Variability](https://www.youtube.com/watch?v=S9twUcX1Zp0) — Watch the latency-variability and redundant-request sections; skip the separate deep-learning segment.
 - **University video:** [Lindsey Kuper: CSE138 L14 — tail latency](https://www.youtube.com/watch?v=9KX2wvAgVSo) — Watch the tail-latency section near the end, after the Dynamo and quorum material.
-- **Video:** [Jeff Dean: Taming Latency Variability](https://www.youtube.com/watch?v=S9twUcX1Zp0) — Watch the latency-variability and redundant-request sections; skip the separate deep-learning segment.
 
 - **Focused guide:** [gRPC: Request Hedging](https://grpc.io/docs/guides/request-hedging/) — Trace hedging delays, budgets, cancellation, and extra load.
 - **Focused guide:** [gRPC: Deadlines](https://grpc.io/docs/guides/deadlines/) — Propagate end-to-end deadlines and cancel work that is no longer useful.
@@ -56,9 +54,9 @@ Identify the critical tail path and defend an intervention that preserves semant
 
 ## Related topics
 
-[Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/) · [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/) · [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/) · [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/)
+- [Percentiles](/designing-and-operating-systems/performance-and-efficiency/percentiles/)
+- [Concurrency limits](/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/)
+- [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/)
+- [Fan-out](/designing-and-operating-systems/high-level-system-design/fan-out/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

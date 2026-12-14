@@ -1,11 +1,11 @@
 ---
 title: "Distributed coordination"
-description: "A field guide to Distributed coordination."
+description: "Coordination is powerful when its authority and failure behavior align with the resource being protected."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Distributed coordination manages shared decisions such as ownership, configuration, membership, and work assignment across processes. Systems such as etcd provide primitives including compare-and-swap transactions, leases, and watches backed by a replicated state machine.
 
@@ -29,12 +29,10 @@ Coordination is powerful when its authority and failure behavior align with the 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
 - **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
 - **YouTube research talk:** [USENIX: In Search of an Understandable Consensus Algorithm](https://www.youtube.com/watch?v=no5Im1daS-o) — Watch elections and replicated logs; the talk is historical, while protocol safety remains relevant.
-- **Author engineering article:** [Martin Kleppmann: How to do distributed locking](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html) — Follow paused-client and fencing-token examples; distinguish efficiency locks from correctness locks.
 - **Engineering article:** [AWS Builders' Library: Leader election in distributed systems](https://aws.amazon.com/builders-library/leader-election-in-distributed-systems/) — Study lease assumptions, stale leaders, testing, and the cost of adding a leader.
 - **Hands-on guide:** [etcd: Interacting with etcd](https://etcd.io/docs/v3.6/dev-guide/interacting_v3/) — Run local transactions, revisions, watches, leases, and compaction examples.
 - **Scoped guide:** [etcd: API guarantees](https://etcd.io/docs/v3.6/learning/api_guarantees/) — Read ordering, consistency, durability, and watch guarantees separately.
@@ -53,9 +51,8 @@ Define the exact state a coordination service protects and show recovery from ow
 
 ## Related topics
 
-[Leader election](/technical-foundations/distributed-systems/leader-election/) · [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/)
+- [Leader election](/technical-foundations/distributed-systems/leader-election/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Split-brain behavior](/technical-foundations/distributed-systems/split-brain-behavior/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Handling uncertainty means making the limits of an explanation or recommendation visible without abandoning useful action. Distinguish facts, assumptions, estimates, and unknowns; describe the evidence and consequences behind them. Use ranges or scenarios when justified, and say what would improve knowledge or change the recommendation.
 
@@ -26,9 +26,8 @@ False precision can create commitments and trust that the evidence cannot suppor
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Research summary:** [Cambridge Winton Centre: Communicating uncertainty](https://wintoncentre.maths.cam.ac.uk/projects/communicating-uncertainty/) — Distinguish uncertain numbers from uncertainty about evidence quality.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Research summary:** [Cambridge Winton Centre: Communicating uncertainty](https://wintoncentre.maths.cam.ac.uk/projects/communicating-uncertainty/) — Distinguish uncertain numbers from uncertainty about evidence quality.
 - **Short university leaflet (PDF):** [Winton Centre: We’re not always certain of our numbers](https://wintoncentre.maths.cam.ac.uk/documents/52/Winton_Centre_A5_leaflet_-_Direct_uncertainty.pdf) — Compare ways of expressing and visualizing uncertainty around estimates.
 - **Selected government guide:** [Government Analysis Function: Communicating quality, uncertainty and change](https://analysisfunction.civilservice.gov.uk/policy-store/communicating-quality-uncertainty-and-change/) — Read plain language and statistical commentary; focus on evidence limitations.
 - **Short lesson and exercises:** [Google Technical Writing: Clear sentences](https://developers.google.com/tech-writing/one/clear-sentences) — Use precise verbs and evidence instead of vague claims.
@@ -49,8 +48,8 @@ Give a useful recommendation while clearly separating established facts from unc
 
 ## Related topics
 
-[Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/) · [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/) · [Communicating risks, progress, and recommendations](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
+- [Communicating risks, progress, and recommendations](/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Modern Java features can make data and branching intent explicit. Records, switch expressions, pattern matching, and virtual threads belong to specific releases; use only features supported by the actual compiler and runtime.
 
@@ -26,9 +26,8 @@ Preview syntax or an assumed language level can make a solution impossible to ru
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Records](https://dev.java/learn/language/oop/records/) — Read generated methods and shallow immutability.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Records](https://dev.java/learn/language/oop/records/) — Read generated methods and shallow immutability.
 - **Worked guide:** [Dev.java: Pattern matching](https://dev.java/learn/language/fp/pattern-matching/) — Select type patterns and exhaustive branching.
 - **Worked guide:** [Dev.java: Lambdas](https://dev.java/learn/language/fp/lambdas/) — Read functional interfaces and captured values.
 - **Worked guide:** [Dev.java: Virtual threads](https://dev.java/learn/api/virtual-threads/) — Select blocking I/O, scheduling, and resource limits.
@@ -49,8 +48,8 @@ Demonstrate supported language features while explaining their invariants and th
 
 ## Related topics
 
-[Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/) · [Java equality, hashing, and mutation](/specialization-paths/java-refresher/equality-hashing-and-mutation/) · [Executors, futures, and virtual threads](/specialization-paths/java-refresher/executors-and-virtual-threads/)
+- [Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/)
+- [Java equality, hashing, and mutation](/specialization-paths/java-refresher/equality-hashing-and-mutation/)
+- [Executors, futures, and virtual threads](/specialization-paths/java-refresher/executors-and-virtual-threads/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

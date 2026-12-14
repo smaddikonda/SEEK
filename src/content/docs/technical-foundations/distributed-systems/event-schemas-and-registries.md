@@ -1,11 +1,11 @@
 ---
 title: "Event schemas and schema registries"
-description: "A field guide to Event schemas and schema registries."
+description: "An event contract outlives one deployment and must remain meaningful to both live and replaying consumers."
 sidebar:
   order: 32
 ---
 
-## Definition
+## What it is
 
 An event schema defines a wire contract that independently deployed producers and consumers must interpret. A schema registry stores versions and can enforce configured compatibility rules. Compatibility checks usually concern representation, not whether a change preserves business meaning.
 
@@ -29,12 +29,10 @@ An event contract outlives one deployment and must remain meaningful to both liv
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Example-led guide:** [Confluent: Schema Evolution and Compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Compare backward/forward/full and transitive compatibility with field changes.
 - **YouTube lesson:** [Confluent: Schema Registry, Kafka 101](https://www.youtube.com/watch?v=RgEoYw6u0sg) — Understand schema IDs, producer/consumer contracts, and independent deployment.
 - **YouTube lesson:** [Confluent: Producers, Kafka 101](https://www.youtube.com/watch?v=abzdPZlIf88) — Follow a producer example, serialization, keys, batching, and acknowledgement configuration.
-- **Example-led guide:** [Confluent: Schema Evolution and Compatibility](https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html) — Compare backward/forward/full and transitive compatibility with field changes.
 - **Scoped introduction:** [Confluent: Schema Registry overview](https://docs.confluent.io/platform/current/schema-registry/index.html) — Read schema IDs, serialization/deserialization, subjects, and registry responsibilities.
 - **Video course introduction:** [Confluent: Schema Registry 101](https://developer.confluent.io/courses/governing-data-streams/schema-registry/) — Understand the contract boundary before choosing format and compatibility policy.
 - **Hands-on tutorial:** [Apache Avro: Getting Started with Java](https://avro.apache.org/docs/current/getting-started-java/) — Write/read records with a schema and compare generated versus generic data; basic Java helps.
@@ -54,9 +52,9 @@ Demonstrate compatible rollout and historical replay while separately validating
 
 ## Related topics
 
-[Event sourcing](/technical-foundations/distributed-systems/event-sourcing/) · [Retention, replay, compaction, and tombstones](/technical-foundations/distributed-systems/kafka-retention-and-compaction/) · [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
+- [Retention, replay, compaction, and tombstones](/technical-foundations/distributed-systems/kafka-retention-and-compaction/)
+- [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Synchronous and asynchronous I/O"
-description: "A field guide to synchronous and asynchronous i/o."
+description: "Choosing an I/O model and preventing unbounded concurrency from exhausting resources."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Synchronous and asynchronous describe how an operation’s completion relates to the caller’s control flow. Blocking and non-blocking describe whether an attempted operation waits. The terms are related but are not interchangeable across APIs.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Philip Roberts: What the heck is the event loop anyway?](https://www.youtube.com/watch?v=8aGhZQkoFbQ) — Visualize the call stack, callback queue, and asynchronous completion.
 - **Watch · YouTube:** [Jake Archibald: In The Loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0) — Browser-focused: compare tasks, microtasks, and rendering. Transfer the queue model, not browser phases, to Node.js.
 - **Read · guide:** [libuv: Design Overview](https://docs.libuv.org/en/v1.x/design.html) — Read event-loop and I/O polling diagrams to distinguish readiness-driven sockets from worker-pool file operations.
 - **Read · guide:** [Node.js: Backpressuring in Streams](https://nodejs.org/en/learn/modules/backpressuring-in-streams) — Trace write returning false and the drain event; follow one producer/consumer example.
@@ -56,9 +55,8 @@ Trace what executes on the caller, a worker, and the operating system. Explain h
 
 ## Related topics
 
-[Event loops](/technical-foundations/cs-and-runtime-fundamentals/event-loops/) · [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) · [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/)
+- [Event loops](/technical-foundations/cs-and-runtime-fundamentals/event-loops/)
+- [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
+- [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

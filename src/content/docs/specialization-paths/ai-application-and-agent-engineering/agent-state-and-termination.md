@@ -5,7 +5,7 @@ sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Agent state records task progress, observations, and pending actions across a model-driven loop. Termination rules distinguish successful completion from blocked, failed, cancelled, or exhausted execution.
 
@@ -26,12 +26,11 @@ An agent that cannot stop predictably can waste resources or repeat harmful acti
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [LangGraph: Persistence and durable execution](https://docs.langchain.com/oss/python/langgraph/persistence) — Read replay, persistence, and side-effect boundaries.
 - **Illustrated article:** [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) — Compare workflows, routing, and autonomous loops.
 - **Tutorial:** [LangGraph: Workflows and agents](https://docs.langchain.com/oss/python/langgraph/workflows-agents) — Select routing, parallelization, and evaluator workflows.
 - **Selected guide:** [LangGraph: Memory](https://docs.langchain.com/oss/python/concepts/memory) — Compare thread state and long-term memory.
-- **Worked guide:** [LangGraph: Persistence and durable execution](https://docs.langchain.com/oss/python/langgraph/persistence) — Read replay, persistence, and side-effect boundaries.
 - **Article:** [Anthropic: Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) — Read incremental progress and completion evidence.
 - **Article:** [Anthropic: Effective context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — Read context selection, compaction, and memory.
 - **YouTube video:** [Barry Zhang: How we build effective agents](https://www.youtube.com/watch?v=D7_ipDqhtwk) — Focus on simple workflows, routing, and bounded loops.
@@ -49,8 +48,10 @@ Demonstrate success, cancellation, timeout, and non-progress termination with du
 
 ## Related topics
 
-[Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/) · [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/) · [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/)
+- [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
+- [Context engineering and memory](/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/)
+- [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

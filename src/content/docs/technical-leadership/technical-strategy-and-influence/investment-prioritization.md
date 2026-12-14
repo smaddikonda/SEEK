@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Investment prioritization chooses where limited engineering capacity should go and what the organization will forgo. It weighs expected outcomes, risk, urgency, uncertainty, lifecycle costs, and dependencies across a portfolio. Decisions should state assumptions and preserve capacity for operation, learning, and necessary maintenance.
 
@@ -26,9 +26,8 @@ A collection of attractive projects can exceed capacity or neglect the foundatio
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Article:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Select work where your contribution changes the outcome.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Work on what matters](https://staffeng.com/guides/work-on-what-matters/) — Select work where your contribution changes the outcome.
 - **Workshop:** [Atlassian: Trade-offs](https://www.atlassian.com/team-playbook/plays/trade-offs) — Negotiate which constraints can move and which must hold.
 - **Short article:** [Martin Fowler: Design Stamina Hypothesis](https://martinfowler.com/bliki/DesignStaminaHypothesis.html) — Relate internal quality investment to the future cost of changes.
 - **Article:** [Will Larson: Magnitudes of exploration](https://lethain.com/magnitudes-of-exploration/) — Compare standardization with bounded experiments in new technology.
@@ -49,8 +48,8 @@ Defend an allocation, its exclusions, lifecycle costs, and evidence that would c
 
 ## Related topics
 
-[Technical debt](/technical-leadership/technical-strategy-and-influence/technical-debt/) · [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/) · [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
+- [Technical debt](/technical-leadership/technical-strategy-and-influence/technical-debt/)
+- [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/)
+- [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

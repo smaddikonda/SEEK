@@ -1,11 +1,11 @@
 ---
 title: "Virtual memory"
-description: "A field guide to virtual memory."
+description: "Interpreting memory metrics, allocation failures, and latency caused by paging."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Virtual memory gives a process an address space whose addresses are translated to physical memory. This abstraction supports isolation and flexible placement of code and data. An address space can contain mappings for executable code, libraries, stacks, heap allocations, and files.
 
@@ -33,10 +33,9 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Computerphile: Memory Mapping](https://www.youtube.com/watch?v=di5WodGWTiY) — Follow multilevel page tables, sharing, TLBs, and page-size tradeoffs.
 - **Watch · YouTube:** [Computerphile: What’s Virtual Memory?](https://www.youtube.com/watch?v=5lFnKYCZT5o) — Build intuition for process address spaces and translation before reading page-table details.
-- **Watch · YouTube:** [Computerphile: Memory Mapping](https://www.youtube.com/watch?v=di5WodGWTiY) — Follow multilevel page tables, sharing, TLBs, and page-size tradeoffs.
 - **Read · book chapter:** [OSTEP: Translation Lookaside Buffers](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf) — Trace translation hits/misses and locality; focus on the worked array example.
 - **Read · book chapter:** [OSTEP: Beyond Physical Memory — Mechanisms](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf) — Connect page faults, swap space, and the cost of bringing a page into memory.
 - **Reference · Linux:** [Linux man-pages: mmap(2)](https://man7.org/linux/man-pages/man2/mmap.2.html) — Read anonymous versus file mappings and MAP_PRIVATE copy-on-write; leave the complete flag list as reference.
@@ -57,9 +56,8 @@ Explain how virtual size can grow without equal resident growth, why a page faul
 
 ## Related topics
 
-[Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/) · [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/) · [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
+- [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
+- [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
+- [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

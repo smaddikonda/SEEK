@@ -1,11 +1,11 @@
 ---
 title: "CDC integration and incremental processing"
-description: "A field guide to CDC integration and incremental processing."
+description: "Incremental work reduces cost and latency but can accumulate silent drift without explicit change semantics."
 sidebar:
   order: 36
 ---
 
-## Definition
+## What it is
 
 Incremental processing updates results from changes instead of recomputing all source data. Input can come from CDC logs, sequence positions, timestamps, or explicit change records. Each method must represent inserts, updates, deletes, and recovery boundaries correctly.
 
@@ -30,8 +30,7 @@ Incremental work reduces cost and latency but can accumulate silent drift withou
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Confluent: Debezium in action](https://www.youtube.com/watch?v=lkrOllX73ok) — Video · Watch inserts, updates, deletes, and replayable change events in the PostgreSQL demonstration.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
+- **Start with this:** [dbt: Incremental models](https://docs.getdbt.com/docs/build/incremental-models) — Tutorial · Focus on unique keys, filtering, and full-refresh recovery.
 - **Explore:** [Debezium: Tutorial](https://debezium.io/documentation/reference/stable/kc-tutorial.html) — Hands-on tutorial · Capture inserts, updates, and deletes; inspect offsets and event envelopes.
 - **Explore:** [Tyler Akidau: The world beyond batch: Streaming 102](https://www.oreilly.com/radar/the-world-beyond-batch-streaming-102/) — Original illustrated article · Trace windows, watermarks, triggers, and accumulation.
 - **Explore:** [Apache Flink: Stateful stream processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/stateful-stream-processing/) — Concept tutorial · Follow checkpoints, state, and recovery boundaries.
@@ -64,9 +63,8 @@ Demonstrate a correct restart and reconciliation path for an incremental dataset
 
 ## Related topics
 
-[Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/) · [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) · [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/)
+- [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/)
+- [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Ambiguity exists when important parts of a situation are not yet defined. Managing it means separating facts from assumptions, identifying consequential unknowns, and choosing bounded steps that reveal information. Progress includes deciding what to investigate, who decides, and when to revisit the plan.
 
@@ -26,9 +26,8 @@ Premature certainty creates commitments that new evidence can quickly invalidate
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Open book excerpt:** [Ryan Singer: Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) — Read appetite and narrowing the problem; adapt the process.
 - **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
 - **Government guide:** [GOV.UK: Plan user research for your service](https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service) — Read research questions, inclusion, and sharing findings.
@@ -49,8 +48,8 @@ Produce a bounded next step with an owner, expected learning, and a decision tri
 
 ## Related topics
 
-[Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/) · [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
+- [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

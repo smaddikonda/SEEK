@@ -45,7 +45,8 @@ Check every ownership and outcome claim against your notes; deliver the short ve
 
 ### Related topics
 
-[Project deep-dive rehearsals](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/) · [Project deep-dive worksheet](/practice-and-job-search/templates/#project-deep-dive)
+- [Project deep-dive rehearsals](/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/)
+- [Project deep-dive worksheet](/practice-and-job-search/templates/#project-deep-dive)
 
 ## Draft an architecture decision record
 

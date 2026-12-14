@@ -5,7 +5,7 @@ sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 Human oversight gives people meaningful visibility and control over AI behavior. Review design specifies what is approved, by whom, with what evidence, and how rejection or delayed review affects execution.
 
@@ -26,9 +26,8 @@ A nominal approval step is ineffective if reviewers cannot understand or stop th
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Tutorial:** [LangGraph: Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) — Implement pause, review, and resume.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Tutorial:** [LangGraph: Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) — Implement pause, review, and resume.
 - **Selected guide:** [OWASP: AI agent security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) — Read least privilege, isolation, and human approval.
 - **Open guide chapter:** [Google PAIR: Explainability and trust](https://pair.withgoogle.com/chapter/explainability-trust/) — Read calibrated trust and actionable explanations.
 - **Open guide chapter:** [Google PAIR: Feedback and control](https://pair.withgoogle.com/chapter/feedback-controls/) — Read correction, control, and feedback mechanisms.
@@ -49,8 +48,10 @@ Demonstrate review, rejection, expiry, and recovery with an audit trail and meas
 
 ## Related topics
 
-[Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) · [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Workflow orchestration](/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/)
+- [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

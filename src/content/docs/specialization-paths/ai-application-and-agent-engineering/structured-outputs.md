@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Structured outputs constrain generated responses to an explicit schema. Schema adherence controls shape; application validation must still check factual accuracy, allowed values, relationships, and authorization.
 
@@ -26,9 +26,8 @@ Machine-readable output needs a reliable failure path before it reaches business
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Notebook tutorial:** [OpenAI: Structured outputs introduction](https://developers.openai.com/cookbook/examples/structured_outputs_intro) — Run the schema-parsing examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Notebook tutorial:** [OpenAI: Structured outputs introduction](https://developers.openai.com/cookbook/examples/structured_outputs_intro) — Run the schema-parsing examples.
 - **Selected documentation:** [OpenAI: Structured outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — Read schema constraints, refusals, and incomplete output.
 - **Worked reference:** [JSON Schema: Object reference](https://json-schema.org/understanding-json-schema/reference/object) — Read required fields and additional properties.
 - **Worked documentation:** [Pydantic: Validators](https://pydantic.dev/docs/validation/latest/concepts/validators/) — Add domain checks beyond output shape.
@@ -49,8 +48,10 @@ Demonstrate schema parsing and domain validation with explicit handling for refu
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/) · [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) · [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
+- [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+- [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/)
+- [Guardrails and output safety](/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

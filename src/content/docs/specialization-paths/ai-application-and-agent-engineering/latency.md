@@ -5,7 +5,7 @@ sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 AI latency includes queues, retrieval, model prefill, decoding, tools, and orchestration. Time to first token and time to a correct completed result describe different aspects of user experience.
 
@@ -26,9 +26,8 @@ Streaming can hide waiting without reducing the time needed for a useful outcome
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Worked guide:** [OpenAI: Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization) — Select token generation, parallelism, and fewer requests.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [OpenAI: Latency optimization](https://developers.openai.com/api/docs/guides/latency-optimization) — Select token generation, parallelism, and fewer requests.
 - **Selected article:** [Anyscale: LLM inference performance metrics](https://www.anyscale.com/blog/reproducible-performance-metrics-for-llm-inference) — Read metric definitions; ignore historical price comparisons.
 - **Worked documentation:** [Anthropic: Streaming messages](https://platform.claude.com/docs/en/build-with-claude/streaming) — Inspect streaming events and error handling.
 - **Illustrated guide:** [Hugging Face: Caching](https://huggingface.co/docs/transformers/cache_explanation) — Read prefill, decode, and cache growth.
@@ -49,8 +48,10 @@ Identify the dominant latency stage and show a measured improvement without exce
 
 ## Related topics
 
-[Inference](/specialization-paths/ai-application-and-agent-engineering/inference/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/) · [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/)
+- [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/)
+- [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/)
+- [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+- [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/)
+- [Vector indexing and search](/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

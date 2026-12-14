@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Chunking divides source material into retrievable units while preserving meaning and provenance. Boundaries, overlap, and metadata influence both search quality and the evidence that fits in a prompt.
 
@@ -26,9 +26,8 @@ Splitting a requirement from its exception can make retrieved evidence misleadin
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Article:** [Pinecone: Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) — Compare chunk size, overlap, and document structure.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Article:** [Pinecone: Chunking strategies](https://www.pinecone.io/learn/chunking-strategies/) — Compare chunk size, overlap, and document structure.
 - **Tutorial:** [Aurelio: Semantic chunking](https://www.aurelio.ai/learn/semantic-chunkers-intro) — Compare semantic boundaries against simpler splitting.
 - **Worked article:** [Anthropic: Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) — Read contextual chunks, BM25, and reranking; treat benchmarks as workload-specific.
 - **Worked lesson:** [Hugging Face: Tokenizers](https://huggingface.co/learn/llm-course/en/chapter2/4) — Compare word, character, and subword tokenization.
@@ -49,8 +48,10 @@ Choose a chunking policy from labeled-query results and explain its behavior on 
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/)
+- [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

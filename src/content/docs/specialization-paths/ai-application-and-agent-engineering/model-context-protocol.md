@@ -5,7 +5,7 @@ sidebar:
   order: 33
 ---
 
-## Definition
+## What it is
 
 MCP standardizes communication between an AI application and servers exposing tools, resources, and prompt templates. The host manages clients and model integration; servers implement capability contracts. Protocol compatibility does not imply authorization or trust.
 
@@ -27,9 +27,8 @@ Standard tool integration needs explicit discovery, transport, identity, and err
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [MCP: Architecture overview](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) — Follow host, client, server, and protocol boundaries.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [MCP: Architecture overview](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) — Follow host, client, server, and protocol boundaries.
 - **Worked guide:** [MCP: Server concepts](https://modelcontextprotocol.io/docs/2026-07-28/learn/server-concepts) — Compare tools, resources, and prompt templates.
 - **Worked guide:** [MCP: Build a server](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-server) — Implement one tool and inspect its schema.
 - **Worked guide:** [MCP: Build a client](https://modelcontextprotocol.io/docs/2026-07-28/develop/build-client) — Trace discovery, invocation, and error handling.
@@ -50,8 +49,8 @@ Demonstrate discovery and execution across a client/server boundary with a pinne
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/)
+- [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

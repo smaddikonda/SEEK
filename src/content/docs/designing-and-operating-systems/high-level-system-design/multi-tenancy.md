@@ -1,11 +1,11 @@
 ---
 title: "Multi-tenancy"
-description: "A field guide to Multi-tenancy."
+description: "Tenant boundaries must protect both data access and service quality across every execution path."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Multi-tenancy serves multiple customer or organizational identities through shared infrastructure. Isolation can range from shared rows to dedicated databases, workers, accounts, or deployments. The appropriate boundary follows privacy, workload, recovery, cost, and customization requirements.
 
@@ -29,9 +29,8 @@ Tenant boundaries must protect both data access and service quality across every
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Microsoft: Architectural approaches for multitenant solutions](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/overview) — Study isolation, resource sharing, identity, data, and operations; adapt vendor examples to your platform. <a class="resource-details" href="/start-here/resource-catalog/#hro-multitenant" aria-label="Resource details for Microsoft: Architectural approaches for multitenant solutions">Resource details</a>
 - **Video:** [AWS Serverless Office Hours: Lambda tenant isolation](https://www.youtube.com/watch?v=wicD8G0rn1Y) — Use this concrete example of per-tenant execution environments and state isolation.
 - **Video:** [Jon Moore: Stop Rate Limiting! Capacity Management Done Right](https://www.youtube.com/watch?v=m64SWl9bfvk) — Focus on Little’s Law, concurrency, and isolating callers; evaluate the proposed policy against your workload.
 
@@ -42,7 +41,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Engineering article:** [AWS Builders’ Library: Fairness in multi-tenant systems](https://aws.amazon.com/builders-library/fairness-in-multi-tenant-systems/) — Study shared-capacity fairness, limits, and noisy neighbors.
 - **Focused guide:** [FinOps Foundation: Allocation](https://www.finops.org/framework/capabilities/allocation/) — Assign shared and direct spend with explicit ownership.
 
-- **Primary:** [Microsoft: Architectural approaches for multitenant solutions](https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/approaches/overview) — Study isolation, resource sharing, identity, data, and operations; adapt vendor examples to your platform. <a class="resource-details" href="/start-here/resource-catalog/#hro-multitenant" aria-label="Resource details for Microsoft: Architectural approaches for multitenant solutions">Resource details</a>
 
 ## Practice
 
@@ -56,9 +54,8 @@ Demonstrate isolation of data, capacity, recovery, and operational access, inclu
 
 ## Related topics
 
-[Partitioning](/designing-and-operating-systems/high-level-system-design/partitioning/) · [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
+- [Partitioning](/designing-and-operating-systems/high-level-system-design/partitioning/)
+- [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/)
+- [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

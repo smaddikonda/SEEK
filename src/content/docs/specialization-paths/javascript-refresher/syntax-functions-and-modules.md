@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 JavaScript programs combine dynamically typed values, functions, objects, classes, and modules. Destructuring, rest/spread, and explicit control flow support concise code but do not change reference ownership or runtime contracts.
 
@@ -26,9 +26,8 @@ Fluent syntax should make data flow clearer rather than conceal coercion and mut
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected guide/examples:** [MDN: Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types) — Select declarations, types, coercion, and literals.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types) — Select declarations, types, coercion, and literals.
 - **Selected guide/examples:** [MDN: Control flow](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling) — Read branching, loops, throwing, and catching.
 - **Selected guide/examples:** [MDN: Functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions) — Select parameters, rest arguments, and closure examples.
 - **Selected guide/examples:** [MDN: Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) — Read imports, exports, and loading boundaries.
@@ -49,8 +48,8 @@ Solve a small task fluently while explaining scope, input contracts, and referen
 
 ## Related topics
 
-[Arrays, objects, Maps, and Sets](/specialization-paths/javascript-refresher/arrays-maps-and-sets/) · [Scope, closures, this, and prototypes](/specialization-paths/javascript-refresher/scope-this-and-prototypes/) · [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
+- [Arrays, objects, Maps, and Sets](/specialization-paths/javascript-refresher/arrays-maps-and-sets/)
+- [Scope, closures, this, and prototypes](/specialization-paths/javascript-refresher/scope-this-and-prototypes/)
+- [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

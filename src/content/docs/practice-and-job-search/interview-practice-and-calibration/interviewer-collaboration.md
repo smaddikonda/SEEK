@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Interviewer collaboration makes assumptions, reasoning, uncertainty, and responses to feedback visible through a two-way technical conversation.
 
@@ -26,15 +26,14 @@ Continuous narration is less useful than clear decision points and active listen
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · YouTube demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Observe clarification, baseline reasoning, and coding aloud.
 - **Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
 - **Guide:** [Tech Interview Handbook: Interviewer cheatsheet](https://www.techinterviewhandbook.org/interviewer-cheatsheet/) — Standardize hints, timing notes, and follow-ups.
 - **Employer guide:** [Microsoft: Technical interviews](https://careers.microsoft.com/v2/global/en/hiring-tips/technical-interviewing.html) — Read problem-solving, coding, and testing expectations.
 - **Worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Separate context, personal actions, and measured results.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Choose unfamiliar prompts for a partner-led mock.
 - **Scoped documentation:** [CoderPad: Interview preparation guide](https://coderpad.io/resources/docs/for-candidates/interview-preparation-guide/) — Rehearse the shared editor and runtime controls.
-- **YouTube demonstration:** [Life at Google: How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Observe clarification, baseline reasoning, and coding aloud.
 - **YouTube mock:** [NeetCode: Mock Google coding interview with a Meta intern](https://www.youtube.com/watch?v=46dZH7LDbf8) — Track hints, testing, and the closing debrief.
 
 ## Practice
@@ -49,8 +48,8 @@ A partner can reconstruct your assumptions and decisions, and you can incorporat
 
 ## Related topics
 
-[Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/) · [Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/) · [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/)
+- [Behavioral mocks](/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 HTML forms collect named values and submit them through a defined method and destination. Native constraints improve feedback, while server-side validation remains authoritative for security and business rules.
 
@@ -26,10 +26,9 @@ A form must support completion, correction, autofill, and safe resubmission.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Form validation](https://web.dev/learn/forms/validation) — Compare native constraints and custom errors.
 - **Short lesson:** [web.dev: Form element](https://web.dev/learn/forms/form-element) — Follow action, method, and submission.
-- **Short lesson:** [web.dev: Form validation](https://web.dev/learn/forms/validation) — Compare native constraints and custom errors.
 - **Short lesson:** [web.dev: Autofill](https://web.dev/learn/forms/autofill) — Select autocomplete and appropriate input purposes.
 - **Practical tutorial:** [WAI: Labeling controls](https://www.w3.org/WAI/tutorials/forms/labels/) — Associate labels, descriptions, and groups.
 - **Practical tutorial:** [WAI: User notifications in forms](https://www.w3.org/WAI/tutorials/forms/notifications/) — Show and associate actionable validation errors.
@@ -49,8 +48,8 @@ Complete and recover from errors using keyboard and autofill while retaining val
 
 ## Related topics
 
-[Runtime validation at boundaries](/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/) · [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/) · [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
+- [Runtime validation at boundaries](/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/)
+- [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/)
+- [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

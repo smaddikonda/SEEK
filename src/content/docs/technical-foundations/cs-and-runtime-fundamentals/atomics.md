@@ -1,11 +1,11 @@
 ---
 title: "Atomics"
-description: "A field guide to atomics."
+description: "Choosing simple thread-safe updates without mistaking them for complete synchronization."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 An atomic operation is indivisible with respect to the guarantees supplied by its API and memory model. Atomic read–modify–write operations can update shared state without exposing the intermediate steps of a separate read and write.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Computerphile: Atomic Operations](https://www.youtube.com/watch?v=BHOw09O3ZsI) — Trace atomic increments and ticket locks; consider fairness and contention costs.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Computerphile: Atomic Operations](https://www.youtube.com/watch?v=BHOw09O3ZsI) — Trace atomic increments and ticket locks; consider fairness and contention costs.
 - **Watch · YouTube:** [Aleksey Shipilëv: Java Memory Model Pragmatics (English)](https://www.youtube.com/watch?v=TxqsKzxyySo) — Advanced talk: choose the happens-before, volatile, and publication sections; stop between sections and trace each example.
 - **Read · guide:** [Oracle Java tutorial: Atomic Variables](https://docs.oracle.com/javase/tutorial/essential/concurrency/atomicvars.html) — Compare a synchronized counter with an AtomicInteger; observe the boundary of the single-variable guarantee.
 - **Read · guide:** [Go: sync/atomic package overview](https://pkg.go.dev/sync/atomic) — Read the overview and swap/CAS descriptions; compare Go guarantees with Java rather than assuming identical models.
@@ -56,9 +55,8 @@ Identify the operation’s linearization point and its limits. Explain when you 
 
 ## Related topics
 
-[Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/) · [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
+- [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)
+- [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/)
+- [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

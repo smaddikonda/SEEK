@@ -5,7 +5,7 @@ sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Target-company research builds a testable picture of the organization, its product, engineering work, and the specific team you might join.
 
@@ -26,9 +26,8 @@ A company’s reputation does not establish the work or conditions of one openin
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
 - **Article:** [Gergely Orosz: Product-minded engineer](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — Compare customer, business, and delivery responsibilities.
 - **University guide:** [MIT CAPD: Three steps to prepare for interviewing](https://capd.mit.edu/resources/interviewing/) — Research the employer and rehearse your evidence.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Use questions to research the role and prepare your own.
@@ -49,8 +48,8 @@ Explain the product, likely role contribution, and biggest unresolved team quest
 
 ## Related topics
 
-[Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/) · [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/) · [Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/)
+- [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/)
+- [Evaluating team health](/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/)
+- [Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

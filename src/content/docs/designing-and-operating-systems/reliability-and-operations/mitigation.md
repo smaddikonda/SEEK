@@ -1,11 +1,11 @@
 ---
 title: "Mitigation"
-description: "A field guide to Mitigation."
+description: "Fast action helps only when it reduces impact without creating a larger or less recoverable failure."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Mitigation reduces the impact of an incident, potentially before the underlying cause is fully understood. Options include rollback, feature disablement, traffic shifting, admission control, isolating a dependency, or temporarily reducing functionality. The right action follows observed scope and the risks of the action itself.
 
@@ -29,9 +29,8 @@ Fast action helps only when it reduces impact without creating a larger or less 
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Emergency Response](https://sre.google/sre-book/emergency-response/) — Contain impact and practice response before an outage.
 - **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
 - **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
 - **Practitioner article:** [AWS Builders’ Library: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) — Mixed versions, durable state, and reversible changes.
@@ -52,9 +51,8 @@ Choose and evaluate a bounded mitigation with explicit risk, expected user impac
 
 ## Related topics
 
-[Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/) · [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
+- [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/)
+- [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

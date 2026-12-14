@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Java numeric types have explicit ranges and conversion rules. Integer overflow, floating-point approximation, boxing, and decimal representation each require a deliberate policy for the problem’s input bounds.
 
@@ -26,9 +26,8 @@ Correct-looking arithmetic can fail only on extreme or precision-sensitive cases
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Numbers and strings](https://dev.java/learn/language/constructs/numbers-strings/) — Read numeric types and immutable text.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Numbers and strings](https://dev.java/learn/language/constructs/numbers-strings/) — Read numeric types and immutable text.
 - **Selected API examples:** [Java API: Integer](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Integer.html) — Select compare, parsing, bounds, and boxing behavior.
 - **Selected API examples:** [Java API: Math](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/Math.html) — Select exact arithmetic and overflow-reporting methods.
 - **Selected API examples:** [Java API: BigInteger](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/math/BigInteger.html) — Use arbitrary-precision arithmetic when bounds require it.
@@ -49,8 +48,8 @@ Defend numeric types from input bounds and show edge tests for overflow, precisi
 
 ## Related topics
 
-[Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/) · [Java syntax, types, and methods](/specialization-paths/java-refresher/syntax-types-and-methods/) · [Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/)
+- [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/)
+- [Java syntax, types, and methods](/specialization-paths/java-refresher/syntax-types-and-methods/)
+- [Java implementation milestone](/specialization-paths/java-refresher/implementation-milestone/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

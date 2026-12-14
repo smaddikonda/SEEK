@@ -1,11 +1,11 @@
 ---
 title: "Operational ownership"
-description: "A field guide to Operational ownership."
+description: "Reliability work persists only when an accountable team can make changes and sustain the operating model."
 sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 Operational ownership assigns responsibility for a service's user outcomes across design, deployment, on-call response, capacity, dependencies, recovery, and retirement. It includes decision authority and sustainable coverage rather than merely listing a team in a catalog.
 
@@ -29,9 +29,8 @@ Reliability work persists only when an accountable team can make changes and sus
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: SRE Engagement Model](https://sre.google/workbook/engagement-model/) — Responsibility boundaries and readiness reviews.
 - **Open book chapter:** [Google SRE: Eliminating Toil](https://sre.google/workbook/eliminating-toil/) — Identify recurring work and choose safe automation.
 - **Open book chapter:** [Google SRE: On-Call](https://sre.google/workbook/on-call/) — Preparation, escalation, and sustainable rotations.
 - **Open book chapter:** [Google SRE: Implementing SLOs](https://sre.google/workbook/implementing-slos/) — Choose good events, windows, and target users.
@@ -52,9 +51,8 @@ Show that a named team can detect, mitigate, recover, improve, and eventually re
 
 ## Related topics
 
-[Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) · [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/)
+- [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/)
+- [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/)
+- [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

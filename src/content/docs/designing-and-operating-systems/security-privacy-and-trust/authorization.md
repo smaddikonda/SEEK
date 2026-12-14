@@ -1,11 +1,11 @@
 ---
 title: "Authorization"
-description: "A field guide to Authorization."
+description: "Many serious data exposures occur after successful authentication because object or action checks are missing."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 Authorization decides whether an identified actor may perform a particular action on a resource in context. Role-, attribute-, and relationship-based policies organize these decisions differently. A token with a valid signature proves neither ownership of a requested object nor permission for every action.
 
@@ -29,8 +29,7 @@ Many serious data exposures occur after successful authentication because object
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Jim Manico and Jimmy Mesta: Access control design](https://www.youtube.com/watch?v=MmEa4r5STfM) — Video · Compare authentication, authorization, RBAC, and ABAC with application examples.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PortSwigger Academy: Access control](https://portswigger.net/web-security/access-control) — Tutorial and labs · Trace vertical, horizontal, and object-level authorization failures. Read the explanation, then try one relevant lab.
+- **Start with this:** [PortSwigger Academy: Access control](https://portswigger.net/web-security/access-control) — Tutorial and labs · Trace vertical, horizontal, and object-level authorization failures. Read the explanation, then try one relevant lab.
 - **Explore:** [OWASP API1: Broken object level authorization](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/) — Short worked example · Bind object access to the trusted caller and tenant.
 - **Explore:** [Open Policy Agent: HTTP API authorization](https://www.openpolicyagent.org/docs/http-api-authorization) — Hands-on tutorial · Build and test explicit actor/action/resource decisions.
 - **Explore:** [AWS IAM: Policy evaluation logic](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_evaluation-logic.html) — Illustrated guide · Trace allows, explicit denies, and multiple policy types.
@@ -62,9 +61,8 @@ Demonstrate server-side enforcement for every operation and resource, including 
 
 ## Related topics
 
-[Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) · [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/) · [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
+- [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
+- [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
+- [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

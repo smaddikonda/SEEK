@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A repeatable JavaScript workflow identifies the runtime, dependency graph, module mode, and build targets. Tests, linting, bundling, and the inspector address different failure classes and should produce actionable evidence.
 
@@ -26,9 +26,8 @@ An editor’s green type check or a working dev server does not establish runtim
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked tutorial:** [Vitest: Getting started](https://vitest.dev/guide/) — Run focused tests and inspect failures.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked tutorial:** [Vitest: Getting started](https://vitest.dev/guide/) — Run focused tests and inspect failures.
 - **Worked tutorial:** [Jest: Testing asynchronous code](https://jestjs.io/docs/asynchronous) — Await completion and assert rejection paths.
 - **Practical guide:** [ESLint: Getting started](https://eslint.org/docs/latest/use/getting-started) — Run repeatable static checks without mistaking them for tests.
 - **Practical guide:** [Vite: Build](https://vite.dev/guide/build) — Understand bundling and compilation targets.
@@ -49,8 +48,8 @@ Provide repeatable runtime/build/test instructions and use a debugger or failing
 
 ## Related topics
 
-[JavaScript implementation milestone](/specialization-paths/javascript-refresher/implementation-milestone/) · [Async errors, concurrency, and cancellation](/specialization-paths/javascript-refresher/async-errors-and-cancellation/) · [TypeScript contracts and runtime limits](/specialization-paths/javascript-refresher/typescript-contracts/)
+- [JavaScript implementation milestone](/specialization-paths/javascript-refresher/implementation-milestone/)
+- [Async errors, concurrency, and cancellation](/specialization-paths/javascript-refresher/async-errors-and-cancellation/)
+- [TypeScript contracts and runtime limits](/specialization-paths/javascript-refresher/typescript-contracts/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

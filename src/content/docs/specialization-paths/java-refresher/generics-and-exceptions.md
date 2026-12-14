@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Generics express type relationships without duplicating implementation. Exceptions describe failure paths that must preserve useful context, resource cleanup, and the caller’s ability to respond appropriately.
 
@@ -26,9 +26,8 @@ Unchecked casts and broad catches can hide contract violations until production.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked guide:** [Dev.java: Generics](https://dev.java/learn/language/fp/generics/) — Select bounds, wildcards, and erasure examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Generics](https://dev.java/learn/language/fp/generics/) — Select bounds, wildcards, and erasure examples.
 - **Worked guide:** [Dev.java: Exceptions](https://dev.java/learn/language/annotations-exceptions/exceptions/) — Select checked/unchecked errors and resource handling.
 - **Worked guide:** [Dev.java: Interfaces](https://dev.java/learn/language/oop/interfaces/) — Use explicit behavior contracts and implementations.
 - **Worked guide:** [Dev.java: Classes and objects](https://dev.java/learn/language/oop/classes-objects/) — Read constructors, fields, methods, and object identity.
@@ -49,8 +48,8 @@ Demonstrate type-safe reuse and a failure path with reliable cleanup and preserv
 
 ## Related topics
 
-[Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/) · [Java lambdas, streams, and collectors](/specialization-paths/java-refresher/lambdas-streams-and-collectors/) · [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
+- [Java object design and immutability](/specialization-paths/java-refresher/object-design-and-immutability/)
+- [Java lambdas, streams, and collectors](/specialization-paths/java-refresher/lambdas-streams-and-collectors/)
+- [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

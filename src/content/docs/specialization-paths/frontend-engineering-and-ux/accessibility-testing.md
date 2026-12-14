@@ -5,7 +5,7 @@ sidebar:
   order: 32
 ---
 
-## Definition
+## What it is
 
 Accessibility testing combines automated rules with keyboard, screen-reader, visual, and task-based inspection. The purpose is to find barriers in actual journeys and verify repairs; a clean automated report is limited evidence.
 
@@ -26,9 +26,8 @@ Many interaction and meaning failures cannot be inferred from markup checks alon
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Practical tutorial:** [WAI: Easy checks](https://www.w3.org/WAI/test-evaluate/preliminary/) — Try headings, keyboard, zoom, labels, and alternatives.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical tutorial:** [WAI: Easy checks](https://www.w3.org/WAI/test-evaluate/preliminary/) — Try headings, keyboard, zoom, labels, and alternatives.
 - **Practical tutorial:** [WAI: Evaluation tools overview](https://www.w3.org/WAI/test-evaluate/tools/) — Understand what automated tools can and cannot detect.
 - **Worked tutorial:** [Playwright: Accessibility testing](https://playwright.dev/docs/accessibility-testing) — Combine axe checks with manual coverage.
 - **Tool guide:** [axe-core: Rules and limitations](https://github.com/dequelabs/axe-core#supported-rules) — Inspect coverage and review needs.
@@ -49,8 +48,8 @@ Present a reproducible audit with automated and manual evidence, prioritized bar
 
 ## Related topics
 
-[Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/) · [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/) · [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
+- [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/)
+- [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
+- [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

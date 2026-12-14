@@ -1,11 +1,11 @@
 ---
 title: "Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs"
-description: "A field guide to Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs."
+description: "Correct workload semantics prevent accidental loss, duplicate business work, and misleading assumptions about stateful safety."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Kubernetes workload controllers encode different lifecycle intentions. Deployments commonly manage replaceable application replicas through ReplicaSets; StatefulSets provide stable identities and ordered-management options; DaemonSets place agents on eligible nodes; Jobs and CronJobs manage finite or scheduled work.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) — Focus on rollout strategy, revisions, and rollback.
 - **Guide:** [Kubernetes: StatefulSets](https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/) — Stable identity, ordering, storage association, and update limits.
 - **Guide:** [Kubernetes: DaemonSet](https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/) — Node-level agents and placement behavior.
 - **Guide:** [Kubernetes: Jobs](https://kubernetes.io/docs/concepts/workloads/controllers/job/) — Retries, completion, cleanup, and idempotent work.
@@ -55,9 +54,8 @@ Defend controller choices and state the business guarantees each controller does
 
 ## Related topics
 
-[Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/) · [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) · [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
+- [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/)
+- [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
+- [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

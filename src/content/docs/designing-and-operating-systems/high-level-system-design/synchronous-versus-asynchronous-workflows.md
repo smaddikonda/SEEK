@@ -1,11 +1,11 @@
 ---
 title: "Synchronous versus asynchronous workflows"
-description: "A field guide to Synchronous versus asynchronous workflows."
+description: "Interaction style changes user experience, failure coupling, and who owns unfinished work."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Synchronous workflows wait for a result within an interaction; asynchronous workflows accept work whose outcome becomes available later. The distinction concerns the caller's contract, not whether an implementation uses threads or nonblocking I/O.
 
@@ -29,9 +29,8 @@ Interaction style changes user experience, failure coupling, and who owns unfini
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Microsoft: Asynchronous Request-Reply pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply) — Study acceptance, status, completion, errors, and client behavior; define cancellation and idempotency separately. <a class="resource-details" href="/start-here/resource-catalog/#hro-async-request" aria-label="Resource details for Microsoft: Asynchronous Request-Reply pattern">Resource details</a>
 - **Video:** [Martin Kleppmann: Event Sourcing and Stream Processing at Scale](https://www.youtube.com/watch?v=avi-TZI9t2I) — Focus on derived state, streams, and keeping copies synchronized.
 - **Video:** [ByteByteGo: Why is Kafka fast?](https://www.youtube.com/watch?v=UNUz1-msbOM) — A brief illustration of sequential I/O and batching.
 
@@ -40,7 +39,6 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Focused guide:** [gRPC: Deadlines](https://grpc.io/docs/guides/deadlines/) — Propagate end-to-end deadlines and cancel work that is no longer useful.
 - **Engineering article:** [AWS Builders’ Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) — Read backlog age, drain time, and workload isolation examples.
 
-- **Primary:** [Microsoft: Asynchronous Request-Reply pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply) — Study acceptance, status, completion, errors, and client behavior; define cancellation and idempotency separately. <a class="resource-details" href="/start-here/resource-catalog/#hro-async-request" aria-label="Resource details for Microsoft: Asynchronous Request-Reply pattern">Resource details</a>
 - **Complementary:** [Microservices.io: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Study atomic publication intent and relay recovery; duplicate publication still requires consumer protection. <a class="resource-details" href="/start-here/resource-catalog/#ds-outbox" aria-label="Resource details for Microservices.io: Transactional Outbox">Resource details</a>
 
 ## Practice
@@ -55,9 +53,8 @@ Choose interaction boundaries and show how pending, failed, cancelled, and unkno
 
 ## Related topics
 
-[Queues and streams](/designing-and-operating-systems/high-level-system-design/queues-and-streams/) · [APIs](/designing-and-operating-systems/high-level-system-design/apis/) · [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
+- [Queues and streams](/designing-and-operating-systems/high-level-system-design/queues-and-streams/)
+- [APIs](/designing-and-operating-systems/high-level-system-design/apis/)
+- [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
 
 [Back to High-level system design](/designing-and-operating-systems/high-level-system-design/)
-
-_Resources reviewed: December 12, 2026._
-

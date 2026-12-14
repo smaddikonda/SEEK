@@ -1,11 +1,11 @@
 ---
 title: "Abuse prevention"
-description: "A field guide to Abuse prevention."
+description: "Protecting a feature includes constraining economically or operationally harmful uses that pass ordinary validation."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Abuse prevention limits harmful use of legitimate features as well as invalid requests. Examples include credential stuffing, spam, scraping, automated account creation, resource exhaustion, and fraudulent workflows. A valid authenticated request can still be abusive at scale or in context.
 
@@ -29,16 +29,15 @@ Protecting a feature includes constraining economically or operationally harmful
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
-- [AWS: Control bots and prevent account fraud with AWS WAF](https://www.youtube.com/watch?v=AD2PBzhzIv8) — Video · Select bot controls, credential stuffing, risk signals, and legitimate-user impact.
+- **Start with this · Video:** [AWS: Control bots and prevent account fraud with AWS WAF](https://www.youtube.com/watch?v=AD2PBzhzIv8) — Video · Select bot controls, credential stuffing, risk signals, and legitimate-user impact.
 - [OWASP: Threat modeling for developers](https://www.youtube.com/watch?v=ekwOAPlkf9c) — Video · Select the four-question method and examples connecting threats to engineering decisions.
 
 ### Read and practice
 
-- **Start here:** [PortSwigger Academy: Business logic vulnerabilities](https://portswigger.net/web-security/logic-flaws) — Tutorial and labs · Trace trusted workflow assumptions and invalid state transitions. Read the explanation, then try one relevant lab.
+- **Guide:** [PortSwigger Academy: Business logic vulnerabilities](https://portswigger.net/web-security/logic-flaws) — Tutorial and labs · Trace trusted workflow assumptions and invalid state transitions. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: Race conditions](https://portswigger.net/web-security/race-conditions) — Tutorial and labs · Reproduce check-then-act failures in provided labs. Read the explanation, then try one relevant lab.
 - **Explore:** [OWASP: Transaction authorization](https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html) — Practical guide · Bind approval to the actual operation and protect workflow integrity.
 - **Explore:** [OWASP: Authentication](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) — Practical guide · Read enumeration defenses, MFA, recovery, and reauthentication.
@@ -62,9 +61,8 @@ Defend an abuse policy using harm, resource cost, signal limitations, legitimate
 
 ## Related topics
 
-[Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/) · [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/) · [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
+- [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/)
+- [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
+- [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

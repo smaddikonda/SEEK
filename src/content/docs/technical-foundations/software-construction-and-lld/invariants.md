@@ -1,11 +1,11 @@
 ---
 title: "Invariants"
-description: "Concepts, resources, and practice for invariants."
+description: "Turning correctness into explicit properties that implementations can preserve."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 An invariant is a property that must hold at defined points in a computation or object lifecycle. It makes the meaning of valid state explicit. Constructors establish validity, and operations preserve or restore it before the relevant boundary is crossed.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
 - **University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
 - **Open book chapter:** [Rust Book: Defining an Enum](https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html) — Represent alternatives and optional values while avoiding contradictory fields.
 - **Open book chapter:** [Cosmic Python: Aggregates and Consistency Boundaries](https://www.cosmicpython.com/book/chapter_07_aggregate.html) — Derive consistency boundaries from invariants, concurrency, and performance requirements.
@@ -56,9 +55,8 @@ State the property and its observation boundary, then explain why every operatio
 
 ## Related topics
 
-[Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) · [State machines](/technical-foundations/software-construction-and-lld/state-machines/) · [Thread safety](/technical-foundations/software-construction-and-lld/thread-safety/)
+- [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
+- [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
+- [Thread safety](/technical-foundations/software-construction-and-lld/thread-safety/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

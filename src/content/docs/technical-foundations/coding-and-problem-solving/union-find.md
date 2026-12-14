@@ -1,11 +1,11 @@
 ---
 title: "Union-find"
-description: "Concepts, resources, and practice for union-find."
+description: "Dynamic connectivity and grouping problems become short and fast with union-find."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Union-find, also called a disjoint-set union, maintains a collection of non-overlapping groups. It supports two operations: find, which returns a representative for an item’s group, and union, which merges two groups. Each group is a tree, and the root is the representative. Two items are in the same group when they have the same root.
 
@@ -36,15 +36,14 @@ Dynamic connectivity and grouping problems become short and fast with union-find
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.5 Case Study: Union-Find](https://algs4.cs.princeton.edu/15uf/) — Study the union-find problem, its implementations, and their analysis. <a class="resource-details" href="/start-here/resource-catalog/#algs4-uf" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.5 Case Study: Union-Find">Resource details</a>
 - **Video · NeetCode:** [Redundant Connection](https://www.youtube.com/watch?v=FXWRE67PLL0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Accounts Merge](https://www.youtube.com/watch?v=6st4IxEF-90) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [VisuAlgo: Union-Find Disjoint Sets](https://visualgo.net/en/ufds) — Trace parent links, rank, and path compression on a small forest.
 - **Read · tutorial:** [cp-algorithms: Kruskal with Disjoint Set Union](https://cp-algorithms.com/graph/mst_kruskal_with_dsu.html) — Connect cycle detection, sorting edges, and union-find into an MST algorithm.
 - **Worked tutorial · NeetCode:** [Number of Connected Components in an Undirected Graph](https://neetcode.io/solutions/number-of-connected-components-in-an-undirected-graph) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Graph Valid Tree](https://neetcode.io/solutions/graph-valid-tree) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 1.5 Case Study: Union-Find](https://algs4.cs.princeton.edu/15uf/) — Study the union-find problem, its implementations, and their analysis. <a class="resource-details" href="/start-here/resource-catalog/#algs4-uf" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 1.5 Case Study: Union-Find">Resource details</a>
 - **Complementary:** [Disjoint Set Union — cp-algorithms](https://cp-algorithms.com/data_structures/disjoint_set_union.html) — Study the optimizations and applications of disjoint set union. <a class="resource-details" href="/start-here/resource-catalog/#cp-dsu" aria-label="Resource details for Disjoint Set Union — cp-algorithms">Resource details</a>
 
 ## Practice
@@ -85,9 +84,8 @@ Implement union-find with both optimizations, and explain which problems in a se
 
 ## Related topics
 
-[Graphs](/technical-foundations/coding-and-problem-solving/graphs/) · [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/) · [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/)
+- [Graphs](/technical-foundations/coding-and-problem-solving/graphs/)
+- [BFS and DFS](/technical-foundations/coding-and-problem-solving/bfs-and-dfs/)
+- [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

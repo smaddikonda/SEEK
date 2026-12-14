@@ -1,11 +1,11 @@
 ---
 title: "Binary search"
-description: "Concepts, resources, and practice for binary search."
+description: "Logarithmic search appears in direct lookups and in optimization problems that ask for a minimum or maximum value."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 Binary search finds a target in sorted data by comparing with the middle element and discarding half of the range, so it takes logarithmic time. The idea is wider than lookup: it applies whenever a yes-or-no test on a candidate is monotonic, meaning that once it becomes true it stays true. Then you can search for the boundary between false and true.
 
@@ -36,15 +36,14 @@ Logarithmic search appears in direct lookups and in optimization problems that a
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Binary Search](https://www.youtube.com/watch?v=s4DPM8ct1pI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Koko Eating Bananas](https://www.youtube.com/watch?v=U2SozAs9RzA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [Python bisect: Bisection Algorithm](https://docs.python.org/3/library/bisect.html) — Study left/right insertion points and the distinction between searching and inserting.
 - **Read · tutorial:** [Google Research: Nearly All Binary Searches and Mergesorts are Broken](https://research.google/blog/extra-extra-read-all-about-it-nearly-all-binary-searches-and-mergesorts-are-broken/) — See how an overflowing midpoint invalidates a seemingly correct search.
 - **Worked tutorial · NeetCode:** [Search in Rotated Sorted Array](https://neetcode.io/solutions/search-in-rotated-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Find First and Last Position of Element in Sorted Array](https://neetcode.io/solutions/find-first-and-last-position-of-element-in-sorted-array) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Binary Search — cp-algorithms](https://cp-algorithms.com/num_methods/binary_search.html) — Study binary search on arrays and on monotonic functions. <a class="resource-details" href="/start-here/resource-catalog/#cp-binary-search" aria-label="Resource details for Binary Search — cp-algorithms">Resource details</a>
+- **Resource:** [Binary Search — cp-algorithms](https://cp-algorithms.com/num_methods/binary_search.html) — Study binary search on arrays and on monotonic functions. <a class="resource-details" href="/start-here/resource-catalog/#cp-binary-search" aria-label="Resource details for Binary Search — cp-algorithms">Resource details</a>
 - **Complementary:** [USACO Guide — Binary Search](https://usaco.guide/silver/binary-search/) — Practice binary searching on the answer with worked examples. <a class="resource-details" href="/start-here/resource-catalog/#usaco-binary-search" aria-label="Resource details for USACO Guide — Binary Search">Resource details</a>
 
 ## Practice
@@ -94,9 +93,8 @@ Implement binary search for the first true value without an infinite loop, and c
 
 ## Related topics
 
-[Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/) · [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) · [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
+- [Correctness and invariants](/technical-foundations/coding-and-problem-solving/correctness-and-invariants/)
+- [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/)
+- [Dynamic programming](/technical-foundations/coding-and-problem-solving/dynamic-programming/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

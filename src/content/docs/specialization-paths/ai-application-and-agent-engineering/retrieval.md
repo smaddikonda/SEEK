@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Retrieval-augmented generation (RAG) combines external evidence retrieval with model generation. Ingestion, indexing, filtering, ranking, context assembly, and source attribution form an end-to-end pipeline. A basic two-step pipeline retrieves before generation; agentic variants choose additional retrieval steps dynamically.
 
@@ -26,9 +26,8 @@ An answer cannot reliably use a fact the retrieval pipeline never supplies.
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Explainer:** [Pinecone: Retrieval-augmented generation](https://www.pinecone.io/learn/retrieval-augmented-generation/) — Start with ingestion, retrieval, and generation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Explainer:** [Pinecone: Retrieval-augmented generation](https://www.pinecone.io/learn/retrieval-augmented-generation/) — Start with ingestion, retrieval, and generation.
 - **Tutorial:** [Sentence Transformers: Semantic search](https://www.sbert.net/examples/sentence_transformer/applications/semantic-search/README.html) — Read asymmetric search and query/document encoding.
 - **Tutorial:** [Sentence Transformers: Retrieve and rerank](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) — Follow the bi-encoder and cross-encoder pipeline.
 - **Worked article:** [Anthropic: Contextual Retrieval](https://www.anthropic.com/research/contextual-retrieval) — Read contextual chunks, BM25, and reranking; treat benchmarks as workload-specific.
@@ -49,8 +48,10 @@ Diagnose an unsupported answer by separating ingestion, retrieval, context assem
 
 ## Related topics
 
-[Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/) · [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/) · [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
+- [Chunking](/specialization-paths/ai-application-and-agent-engineering/chunking/)
+- [Reranking](/specialization-paths/ai-application-and-agent-engineering/reranking/)
+- [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

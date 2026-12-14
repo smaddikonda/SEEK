@@ -5,7 +5,7 @@ sidebar:
   order: 39
 ---
 
-## Definition
+## What it is
 
 Micro-frontends divide a frontend along independently owned product boundaries with explicit integration and delivery contracts. They trade coordination inside a codebase for runtime, dependency, and organizational complexity.
 
@@ -26,9 +26,8 @@ Independent deployment helps only when teams can also manage shared experience a
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Engineering article:** [Cam Jackson: Micro frontends](https://martinfowler.com/articles/micro-frontends.html) — Select integration, deployment, and tradeoff sections.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [Cam Jackson: Micro frontends](https://martinfowler.com/articles/micro-frontends.html) — Select integration, deployment, and tradeoff sections.
 - **Short article:** [Martin Fowler: Strangler Fig Application](https://martinfowler.com/bliki/StranglerFigApplication.html) — Plan incremental replacement through stable boundaries.
 - **Architecture examples:** [Feature-Sliced Design: Layers](https://feature-sliced.design/docs/reference/layers) — Compare dependency direction and feature boundaries.
 - **Worked tutorial:** [React Router: Routing](https://reactrouter.com/start/data/routing) — Compare nested routes, loaders, and navigation states.
@@ -49,8 +48,8 @@ Defend the boundary using team and workload evidence and demonstrate compatibili
 
 ## Related topics
 
-[Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/) · [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/) · [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
+- [Feature and dependency boundaries](/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/)
+- [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
+- [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

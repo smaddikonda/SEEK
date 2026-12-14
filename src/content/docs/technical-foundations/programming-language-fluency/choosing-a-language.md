@@ -1,11 +1,11 @@
 ---
 title: "Choosing a language"
-description: "Concepts, resources, and practice for choosing a language."
+description: "Reducing avoidable language friction while making defensible implementation choices."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Choosing a language means selecting an execution model, standard library, and set of tradeoffs that fit a task and your ability to work confidently. Familiar syntax alone is insufficient: you need predictable behavior around collections, errors, types, numbers, and runtime costs.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Static Checking](https://web.mit.edu/6.031/www/sp21/classes/01-static-checking/) — Compare static checks, runtime checks, and the limits of type guarantees.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Static Checking](https://web.mit.edu/6.031/www/sp21/classes/01-static-checking/) — Compare static checks, runtime checks, and the limits of type guarantees.
 - **Tutorial:** [TypeScript Handbook: The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) — Refresh inference, explicit types, compiler options, and emitted JavaScript.
 - **Hands-on tutorial:** [Python Tutorial: An Informal Introduction](https://docs.python.org/3/tutorial/introduction.html) — Refresh numbers, strings, and lists before selecting deeper chapters.
 - **Interactive tutorial:** [A Tour of Go: Methods and Interfaces](https://go.dev/tour/methods/1) — Compare methods, interfaces, and error idioms through runnable examples.
@@ -57,9 +56,8 @@ Defend a choice using concrete constraints and identify gaps to close rather tha
 
 ## Related topics
 
-[Standard collections](/technical-foundations/programming-language-fluency/standard-collections/) · [Interview-environment constraints](/technical-foundations/programming-language-fluency/interview-environment-constraints/) · [Optional language-specific refreshers](/technical-foundations/programming-language-fluency/optional-language-specific-refreshers/)
+- [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
+- [Interview-environment constraints](/technical-foundations/programming-language-fluency/interview-environment-constraints/)
+- [Optional language-specific refreshers](/technical-foundations/programming-language-fluency/optional-language-specific-refreshers/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

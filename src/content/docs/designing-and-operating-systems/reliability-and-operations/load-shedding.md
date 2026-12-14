@@ -1,11 +1,11 @@
 ---
 title: "Load shedding"
-description: "A field guide to Load shedding."
+description: "Under overload, controlled rejection can preserve more useful work than an unbounded attempt to serve every request."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Load shedding rejects or reduces offered work when accepting it would harm useful service. It can use concurrency, queue length, deadlines, priority, or resource pressure to make admission decisions. A rate limit and backpressure are related tools but do not provide identical protection.
 
@@ -29,9 +29,8 @@ Under overload, controlled rejection can preserve more useful work than an unbou
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Practitioner article:** [AWS Builders’ Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Protect useful throughput with admission limits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practitioner article:** [AWS Builders’ Library: Using load shedding to avoid overload](https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/) — Protect useful throughput with admission limits.
 - **Open book chapter:** [Google SRE: Managing Load](https://sre.google/workbook/managing-load/) — Capacity, overload, and controlled degradation.
 - **Open book chapter:** [Google SRE: Addressing Cascading Failures](https://sre.google/sre-book/handling-overload/) — Study feedback loops under overload.
 - **Guide:** [Microsoft: Bulkhead pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead) — Separate resource pools and identify remaining shared limits.
@@ -52,9 +51,8 @@ Show controlled overload behavior with bounded resources, explicit rejected-work
 
 ## Related topics
 
-[Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/) · [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/) · [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/)
+- [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/)
+- [Retry policies](/designing-and-operating-systems/reliability-and-operations/retry-policies/)
+- [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

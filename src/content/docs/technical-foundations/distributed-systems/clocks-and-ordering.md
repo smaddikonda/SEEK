@@ -1,11 +1,11 @@
 ---
 title: "Clocks and ordering"
-description: "A field guide to Clocks and ordering."
+description: "Timestamp assumptions affect conflict resolution, leases, event histories, and incident timelines."
 sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 Physical clocks estimate wall time and can drift or move after synchronization. They cannot by themselves prove the causal order of arbitrary events across machines. Monotonic clocks measure local elapsed time within their documented scope and are preferable for local duration measurements.
 
@@ -29,10 +29,8 @@ Timestamp assumptions affect conflict resolution, leases, event histories, and i
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lecture:** [Martin Kleppmann: Logical time](https://www.youtube.com/watch?v=x-D8iFU1d-o) — Compute Lamport timestamps and vector clocks on a small event diagram.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lecture:** [Martin Kleppmann: Logical time](https://www.youtube.com/watch?v=x-D8iFU1d-o) — Compute Lamport timestamps and vector clocks on a small event diagram.
 - **YouTube lecture:** [Martin Kleppmann: System models](https://www.youtube.com/watch?v=y8f7ZG_UnGI) — Compare network, node, and synchrony assumptions before designing recovery.
 - **University notes, selected sections:** [Cambridge: Clocks and logical time](https://www.cl.cam.ac.uk/teaching/2122/ConcDisSys/dist-sys-notes.pdf#page=25) — Read sections 3–4 on physical clocks, monotonic time, causality, and logical timestamps; skip other chapters.
 - **Engineering article:** [Aphyr: The trouble with timestamps](https://aphyr.com/posts/299-the-trouble-with-timestamps) — Use clock anomalies to test last-write-wins and timestamp-based assumptions.
@@ -57,9 +55,8 @@ Distinguish causal order, timestamp order, and business order using a concrete c
 
 ## Related topics
 
-[Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/) · [Consistency models](/technical-foundations/distributed-systems/consistency-models/) · [Leader election](/technical-foundations/distributed-systems/leader-election/)
+- [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/)
+- [Consistency models](/technical-foundations/distributed-systems/consistency-models/)
+- [Leader election](/technical-foundations/distributed-systems/leader-election/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

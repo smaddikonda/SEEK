@@ -1,11 +1,11 @@
 ---
 title: "Data lakes"
-description: "A field guide to Data lakes."
+description: "Lakes offer flexible, shared storage while requiring deliberate governance and publication protocols."
 sidebar:
   order: 28
 ---
 
-## Definition
+## What it is
 
 A data lake stores datasets, often in object storage, for use by multiple analytical and processing tools. It can hold raw source data alongside validated and curated representations. Files alone do not establish a usable table contract: schemas, metadata, access controls, ownership, and quality checks make the data dependable.
 
@@ -30,8 +30,7 @@ Lakes offer flexible, shared storage while requiring deliberate governance and p
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [AWS: Data warehouses and data lakes](https://www.youtube.com/watch?v=oFLa5Z4D0yE) — Video · Compare raw and curated data, analytical serving, and workload fit.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Microsoft: Data lakes](https://learn.microsoft.com/en-us/azure/architecture/data-guide/scenarios/data-lake) — Concept guide · Focus on raw data, discovery, file organization, and governance.
+- **Start with this:** [Microsoft: Data lakes](https://learn.microsoft.com/en-us/azure/architecture/data-guide/scenarios/data-lake) — Concept guide · Focus on raw data, discovery, file organization, and governance.
 - **Explore:** [Microsoft: Extract, transform, and load](https://learn.microsoft.com/en-us/azure/architecture/data-guide/relational-data/etl) — Concept guide · Compare ETL and ELT placement, processing, and source impact.
 - **Explore:** [Apache Parquet: Overview](https://parquet.apache.org/docs/overview/) — Short guide · Connect column chunks, compression, and analytical reads.
 - **Explore:** [Apache Iceberg: Introduction](https://iceberg.apache.org/docs/latest/) — Short overview · Identify the table abstraction above object files.
@@ -64,9 +63,8 @@ Explain how readers find a trustworthy dataset and how it can be rebuilt, secure
 
 ## Related topics
 
-[Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) · [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/) · [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
+- [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/)
+- [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
+- [Data lifecycle](/technical-foundations/databases-and-storage/data-lifecycle/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

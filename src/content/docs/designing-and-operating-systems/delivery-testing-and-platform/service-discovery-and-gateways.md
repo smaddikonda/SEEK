@@ -1,11 +1,11 @@
 ---
 title: "Service discovery, Services, DNS, ingress, and gateways"
-description: "A field guide to Service discovery, Services, DNS, ingress, and gateways."
+description: "Logical service names only help when the complete resolution and routing path is understood."
 sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 Service discovery maps a logical destination to reachable workload endpoints. Kubernetes Services provide stable service abstractions while Pods change; DNS supplies names, and endpoint/routing components realize connectivity. Ingress and Gateway APIs express different traffic-entry policies whose behavior depends on an installed controller.
 
@@ -29,9 +29,8 @@ Logical service names only help when the complete resolution and routing path is
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Service](https://kubernetes.io/docs/concepts/services-networking/service/) — Ports, selectors, endpoint changes, and Service types.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Service](https://kubernetes.io/docs/concepts/services-networking/service/) — Ports, selectors, endpoint changes, and Service types.
 - **Guide:** [Kubernetes: DNS for Services and Pods](https://kubernetes.io/docs/concepts/services-networking/dns-pod-service/) — Naming, search domains, and DNS record scope.
 - **Guide:** [Kubernetes: Gateway API](https://kubernetes.io/docs/concepts/services-networking/gateway/) — Controller roles, route ownership, and implementation boundaries.
 - **Guide:** [Kubernetes: Debugging DNS resolution](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) — Use the step-by-step investigation rather than guessing at DNS.
@@ -52,9 +51,8 @@ Explain the configured and observed route, including the controller and infrastr
 
 ## Related topics
 
-[Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) · [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
+- [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/)
+- [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/)
+- [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

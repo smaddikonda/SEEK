@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 A professional GitHub profile curates public code and collaboration evidence so another engineer can assess what you built, how it works, and how you contribute.
 
@@ -26,9 +26,8 @@ Decorative badges and contribution streaks cannot substitute for understandable,
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Worked tutorial:** [GitHub: Managing your profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme) — Create the matching public repository and introduction.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked tutorial:** [GitHub: Managing your profile README](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme) — Create the matching public repository and introduction.
 - **Scoped documentation:** [GitHub: Pinning items to your profile](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile) — Choose a small set of relevant projects.
 - **Worked tutorial:** [GitHub: Quickstart for writing on GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) — Practice readable Markdown using a profile README.
 - **Scoped documentation:** [GitHub: About repository READMEs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes) — Explain purpose, setup, usage, and maintenance.
@@ -49,8 +48,8 @@ A reviewer can find a relevant repository, understand your contribution, and rep
 
 ## Related topics
 
-[Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/) · [A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/) · [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/)
+- [Portfolios and engineering case studies](/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/)
+- [A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/)
+- [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

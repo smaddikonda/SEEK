@@ -1,11 +1,11 @@
 ---
 title: "Partial failure"
-description: "A field guide to Partial failure."
+description: "Many distributed bugs come from treating a missing response as proof that nothing happened."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Partial failure occurs when some components or communication paths fail while others continue working. A caller may receive no response even though the remote operation completed. Slow responses, one-way connectivity, and overloaded dependencies can resemble crashes without being equivalent to them.
 
@@ -29,12 +29,10 @@ Many distributed bugs come from treating a missing response as proof that nothin
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Read independent failures, uncertain outcomes, and why local reasoning breaks down.
 - **YouTube lecture:** [Martin Kleppmann: System models](https://www.youtube.com/watch?v=y8f7ZG_UnGI) — Compare network, node, and synchrony assumptions before designing recovery.
 - **YouTube lecture:** [Martin Kleppmann: Consensus](https://www.youtube.com/watch?v=rN6ma561tak) — Separate agreement, validity, safety, and progress under failure.
-- **Engineering article:** [AWS Builders' Library: Challenges with distributed systems](https://aws.amazon.com/builders-library/challenges-with-distributed-systems/) — Read independent failures, uncertain outcomes, and why local reasoning breaks down.
 - **Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
 - **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **Hands-on tutorial:** [Shopify: Toxiproxy](https://github.com/Shopify/toxiproxy#readme) — Inject latency, resets, and bandwidth limits into a disposable local client/server.
@@ -53,9 +51,9 @@ Explain an uncertain operation outcome and propose recovery that preserves its i
 
 ## Related topics
 
-[Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Caching"
-description: "A field guide to Caching."
+description: "A cache is an optimization only when its measured benefit outweighs consistency, memory, and recovery costs."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 From a performance perspective, a cache replaces repeated expensive work with a cheaper lookup at the cost of additional state and memory. The benefit depends on reuse, key distribution, miss cost, freshness, and the behavior of the uncached path. A high aggregate hit ratio can hide one costly or sensitive workload.
 
@@ -29,10 +29,8 @@ A cache is an optimization only when its measured benefit outweighs consistency,
 
 ## Learn
 
-
-Choose resources for your checklist gaps; completing every item is optional. Start with a visual explanation, then use the focused guides and examples. For longer talks or chapters, follow the suggested scope.
-
-- **Video:** [ByteByteGo: Caching Pitfalls Every Developer Should Know](https://www.youtube.com/watch?v=wh98s0XhMmQ) — Start with stampedes, misses, and freshness pitfalls.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video:** [ByteByteGo: Caching Pitfalls Every Developer Should Know](https://www.youtube.com/watch?v=wh98s0XhMmQ) — Start with stampedes, misses, and freshness pitfalls.
 - **Video:** [ByteByteGo: Cache Systems Every Developer Should Know](https://www.youtube.com/watch?v=dGAgxozNWFE) — Compare cache locations before selecting a strategy.
 
 - **Focused documentation:** [Redis: Key eviction](https://redis.io/docs/latest/develop/reference/eviction/) — Compare eviction policies and memory limits.
@@ -40,7 +38,7 @@ Choose resources for your checklist gaps; completing every item is optional. Sta
 - **Engineering article:** [Cloudflare: Sometimes I cache](https://blog.cloudflare.com/sometimes-i-cache/) — Follow request coalescing and probabilistic cache revalidation examples.
 - **API example:** [Go: singleflight](https://pkg.go.dev/golang.org/x/sync/singleflight) — Read the example for suppressing duplicate in-flight loads.
 
-- **Primary:** [AWS Builders' Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Study performance, freshness, cold caches, and failure amplification; protect the uncached source. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-challenges" aria-label="Resource details for AWS Builders' Library: Caching challenges and strategies">Resource details</a>
+- **Resource:** [AWS Builders' Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) — Study performance, freshness, cold caches, and failure amplification; protect the uncached source. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-challenges" aria-label="Resource details for AWS Builders' Library: Caching challenges and strategies">Resource details</a>
 - **Complementary:** [Microsoft: Cache-Aside pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside) — Study cache population and invalidation; verify concurrent misses and workload-specific consistency. <a class="resource-details" href="/start-here/resource-catalog/#hro-cache-aside" aria-label="Resource details for Microsoft: Cache-Aside pattern">Resource details</a>
 
 ## Practice
@@ -55,9 +53,9 @@ Demonstrate a correct, useful cache optimization and a safe cold or failed-cache
 
 ## Related topics
 
-[Memory efficiency](/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/) · [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/) · [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/) · [Architecture-level caching](/designing-and-operating-systems/high-level-system-design/caching/)
+- [Memory efficiency](/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/)
+- [Bottleneck analysis](/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/)
+- [Performance-versus-cost tradeoffs](/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/)
+- [Architecture-level caching](/designing-and-operating-systems/high-level-system-design/caching/)
 
 [Back to Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/)
-
-_Resources reviewed: December 12, 2026._
-

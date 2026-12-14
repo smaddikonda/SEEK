@@ -5,7 +5,7 @@ sidebar:
   order: 28
 ---
 
-## Definition
+## What it is
 
 Accessible names, roles, and states expose an interface’s meaning to assistive technologies. Native elements provide many semantics automatically; custom ARIA widgets require matching keyboard behavior and state synchronization.
 
@@ -26,9 +26,8 @@ Adding an ARIA attribute does not by itself create an accessible control.
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Practical tutorial:** [WAI: ARIA introduction](https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/) — Prefer native semantics and understand ARIA obligations.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical tutorial:** [WAI: ARIA introduction](https://www.w3.org/WAI/ARIA/apg/practices/read-me-first/) — Prefer native semantics and understand ARIA obligations.
 - **Practical tutorial:** [WAI: Accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/) — Distinguish a visible label, name, and description.
 - **Short lesson:** [web.dev: ARIA and HTML](https://web.dev/learn/accessibility/aria-html) — Compare native HTML with custom widget semantics.
 - **Practical tutorial:** [WAI: Labeling controls](https://www.w3.org/WAI/tutorials/forms/labels/) — Associate labels, descriptions, and groups.
@@ -49,8 +48,8 @@ Demonstrate correctly named controls whose exposed role, state, and keyboard beh
 
 ## Related topics
 
-[Semantic HTML and document structure](/specialization-paths/frontend-engineering-and-ux/semantic-html/) · [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/) · [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
+- [Semantic HTML and document structure](/specialization-paths/frontend-engineering-and-ux/semantic-html/)
+- [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
+- [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

@@ -5,7 +5,7 @@ sidebar:
   order: 30
 ---
 
-## Definition
+## What it is
 
 Advanced RAG adds query transformation, routing, hierarchical or graph retrieval, and evidence validation to a basic pipeline. Agentic RAG lets a bounded agent decide whether and how to retrieve additional evidence.
 
@@ -26,9 +26,8 @@ More retrieval steps only help when they resolve measured failures within cost a
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [LangChain: Retrieval](https://docs.langchain.com/oss/python/langchain/retrieval) — Compare two-step, agentic, and hybrid RAG.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [LangChain: Retrieval](https://docs.langchain.com/oss/python/langchain/retrieval) — Compare two-step, agentic, and hybrid RAG.
 - **Worked guide:** [LangGraph: Agentic RAG](https://docs.langchain.com/oss/python/langgraph/agentic-rag) — Follow retrieval decisions and answer validation.
 - **Worked notebooks:** [LangChain: RAG from scratch](https://github.com/langchain-ai/rag-from-scratch) — Select notebooks 5–9 for query translation and decomposition.
 - **Illustrated guide:** [Microsoft GraphRAG: Query overview](https://microsoft.github.io/graphrag/query/overview/) — Compare local and global graph-based retrieval.
@@ -49,8 +48,8 @@ Show which failure slice improves over basic RAG and report extra calls, unsuppo
 
 ## Related topics
 
-[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

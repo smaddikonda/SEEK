@@ -5,7 +5,7 @@ sidebar:
   order: 43
 ---
 
-## Definition
+## What it is
 
 Multimodal applications process or generate more than text, including images, audio, video, and document layout. Modality-specific preprocessing, sampling, alignment, and provenance determine what evidence the model actually receives.
 
@@ -26,9 +26,8 @@ A correct text pipeline can still miss a chart, spoken qualifier, or short video
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Worked guide:** [Google: Image understanding](https://ai.google.dev/gemini-api/docs/image-understanding) — Compare image inputs, detail, and supported tasks.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Worked guide:** [Google: Image understanding](https://ai.google.dev/gemini-api/docs/image-understanding) — Compare image inputs, detail, and supported tasks.
 - **Worked guide:** [Google: Video understanding](https://ai.google.dev/gemini-api/docs/video-understanding) — Read temporal sampling and timestamp-based questions.
 - **Worked guide:** [Google: Audio understanding](https://ai.google.dev/gemini-api/docs/audio) — Compare transcription with audio reasoning.
 - **Worked guide:** [Google: Document understanding](https://ai.google.dev/gemini-api/docs/document-processing) — Read PDF pages, layout, and input limits.
@@ -49,8 +48,8 @@ Demonstrate grounded outputs with modality-specific test cases, source reference
 
 ## Related topics
 
-[Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/) · [Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/) · [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
+- [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
+- [Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/)
+- [Hallucination handling](/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

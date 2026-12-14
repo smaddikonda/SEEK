@@ -1,11 +1,11 @@
 ---
 title: "Relational modeling"
-description: "A field guide to Relational modeling."
+description: "Modeling decisions determine which states are representable and how easily a system can evolve."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 Relational modeling represents data as relations with attributes, keys, and integrity rules. In a SQL database these are usually expressed as tables, columns, and constraints. A useful model starts with the meaning and identity of entities, their relationships, and the operations that must remain correct.
 
@@ -30,8 +30,7 @@ Modeling decisions determine which states are representable and how easily a sys
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Guide · Work through key, check, nullability, and referential-action examples.
+- **Start with this:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Guide · Work through key, check, nullability, and referential-action examples.
 - **Explore:** [Kimball Group: Grain](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/grain/) — Short original explanation · Declare what one fact row represents before choosing measures.
 - **Explore:** [PostgreSQL: Table expressions](https://www.postgresql.org/docs/current/queries-table-expressions.html) — Guide · Focus on JOIN predicates, WHERE, grouping, and output grain.
 - **Explore:** [Martin Fowler: Evolutionary Database Design](https://martinfowler.com/articles/evodb.html) — Original article · Read the migration, transition, and automated-test sections.
@@ -62,9 +61,8 @@ Defend a schema against duplicate identity, orphan records, and a new reporting 
 
 ## Related topics
 
-[Constraints](/technical-foundations/databases-and-storage/constraints/) · [SQL](/technical-foundations/databases-and-storage/sql/) · [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
+- [Constraints](/technical-foundations/databases-and-storage/constraints/)
+- [SQL](/technical-foundations/databases-and-storage/sql/)
+- [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

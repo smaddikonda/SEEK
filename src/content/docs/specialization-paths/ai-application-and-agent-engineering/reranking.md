@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Reranking scores an initial candidate set with a more expensive relevance model. A cross-encoder examines query and document together, improving ordering only among the candidates that retrieval supplied.
 
@@ -26,9 +26,8 @@ Better ordering can improve evidence quality without repairing missing candidate
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Tutorial:** [Pinecone: Rerankers and two-stage retrieval](https://www.pinecone.io/learn/series/rag/rerankers/) — Read recall versus ranking and cross-encoder cost.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Tutorial:** [Pinecone: Rerankers and two-stage retrieval](https://www.pinecone.io/learn/series/rag/rerankers/) — Read recall versus ranking and cross-encoder cost.
 - **Tutorial:** [Sentence Transformers: Retrieve and rerank](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html) — Follow the bi-encoder and cross-encoder pipeline.
 - **Tutorial:** [Sentence Transformers: Cross-encoder usage](https://www.sbert.net/docs/cross_encoder/usage/usage.html) — Score query/document pairs and sort candidates.
 - **Worked reference example:** [Sentence Transformers: Cross-encoder evaluation](https://www.sbert.net/docs/package_reference/cross_encoder/evaluation.html#crossencoderrerankingevaluator) — Use the worked reranking example; disable forced positives to measure candidate limits.
@@ -49,8 +48,10 @@ Demonstrate a ranking improvement on held-out queries while distinguishing retri
 
 ## Related topics
 
-[Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/) · [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/) · [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
+- [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/)
+- [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
+- [Advanced and agentic RAG](/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

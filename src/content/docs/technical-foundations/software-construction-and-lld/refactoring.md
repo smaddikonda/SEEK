@@ -1,11 +1,11 @@
 ---
 title: "Refactoring"
-description: "Concepts, resources, and practice for refactoring."
+description: "Improving maintainability while controlling regression risk in existing systems."
 sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Refactoring changes internal structure while preserving the intended observable behavior. It improves the ability to understand or modify code without combining every cleanup with new functionality.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Original article:** [Martin Fowler: Workflows of Refactoring](https://martinfowler.com/articles/workflowsOfRefactoring/) — Read preparatory and comprehension refactoring; connect structural work to the next change.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Original article:** [Martin Fowler: Workflows of Refactoring](https://martinfowler.com/articles/workflowsOfRefactoring/) — Read preparatory and comprehension refactoring; connect structural work to the next change.
 - **Worked catalog entry:** [Refactoring: Extract Function](https://refactoring.com/catalog/extractFunction.html) — Practice a small named transformation and its reverse.
 - **Worked catalog entry:** [Refactoring: Replace Conditional with Polymorphism](https://refactoring.com/catalog/replaceConditionalWithPolymorphism.html) — Compare branching with behavior delegation; evaluate whether the extra types help.
 - **Worked catalog entry:** [Refactoring: Introduce Parameter Object](https://refactoring.com/catalog/introduceParameterObject.html) — Make related data explicit and examine the new responsibility boundary.
@@ -55,9 +54,8 @@ Explain the preserved behavior and the evidence that makes each step safe.
 
 ## Related topics
 
-[Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/) · [Code review](/technical-foundations/software-construction-and-lld/code-review/)
+- [Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Code review](/technical-foundations/software-construction-and-lld/code-review/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

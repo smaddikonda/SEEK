@@ -1,11 +1,11 @@
 ---
 title: "Indexes"
-description: "A field guide to Indexes."
+description: "Good indexing balances read latency against write amplification, storage, and operational maintenance."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 An index is an auxiliary access structure that helps locate records or satisfy an ordering without scanning all stored data. B-tree indexes support many equality and range workloads; other index families serve different access patterns. Indexes consume storage and add work to writes, maintenance, and replication.
 
@@ -30,8 +30,7 @@ Good indexing balances read latency against write amplification, storage, and op
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Indexes & Filters I](https://www.youtube.com/watch?v=scUtG_6M_lU) — University video · Select B+ tree operations and access-pattern examples. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Use The Index, Luke: Anatomy of an index](https://use-the-index-luke.com/sql/anatomy) — Open book chapter · Build an intuitive model of B-tree traversal.
+- **Start with this:** [Use The Index, Luke: Anatomy of an index](https://use-the-index-luke.com/sql/anatomy) — Open book chapter · Build an intuitive model of B-tree traversal.
 - **Explore:** [Use The Index, Luke: The WHERE clause](https://use-the-index-luke.com/sql/where-clause) — Open book chapter · Study equality, ranges, and multicolumn index order.
 - **Explore:** [PostgreSQL: Multicolumn indexes](https://www.postgresql.org/docs/current/indexes-multicolumn.html) — Focused guide · Test column order against equality and range predicates.
 - **Explore:** [PostgreSQL: Partial indexes](https://www.postgresql.org/docs/current/indexes-partial.html) — Focused guide · Match predicates and understand when a partial index can be used.
@@ -62,9 +61,8 @@ Recommend an index from measured access patterns and defend its read benefit, wr
 
 ## Related topics
 
-[Query plans](/technical-foundations/databases-and-storage/query-plans/) · [Partitioning](/technical-foundations/databases-and-storage/partitioning/) · [Search indexes](/technical-foundations/databases-and-storage/search-indexes/)
+- [Query plans](/technical-foundations/databases-and-storage/query-plans/)
+- [Partitioning](/technical-foundations/databases-and-storage/partitioning/)
+- [Search indexes](/technical-foundations/databases-and-storage/search-indexes/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

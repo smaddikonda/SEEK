@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Ethical decisions examine effects on people, including those absent from the discussion, and the duties that constrain otherwise attractive options. They consider consent, fairness, privacy, accessibility, and foreseeable misuse. Professional responsibility can require challenging a request, seeking specialist review, or declining harmful work.
 
@@ -26,9 +26,8 @@ A technically successful outcome can still impose unfair or avoidable harm.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Professional code:** [ACM Code of Ethics](https://www.acm.org/code-of-ethics) — Read principles 1.1–1.7 and 2.5 on affected people and risk.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Professional code:** [ACM Code of Ethics](https://www.acm.org/code-of-ethics) — Read principles 1.1–1.7 and 2.5 on affected people and risk.
 - **Government guide:** [GOV.UK: Plan user research for your service](https://www.gov.uk/service-manual/user-research/plan-user-research-for-your-service) — Read research questions, inclusion, and sharing findings.
 - **Workshop:** [Atlassian: DACI decision-making framework](https://www.atlassian.com/team-playbook/plays/daci) — Use the preparation and steps to assign decision roles.
 - **Article:** [Lara Hogan: How to make hard decisions: even/over statements](https://larahogan.me/blog/even-over-statements/) — Make the preference behind a difficult tradeoff explicit.
@@ -49,8 +48,7 @@ Identify affected parties, compare alternatives, and defend a documented action 
 
 ## Related topics
 
-[Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) · [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
+- [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
+- [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

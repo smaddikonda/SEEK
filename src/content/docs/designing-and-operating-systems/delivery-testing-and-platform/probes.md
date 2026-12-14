@@ -1,11 +1,11 @@
 ---
 title: "Startup, readiness, and liveness probes"
-description: "A field guide to Startup, readiness, and liveness probes."
+description: "Bad health checks can convert an ordinary slowdown into a restart cascade or traffic concentration."
 sidebar:
   order: 21
 ---
 
-## Definition
+## What it is
 
 Probes provide different signals to the platform. Startup probes protect slow initialization from premature health evaluation. Readiness determines whether a workload should receive eligible service traffic; liveness can trigger a restart when the configured failure condition occurs. These signals must match the application's actual lifecycle.
 
@@ -29,9 +29,8 @@ Bad health checks can convert an ordinary slowdown into a restart cascade or tra
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Configure probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) — Try startup, liveness, and readiness independently in the examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Configure probes](https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/) — Try startup, liveness, and readiness independently in the examples.
 - **Guide:** [Kubernetes: Pod lifecycle](https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/) — Read termination flow, grace periods, and restart behavior.
 - **Practitioner article:** [AWS Builders’ Library: Implementing health checks](https://aws.amazon.com/builders-library/implementing-health-checks/) — Avoid fleet-wide restarts from dependency checks.
 - **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
@@ -52,9 +51,8 @@ Demonstrate health signals that reflect lifecycle and preserve stable behavior d
 
 ## Related topics
 
-[Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/) · [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) · [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
+- [Resource limits, signals, and graceful shutdown](/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/)
+- [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
+- [Dependency isolation, telemetry, and cross-service debugging](/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

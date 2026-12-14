@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A readiness review compares recent independent performance with the target role’s interview requirements and decides what to practice next.
 
@@ -26,9 +26,8 @@ One excellent familiar problem or a high question count is weak evidence of reli
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, reasoning, implementation, and testing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Tech Interview Handbook: Coding interview rubrics](https://www.techinterviewhandbook.org/coding-interview-rubrics/) — Score communication, reasoning, implementation, and testing.
 - **Guide:** [Tech Interview Handbook: Behavioral interview rubrics](https://www.techinterviewhandbook.org/behavioral-interview-rubrics/) — Compare evidence of ownership, collaboration, and learning.
 - **Guide:** [Tech Interview Handbook: Coding interview study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) — Adapt weekly practice to available time.
 - **Guide:** [Hello Interview: How to prepare](https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare) — Turn study into independent timed design practice.
@@ -49,8 +48,8 @@ Defend a readiness decision with recent independent evidence across all expected
 
 ## Related topics
 
-[Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/) · [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/) · [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
+- [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)
+- [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
+- [Error logs and targeted repair](/practice-and-job-search/interview-practice-and-calibration/error-logs/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

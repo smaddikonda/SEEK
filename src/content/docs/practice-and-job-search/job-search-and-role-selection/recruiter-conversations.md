@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 A recruiter conversation establishes mutual fit, clarifies the hiring process, and identifies which questions need confirmation from the hiring team.
 
@@ -26,9 +26,8 @@ Moving forward without scope, logistics, and timeline clarity can waste preparat
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Selected guide sections:** [MIT CAPD: Connecting with employers](https://capd.mit.edu/channels/connecting-with-employers/) — Use employer contact and written-communication guidance.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected guide sections:** [MIT CAPD: Connecting with employers](https://capd.mit.edu/channels/connecting-with-employers/) — Use employer contact and written-communication guidance.
 - **University guide:** [MIT CAPD: Three steps to prepare for interviewing](https://capd.mit.edu/resources/interviewing/) — Research the employer and rehearse your evidence.
 - **Question bank:** [MIT CAPD: Sample interview questions](https://capd.mit.edu/resources/sample-interview-questions/) — Use questions to research the role and prepare your own.
 - **Decision guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Test whether the role supports the work you want.
@@ -49,8 +48,8 @@ Produce a short conversation record separating confirmed facts, recruiter estima
 
 ## Related topics
 
-[Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/) · [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/) · [Interview logistics](/practice-and-job-search/job-search-and-role-selection/interview-logistics/)
+- [Role fit and search priorities](/practice-and-job-search/job-search-and-role-selection/role-fit/)
+- [Level calibration during the search](/practice-and-job-search/job-search-and-role-selection/level-calibration/)
+- [Interview logistics](/practice-and-job-search/job-search-and-role-selection/interview-logistics/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

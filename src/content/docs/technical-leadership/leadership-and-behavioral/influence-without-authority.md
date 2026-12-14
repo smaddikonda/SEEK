@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 Influence without authority earns voluntary cooperation through credibility, useful context, relationships, and a proposal that addresses others’ constraints. It depends on listening and follow-through. Durable influence leaves partners able to explain and support a decision themselves, with credit shared across contributors.
 
@@ -26,10 +26,9 @@ Cross-team improvements usually require cooperation beyond reporting lines.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: To lead, you have to follow](https://staffeng.com/guides/to-lead-follow/) — Support a shared direction while contributing independent judgment.
 - **Article:** [Will Larson: Staying aligned with authority](https://staffeng.com/guides/staying-aligned-with-authority/) — Check direction and surface risks before commitments diverge.
-- **Article:** [Will Larson: To lead, you have to follow](https://staffeng.com/guides/to-lead-follow/) — Support a shared direction while contributing independent judgment.
 - **Article:** [Will Larson: Learn to never be wrong](https://staffeng.com/guides/learn-to-never-be-wrong/) — Improve decisions by making room for other perspectives.
 - **Article:** [Will Larson: Create space for others](https://staffeng.com/guides/create-space-for-others/) — Share opportunities and remove yourself as a bottleneck.
 - **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
@@ -49,8 +48,8 @@ Show how another team’s input changed your proposal and why they chose to part
 
 ## Related topics
 
-[Ownership](/technical-leadership/leadership-and-behavioral/ownership/) · [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/) · [Cross-functional communication](/technical-leadership/leadership-and-behavioral/cross-functional-communication/)
+- [Ownership](/technical-leadership/leadership-and-behavioral/ownership/)
+- [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/)
+- [Cross-functional communication](/technical-leadership/leadership-and-behavioral/cross-functional-communication/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "File formats: Parquet, ORC, and Avro"
-description: "A field guide to File formats: Parquet, ORC, and Avro."
+description: "Format selection affects interoperability, scan cost, encoding correctness, and long-term evolution."
 sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 File formats define how data and metadata are encoded for storage and exchange. Parquet and ORC use columnar layouts optimized for analytical projection, compression, and data skipping. Avro uses a schema-based record representation and is common in serialization and row-oriented data exchange.
 
@@ -30,8 +30,7 @@ Format selection affects interoperability, scan cost, encoding correctness, and 
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Storage Models & Compression](https://www.youtube.com/watch?v=nhlpwmOBEiE) — University video · Select row/column layout and compression sections. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Apache Parquet: File format](https://parquet.apache.org/docs/file-format/) — Illustrated guide · Study row groups, column chunks, pages, and metadata.
+- **Start with this:** [Apache Parquet: File format](https://parquet.apache.org/docs/file-format/) — Illustrated guide · Study row groups, column chunks, pages, and metadata.
 - **Explore:** [Apache Avro: Getting started with Java](https://avro.apache.org/docs/current/getting-started-java/) — Tutorial · Write and read records; focus on writer/reader schema resolution.
 - **Explore:** [DuckDB: Querying Parquet files](https://duckdb.org/docs/stable/data/parquet/overview) — Hands-on tutorial · Inspect projection/filter pushdown and row-group metadata.
 - **Explore:** [DuckDB: File formats performance guide](https://duckdb.org/docs/stable/guides/performance/file_formats) — Practical guide · Test file sizes, row groups, parallelism, and compression.
@@ -62,9 +61,8 @@ Select a format using measured query and compatibility requirements, and disting
 
 ## Related topics
 
-[Row-oriented versus columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/) · [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [Row-oriented versus columnar storage](/technical-foundations/databases-and-storage/row-and-columnar-storage/)
+- [Lakehouses and transactional table formats](/technical-foundations/databases-and-storage/lakehouse-table-formats/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

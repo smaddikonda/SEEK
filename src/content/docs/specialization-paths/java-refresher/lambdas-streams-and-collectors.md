@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Lambdas supply behavior through functional interfaces. Streams describe lazy transformations followed by terminal operations; collectors combine results, while ordering, side effects, and parallel execution affect correctness and cost.
 
@@ -26,10 +26,9 @@ A concise pipeline can conceal repeated work, interference, or unsafe shared mut
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked guide:** [Dev.java: Map/filter/reduce](https://dev.java/learn/api/collections-and-streams/streams/map-filter-reduce/) — Trace a lazy pipeline through its terminal operation.
 - **Worked guide:** [Dev.java: Lambdas](https://dev.java/learn/language/fp/lambdas/) — Read functional interfaces and captured values.
-- **Worked guide:** [Dev.java: Map/filter/reduce](https://dev.java/learn/api/collections-and-streams/streams/map-filter-reduce/) — Trace a lazy pipeline through its terminal operation.
 - **Worked guide:** [Dev.java: Collectors](https://dev.java/learn/api/collections-and-streams/streams/using-collectors/) — Compare collecting, grouping, and duplicate-key handling.
 - **Worked guide:** [Dev.java: Parallel streams](https://dev.java/learn/api/collections-and-streams/streams/parallel-streams/) — Read workload, ordering, and interference caveats.
 - **Worked guide:** [Dev.java: Optional](https://dev.java/learn/api/collections-and-streams/streams/optionals/) — Model absence and avoid unsafe extraction.
@@ -49,8 +48,8 @@ Explain evaluation and ordering for a pipeline and justify it against an equally
 
 ## Related topics
 
-[Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/) · [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/) · [Java concurrency and memory visibility](/specialization-paths/java-refresher/concurrency-and-memory-model/)
+- [Java collections and complexity](/specialization-paths/java-refresher/collections-and-complexity/)
+- [Java sorting and comparators](/specialization-paths/java-refresher/sorting-and-comparators/)
+- [Java concurrency and memory visibility](/specialization-paths/java-refresher/concurrency-and-memory-model/)
 
 [Back to Java refresher](/specialization-paths/java-refresher/)
-
-_Resources reviewed: December 12, 2026._

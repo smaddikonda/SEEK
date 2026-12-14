@@ -1,11 +1,11 @@
 ---
 title: "Code review"
-description: "Concepts, resources, and practice for code review."
+description: "Improving decisions and sharing ownership through concrete, actionable feedback."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Code review is a collaborative examination of a proposed change to evaluate correctness, design, clarity, risk, and maintainability. It also distributes knowledge and reveals assumptions that automated checks may miss.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Practical guide:** [Google Engineering Practices: What to Look for in a Code Review](https://google.github.io/eng-practices/review/reviewer/looking-for.html) — Use design, function, complexity, tests, naming, and documentation as a review checklist.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practical guide:** [Google Engineering Practices: What to Look for in a Code Review](https://google.github.io/eng-practices/review/reviewer/looking-for.html) — Use design, function, complexity, tests, naming, and documentation as a review checklist.
 - **Practical guide:** [Google Engineering Practices: Writing Review Comments](https://google.github.io/eng-practices/review/reviewer/comments.html) — Distinguish blocking issues from preferences and explain reasons constructively.
 - **Practical guide:** [Google Engineering Practices: Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html) — Choose change boundaries that reviewers can understand and verify.
 - **Practical guide:** [Google Engineering Practices: Handling Pushback in Code Reviews](https://google.github.io/eng-practices/review/reviewer/pushback.html) — Resolve disagreements using evidence, standards, and escalation when necessary.
@@ -56,9 +55,8 @@ Identify material issues, explain their consequences, and make feedback actionab
 
 ## Related topics
 
-[Refactoring](/technical-foundations/software-construction-and-lld/refactoring/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

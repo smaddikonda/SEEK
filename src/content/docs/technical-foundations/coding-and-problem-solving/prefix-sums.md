@@ -1,11 +1,11 @@
 ---
 title: "Prefix sums"
-description: "Concepts, resources, and practice for prefix sums."
+description: "Range queries and subarray counting appear often, and prefix sums remove repeated work."
 sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 A prefix-sum array stores, at each index, the sum of all elements before it. The sum of any range then equals the difference between two prefix values, so after a linear precomputation each range-sum query takes constant time. The same idea extends to two dimensions, where a prefix table answers rectangle queries by inclusion and exclusion.
 
@@ -33,11 +33,10 @@ Range queries and subarray counting appear often, and prefix sums remove repeate
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [USACO Guide: Prefix Sums](https://usaco.guide/silver/prefix-sums/) — Build one- and two-dimensional sums and get half-open range boundaries right.
 - **Video · NeetCode:** [Range Sum Query - Immutable](https://www.youtube.com/watch?v=2pndAmo_sMA) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Subarray Sum Equals K](https://www.youtube.com/watch?v=fFVZt-6sgyo) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [USACO Guide: Prefix Sums](https://usaco.guide/silver/prefix-sums/) — Build one- and two-dimensional sums and get half-open range boundaries right.
 - **Read · tutorial:** [USACO Guide: More on Prefix Sums](https://usaco.guide/silver/more-prefix-sums/) — Read difference arrays and frequency-based range reasoning.
 - **Worked tutorial · NeetCode:** [Range Sum Query 2D Immutable](https://neetcode.io/solutions/range-sum-query-2d-immutable) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Product of Array Except Self](https://neetcode.io/solutions/product-of-array-except-self) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
@@ -85,9 +84,8 @@ Convert a subarray-counting problem into a prefix-difference problem, and explai
 
 ## Related topics
 
-[Hashing](/technical-foundations/coding-and-problem-solving/hashing/) · [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/) · [Arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/)
+- [Hashing](/technical-foundations/coding-and-problem-solving/hashing/)
+- [Sliding windows](/technical-foundations/coding-and-problem-solving/sliding-windows/)
+- [Arrays and strings](/technical-foundations/coding-and-problem-solving/arrays-and-strings/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

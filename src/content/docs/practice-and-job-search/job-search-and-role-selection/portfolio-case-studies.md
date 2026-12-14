@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-## Definition
+## What it is
 
 A portfolio is a curated collection of shareable work samples; an engineering case study explains the problem, your choices, evidence, and limitations of one sample.
 
@@ -26,9 +26,8 @@ A live demo alone rarely reveals ownership, trade-offs, or how the result was va
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **University guide:** [MIT CAPD: Getting started on your portfolio](https://capd.mit.edu/getting-started-on-your-portfolio/) — Select work and explain process and contribution.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · University guide:** [MIT CAPD: Getting started on your portfolio](https://capd.mit.edu/getting-started-on-your-portfolio/) — Select work and explain process and contribution.
 - **University guide:** [MIT CAPD: Portfolio tools and resources](https://capd.mit.edu/tools-and-resources-for-creating-portfolios/) — Choose a presentation format you can maintain.
 - **Article and template:** [Julia Evans: Write a brag document](https://jvns.ca/blog/brag-documents/) — Collect evidence of contributions before polishing claims.
 - **Article:** [Will Larson: Staff projects](https://staffeng.com/guides/staff-projects/) — Describe uncertainty, scope, and organizational impact.
@@ -49,8 +48,9 @@ A reviewer can connect the sample to the target role, distinguish your work from
 
 ## Related topics
 
-[GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/) · [A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/) · [Résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/) · [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [GitHub profile optimization](/practice-and-job-search/job-search-and-role-selection/github-profile/)
+- [A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/)
+- [Résumé evidence](/practice-and-job-search/job-search-and-role-selection/resume-evidence/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

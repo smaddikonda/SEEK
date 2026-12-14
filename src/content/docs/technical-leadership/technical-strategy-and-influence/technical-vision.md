@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 A technical vision describes a useful future state and why it matters to users and the organization. It connects enduring needs to capabilities and constraints, leaving room for teams to choose implementations. Strategy explains the choices that move toward that future; a roadmap sequences the work and learning.
 
@@ -26,9 +26,8 @@ A shared direction lets teams make coherent local decisions without repeatedly s
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Article:** [Will Larson: Writing engineering strategy](https://staffeng.com/guides/engineering-strategy/) — Start with the recipe connecting design decisions, strategy, and vision.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Will Larson: Writing engineering strategy](https://staffeng.com/guides/engineering-strategy/) — Start with the recipe connecting design decisions, strategy, and vision.
 - **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Article:** [Will Larson: Magnitudes of exploration](https://lethain.com/magnitudes-of-exploration/) — Compare standardization with bounded experiments in new technology.
@@ -49,8 +48,8 @@ Present a future state with a credible rationale, boundaries, and examples of de
 
 ## Related topics
 
-[Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/) · [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/) · [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
+- [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/)
+- [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
+- [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

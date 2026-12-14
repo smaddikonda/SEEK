@@ -1,11 +1,11 @@
 ---
 title: "Thread safety"
-description: "Concepts, resources, and practice for thread safety."
+description: "Protecting compound behavior while keeping concurrent use understandable."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 Thread safety is a contract about correct use of an abstraction by concurrent callers. It depends on its state, operations, synchronization, and interaction with callers. A thread-safe collection does not automatically make a compound business operation safe.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Thread Safety](https://web.mit.edu/6.031/www/sp21/classes/21-thread-safety/) — Compare confinement, immutability, locks, and publication of shared state.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Thread Safety](https://web.mit.edu/6.031/www/sp21/classes/21-thread-safety/) — Compare confinement, immutability, locks, and publication of shared state.
 - **University reading:** [MIT Software Construction: Concurrency](https://web.mit.edu/6.031/www/sp21/classes/20-concurrency/) — Trace interleavings, races, and concurrent execution before choosing an API.
 - **University reading:** [MIT Software Construction: Locks and Synchronization](https://web.mit.edu/6.031/www/sp21/classes/22-locks/) — Protect compound invariants; examine lock ordering and deadlock.
 - **University reading:** [MIT Software Construction: Queues and Message-Passing](https://web.mit.edu/6.031/www/sp21/classes/23-queues/) — Build bounded producer–consumer coordination and reason about shutdown.
@@ -56,9 +55,8 @@ Identify the protected invariant and synchronization boundary, and explain remai
 
 ## Related topics
 
-[Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) · [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)
+- [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

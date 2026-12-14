@@ -5,7 +5,7 @@ sidebar:
   order: 27
 ---
 
-## Definition
+## What it is
 
 Routing maps navigation to application content and state. Code splitting controls what executable code a route loads; metadata and discoverable links help both people and crawlers understand the resulting page.
 
@@ -26,9 +26,8 @@ Fast route transitions are incomplete if reload, back navigation, or discoverabi
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Worked tutorial:** [React Router: Routing](https://reactrouter.com/start/data/routing) — Compare nested routes, loaders, and navigation states.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked tutorial:** [React Router: Routing](https://reactrouter.com/start/data/routing) — Compare nested routes, loaders, and navigation states.
 - **Worked tutorial:** [React: Lazy loading](https://react.dev/reference/react/lazy) — Split a component and handle loading failure.
 - **Short lesson:** [web.dev: Code splitting](https://web.dev/articles/reduce-javascript-payloads-with-code-splitting) — Ship only the code needed for the current path.
 - **Selected guide:** [MDN: History API](https://developer.mozilla.org/en-US/docs/Web/API/History_API/Working_with_the_History_API) — Test pushState, popstate, and navigation restoration.
@@ -49,8 +48,8 @@ Demonstrate discoverable deep links and correct navigation state while loading o
 
 ## Related topics
 
-[Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/) · [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/) · [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
+- [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/)
+- [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
+- [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

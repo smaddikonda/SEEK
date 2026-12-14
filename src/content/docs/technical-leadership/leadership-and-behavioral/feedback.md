@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Feedback connects observed behavior to its effect and a useful next step. It works best when timely, specific, and open to correction. Receiving feedback includes clarifying examples, separating intent from impact, and deciding what to change; agreement with every interpretation is unnecessary.
 
@@ -26,9 +26,8 @@ Vague praise and delayed criticism give people little they can act on.
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Article and diagram:** [Lara Hogan: Feedback Equation](https://larahogan.me/blog/feedback-equation/) — Turn an observation into impact and an actionable request.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article and diagram:** [Lara Hogan: Feedback Equation](https://larahogan.me/blog/feedback-equation/) — Turn an observation into impact and an actionable request.
 - **Exercise guide:** [Lara Hogan: Roleplaying Difficult Conversations](https://larahogan.me/blog/practice-difficult-conversations/) — Rehearse a difficult exchange and debrief with an observer.
 - **Practical guide:** [Google: Writing Review Comments](https://google.github.io/eng-practices/review/reviewer/comments.html) — Explain the concern and distinguish requirements from suggestions.
 - **Practical guide:** [Google: Handling Pushback in Code Reviews](https://google.github.io/eng-practices/review/reviewer/pushback.html) — Resolve technical disagreements with evidence and appropriate escalation.
@@ -49,8 +48,8 @@ Deliver a specific, respectful message and confirm a mutually understood next st
 
 ## Related topics
 
-[Disagreement](/technical-leadership/leadership-and-behavioral/disagreement/) · [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/) · [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
+- [Disagreement](/technical-leadership/leadership-and-behavioral/disagreement/)
+- [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
+- [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

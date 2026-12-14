@@ -1,11 +1,11 @@
 ---
 title: "Generalist versus specialist roles"
-description: "Concepts, resources, and practice for generalist versus specialist roles."
+description: "Positioning yourself for roles, choosing what to learn next, and answering questions about strengths and gaps."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 A specialist has deep expertise in a narrow area, such as databases, security, compilers, or machine learning, and is the person others consult when that area becomes hard. A generalist works across many areas, connects them, and can move to wherever the most important problem sits. Most engineers combine both: deep in one or two areas and competent across others, sometimes called a T-shaped profile.
 
@@ -32,7 +32,7 @@ Positioning yourself for roles, choosing what to learn next, and answering quest
 
 ## Learn
 
-- **Primary:** [The Product-Minded Software Engineer (The Pragmatic Engineer)](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — See what an engineer’s range beyond implementation includes. <a class="resource-details" href="/start-here/resource-catalog/#product-minded" aria-label="Resource details for The Product-Minded Software Engineer (The Pragmatic Engineer)">Resource details</a>
+- **Start with this:** [The Product-Minded Software Engineer (The Pragmatic Engineer)](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — See what an engineer’s range beyond implementation includes. <a class="resource-details" href="/start-here/resource-catalog/#product-minded" aria-label="Resource details for The Product-Minded Software Engineer (The Pragmatic Engineer)">Resource details</a>
 - **Complementary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Notice which archetypes lean toward depth and which toward breadth. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 
 ### More ways to learn
@@ -58,9 +58,8 @@ Describe your profile with specific examples of depth and breadth, and explain h
 
 ## Related topics
 
-[Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) · [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/) · [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/)
+- [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
+- [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/)
+- [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

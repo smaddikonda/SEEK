@@ -5,7 +5,7 @@ sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Streaming delivers useful response segments before the whole page is ready. Hydration attaches behavior to compatible server-rendered content; islands restrict client execution to selected interactive regions.
 
@@ -26,13 +26,12 @@ Visible content is not necessarily interactive, and mismatched server/client out
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
 - **Worked tutorial:** [React: renderToPipeableStream](https://react.dev/reference/react-dom/server/renderToPipeableStream) — Select streaming shell, boundaries, and errors.
 - **Worked tutorial:** [React: hydrateRoot](https://react.dev/reference/react-dom/client/hydrateRoot) — Read identical output requirements and error handling.
 - **Worked tutorial:** [React: Suspense](https://react.dev/reference/react/Suspense) — Read fallbacks, transitions, and supported integrations.
 - **Illustrated guide:** [Astro: Islands architecture](https://docs.astro.build/en/concepts/islands/) — Read independently hydrated interactive regions.
-- **Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
 - **Worked tutorial:** [React: Render and commit](https://react.dev/learn/render-and-commit) — Separate rendering calculations from DOM updates.
 - **YouTube video:** [Rendering architecture and performance](https://www.youtube.com/watch?v=k-A2VfuUROg) — Compare server/client rendering costs; use current docs for metrics.
 - **YouTube video:** [Jake Archibald: In the loop](https://www.youtube.com/watch?v=cCOL7MC4Pl0) — Select tasks, microtasks, and rendering order.
@@ -49,8 +48,8 @@ Show useful streamed content with correct hydration, explicit error recovery, an
 
 ## Related topics
 
-[Client, server, and static rendering](/specialization-paths/frontend-engineering-and-ux/rendering-strategies/) · [Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/) · [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/)
+- [Client, server, and static rendering](/specialization-paths/frontend-engineering-and-ux/rendering-strategies/)
+- [Component boundaries and composition](/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/)
+- [Bundle, image, and font optimization](/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

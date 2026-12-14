@@ -1,11 +1,11 @@
 ---
 title: "Dead-letter handling, poison records, and safe replay"
-description: "A field guide to Dead-letter handling, poison records, and safe replay."
+description: "Failure isolation is useful only when operators can explain and recover the skipped business work."
 sidebar:
   order: 35
 ---
 
-## Definition
+## What it is
 
 A poison record repeatedly fails processing because of its data, schema, permissions, or a handler defect. A dead-letter destination preserves failed work and context after a defined policy, allowing the main flow to continue where that is semantically safe. It is not a successful terminal outcome for the business operation.
 
@@ -29,12 +29,10 @@ Failure isolation is useful only when operators can explain and recover the skip
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Hands-on engineering article:** [Confluent: Kafka Connect Error Handling and Dead Letter Queues](https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/) — Follow bad records, classification, error context, and repair; settings are Kafka Connect-specific.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Hands-on engineering article:** [Confluent: Kafka Connect Error Handling and Dead Letter Queues](https://www.confluent.io/blog/kafka-connect-deep-dive-error-handling-dead-letter-queues/) — Follow bad records, classification, error context, and repair; settings are Kafka Connect-specific.
 - **Hands-on guide:** [RabbitMQ: Dead Letter Exchanges](https://www.rabbitmq.com/docs/dlx) — Study rejection/expiry routes, dead-letter cycles, and queue-type safety limits.
 - **Scoped guide:** [Amazon SQS: Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) — Set maxReceiveCount, retention, and alerts; examine ordering implications.
 - **Hands-on guide:** [Amazon SQS: Configuring a dead-letter queue redrive](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html) — Plan bounded replay velocity, destination permissions, and monitoring after repair.
@@ -53,9 +51,8 @@ Recover poison records without silent loss, uncontrolled duplication, or unexami
 
 ## Related topics
 
-[Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Deduplication](/technical-foundations/distributed-systems/deduplication/)
+- [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

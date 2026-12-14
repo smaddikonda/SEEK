@@ -1,11 +1,11 @@
 ---
 title: "Load balancing and network policies"
-description: "A field guide to Load balancing and network policies."
+description: "A route can exist but be forbidden, or be allowed while targeting an unhealthy endpoint."
 sidebar:
   order: 26
 ---
 
-## Definition
+## What it is
 
 Load balancing selects eligible endpoints for traffic; network policy constrains which connections are allowed. They solve different problems and may be implemented by different platform components. Kubernetes NetworkPolicy behavior depends on a supporting network implementation and its documented enforcement scope.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Try additive allow rules and default-deny examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Try additive allow rules and default-deny examples.
 - **Guide:** [Kubernetes: Service](https://kubernetes.io/docs/concepts/services-networking/service/) — Ports, selectors, endpoint changes, and Service types.
 - **Guide:** [Kubernetes: Debug Services](https://kubernetes.io/docs/tasks/debug/debug-application/debug-service/) — Trace selectors, endpoints, ports, and reachability.
 - **Guide:** [Kubernetes: Debugging DNS resolution](https://kubernetes.io/docs/tasks/administer-cluster/dns-debugging-resolution/) — Use the step-by-step investigation rather than guessing at DNS.
@@ -54,9 +53,8 @@ Demonstrate intended reachability and denied paths with the actual network imple
 
 ## Related topics
 
-[Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/) · [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) · [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/)
+- [Service discovery, Services, DNS, ingress, and gateways](/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/)
+- [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/)
+- [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

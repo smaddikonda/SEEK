@@ -5,7 +5,7 @@ sidebar:
   order: 37
 ---
 
-## Definition
+## What it is
 
 Virtualization renders a bounded visible range rather than every item. Search and autocomplete combine result freshness, keyboard interaction, and accessible selection; optimizing rendering must preserve discoverability and user context.
 
@@ -26,10 +26,9 @@ A fast list is not useful if users cannot navigate, select, or find its contents
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Virtualize large lists](https://web.dev/articles/virtualize-long-lists-react-window) — Compare windowing and overscan with real rendering cost.
 - **Worked tutorial:** [TanStack Virtual: Introduction](https://tanstack.com/virtual/latest/docs/introduction) — Read range rendering, measurement, and scroll ownership.
-- **Short lesson:** [web.dev: Virtualize large lists](https://web.dev/articles/virtualize-long-lists-react-window) — Compare windowing and overscan with real rendering cost.
 - **Practical tutorial:** [WAI: Combobox pattern](https://www.w3.org/WAI/ARIA/apg/patterns/combobox/) — Implement names, keyboard navigation, and selection.
 - **Worked example:** [TanStack Query: Query cancellation](https://tanstack.com/query/latest/docs/framework/react/guides/query-cancellation) — Use cancellation without assuming server rollback.
 - **Worked guide:** [TanStack Table: Rows](https://tanstack.com/table/latest/docs/guide/rows) — Preserve stable row identity across filtering and pagination.
@@ -49,8 +48,8 @@ Demonstrate responsive results with correct keyboard selection, current-query da
 
 ## Related topics
 
-[Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/) · [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/) · [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
+- [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/)
+- [Workers and off-main-thread work](/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/)
+- [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

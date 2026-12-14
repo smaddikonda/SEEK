@@ -1,11 +1,11 @@
 ---
 title: "Reproducible builds and dependency management"
-description: "A field guide to Reproducible builds and dependency management."
+description: "Known inputs and artifact identity make releases diagnosable, verifiable, and repeatable."
 sidebar:
   order: 1
 ---
 
-## Definition
+## What it is
 
 A reproducible build produces the same defined artifact from the same declared inputs. Source, dependencies, toolchain, platform, configuration, and build metadata all contribute. Pinning versions helps, but does not by itself eliminate network variability, mutable inputs, timestamps, or untrusted build steps.
 
@@ -29,10 +29,9 @@ Known inputs and artifact identity make releases diagnosable, verifiable, and re
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Reproducible Builds: How to achieve deterministic builds](https://reproducible-builds.org/docs/) — Select timestamps, environment, and build-path guides.
 - **Guide:** [Bazel: Hermeticity](https://bazel.build/basics/hermeticity) — Declared inputs and isolated reproducible execution.
-- **Guide:** [Reproducible Builds: How to achieve deterministic builds](https://reproducible-builds.org/docs/) — Select timestamps, environment, and build-path guides.
 - **Project tutorial:** [SLSA: Container provenance with GitHub Actions](https://slsa.dev/blog/2023/02/slsa-github-workflows-container-ga) — Follow the generation and verification flow; use current generator releases for commands.
 - **Guide:** [Docker: Build attestations](https://docs.docker.com/build/metadata/attestations/) — Provenance and SBOM attachment to artifacts.
 - **Guide:** [Docker: Build secrets](https://docs.docker.com/build/building/secrets/) — Secret mounts rather than ARG or copied secret files.
@@ -55,9 +54,9 @@ Explain every material build input and demonstrate artifact identity and a contr
 
 ## Related topics
 
-[Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/) · [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/) · [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/) · [Supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/)
+- [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/)
+- [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
+- [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)
+- [Supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Locking and MVCC"
-description: "A field guide to Locking and MVCC."
+description: "Contention and retained versions explain many latency spikes, blocked migrations, and growing tables."
 sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Locks coordinate conflicting access to resources such as rows, tables, or key ranges. Multiversion concurrency control retains multiple versions so readers can observe an appropriate snapshot while writes proceed. Engines combine locking and MVCC rather than choosing one universally.
 
@@ -30,8 +30,7 @@ Contention and retained versions explain many latency spikes, blocked migrations
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Multi-Version Concurrency Control](https://www.youtube.com/watch?v=niLwbfE3V9Q) — University video · Select version visibility, snapshots, and garbage collection. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PostgreSQL: Multiversion concurrency control](https://www.postgresql.org/docs/current/mvcc-intro.html) — Short guide · Start with snapshot visibility before studying implementation details.
+- **Start with this:** [PostgreSQL: Multiversion concurrency control](https://www.postgresql.org/docs/current/mvcc-intro.html) — Short guide · Start with snapshot visibility before studying implementation details.
 - **Explore:** [PostgreSQL: Routine vacuuming](https://www.postgresql.org/docs/current/routine-vacuuming.html) — Guide · Read the reasons for vacuum, dead tuples, and long-running transaction effects.
 - **Explore:** [PostgreSQL: Transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Guide · Compare anomalies and retry behavior using two concurrent sessions.
 - **Explore:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
@@ -62,9 +61,8 @@ Diagnose a blocked transaction and distinguish lock contention from a slow query
 
 ## Related topics
 
-[Isolation](/technical-foundations/databases-and-storage/isolation/) · [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) · [Query plans](/technical-foundations/databases-and-storage/query-plans/)
+- [Isolation](/technical-foundations/databases-and-storage/isolation/)
+- [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
+- [Query plans](/technical-foundations/databases-and-storage/query-plans/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

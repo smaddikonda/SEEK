@@ -5,7 +5,7 @@ sidebar:
   order: 8
 ---
 
-## Definition
+## What it is
 
 Time management allocates a limited round to clarification, a complete solution, validation, and useful follow-up while adapting to interviewer direction.
 
@@ -26,9 +26,8 @@ An elaborate unfinished approach gives less evidence than a coherent solution wi
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Choose the stated sections. Reading times vary; allow about 5–20 minutes per guide. Older demonstrations teach methods, not current employer policy.
-
-- **Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [Tech Interview Handbook: Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use clarification, implementation, and testing checklists.
 - **Guide:** [Tech Interview Handbook: Interviewer cheatsheet](https://www.techinterviewhandbook.org/interviewer-cheatsheet/) — Standardize hints, timing notes, and follow-ups.
 - **Guide:** [Hello Interview: Delivery framework](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery) — Study requirements through working design and deep dives.
 - **Guide:** [Hello Interview: Low-level design delivery](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/delivery) — Translate requirements into objects and executable behavior.
@@ -49,8 +48,8 @@ Finish the core artifact with validation time remaining and explain one delibera
 
 ## Related topics
 
-[Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/) · [Design mocks](/practice-and-job-search/interview-practice-and-calibration/design-mocks/) · [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/)
+- [Coding mocks](/practice-and-job-search/interview-practice-and-calibration/coding-mocks/)
+- [Design mocks](/practice-and-job-search/interview-practice-and-calibration/design-mocks/)
+- [Interviewer collaboration](/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/)
 
 [Back to Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/)
-
-_Resources reviewed: December 12, 2026._

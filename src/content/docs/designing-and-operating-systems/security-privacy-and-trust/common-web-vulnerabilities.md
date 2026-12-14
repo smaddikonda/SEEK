@@ -1,11 +1,11 @@
 ---
 title: "Common web vulnerabilities"
-description: "A field guide to Common web vulnerabilities."
+description: "Web security depends on understanding browser and server semantics, not applying one generic sanitizer or header."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 Common web vulnerabilities arise when browsers, servers, identities, and untrusted data interact across boundaries without the intended protections. Cross-site scripting executes untrusted content in a trusted origin; cross-site request forgery abuses automatically attached credentials. Broken access control, unsafe uploads, path traversal, insecure deserialization, and misconfiguration create other failure paths.
 
@@ -29,8 +29,7 @@ Web security depends on understanding browser and server semantics, not applying
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Jim Manico: XSS defense, past, present and future](https://www.youtube.com/watch?v=UnSJ89zGkEs) — Video · Select contextual encoding and validation examples; use current framework and browser guidance.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PortSwigger Academy: XSS](https://portswigger.net/web-security/cross-site-scripting) — Tutorial and labs · Compare reflected/stored/DOM contexts and safe output handling. Read the explanation, then try one relevant lab.
+- **Start with this:** [PortSwigger Academy: XSS](https://portswigger.net/web-security/cross-site-scripting) — Tutorial and labs · Compare reflected/stored/DOM contexts and safe output handling. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: CSRF](https://portswigger.net/web-security/csrf) — Tutorial and labs · Trace cross-site requests and why cookie attachment matters. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: CORS](https://portswigger.net/web-security/cors) — Tutorial and labs · Separate origin policy from authentication and authorization. Read the explanation, then try one relevant lab.
 - **Explore:** [PortSwigger Academy: Access control](https://portswigger.net/web-security/access-control) — Tutorial and labs · Trace vertical, horizontal, and object-level authorization failures. Read the explanation, then try one relevant lab.
@@ -63,9 +62,8 @@ Map relevant vulnerability classes to distinct defenses and verify them without 
 
 ## Related topics
 
-[Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/) · [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/)
+- [Injection](/designing-and-operating-systems/security-privacy-and-trust/injection/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Input validation](/designing-and-operating-systems/security-privacy-and-trust/input-validation/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

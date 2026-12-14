@@ -1,11 +1,11 @@
 ---
 title: "Sagas"
-description: "A field guide to Sagas."
+description: "Sagas make intermediate and recovery behavior explicit when a shared transaction cannot cover the business process."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 A saga implements a long-running workflow as a sequence of local transactions with business-defined recovery actions. Orchestration centralizes workflow decisions; choreography distributes reactions among participants. Neither approach automatically supplies isolation across the workflow.
 
@@ -29,12 +29,10 @@ Sagas make intermediate and recovery behavior explicit when a shared transaction
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short pattern article:** [Chris Richardson: Saga](https://microservices.io/patterns/data/saga.html) — Compare choreography and orchestration with local transactions and compensation.
 - **YouTube author talk:** [Chris Richardson: Managing data consistency using Sagas (microXchg 2018)](https://www.youtube.com/watch?v=7dy5WPSv2DQ) — Follow a multi-service business transaction, compensation, and orchestration/choreography choices; examples use the author's framework.
 - **YouTube author talk:** [Chris Richardson: Not Just Events, Developing Asynchronous Microservices](https://www.youtube.com/watch?v=kyNL7yCvQQc) — Focus on the saga and CQRS case studies, separating transaction steps from query projections.
-- **Short pattern article:** [Chris Richardson: Saga](https://microservices.io/patterns/data/saga.html) — Compare choreography and orchestration with local transactions and compensation.
 - **Illustrated guide:** [Microsoft: Saga distributed transactions pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/saga) — Study compensable, pivot, and retryable transactions and recovery tradeoffs.
 - **Illustrated guide:** [Microsoft: Compensating Transaction pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/compensating-transaction) — Design resumable, idempotent compensation that can fail or require manual repair.
 - **Short pattern article:** [Chris Richardson: Transactional Outbox](https://microservices.io/patterns/data/transactional-outbox.html) — Trace local atomic publication intent, relay crashes, ordering, and duplicate delivery.
@@ -53,9 +51,8 @@ Describe every intermediate and terminal workflow state, including a failed comp
 
 ## Related topics
 
-[Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/) · [Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Distributed transactions](/technical-foundations/distributed-systems/distributed-transactions/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "OAuth and OIDC concepts"
-description: "A field guide to OAuth and OIDC concepts."
+description: "Correct protocol boundaries prevent treating an arbitrary token or redirect result as proof of identity and permission."
 sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 OAuth provides delegated authorization to protected resources; OpenID Connect adds an identity layer for authentication. A client, authorization server, resource server, and user have different roles. Access tokens and ID tokens have different intended recipients and purposes, even when both happen to use JWT syntax.
 
@@ -29,8 +29,7 @@ Correct protocol boundaries prevent treating an arbitrary token or redirect resu
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [Okta: An illustrated guide to OAuth and OpenID Connect](https://www.youtube.com/watch?v=t18YB3xDfXI) — Video · Start with roles and code flow; compare historical flow advice with current PKCE guidance.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Aaron Parecki: OAuth 2 simplified](https://aaronparecki.com/oauth-2-simplified/#roles) — Original article · Read roles and authorization-code sections; use current PKCE guidance rather than legacy password grants.
+- **Start with this:** [Aaron Parecki: OAuth 2 simplified](https://aaronparecki.com/oauth-2-simplified/#roles) — Original article · Read roles and authorization-code sections; use current PKCE guidance rather than legacy password grants.
 - **Explore:** [Aaron Parecki: PKCE](https://www.oauth.com/oauth2-servers/pkce/) — Open book section · Follow verifier/challenge binding for authorization codes.
 - **Explore:** [Okta: OAuth 2.0 and OpenID Connect overview](https://developer.okta.com/docs/concepts/oauth-openid/) — Illustrated guide · Compare access tokens, ID tokens, scopes, and code flow.
 - **Explore:** [PortSwigger Academy: OAuth authentication](https://portswigger.net/web-security/oauth) — Tutorial and labs · Follow flows, account linking, redirect validation, and token misuse. Read the explanation, then try one relevant lab.
@@ -63,9 +62,9 @@ Explain and validate a standards-based integration without substituting access t
 
 ## Related topics
 
-[Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/) · [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) · [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/) · [TLS](/technical-foundations/networking-and-web-foundations/tls/)
+- [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/)
+- [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
+- [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
+- [TLS](/technical-foundations/networking-and-web-foundations/tls/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

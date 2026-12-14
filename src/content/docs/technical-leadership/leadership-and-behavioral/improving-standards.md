@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Improving standards makes desired quality easier to achieve consistently. It combines clear expectations, proportionate review, useful automation, and feedback about cost and effectiveness. Standards should address demonstrated risks and support adoption; extra process has to justify the burden it creates.
 
@@ -26,9 +26,8 @@ Quality that depends on individual vigilance is difficult to sustain across a gr
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected essay:** [Will Larson: Manage technical quality](https://staffeng.com/guides/manage-technical-quality/) — Read the sections on quality initiatives and organizational practice.
 - **Practical guide:** [Google: The Standard of Code Review](https://google.github.io/eng-practices/review/reviewer/standard.html) — Balance improving code health with timely, reasoned review.
 - **Practical guide:** [Google: Writing Review Comments](https://google.github.io/eng-practices/review/reviewer/comments.html) — Explain the concern and distinguish requirements from suggestions.
 - **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Read blamelessness and the criteria for useful corrective actions.
@@ -49,8 +48,6 @@ Propose a standard with a concrete risk, adoption owner, exception rule, and eff
 
 ## Related topics
 
-[Organizational learning](/technical-leadership/leadership-and-behavioral/organizational-learning/)
+- [Organizational learning](/technical-leadership/leadership-and-behavioral/organizational-learning/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

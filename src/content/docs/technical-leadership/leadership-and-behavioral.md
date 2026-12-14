@@ -74,5 +74,3 @@ These are optional deeper companions. Topic pages provide a free learning route.
 - [ACM Code of Ethics](https://www.acm.org/code-of-ethics) — Free professional reference; use the principles to examine affected people and competing responsibilities.
 
 Company values and interview processes vary. The interview topic uses employer examples with explicit labels; verify expectations with the organization you are interviewing with.
-
-_Resources reviewed: December 12, 2026._

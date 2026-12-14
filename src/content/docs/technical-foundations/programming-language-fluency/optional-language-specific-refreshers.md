@@ -1,11 +1,11 @@
 ---
 title: "Optional language-specific refreshers"
-description: "Concepts, resources, and practice for optional language-specific refreshers."
+description: "Restoring practical fluency efficiently and avoiding unfocused feature study."
 sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A language refresher is a focused return to syntax, semantics, libraries, and runtime behavior you once knew or now need. Its purpose is to close observed gaps, not to read an entire language manual before writing code.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Tutorial:** [TypeScript Handbook: The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) — Refresh inference, explicit types, compiler options, and emitted JavaScript.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Tutorial:** [TypeScript Handbook: The Basics](https://www.typescriptlang.org/docs/handbook/2/basic-types.html) — Refresh inference, explicit types, compiler options, and emitted JavaScript.
 - **Hands-on tutorial:** [Python Tutorial: An Informal Introduction](https://docs.python.org/3/tutorial/introduction.html) — Refresh numbers, strings, and lists before selecting deeper chapters.
 - **Interactive tutorial:** [A Tour of Go: Methods and Interfaces](https://go.dev/tour/methods/1) — Compare methods, interfaces, and error idioms through runnable examples.
 - **Tutorial:** [Dev.java: Generics](https://dev.java/learn/generics/) — Work bounded types, wildcards, inference, and erasure examples.
@@ -57,9 +56,8 @@ Demonstrate improvement through code and explain which topics remain unfamiliar.
 
 ## Related topics
 
-[Choosing a language](/technical-foundations/programming-language-fluency/choosing-a-language/) · [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/) · [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
+- [Choosing a language](/technical-foundations/programming-language-fluency/choosing-a-language/)
+- [Standard collections](/technical-foundations/programming-language-fluency/standard-collections/)
+- [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
 
 [Back to Programming language fluency](/technical-foundations/programming-language-fluency/)
-
-_Resources reviewed: December 12, 2026._
-

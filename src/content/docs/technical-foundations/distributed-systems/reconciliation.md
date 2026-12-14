@@ -1,11 +1,11 @@
 ---
 title: "Reconciliation"
-description: "A field guide to Reconciliation."
+description: "Some failure windows are best handled by discovering and resolving uncertain outcomes after the fact."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Reconciliation compares independently meaningful observations to detect and repair disagreement. It can resolve missing events, unknown operation outcomes, diverged projections, or mismatched financial records. The process needs an authoritative rule, not simply two copies that happen to agree.
 
@@ -29,12 +29,10 @@ Some failure windows are best handled by discovering and resolving uncertain out
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **Scoped implementation tutorial:** [Stripe: Webhooks](https://docs.stripe.com/webhooks) — Read duplicate events, event ordering, retries, signature verification, and local testing.
 - **Short API guide:** [Stripe: Idempotent requests](https://docs.stripe.com/api/idempotent_requests) — Read key reuse, parameter matching, replayed results, and retention in a real payment API.
 - **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
@@ -58,9 +56,9 @@ Produce a bounded, auditable repair plan with a defined authority and safe behav
 
 ## Related topics
 
-[Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/) · [Sagas](/technical-foundations/distributed-systems/sagas/) · [Deduplication](/technical-foundations/distributed-systems/deduplication/) · [Data quality and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
+- [Transactional outbox](/technical-foundations/distributed-systems/transactional-outbox/)
+- [Sagas](/technical-foundations/distributed-systems/sagas/)
+- [Deduplication](/technical-foundations/distributed-systems/deduplication/)
+- [Data quality and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

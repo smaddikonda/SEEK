@@ -1,11 +1,11 @@
 ---
 title: "Access control, privacy, retention, and deletion"
-description: "A field guide to Access control, privacy, retention, and deletion."
+description: "Shared data platforms increase the number of access paths and copies that must obey an explicit policy."
 sidebar:
   order: 40
 ---
 
-## Definition
+## What it is
 
 Data governance defines accountable rules for how data is accessed, used, retained, and removed across systems. Technical controls translate classification and purpose into permissions, row or column filtering, encryption, audit records, and lifecycle automation. Governance must follow copies rather than stop at the source database.
 
@@ -30,8 +30,7 @@ Shared data platforms increase the number of access paths and copies that must o
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [DataHub: Lineage 101](https://www.youtube.com/watch?v=rONGpsndzRw) — Video · Trace upstream/downstream dependencies and impact analysis; compare captured lineage with missing external copies.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
+- **Start with this:** [DataHub: Architecture](https://docs.datahub.com/docs/architecture/architecture) — Illustrated guide · Separate metadata ingestion, search, and serving.
 - **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
 - **Explore:** [Amazon S3: Security best practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html) — Practical checklist · Focus on access boundaries, encryption, and audit.
 - **Explore:** [Amazon S3: Object Lock](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html) — Concept guide · Compare retention, legal holds, and deletion restrictions.
@@ -64,9 +63,8 @@ Defend an enforceable access and deletion policy across storage, query engines, 
 
 ## Related topics
 
-[Retention](/technical-foundations/databases-and-storage/retention/) · [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) · [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)
+- [Catalogs, schemas, and metadata management](/technical-foundations/databases-and-storage/data-catalogs/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

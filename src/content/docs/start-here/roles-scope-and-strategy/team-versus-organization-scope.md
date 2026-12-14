@@ -1,11 +1,11 @@
 ---
 title: "Team versus organization scope"
-description: "Concepts, resources, and practice for team versus organization scope."
+description: "Describing your impact accurately, qualifying for roles at the next level, and recognizing when to widen your focus."
 sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Scope describes how far the effects of your decisions reach. Team scope covers the services, code, and delivery of one team. Organization scope covers several teams, shared platforms, standards, and the way groups depend on each other. Larger scope usually means more ambiguity, more stakeholders, and results that take longer to appear.
 
@@ -30,7 +30,7 @@ Describing your impact accurately, qualifying for roles at the next level, and r
 
 ## Learn
 
-- **Primary:** [What do Staff engineers actually do? — Staff Engineer](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Compare the described work with your last year. <a class="resource-details" href="/start-here/resource-catalog/#what-staff-do" aria-label="Resource details for What do Staff engineers actually do? — Staff Engineer">Resource details</a>
+- **Start with this:** [What do Staff engineers actually do? — Staff Engineer](https://staffeng.com/guides/what-do-staff-engineers-actually-do/) — Compare the described work with your last year. <a class="resource-details" href="/start-here/resource-catalog/#what-staff-do" aria-label="Resource details for What do Staff engineers actually do? — Staff Engineer">Resource details</a>
 - **Complementary:** [Being Glue (Tanya Reilly)](https://noidea.dog/glue) — Identify the cross-team work you do and whether it is recognized. <a class="resource-details" href="/start-here/resource-catalog/#being-glue" aria-label="Resource details for Being Glue (Tanya Reilly)">Resource details</a>
 
 ### More ways to learn
@@ -56,9 +56,8 @@ Describe a piece of your work at team scope and at organization scope, and expla
 
 ## Related topics
 
-[Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/) · [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/) · [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
+- [Senior versus Staff versus Principal](/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/)
+- [Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
+- [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
 
 [Back to Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/)
-
-_Resources reviewed: December 12, 2026._
-

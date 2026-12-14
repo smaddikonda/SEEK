@@ -1,11 +1,11 @@
 ---
 title: "Timeouts"
-description: "A field guide to Timeouts."
+description: "Unbounded waiting exhausts capacity; poorly chosen limits cause false failures, retry storms, and operations with unknown outcomes."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 A timeout bounds how long a component waits for an operation or phase. A deadline identifies the latest acceptable completion time for an overall task. DNS lookup, connection establishment, TLS negotiation, pool acquisition, response headers, and body reads may each have distinct limits; a single socket setting may not cover them all.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
 - **YouTube video:** [PowerCert: TCP vs UDP comparison](https://www.youtube.com/watch?v=uwoD5YsGACg) — Use the animation for transport intuition, then read framing and congestion details.
 - **YouTube video:** [ByteByteGo: What is RPC? gRPC Introduction](https://www.youtube.com/watch?v=gnchfOojMk4) — Follow generated stubs and remote-call flow; remote errors still require explicit handling.
-- **Engineering article:** [AWS Builders' Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Focus on timeout selection, retry multiplication, retry budgets, and jitter.
 - **Short guide:** [gRPC: Deadlines](https://grpc.io/docs/guides/deadlines/) — Set a deadline and trace propagation, expiry, and cancellation.
 - **Short tutorial:** [HTTPX: Timeouts](https://www.python-httpx.org/advanced/timeouts/) — Distinguish connect, read, write, and pool-acquisition timeouts.
 - **Open book section:** [Everything curl: Timeouts](https://everything.curl.dev/usingcurl/timeouts.html) — Compare connect timeout, total time, low-speed limits, and retry behavior with local commands.
@@ -57,9 +55,8 @@ Defend a timeout and retry policy using latency evidence, an overall deadline, a
 
 ## Related topics
 
-[Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/) · [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/) · [RPC](/technical-foundations/networking-and-web-foundations/rpc/)
+- [Connection pooling](/technical-foundations/networking-and-web-foundations/connection-pooling/)
+- [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)
+- [RPC](/technical-foundations/networking-and-web-foundations/rpc/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

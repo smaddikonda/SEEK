@@ -44,7 +44,8 @@ Answer a new example without looking back; check the explanation against the lin
 
 ### Related topics
 
-[Topic format and priorities](/start-here/topic-format/) · [Spaced repetition and transfer](/practice-and-job-search/interview-practice-and-calibration/spaced-repetition/)
+- [Topic format and priorities](/start-here/topic-format/)
+- [Spaced repetition and transfer](/practice-and-job-search/interview-practice-and-calibration/spaced-repetition/)
 
 ## Compare concepts through a decision
 

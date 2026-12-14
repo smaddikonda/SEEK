@@ -1,11 +1,11 @@
 ---
 title: "Event time, windows, watermarks, and late data"
-description: "A field guide to Event time, windows, watermarks, and late data."
+description: "Time-based results need explicit completeness and correction policies to remain meaningful under delayed arrival."
 sidebar:
   order: 34
 ---
 
-## Definition
+## What it is
 
 Event time records when an event occurred according to its source; processing time records when an operator handles it. Event-time windows group records by business time rather than arrival schedule. Clock error and source semantics still affect what that timestamp means.
 
@@ -29,10 +29,8 @@ Time-based results need explicit completeness and correction policies to remain 
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
-- **YouTube lesson:** [Confluent: Event Time and Watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Compare processing time and event time and trace watermark-driven progress.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube lesson:** [Confluent: Event Time and Watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Compare processing time and event time and trace watermark-driven progress.
 - **YouTube tutorial:** [Confluent: Windowing and Watermarks in Flink](https://www.youtube.com/watch?v=j1Ud8blbMKo) — Follow Java window operators and watermark examples; basic Java and stream concepts help.
 - **Illustrated guide:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Read event time, processing time, and watermark progress before window examples.
 - **Hands-on guide:** [Apache Flink: Generating Watermarks](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/event-time/generating_watermarks/) — Configure timestamp extraction, bounded out-of-orderness, idleness, and watermark alignment.
@@ -53,9 +51,8 @@ Demonstrate the window result and state lifecycle for on-time, late, extremely l
 
 ## Related topics
 
-[Stream processing](/technical-foundations/distributed-systems/stream-processing/) · [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Stream processing](/technical-foundations/distributed-systems/stream-processing/)
+- [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

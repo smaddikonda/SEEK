@@ -5,7 +5,7 @@ sidebar:
   order: 22
 ---
 
-## Definition
+## What it is
 
 AI cost includes generation, retrieval, infrastructure, tool calls, retries, and human review. Cost per successful task makes optimizations comparable when failure rates or workflow length change.
 
@@ -26,9 +26,8 @@ A cheaper model call can increase total spend through retries and incorrect work
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Guide:** [OpenAI: Cost optimization](https://developers.openai.com/api/docs/guides/cost-optimization) — Compare fewer tokens, smaller models, and batching.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Guide:** [OpenAI: Cost optimization](https://developers.openai.com/api/docs/guides/cost-optimization) — Compare fewer tokens, smaller models, and batching.
 - **Worked documentation:** [Anthropic: Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) — Read asynchronous job handling and results.
 - **Worked documentation:** [Anthropic: Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) — Read cache keys, boundaries, and invalidation.
 - **Worked guide:** [OpenAI: Prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching) — Read exact prefix reuse and usage metrics.
@@ -49,8 +48,10 @@ Produce a reproducible cost breakdown and justify an optimization using quality,
 
 ## Related topics
 
-[Latency](/specialization-paths/ai-application-and-agent-engineering/latency/) · [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/) · [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/) · [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/) · [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
+- [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/)
+- [Caching](/specialization-paths/ai-application-and-agent-engineering/caching/)
+- [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)
+- [Agent framework selection](/specialization-paths/ai-application-and-agent-engineering/framework-selection/)
+- [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

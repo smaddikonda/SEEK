@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 JavaScript runtime behavior depends on the host and engine. Reachability-based collection, event-loop scheduling, worker messaging, and available APIs determine resource lifetime and whether CPU work blocks unrelated operations.
 
@@ -26,9 +26,8 @@ Calling JavaScript single-threaded hides important host and worker execution bou
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Selected guide/examples:** [MDN: Memory management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management) — Read reachability, retention, and collector limits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide/examples:** [MDN: Memory management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management) — Read reachability, retention, and collector limits.
 - **Selected examples:** [Node: Worker threads](https://nodejs.org/api/worker_threads.html) — Select ownership, messages, lifecycle, and worker pools.
 - **Hands-on guide:** [Node: Garbage-collection traces](https://nodejs.org/en/learn/diagnostics/memory/using-gc-traces) — Read allocation pressure without tuning blindly.
 - **Practical guide:** [Node: Avoid blocking](https://nodejs.org/en/learn/asynchronous-work/dont-block-the-event-loop) — Identify CPU-heavy callbacks and worker-pool contention.
@@ -49,8 +48,8 @@ Use profiling evidence to explain a retention or CPU problem and demonstrate an 
 
 ## Related topics
 
-[JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/) · [Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/) · [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
+- [JavaScript queues, deques, and heaps](/specialization-paths/javascript-refresher/queues-heaps-and-priorities/)
+- [Promises and event-loop scheduling](/specialization-paths/javascript-refresher/promises-and-event-loop/)
+- [JavaScript testing, debugging, and tooling](/specialization-paths/javascript-refresher/testing-debugging-and-tooling/)
 
 [Back to JavaScript refresher](/specialization-paths/javascript-refresher/)
-
-_Resources reviewed: December 12, 2026._

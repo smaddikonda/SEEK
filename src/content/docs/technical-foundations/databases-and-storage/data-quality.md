@@ -1,11 +1,11 @@
 ---
 title: "Data quality, validation, and reconciliation"
-description: "A field guide to Data quality, validation, and reconciliation."
+description: "Data systems can remain operational while silently producing wrong answers; quality needs explicit evidence."
 sidebar:
   order: 38
 ---
 
-## Definition
+## What it is
 
 Data quality measures whether a dataset is fit for its intended use. Validity, uniqueness, completeness, consistency, accuracy, and timeliness describe different properties. Passing a schema check proves structure, not whether a business metric is true.
 
@@ -30,8 +30,7 @@ Data systems can remain operational while silently producing wrong answers; qual
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [DataHub: Investigating data quality issues](https://www.youtube.com/watch?v=i1HqnMmXzBQ) — Video · Watch the ownership, context, and investigation workflow; this is a product-specific operational example.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
+- **Start with this:** [dbt: Data tests](https://docs.getdbt.com/docs/build/data-tests) — Tutorial · Add uniqueness, not-null, relationships, and custom invariant tests.
 - **Explore:** [dbt: Model contracts](https://docs.getdbt.com/docs/mesh/govern/model-contracts) — Guide · Distinguish schema contracts from semantic quality guarantees.
 - **Explore:** [dbt: Source freshness](https://docs.getdbt.com/docs/deploy/source-freshness) — Tutorial · Choose freshness thresholds and understand their measurement boundary.
 - **Explore:** [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) — Open book chapter · Select pipeline SLOs, freshness, validation, and operational examples.
@@ -64,9 +63,8 @@ Show that a published dataset meets defined business checks and can detect and r
 
 ## Related topics
 
-[CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/) · [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/) · [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
+- [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
+- [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)
+- [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

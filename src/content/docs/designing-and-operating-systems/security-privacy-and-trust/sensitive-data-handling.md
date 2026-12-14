@@ -1,11 +1,11 @@
 ---
 title: "Sensitive-data handling"
-description: "A field guide to Sensitive-data handling."
+description: "Privacy and trust depend on how data is used and copied, not only whether the primary database is encrypted."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Sensitive-data handling follows information from collection through use, sharing, storage, telemetry, and deletion. Classification identifies protection needs; minimization asks whether data or a derived copy is necessary at all. Personal, credential, financial, and confidential business data may need different controls.
 
@@ -29,8 +29,7 @@ Privacy and trust depend on how data is used and copied, not only whether the pr
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [OWASP: Striding your way to LINDDUN](https://www.youtube.com/watch?v=P1mpVL1lXlM) — Video · Select privacy-threat examples covering disclosure, identifiability, and data lifecycle.
@@ -38,7 +37,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
+- **Start with this:** [W3C: Privacy principles](https://www.w3.org/TR/privacy-principles/) — Concept guide · Select data minimization, purpose, transparency, and accountability sections.
 - **Explore:** [LINDDUN: Getting started](https://linddun.org/) — Illustrated method · Add privacy threats and data subjects to security-focused diagrams.
 - **Explore:** [OpenTelemetry: Handling sensitive data](https://opentelemetry.io/docs/security/handling-sensitive-data/) — Practical guide · Inspect collection boundaries, redaction, and processor choices.
 - **Explore:** [OWASP: Logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) — Practical guide · Select event fields, redaction, integrity, and failure behavior.
@@ -62,9 +61,9 @@ Trace necessary sensitive data and its copies, justify purpose and recipients, a
 
 ## Related topics
 
-[Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/) · [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/) · [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/) · [Data governance](/technical-foundations/databases-and-storage/data-governance/)
+- [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/)
+- [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/)
+- [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
+- [Data governance](/technical-foundations/databases-and-storage/data-governance/)
 
 [Back to Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)
-
-_Resources reviewed: December 12, 2026._
-

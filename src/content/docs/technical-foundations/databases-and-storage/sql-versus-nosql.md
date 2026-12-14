@@ -1,11 +1,11 @@
 ---
 title: "SQL versus NoSQL"
-description: "A field guide to SQL versus NoSQL."
+description: "Database choice should follow required behavior instead of slogans about scale or schema flexibility."
 sidebar:
   order: 13
 ---
 
-## Definition
+## What it is
 
 SQL describes a language; NoSQL is an umbrella for several database families rather than one consistency or transaction model. The practical comparison is between concrete systems and their supported access patterns, guarantees, limits, and operational costs.
 
@@ -30,8 +30,7 @@ Database choice should follow required behavior instead of slogans about scale o
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Relational Model & Algebra](https://www.youtube.com/watch?v=APqWIjtzNGE) — University video · Watch the relation, key, and algebra sections; pause to draw an example schema. Full lecture is optional.
@@ -39,7 +38,7 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [Martin Fowler: Polyglot Persistence](https://martinfowler.com/bliki/PolyglotPersistence.html) — Short original article · Weigh multiple storage models against synchronization cost.
+- **Start with this:** [Martin Fowler: Polyglot Persistence](https://martinfowler.com/bliki/PolyglotPersistence.html) — Short original article · Weigh multiple storage models against synchronization cost.
 - **Explore:** [MongoDB: Embedded data models](https://www.mongodb.com/docs/manual/data-modeling/concepts/embedding-vs-references/) — Worked guide · Compare embedding and references using update and query patterns.
 - **Explore:** [DynamoDB: Data modeling building blocks](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling-blocks.html) — Worked examples · Select composite sort keys, sparse indexes, and multitenancy.
 - **Explore:** [Apache Cassandra: Data modeling](https://cassandra.apache.org/doc/latest/cassandra/developing/data-modeling/intro.html) — Concept guide · Start from queries and distinguish partition from clustering keys.
@@ -62,9 +61,8 @@ Choose a concrete database using access patterns and correctness requirements, a
 
 ## Related topics
 
-[Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/) · [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) · [Search indexes](/technical-foundations/databases-and-storage/search-indexes/)
+- [Key-value, document, wide-column, and graph models](/technical-foundations/databases-and-storage/database-models/)
+- [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/)
+- [Search indexes](/technical-foundations/databases-and-storage/search-indexes/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Templates, platform APIs, and policy enforcement"
-description: "A field guide to Templates, platform APIs, and policy enforcement."
+description: "A durable platform contract needs lifecycle and enforcement mechanisms beyond initial scaffolding."
 sidebar:
   order: 35
 ---
 
-## Definition
+## What it is
 
 Templates create an initial implementation; platform APIs provide an ongoing contract for requesting and operating capabilities. Policy enforcement evaluates actions or state against defined rules. Copying a template does not ensure that a service remains compliant or receives later platform fixes.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Crossplane: Compositions](https://docs.crossplane.io/latest/composition/) — Declarative APIs and lifecycle reconciliation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Crossplane: Compositions](https://docs.crossplane.io/latest/composition/) — Declarative APIs and lifecycle reconciliation.
 - **Tutorial:** [Open Policy Agent: Policy language](https://www.openpolicyagent.org/docs/policy-language) — Work through input, rule, and decision examples.
 - **Guide:** [Backstage: Software Templates](https://backstage.io/docs/features/software-templates/) — Scaffold workflows while identifying ongoing lifecycle gaps.
 - **Guide:** [Kubernetes: Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/) — Read specification and status through a small manifest.
@@ -57,9 +56,8 @@ Demonstrate a stable self-service contract with verified policy, understandable 
 
 ## Related topics
 
-[Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/) · [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) · [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/)
+- [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/)
+- [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/)
+- [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

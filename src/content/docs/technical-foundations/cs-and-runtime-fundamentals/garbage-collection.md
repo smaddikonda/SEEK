@@ -1,11 +1,11 @@
 ---
 title: "Garbage collection"
-description: "A field guide to garbage collection."
+description: "Explaining pause-related latency, retained-memory growth, and runtime capacity."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Garbage collection automatically reclaims memory that a managed runtime determines is no longer reachable through its reference structure. Reachability is different from usefulness: an unwanted object can remain alive because application code still retains a reference to it.
 
@@ -33,9 +33,8 @@ Explain the general model first; implementation details depend on the language, 
 
 ## Learn
 
-Start with the shortest explanation that addresses your gap. The videos and readings offer complementary routes; advanced talks and full API references are optional after the introductory examples. Java, Node.js, Go, and Linux illustrate particular implementations.
-
-- **Watch · YouTube:** [Computerphile: Garbage Collection — Mark & Sweep](https://www.youtube.com/watch?v=c32zXYAK7CI) — Trace reachability and reclamation; distinguish unreachable objects from objects merely out of local scope.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Watch · YouTube:** [Computerphile: Garbage Collection — Mark & Sweep](https://www.youtube.com/watch?v=c32zXYAK7CI) — Trace reachability and reclamation; distinguish unreachable objects from objects merely out of local scope.
 - **Watch · YouTube:** [Merlin Wellington: Garbage Collection Strategies](https://www.youtube.com/watch?v=D7vKNZQ8wR4) — Compare marking, compaction, copying, and the generational hypothesis. Collector implementations differ in which work pauses application threads.
 - **Read · guide:** [Go: A Guide to the Go Garbage Collector](https://go.dev/doc/gc-guide) — Read the GC cycle and cost-model sections; separate allocation rate, live heap, CPU work, and memory goals.
 - **Read · illustrated engineering article:** [V8: Trash talk — the Orinoco garbage collector](https://v8.dev/blog/trash-talk) — Use the diagrams to compare young/old generations, parallel/concurrent work, and compaction.
@@ -56,9 +55,8 @@ Distinguish high allocation from growing retained data. Explain why a larger hea
 
 ## Related topics
 
-[Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/) · [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) · [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
+- [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)
+- [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/)
+- [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)
 
 [Back to Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/)
-
-_Resources reviewed: December 12, 2026._
-

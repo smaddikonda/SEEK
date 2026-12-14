@@ -1,11 +1,11 @@
 ---
 title: "Kubernetes control plane, nodes, pods, and controllers"
-description: "A field guide to Kubernetes control plane, nodes, pods, and controllers."
+description: "A responsibility model makes scheduling, startup, connectivity, and recovery failures easier to locate."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Kubernetes exposes an API for declaring workloads and uses control-plane components plus node agents and runtimes to realize them. Pods are the scheduling and shared execution context for one or more containers. Controllers manage higher-level lifecycle rather than making a Pod a durable machine.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Components](https://kubernetes.io/docs/concepts/overview/components/) — Control-plane versus node duties.
 - **Guide:** [Kubernetes: Objects](https://kubernetes.io/docs/concepts/overview/working-with-objects/) — Read specification and status through a small manifest.
 - **Guide:** [Kubernetes: Controllers](https://kubernetes.io/docs/concepts/architecture/controller/) — Follow desired state, observed state, and reconciliation.
 - **Guide:** [Kubernetes: Pods](https://kubernetes.io/docs/concepts/workloads/pods/) — Shared network and storage context; replacement rather than repair.
@@ -55,9 +54,8 @@ Trace responsibility and evidence through the control and node paths without tre
 
 ## Related topics
 
-[Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) · [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) · [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/)
+- [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/)
+- [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/)
+- [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

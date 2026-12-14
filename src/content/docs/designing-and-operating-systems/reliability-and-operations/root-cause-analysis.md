@@ -1,11 +1,11 @@
 ---
 title: "Root-cause analysis"
-description: "A field guide to Root-cause analysis."
+description: "Accurate causal reasoning targets durable improvements rather than convenient blame or speculative fixes."
 sidebar:
   order: 10
 ---
 
-## Definition
+## What it is
 
 Root-cause analysis reconstructs how an incident emerged from interacting conditions and why existing protections did not contain it. A trigger, a contributing condition, and an organizational or technical safeguard are different parts of the explanation. Most complex failures have several relevant causes rather than one uniquely sufficient label.
 
@@ -29,10 +29,9 @@ Accurate causal reasoning targets durable improvements rather than convenient bl
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Open book chapter:** [Google SRE: Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) — Evidence, contributing conditions, and owned actions.
-- **Open book chapter:** [Google SRE: Effective Troubleshooting](https://sre.google/sre-book/effective-troubleshooting/) — Use hypotheses and tests rather than change correlation alone.
 - **Open book chapter:** [Google SRE: Postmortem Culture in Practice](https://sre.google/workbook/postmortem-culture/) — Action quality, review, and organizational adoption.
 - **Open book chapter:** [Google SRE: Incident Response](https://sre.google/workbook/incident-response/) — Roles, coordination, and communication.
 - **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
@@ -52,9 +51,8 @@ Produce an evidence-backed causal account with uncertainty and improvements tied
 
 ## Related topics
 
-[Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/) · [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/) · [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
+- [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/)
+- [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)
+- [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 Python hashing and equality determine how dictionary keys and set members behave. Equal objects must produce equal hashes, while equality-relevant state must stay stable during membership; dataclasses and custom methods change these contracts.
 
@@ -26,9 +26,8 @@ A plausible custom class can silently violate lookup or deduplication assumption
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked documentation:** [Python: Data model](https://docs.python.org/3/reference/datamodel.html) — Select identity, equality, hashing, and special methods.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked documentation:** [Python: Data model](https://docs.python.org/3/reference/datamodel.html) — Select identity, equality, hashing, and special methods.
 - **Worked documentation:** [Python: dataclasses](https://docs.python.org/3/library/dataclasses.html) — Read equality, frozen instances, and default_factory.
 - **Worked documentation:** [Python: Built-in types](https://docs.python.org/3/library/stdtypes.html) — Select sequences, mappings, sets, and comparison behavior.
 - **Worked documentation:** [Python: Data structures](https://docs.python.org/3/tutorial/datastructures.html) — Compare lists, tuples, sets, dictionaries, and queues.
@@ -49,8 +48,8 @@ Demonstrate consistent equality and hashing for custom keys and explain why appa
 
 ## Related topics
 
-[Python identity, copying, and mutation](/specialization-paths/python-refresher/identity-copying-and-mutation/) · [Python classes, dataclasses, and typing](/specialization-paths/python-refresher/classes-dataclasses-and-types/) · [Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/)
+- [Python identity, copying, and mutation](/specialization-paths/python-refresher/identity-copying-and-mutation/)
+- [Python classes, dataclasses, and typing](/specialization-paths/python-refresher/classes-dataclasses-and-types/)
+- [Python recursion and memoization](/specialization-paths/python-refresher/recursion-and-memoization/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

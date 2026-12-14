@@ -1,11 +1,11 @@
 ---
 title: "Requests, limits, quotas, placement, and disruption budgets"
-description: "A field guide to Requests, limits, quotas, placement, and disruption budgets."
+description: "Scheduling policy changes both utilization and the ability to maintain or recover a service."
 sidebar:
   order: 20
 ---
 
-## Definition
+## What it is
 
 Resource requests inform workload placement and capacity accounting; limits constrain resource use under the runtime's documented behavior. CPU throttling and memory-related termination are different outcomes. Namespace quotas, placement rules, affinity, topology spreading, and disruption budgets address other scheduling or isolation concerns.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Resource management](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) — Requests, limits, scheduling, CPU throttling, and OOM.
 - **Guide:** [Kubernetes: Assigning Pods to nodes](https://kubernetes.io/docs/concepts/scheduling-eviction/assign-pod-node/) — Select node affinity and topology sections.
 - **Guide:** [Kubernetes: Taints and tolerations](https://kubernetes.io/docs/concepts/scheduling-eviction/taint-and-toleration/) — Work through the scheduling examples.
 - **Guide:** [Kubernetes: Disruptions](https://kubernetes.io/docs/concepts/workloads/pods/disruptions/) — Voluntary disruption versus involuntary loss and budget limitations.
@@ -54,9 +53,9 @@ Defend resource and disruption policy using measured demand, maintenance behavio
 
 ## Related topics
 
-[Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/) · [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/) · [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/) · [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
+- [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
+- [Startup, readiness, and liveness probes](/designing-and-operating-systems/delivery-testing-and-platform/probes/)
+- [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/)
+- [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

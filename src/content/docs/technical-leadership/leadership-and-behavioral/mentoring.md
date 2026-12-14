@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 Mentoring shares experience and context to support another person’s growth. Coaching helps them reach their own understanding through questions; sponsorship creates access to opportunities. Choose the approach with the learner and measure growing independence, while respecting confidentiality, boundaries, and differences in background.
 
@@ -26,9 +26,8 @@ A team becomes more capable when learning spreads beyond its most experienced me
 
 ## Learn
 
-Start with one explanation, then fill checklist gaps. All links are free; workshops can be adapted to your team. Video durations are not prescribed.
-
-- **Article:** [Lara Hogan: Six creative ways to use coaching questions](https://larahogan.me/blog/creative-coaching-questions/) — Use open questions to help someone develop their thinking.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Lara Hogan: Six creative ways to use coaching questions](https://larahogan.me/blog/creative-coaching-questions/) — Use open questions to help someone develop their thinking.
 - **Article:** [Will Larson: Create space for others](https://staffeng.com/guides/create-space-for-others/) — Share opportunities and remove yourself as a bottleneck.
 - **Article and worksheet:** [Lara Hogan: Delegation is an art, not a science](https://larahogan.me/blog/delegation-is-an-art/) — Set outcomes, support, and escalation conditions for a handoff.
 - **Article and diagram:** [Lara Hogan: Feedback Equation](https://larahogan.me/blog/feedback-equation/) — Turn an observation into impact and an actionable request.
@@ -49,8 +48,8 @@ Show a learner-owned goal, specific support, and evidence that the person can ac
 
 ## Related topics
 
-[Influence without authority](/technical-leadership/leadership-and-behavioral/influence-without-authority/) · [Delegation](/technical-leadership/leadership-and-behavioral/delegation/) · [Feedback](/technical-leadership/leadership-and-behavioral/feedback/)
+- [Influence without authority](/technical-leadership/leadership-and-behavioral/influence-without-authority/)
+- [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
+- [Feedback](/technical-leadership/leadership-and-behavioral/feedback/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)
-
-_Resources reviewed: December 12, 2026._

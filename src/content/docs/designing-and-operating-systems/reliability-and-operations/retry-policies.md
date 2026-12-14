@@ -1,11 +1,11 @@
 ---
 title: "Retry policies"
-description: "A field guide to Retry policies."
+description: "Unbounded or unsafe retries can turn a small failure into overload or duplicate business effects."
 sidebar:
   order: 12
 ---
 
-## Definition
+## What it is
 
 A retry policy decides whether, when, and how often to repeat an uncertain or failed operation. It includes retryable conditions, idempotency, deadlines, attempt limits, delay, jitter, and ownership across layers. A transport error or timeout does not establish that the earlier attempt had no effect.
 
@@ -29,9 +29,8 @@ Unbounded or unsafe retries can turn a small failure into overload or duplicate 
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Practitioner article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Bound retries with deadlines and a retry budget.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Practitioner article:** [AWS Builders’ Library: Timeouts, retries, and backoff with jitter](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/) — Bound retries with deadlines and a retry budget.
 - **Practitioner article:** [AWS Builders’ Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Stable intent and unknown-result handling.
 - **Tutorial:** [Resilience4j: Retry](https://resilience4j.readme.io/docs/retry) — Configure exception classes and bounded attempts.
 - **Guide:** [Microsoft: Circuit Breaker pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker) — Walk through closed, open, and half-open transitions.
@@ -52,9 +51,9 @@ Demonstrate bounded retry load and safe business effects under transient failure
 
 ## Related topics
 
-[Circuit breakers](/designing-and-operating-systems/reliability-and-operations/circuit-breakers/) · [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/) · [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/) · [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Circuit breakers](/designing-and-operating-systems/reliability-and-operations/circuit-breakers/)
+- [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
+- [Queue operations](/designing-and-operating-systems/reliability-and-operations/queue-operations/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

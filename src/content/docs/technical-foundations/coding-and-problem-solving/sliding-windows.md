@@ -1,11 +1,11 @@
 ---
 title: "Sliding windows"
-description: "Concepts, resources, and practice for sliding windows."
+description: "Substring and subarray problems with a constraint are common, and windows solve them in linear time."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 A sliding window is a contiguous range of an array or string that moves across the input. You grow it by advancing the right edge and shrink it by advancing the left edge, updating a summary such as a sum, a count, or a frequency map as elements enter and leave. Each element enters and leaves at most once, so the total work is linear.
 
@@ -35,9 +35,8 @@ Substring and subarray problems with a constraint are common, and windows solve 
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
-- **Video · NeetCode:** [Longest Substring Without Repeating Characters](https://www.youtube.com/watch?v=wiGpQwVHdE0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · NeetCode:** [Longest Substring Without Repeating Characters](https://www.youtube.com/watch?v=wiGpQwVHdE0) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Minimum Window Substring](https://www.youtube.com/watch?v=jSto0O4AJbM) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Read · tutorial:** [USACO Guide: Two Pointers](https://usaco.guide/silver/two-pointers/) — Derive when expanding and shrinking preserve a monotonic feasibility condition.
 - **Read · tutorial:** [cp-algorithms: Minimum Queue](https://cp-algorithms.com/data_structures/stack_queue_modification.html) — Study the fixed-size sliding-window minimum as a distinct deque-based pattern.
@@ -87,9 +86,8 @@ For a new substring or subarray problem, define what the window holds, when it i
 
 ## Related topics
 
-[Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/) · [Hashing](/technical-foundations/coding-and-problem-solving/hashing/) · [Monotonic structures](/technical-foundations/coding-and-problem-solving/monotonic-structures/)
+- [Two pointers](/technical-foundations/coding-and-problem-solving/two-pointers/)
+- [Hashing](/technical-foundations/coding-and-problem-solving/hashing/)
+- [Monotonic structures](/technical-foundations/coding-and-problem-solving/monotonic-structures/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

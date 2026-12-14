@@ -1,11 +1,11 @@
 ---
 title: "Sidecar and sidecarless or ambient approaches"
-description: "A field guide to Sidecar and sidecarless or ambient approaches."
+description: "Proxy placement changes operations and trust assumptions as much as packaging convenience."
 sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 Mesh data planes can place traffic-processing components alongside each workload or share parts of the processing layer at node or other boundaries. Sidecars associate a proxy with a workload instance. Ambient or sidecarless approaches change where transport and optional application-layer processing occur; they do not remove all proxies or operating cost.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Istio: Data plane modes](https://istio.io/latest/docs/overview/dataplane-modes/) — Compare placement, capability, and operating costs.
 - **Guide:** [Istio: Ambient data plane](https://istio.io/latest/docs/ambient/architecture/data-plane/) — Separate node-level transport and waypoint processing.
 - **Guide:** [Istio: Architecture](https://istio.io/latest/docs/ops/deployment/architecture/) — Follow configuration from control plane to proxies.
 - **Guide:** [Istio: Security](https://istio.io/latest/docs/concepts/security/) — Identity, mTLS, and authorization boundaries.
@@ -54,9 +53,8 @@ Defend a deployment mode using verified capabilities, trust boundaries, failure 
 
 ## Related topics
 
-[Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/) · [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/) · [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
+- [Service mesh purpose and operational costs](/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/)
+- [Workload identity, mutual TLS, and certificate lifecycle](/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/)
+- [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

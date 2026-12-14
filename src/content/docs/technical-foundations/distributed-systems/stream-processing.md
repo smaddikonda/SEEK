@@ -1,11 +1,11 @@
 ---
 title: "Stream processing"
-description: "A field guide to Stream processing."
+description: "A continuously running handler becomes a stateful distributed system when it aggregates, joins, or recovers work."
 sidebar:
   order: 17
 ---
 
-## Definition
+## What it is
 
 Stream processing continuously transforms an unbounded sequence of records, sometimes maintaining state across keys and time windows. Operations range from filtering and enrichment to joins and aggregations. Partitioning determines where related state lives and which work can run independently.
 
@@ -29,12 +29,10 @@ A continuously running handler becomes a stateful distributed system when it agg
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video course introduction:** [Confluent: Apache Flink 101](https://developer.confluent.io/courses/apache-flink/intro/) — Start with streams, tables, event time, and stateful computation; select lessons for your gaps.
 - **YouTube lesson:** [Confluent: Event Time and Watermarks](https://www.youtube.com/watch?v=sdhwpUAjqaI) — Compare processing time and event time and trace watermark-driven progress.
 - **YouTube tutorial:** [Confluent: Windowing and Watermarks in Flink](https://www.youtube.com/watch?v=j1Ud8blbMKo) — Follow Java window operators and watermark examples; basic Java and stream concepts help.
-- **Video course introduction:** [Confluent: Apache Flink 101](https://developer.confluent.io/courses/apache-flink/intro/) — Start with streams, tables, event time, and stateful computation; select lessons for your gaps.
 - **Illustrated guide:** [Apache Flink: Timely Stream Processing](https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/) — Read event time, processing time, and watermark progress before window examples.
 - **Hands-on tutorial:** [Apache Flink: Working with State](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/state/) — Compare keyed/operator state and inspect state TTL and checkpoint assumptions.
 - **Scoped implementation guide:** [Apache Flink: Checkpointing](https://nightlies.apache.org/flink/flink-docs-stable/docs/dev/datastream/fault-tolerance/checkpointing/) — Trace source positions, operator snapshots, checkpoint completion, and restore.
@@ -57,9 +55,9 @@ Explain where state lives and how inputs, state, and outputs remain consistent d
 
 ## Related topics
 
-[Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/) · [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/) · [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/)
+- [Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/)
+- [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
+- [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/)
+- [Batch versus streaming pipelines](/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

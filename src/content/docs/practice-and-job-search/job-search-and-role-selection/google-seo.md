@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Search engine optimization helps search systems discover and understand useful public pages; it does not purchase or guarantee organic rankings.
 
@@ -26,9 +26,8 @@ An excellent portfolio or article provides little discovery value if it is inacc
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Selected guide sections:** [Google: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Read organization, useful content, titles, and links.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected guide sections:** [Google: SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) — Read organization, useful content, titles, and links.
 - **Self-review checklist:** [Google: Helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) — Check audience value and evidence of firsthand work.
 - **Scoped guide:** [Google: Title links](https://developers.google.com/search/docs/appearance/title-link) — Write descriptive titles without repetitive keyword stuffing.
 - **Worked guide:** [Google: Build and submit a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) — Publish canonical URLs and report the sitemap.
@@ -50,8 +49,8 @@ Explain whether a page is crawlable and indexed using evidence, fix one concrete
 
 ## Related topics
 
-[A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/) · [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/) · [LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/)
+- [A discoverable personal website](/practice-and-job-search/job-search-and-role-selection/personal-website/)
+- [Starting a personal technical blog](/practice-and-job-search/job-search-and-role-selection/technical-blog/)
+- [LinkedIn profile optimization](/practice-and-job-search/job-search-and-role-selection/linkedin-profile/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

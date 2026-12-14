@@ -1,11 +1,11 @@
 ---
 title: "State machines"
-description: "Concepts, resources, and practice for state machines."
+description: "Making workflow behavior and failure recovery reviewable before branching logic spreads."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 A state machine models behavior through states, events, transitions, and conditions. It makes permitted lifecycle changes explicit and provides a place to define effects and invalid events.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Illustrated guide:** [Stately: State Machines](https://stately.ai/docs/state-machines-and-statecharts) — Learn states, transitions, guards, and hierarchy before using the API.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated guide:** [Stately: State Machines](https://stately.ai/docs/state-machines-and-statecharts) — Learn states, transitions, guards, and hierarchy before using the API.
 - **Open book chapter:** [Game Programming Patterns: State](https://gameprogrammingpatterns.com/state.html) — Replace fragile flag combinations with states, transitions, and explicit entry behavior.
 - **Worked tutorial:** [Stately: Transitions](https://stately.ai/docs/transitions) — Model guards, event handling, and transition effects with runnable examples.
 - **Worked guide:** [Stately: Persistence](https://stately.ai/docs/persistence) — Restore state and examine the limits of replaying actions and external effects.
@@ -56,9 +55,8 @@ Explain every transition and what happens when an event repeats, arrives late, o
 
 ## Related topics
 
-[Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Error models](/technical-foundations/software-construction-and-lld/error-models/)
+- [Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

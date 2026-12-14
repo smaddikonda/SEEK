@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Migration strategy plans how to move behavior, data, and users from an existing system to a target while preserving service. It covers transition states, compatibility, sequencing, verification, operational ownership, and completion. A migration is unfinished while the old path still carries unaccounted dependencies or obligations.
 
@@ -26,10 +26,9 @@ The coexistence period often introduces more risk and coordination cost than the
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short article:** [Martin Fowler: Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html) — Replace capabilities incrementally while the existing system continues serving users.
 - **Article:** [Will Larson: Migrations: the sole scalable fix to tech debt](https://lethain.com/migrations/) — Study de-risking, enablement, and finishing a multi-team migration.
-- **Short article:** [Martin Fowler: Strangler Fig](https://martinfowler.com/bliki/StranglerFigApplication.html) — Replace capabilities incrementally while the existing system continues serving users.
 - **Short article:** [Martin Fowler: Branch By Abstraction](https://martinfowler.com/bliki/BranchByAbstraction.html) — Introduce a seam that allows old and new implementations to coexist.
 - **Short article:** [Danilo Sato: Parallel Change](https://martinfowler.com/bliki/ParallelChange.html) — Use expand, migrate, and contract phases for compatible interface changes.
 - **Selected case study:** [Ian Cartwright, Rob Horn, and James Lewis: Patterns of Legacy Displacement](https://martinfowler.com/articles/patterns-legacy-displacement/) — Read the outcomes section and integration-middleware replacement example.
@@ -49,8 +48,8 @@ Defend a staged plan including transition risks, customer protection, recovery l
 
 ## Related topics
 
-[Adoption strategy](/technical-leadership/technical-strategy-and-influence/adoption-strategy/) · [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/) · [Reversible and irreversible decisions](/technical-leadership/technical-strategy-and-influence/reversible-and-irreversible-decisions/)
+- [Adoption strategy](/technical-leadership/technical-strategy-and-influence/adoption-strategy/)
+- [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/)
+- [Reversible and irreversible decisions](/technical-leadership/technical-strategy-and-influence/reversible-and-irreversible-decisions/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

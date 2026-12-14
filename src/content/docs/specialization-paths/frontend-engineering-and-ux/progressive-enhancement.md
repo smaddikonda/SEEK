@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-## Definition
+## What it is
 
 Progressive enhancement starts with an essential usable experience and adds capabilities when the environment supports them. Feature detection and resilient boundaries keep optional improvements from becoming hidden prerequisites.
 
@@ -26,9 +26,8 @@ Slow networks, blocked scripts, and unsupported features should have deliberate 
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Selected guide:** [MDN: Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) — Start from essential usable functionality.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Selected guide:** [MDN: Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) — Start from essential usable functionality.
 - **Selected guide:** [MDN: Feature detection](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Testing/Feature_detection) — Detect capabilities before enabling an enhancement.
 - **Short lesson:** [web.dev: Baseline and web features](https://web.dev/baseline) — Use support evidence when choosing enhancements.
 - **Open book chapter:** [Jeremy Keith: Resilient Web Design](https://resilientwebdesign.com/chapter5/) — Read the chapter’s layered approach to capability.
@@ -49,8 +48,8 @@ Demonstrate an explicit usable baseline and enhancements that fail without corru
 
 ## Related topics
 
-[Semantic HTML and document structure](/specialization-paths/frontend-engineering-and-ux/semantic-html/) · [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/) · [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
+- [Semantic HTML and document structure](/specialization-paths/frontend-engineering-and-ux/semantic-html/)
+- [Forms and native validation](/specialization-paths/frontend-engineering-and-ux/forms-and-validation/)
+- [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

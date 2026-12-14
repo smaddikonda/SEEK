@@ -1,11 +1,11 @@
 ---
 title: "Explaining solutions"
-description: "Concepts, resources, and practice for explaining solutions."
+description: "A correct solution that is poorly explained scores lower than a clear one, and clear explanation also catches your own mistakes."
 sidebar:
   order: 28
 ---
 
-## Definition
+## What it is
 
 In an interview, the interviewer evaluates how you think as well as what you produce. Explaining a solution means making your reasoning visible: what you understood, what you tried, why you chose an approach, and how you know it works.
 
@@ -36,9 +36,8 @@ A correct solution that is poorly explained scores lower than a clear one, and c
 
 ## Learn
 
-Use the short guides as a checklist, then apply them in one deliberate practice session. The mock interviews show concrete behavior; they do not establish a universal hiring rubric.
-
-- **Video · Life at Google:** [How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Observe clarifying questions, the brute-force baseline, and the explanation before coding. Pause to deliver your own explanation.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Video · Life at Google:** [How to solve a Google coding interview question](https://www.youtube.com/watch?v=Ti5vfu9arXQ) — Observe clarifying questions, the brute-force baseline, and the explanation before coding. Pause to deliver your own explanation.
 - **Video · NeetCode:** [Mock Google Coding Interview with a Meta Intern](https://www.youtube.com/watch?v=46dZH7LDbf8) — Focus on clarification, hints, testing, and the debrief; a mock is an example, not a universal employer rubric.
 - **Read · Tech Interview Handbook:** [Coding interview cheatsheet](https://www.techinterviewhandbook.org/coding-interview-cheatsheet/) — Use the before/during/after checklist for assumptions, approach, complexity, and testing aloud.
 - **Read · Tech Interview Handbook:** [Coding interview techniques](https://www.techinterviewhandbook.org/coding-interview-techniques/) — Practice describing a baseline and then a justified optimization instead of silently searching for a memorized answer.
@@ -83,9 +82,8 @@ Explain a new problem from restatement to tested solution in about thirty minute
 
 ## Related topics
 
-[Timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/) · [Testing](/technical-foundations/coding-and-problem-solving/testing/) · [Complexity analysis](/technical-foundations/coding-and-problem-solving/complexity-analysis/)
+- [Timed practice](/technical-foundations/coding-and-problem-solving/timed-practice/)
+- [Testing](/technical-foundations/coding-and-problem-solving/testing/)
+- [Complexity analysis](/technical-foundations/coding-and-problem-solving/complexity-analysis/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

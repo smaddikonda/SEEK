@@ -5,7 +5,7 @@ sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 Team-health assessment tests how a team handles delivery, learning, workload, disagreement, and responsibility using recent examples from multiple perspectives.
 
@@ -26,9 +26,8 @@ Values statements reveal less than the behavior behind a recent incident or miss
 
 ## Learn
 
-Free readings and videos; optional services may be paid. Use the stated scope. Allow about 5–20 minutes per selected reading (editorial estimate). Older demonstrations teach methods; current platform documentation governs features.
-
-- **Question bank:** [Julia Evans: Questions I am asking in interviews](https://jvns.ca/blog/2013/12/30/questions-im-asking-in-interviews/) — Choose concrete questions about technical work and team behavior.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Question bank:** [Julia Evans: Questions I am asking in interviews](https://jvns.ca/blog/2013/12/30/questions-im-asking-in-interviews/) — Choose concrete questions about technical work and team behavior.
 - **Research-based explanation:** [DORA: Generative organizational culture](https://dora.dev/capabilities/generative-organizational-culture/) — Look for information flow, cooperation, and learning.
 - **Worked example:** [Google SRE Workbook: Postmortem culture](https://sre.google/workbook/postmortem-culture/) — Read the example and action-item follow-up practices.
 - **Historical essay:** [Joel Spolsky: The Joel Test](https://www.joelonsoftware.com/2000/08/09/the-joel-test-12-steps-to-better-code/) — Use historical engineering-quality questions as prompts, not a modern scorecard.
@@ -49,8 +48,8 @@ Describe a concrete team behavior, corroborating evidence, and one unresolved ri
 
 ## Related topics
 
-[Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/) · [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/) · [Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/)
+- [Questions for hiring managers](/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/)
+- [Target-company research](/practice-and-job-search/job-search-and-role-selection/target-company-research/)
+- [Offer comparison](/practice-and-job-search/job-search-and-role-selection/offer-comparison/)
 
 [Back to Job search and role selection](/practice-and-job-search/job-search-and-role-selection/)
-
-_Resources reviewed: December 12, 2026._

@@ -1,11 +1,11 @@
 ---
 title: "Caching semantics"
-description: "A field guide to Caching semantics."
+description: "Caching mistakes create stale releases, privacy incidents, unnecessary origin traffic, and misleading performance measurements."
 sidebar:
   order: 9
 ---
 
-## Definition
+## What it is
 
 HTTP caching allows stored responses to satisfy later requests under rules defined by the protocol and response metadata. Freshness determines whether a stored response may be reused directly. Validation asks the server whether it is still usable, often using an ETag or Last-Modified value and a conditional request.
 
@@ -33,12 +33,10 @@ Use the checklist to find gaps, then practice at the stated depth. Protocol inte
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) — Follow freshness, validation, private/shared caches, and Vary examples.
 - **YouTube video:** [ByteByteGo: What Is A CDN? How Does It Work?](https://www.youtube.com/watch?v=RI9np1LWzqw) — Trace edge hits, misses, and origin requests.
 - **YouTube video:** [ByteByteGo: HTTP/1 to HTTP/2 to HTTP/3](https://www.youtube.com/watch?v=a-sBfyiXysI) — Compare connection reuse and multiplexing; distinguish HTTP versions from application semantics.
-- **Guide:** [MDN: HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching) — Follow freshness, validation, private/shared caches, and Vary examples.
 - **Focused reference:** [MDN: Cache-Control](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control) — Compare no-cache, no-store, private, s-maxage, and stale directives.
 - **Short guide:** [MDN: ETag](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/ETag) — Trace conditional requests and 304 responses using If-None-Match.
 - **Short guide:** [MDN: Vary](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Vary) — Understand representation selection and the cache key.
@@ -57,9 +55,8 @@ Predict whether a browser and a shared cache may reuse five example responses, e
 
 ## Related topics
 
-[CDNs](/technical-foundations/networking-and-web-foundations/cdns/) · [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/) · [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/)
+- [CDNs](/technical-foundations/networking-and-web-foundations/cdns/)
+- [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/)
+- [Cookies and sessions](/technical-foundations/networking-and-web-foundations/cookies-and-sessions/)
 
 [Back to Networking and web foundations](/technical-foundations/networking-and-web-foundations/)
-
-_Resources reviewed: December 12, 2026._
-

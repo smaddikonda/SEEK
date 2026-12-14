@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-## Definition
+## What it is
 
 A reliable Python workflow identifies the interpreter, isolates dependencies, and tests meaningful behavior before optimizing measured bottlenecks. Test runners, profilers, timers, and allocation tools answer different questions.
 
@@ -26,9 +26,8 @@ A fast microbenchmark or passing local environment can conceal a broken task con
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the indicated sections; older videos explain concepts, while current documentation and your pinned runtime govern APIs.
-
-- **Worked tutorial:** [pytest: First steps](https://docs.pytest.org/en/stable/getting-started.html) — Run assertions, fixtures, and failure output.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worked tutorial:** [pytest: First steps](https://docs.pytest.org/en/stable/getting-started.html) — Run assertions, fixtures, and failure output.
 - **Worked documentation:** [Python: unittest](https://docs.python.org/3/library/unittest.html) — Select assertions, fixtures, and test discovery.
 - **Worked documentation:** [Python: Virtual environments](https://docs.python.org/3/tutorial/venv.html) — Create an isolated environment and record dependencies.
 - **Worked documentation:** [Python: Profilers](https://docs.python.org/3/library/profile.html) — Select cProfile output and cumulative versus self time.
@@ -49,8 +48,8 @@ Provide repeatable test/environment instructions and evidence supporting one tar
 
 ## Related topics
 
-[Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/) · [Python collections and operation costs](/specialization-paths/python-refresher/collections-and-operation-costs/) · [Python threads, processes, and free threading](/specialization-paths/python-refresher/threads-processes-and-free-threading/)
+- [Python implementation milestone](/specialization-paths/python-refresher/implementation-milestone/)
+- [Python collections and operation costs](/specialization-paths/python-refresher/collections-and-operation-costs/)
+- [Python threads, processes, and free threading](/specialization-paths/python-refresher/threads-processes-and-free-threading/)
 
 [Back to Python refresher](/specialization-paths/python-refresher/)
-
-_Resources reviewed: December 12, 2026._

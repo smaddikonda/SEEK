@@ -1,11 +1,11 @@
 ---
 title: "Retention, replay, compaction, and tombstones"
-description: "A field guide to Retention, replay, compaction, and tombstones."
+description: "Retention is part of the recovery contract, and compaction changes what a replay can reconstruct."
 sidebar:
   order: 31
 ---
 
-## Definition
+## What it is
 
 Kafka retention bounds how long or how much log data is retained under configured policies. Consumers do not generally delete records by reading them. A slow or new consumer can only replay history still available, and segment-level cleanup is not an exact per-record expiry clock.
 
@@ -29,12 +29,10 @@ Retention is part of the recovery contract, and compaction changes what a replay
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Illustrated design guide:** [Confluent: Kafka log compaction](https://docs.confluent.io/kafka/design/log_compaction.html) — Trace keyed updates, tombstones, dirty segments, and state reconstruction.
 - **YouTube lesson:** [Confluent: How Kafka Works](https://www.youtube.com/watch?v=jY02MB-sz8I) — Watch the architecture overview; deployment details in this older lesson may differ from current KRaft clusters.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Illustrated design guide:** [Confluent: Kafka log compaction](https://docs.confluent.io/kafka/design/log_compaction.html) — Trace keyed updates, tombstones, dirty segments, and state reconstruction.
 - **Scoped reference:** [Apache Kafka: Topic configs](https://kafka.apache.org/44/configuration/topic-configs/) — Read cleanup.policy, retention, min.insync.replicas, and delete.retention.ms for the chosen topic.
 - **Short video lesson and transcript:** [Confluent Kafka 101: Topics](https://developer.confluent.io/courses/apache-kafka/topics/) — Study append-only partitions, keys, offsets, retention, and replay.
 - **Scoped reference:** [Apache Kafka: Consumer configs](https://kafka.apache.org/44/configuration/consumer-configs/) — Read group.id, enable.auto.commit, max.poll.interval.ms, isolation.level, and auto.offset.reset.
@@ -57,9 +55,9 @@ Explain exactly which state and history remain recoverable after deletion or com
 
 ## Related topics
 
-[Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/) · [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/) · [Reconciliation](/technical-foundations/distributed-systems/reconciliation/) · [Retention](/technical-foundations/databases-and-storage/retention/)
+- [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
+- [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
+- [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)
+- [Retention](/technical-foundations/databases-and-storage/retention/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

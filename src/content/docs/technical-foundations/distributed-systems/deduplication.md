@@ -1,11 +1,11 @@
 ---
 title: "Deduplication"
-description: "A field guide to Deduplication."
+description: "Deduplication only preserves correctness when identity, atomicity, and the replay horizon match the business action."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Deduplication recognizes previously observed identities and suppresses repeated processing within a defined scope. It may operate on transport record IDs, business operation IDs, or content fingerprints, which are not interchangeable. Two similar payloads can represent distinct legitimate actions.
 
@@ -29,12 +29,10 @@ Deduplication only preserves correctness when identity, atomicity, and the repla
 
 ## Learn
 
-
-Start with the videos for orientation, then choose the focused readings or local exercise that matches your checklist gaps. These are alternatives, not a requirement to finish every link.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **YouTube lecture:** [Martin Kleppmann: Replication](https://www.youtube.com/watch?v=mBUCF1WGI_I) — Watch the remote-state examples and compare idempotent versus non-idempotent operations.
 - **YouTube lesson:** [Confluent: What is a Kafka Consumer and How does it work?](https://www.youtube.com/watch?v=XgmJWoXQVvY) — Follow offsets, partition assignment, and consumer-group ownership.
-- **Engineering article:** [AWS Builders' Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/) — Study stable caller intent, concurrent duplicates, atomic result tracking, and late requests.
 - **Short pattern article:** [Chris Richardson: Idempotent Consumer](https://microservices.io/patterns/communication-style/idempotent-consumer.html) — Implement a processed-message table in the same transaction as the business effect.
 - **Scoped tutorial:** [PostgreSQL: Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) — Read unique, primary-key, and exclusion constraints as durable duplicate guards.
 - **Scoped SQL reference:** [PostgreSQL: INSERT](https://www.postgresql.org/docs/current/sql-insert.html) — Work through ON CONFLICT examples and define the unique business-operation key.
@@ -53,9 +51,8 @@ Prove that concurrent delivery cannot apply the protected effect twice within th
 
 ## Related topics
 
-[Idempotency](/technical-foundations/distributed-systems/idempotency/) · [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/) · [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/)
+- [Idempotency](/technical-foundations/distributed-systems/idempotency/)
+- [Delivery semantics](/technical-foundations/distributed-systems/delivery-semantics/)
+- [Duplicate processing and external side effects](/technical-foundations/distributed-systems/kafka-external-effects/)
 
 [Back to Distributed systems](/technical-foundations/distributed-systems/)
-
-_Resources reviewed: December 12, 2026._
-

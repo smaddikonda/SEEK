@@ -1,11 +1,11 @@
 ---
 title: "Interfaces and contracts"
-description: "Concepts, resources, and practice for interfaces and contracts."
+description: "Making collaboration across modules predictable and supporting safe implementation changes."
 sidebar:
   order: 3
 ---
 
-## Definition
+## What it is
 
 An interface presents operations to a caller. Its contract includes behavior: accepted inputs, outputs, errors, side effects, ordering, and lifecycle obligations. Matching a method signature is not sufficient to preserve that contract.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University reading:** [MIT Software Construction: Specifications](https://web.mit.edu/6.031/www/sp21/classes/06-specifications/) — Read preconditions, postconditions, exceptions, and specification strength.
 - **University reading:** [MIT Software Construction: Interfaces, Generics, and Enums](https://web.mit.edu/6.031/www/sp21/classes/12-interfaces-generics-enums/) — Connect subtyping, generic abstractions, and enum-based domain models.
 - **University reading:** [MIT Software Construction: Abstraction Functions and Representation Invariants](https://web.mit.edu/6.031/www/sp21/classes/11-abstraction-functions-rep-invariants/) — Work through rep invariants, abstraction functions, and representation exposure.
 - **Guide:** [TypeScript Handbook: Type Compatibility](https://www.typescriptlang.org/docs/handbook/type-compatibility.html) — Study structural assignability and the documented unsoundness boundaries.
@@ -56,9 +55,8 @@ Identify which behavior callers rely on and demonstrate that an alternative impl
 
 ## Related topics
 
-[API design](/technical-foundations/software-construction-and-lld/api-design/) · [Invariants](/technical-foundations/software-construction-and-lld/invariants/) · [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
+- [API design](/technical-foundations/software-construction-and-lld/api-design/)
+- [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
+- [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

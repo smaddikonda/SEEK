@@ -1,11 +1,11 @@
 ---
 title: "Alert quality"
-description: "A field guide to Alert quality."
+description: "Good alerts protect users while preserving the attention required to respond effectively."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 An alert is a request for a particular response to a measured condition. A paging alert should identify urgent, actionable risk or user impact that benefits from timely intervention. Dashboards, tickets, and scheduled reviews serve conditions that do not need interruption.
 
@@ -29,9 +29,8 @@ Good alerts protect users while preserving the attention required to respond eff
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Open book chapter:** [Google SRE: Alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) — Focus on burn rates and multiple windows.
 - **Guide:** [Prometheus: Alerting rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) — Try a rule with a pending period and useful annotations.
 - **Guide:** [Alertmanager: Concepts](https://prometheus.io/docs/alerting/latest/alertmanager/) — Grouping, inhibition, routing, and silencing.
 - **Open book chapter:** [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) — Read the four golden signals and alert philosophy.
@@ -53,9 +52,8 @@ Show that an alert detects a consequential condition in time, reaches an owner, 
 
 ## Related topics
 
-[Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/) · [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/) · [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
+- [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/)
+- [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/)
+- [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "CI/CD and infrastructure as code"
-description: "A field guide to CI/CD and infrastructure as code."
+description: "Safe automation needs trusted inputs, bounded authority, and recovery behavior as well as speed."
 sidebar:
   order: 11
 ---
 
-## Definition
+## What it is
 
 Continuous integration integrates small changes with automated feedback. Continuous delivery keeps a verified artifact deployable; continuous deployment automatically releases changes under defined policy. Infrastructure as code describes and versions infrastructure intent, while tooling plans, applies, and observes changes under its actual state model.
 
@@ -29,14 +29,13 @@ Safe automation needs trusted inputs, bounded authority, and recovery behavior a
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · YouTube video:** [ByteByteGo: CI/CD in 5 minutes](https://www.youtube.com/watch?v=42UP1fxi2SY) — Short visual introduction to pipeline stages and release flow.
 - **Guide:** [DORA: Continuous integration](https://dora.dev/capabilities/continuous-integration/) — Small changes and fast trustworthy feedback.
 - **Guide:** [DORA: Continuous delivery](https://dora.dev/capabilities/continuous-delivery/) — Deployment capability, feedback, and reducing risk.
 - **Tutorial:** [HashiCorp: Terraform tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started) — Use a disposable tutorial; cloud resources can incur charges.
 - **Guide:** [HashiCorp: State](https://developer.hashicorp.com/terraform/language/state) — Understand remote state, locking, and sensitive data.
 - **Guide:** [GitHub: Security hardening for Actions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) — Workflow permissions, untrusted input, and artifact trust.
-- **YouTube video:** [ByteByteGo: CI/CD in 5 minutes](https://www.youtube.com/watch?v=42UP1fxi2SY) — Short visual introduction to pipeline stages and release flow.
 - **Practitioner article:** [AWS Builders’ Library: Ensuring rollback safety during deployments](https://aws.amazon.com/builders-library/ensuring-rollback-safety-during-deployments/) — Mixed versions, durable state, and reversible changes.
 - **Open book chapter:** [Google SRE: Canarying Releases](https://sre.google/workbook/canarying-releases/) — Compare exposed cohorts and define stop conditions.
 - **YouTube video:** [Dave Farley: Testing Strategy for DevOps](https://www.youtube.com/watch?v=z-3aSVfoyBY) — A focused explanation of what to test and when.
@@ -54,9 +53,8 @@ Trace source and infrastructure changes through verified artifacts, scoped pipel
 
 ## Related topics
 
-[Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/) · [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/) · [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
+- [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/)
+- [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/)
+- [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Recovery objectives"
-description: "A field guide to Recovery objectives."
+description: "Clear objectives determine which protection strategy is sufficient and what a recovery drill must prove."
 sidebar:
   order: 19
 ---
 
-## Definition
+## What it is
 
 Recovery point objective defines the maximum acceptable data-loss interval for a specified scenario. Recovery time objective defines the maximum acceptable time to restore the required business capability. They are targets, not guarantees implied by backup frequency or a replication setting.
 
@@ -29,9 +29,8 @@ Clear objectives determine which protection strategy is sufficient and what a re
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [AWS Well-Architected: Define recovery objectives](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp01.html) — Separate downtime and data-loss targets for a scenario.
 - **Guide:** [AWS Well-Architected: Use defined recovery strategies](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp02.html) — Compare recovery strategies against objectives.
 - **Guide:** [AWS Well-Architected: Test disaster recovery](https://docs.aws.amazon.com/wellarchitected/latest/framework/rel13-bp03.html) — Measure recovery and validate business state.
 - **Guide:** [PostgreSQL: Continuous archiving and point-in-time recovery](https://www.postgresql.org/docs/current/continuous-archiving.html) — WAL chain, recovery point, and restore prerequisites.
@@ -53,9 +52,8 @@ Write scenario-specific recovery objectives and map each to a measurable, end-to
 
 ## Related topics
 
-[Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/) · [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/) · [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/)
+- [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/)
+- [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/)
+- [Availability and durability](/designing-and-operating-systems/reliability-and-operations/availability-and-durability/)
 
 [Back to Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -1,11 +1,11 @@
 ---
 title: "Heaps"
-description: "Concepts, resources, and practice for heaps."
+description: "Top-k, scheduling, merging, and shortest-path problems depend on efficient priority access."
 sidebar:
   order: 15
 ---
 
-## Definition
+## What it is
 
 A heap, or priority queue, gives fast access to the smallest (min-heap) or largest (max-heap) element. A binary heap stores a complete binary tree in an array, with each parent no larger than its children in a min-heap. Peeking at the top takes constant time, and push and pop take logarithmic time. Building a heap from n items takes linear time.
 
@@ -36,15 +36,14 @@ Top-k, scheduling, merging, and shortest-path problems depend on efficient prior
 
 ## Learn
 
-Choose a route through these resources; this is a menu, not a requirement to complete every item. Begin with an explanation, watch the two contrasting examples, then use the written material to close checklist gaps.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Read · tutorial:** [VisuAlgo: Binary Heap](https://visualgo.net/en/heap) — Step through heapify, insertion, extraction, and the array representation.
 - **Video · NeetCode:** [Kth Largest Element in a Stream](https://www.youtube.com/watch?v=hOjcdrqMoQ8) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
 - **Video · NeetCode:** [Find Median From Data Stream](https://www.youtube.com/watch?v=itmhHWaHupI) — Watch the derivation and trace before the implementation; pause to explain the invariant and complexity yourself.
-- **Read · tutorial:** [VisuAlgo: Binary Heap](https://visualgo.net/en/heap) — Step through heapify, insertion, extraction, and the array representation.
 - **Read · tutorial:** [Open Data Structures: BinaryHeap](https://opendatastructures.org/ods-python/10_1_BinaryHeap_Implicit_Bi.html) — Study sift-up/sift-down and linear-time construction.
 - **Worked tutorial · NeetCode:** [Merge K Sorted Lists](https://neetcode.io/solutions/merge-k-sorted-lists) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
 - **Worked tutorial · NeetCode:** [Task Scheduler](https://neetcode.io/solutions/task-scheduler) — Compare the illustrated approaches and complexity, then reconstruct the solution without the code. Some practice features may require an account.
-- **Primary:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 2.4 Priority Queues](https://algs4.cs.princeton.edu/24pq/) — Study priority queues and binary heaps, including heap sort. <a class="resource-details" href="/start-here/resource-catalog/#algs4-pq" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 2.4 Priority Queues">Resource details</a>
+- **Resource:** [Algorithms, 4th ed. (Sedgewick and Wayne) — 2.4 Priority Queues](https://algs4.cs.princeton.edu/24pq/) — Study priority queues and binary heaps, including heap sort. <a class="resource-details" href="/start-here/resource-catalog/#algs4-pq" aria-label="Resource details for Algorithms, 4th ed. (Sedgewick and Wayne) — 2.4 Priority Queues">Resource details</a>
 - **Complementary:** [heapq — Heap queue algorithm (Python documentation)](https://docs.python.org/3/library/heapq.html) — Check the heap API in Python, including how to simulate a max-heap. <a class="resource-details" href="/start-here/resource-catalog/#python-heapq" aria-label="Resource details for heapq — Heap queue algorithm (Python documentation)">Resource details</a>
 
 ## Practice
@@ -94,9 +93,8 @@ Select the correct heap for a top-k or merge problem, state the cost, and implem
 
 ## Related topics
 
-[Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/) · [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/) · [Linked lists](/technical-foundations/coding-and-problem-solving/linked-lists/)
+- [Sorting and selection](/technical-foundations/coding-and-problem-solving/sorting-and-selection/)
+- [Shortest paths](/technical-foundations/coding-and-problem-solving/shortest-paths/)
+- [Linked lists](/technical-foundations/coding-and-problem-solving/linked-lists/)
 
 [Back to Coding and problem solving](/technical-foundations/coding-and-problem-solving/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -46,7 +46,8 @@ Have domain reviewers label representative cases and measure agreement before re
 
 ### Related topics
 
-[Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/) · [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
+- [Agentic evaluation](/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/)
+- [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
 
 ## Review retrieval and agent workflow failures
 

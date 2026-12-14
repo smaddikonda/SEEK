@@ -1,11 +1,11 @@
 ---
 title: "Namespaces, RBAC, and workload isolation"
-description: "A field guide to Namespaces, RBAC, and workload isolation."
+description: "Isolation claims must follow actual authority and shared resources rather than namespace labels."
 sidebar:
   order: 24
 ---
 
-## Definition
+## What it is
 
 Workload isolation combines identity, policy, resource, network, node, and administrative boundaries. Kubernetes namespaces organize resources and policy scope, but are not by themselves complete security or resource boundaries. RBAC governs API actions; other controls govern runtime privilege, network reachability, storage, and capacity.
 
@@ -31,9 +31,8 @@ Explain the purpose and tradeoffs broadly; take this to the stated depth when yo
 
 ## Learn
 
-Start with an explanation or demo, then use the focused guides to close gaps in **What to know**. These are alternatives and complements; you do not need to finish every resource. Videos drawn from longer courses are for the indicated section, not the entire course.
-
-- **Guide:** [Kubernetes: Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) — API scope and isolation limits.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Guide:** [Kubernetes: Namespaces](https://kubernetes.io/docs/concepts/overview/working-with-objects/namespaces/) — API scope and isolation limits.
 - **Guide:** [Kubernetes: RBAC good practices](https://kubernetes.io/docs/concepts/security/rbac-good-practices/) — Review authority and escalation risks.
 - **Guide:** [Kubernetes: Pod Security Standards](https://kubernetes.io/docs/concepts/security/pod-security-standards/) — Compare baseline and restricted runtime controls.
 - **Guide:** [Kubernetes: Network Policies](https://kubernetes.io/docs/concepts/services-networking/network-policies/) — Try additive allow rules and default-deny examples.
@@ -56,9 +55,9 @@ Demonstrate the API, runtime, data, network, and capacity boundaries appropriate
 
 ## Related topics
 
-[Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/) · [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/) · [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/) · [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
+- [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
+- [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/)
+- [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/)
+- [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
 
 [Back to Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
-
-_Resources reviewed: December 12, 2026._
-

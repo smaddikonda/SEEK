@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 A roadmap communicates a sequence of intended outcomes and the reasoning behind it. It makes dependencies, uncertainty, and capacity visible while distinguishing commitments from forecasts and exploratory work. A useful roadmap changes when evidence changes and identifies what will be deferred or stopped.
 
@@ -26,9 +26,8 @@ A fixed feature list can hide unresolved dependencies and create promises the te
 
 ## Learn
 
-Start with one explanation, then fill specific checklist gaps. These free resources offer alternative formats; read only the named sections of longer works.
-
-- **Article:** [Marty Cagan: Product Roadmaps](https://www.svpg.com/product-roadmaps/) — Frame roadmap items as problems and outcomes, rather than feature promises.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Article:** [Marty Cagan: Product Roadmaps](https://www.svpg.com/product-roadmaps/) — Frame roadmap items as problems and outcomes, rather than feature promises.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Workshop:** [Atlassian: Dependency mapping](https://www.atlassian.com/team-playbook/plays/dependency-mapping) — Map dependencies, risks, owners, and a plan to resolve bottlenecks.
 - **Open book excerpt:** [Ryan Singer: Set Boundaries](https://basecamp.com/shapeup/1.2-chapter-03) — Read appetite and narrowing the problem; adapt the process.
@@ -49,8 +48,8 @@ Explain a sequenced roadmap, its uncertainty, dependency owners, and the evidenc
 
 ## Related topics
 
-[Technical vision](/technical-leadership/technical-strategy-and-influence/technical-vision/) · [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/) · [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
+- [Technical vision](/technical-leadership/technical-strategy-and-influence/technical-vision/)
+- [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/)
+- [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
 
 [Back to Technical strategy and organizational influence](/technical-leadership/technical-strategy-and-influence/)
-
-_Resources reviewed: December 12, 2026._

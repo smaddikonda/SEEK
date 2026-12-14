@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-## Definition
+## What it is
 
 Business context explains who needed a change, what problem they faced, and which constraints shaped the response. It connects technical work to customer outcomes, organizational objectives, risk, or operating cost. State what was known and assumed at the time, rather than retrofitting a commercial justification afterward.
 
@@ -26,9 +26,8 @@ Listeners cannot evaluate a design’s tradeoffs without understanding what the 
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Worksheet tutorial:** [Atlassian: Project poster](https://www.atlassian.com/team-playbook/plays/project-poster) — Clarify the problem, assumptions, and evidence before committing.
 - **Workshop:** [Atlassian: Goals, signals, and measures](https://www.atlassian.com/team-playbook/plays/goals-signals-measures) — Translate an intended outcome into observable evidence.
 - **Government guide:** [GOV.UK: Measuring the success of your service](https://www.gov.uk/service-manual/measuring-success/measuring-the-success-of-your-service) — Define service outcomes and use performance evidence to guide improvement.
 - **Article:** [Malte Ubl: Design Docs at Google](https://www.industrialempathy.com/posts/design-docs-at-google/) — Read context, goals, alternatives, and the review discussion.
@@ -49,8 +48,8 @@ Make the problem, intended benefit, constraints, and reason for action understan
 
 ## Related topics
 
-[Elevator pitches](/technical-leadership/project-deep-dives-and-articulation/elevator-pitches/) · [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/) · [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
+- [Elevator pitches](/technical-leadership/project-deep-dives-and-articulation/elevator-pitches/)
+- [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
+- [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

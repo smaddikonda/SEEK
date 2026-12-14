@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## Definition
+## What it is
 
 A career narrative connects relevant experiences, choices, and learning into an explanation of what you can contribute next. It selects evidence rather than reciting every job in chronological order. Changes in direction and gaps can be explained plainly without inventing a predetermined journey or overstating responsibility.
 
@@ -26,9 +26,8 @@ A coherent introduction helps others place your experience and ask more meaningf
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **University guide:** [MIT CAPD: Interviewing Primer](https://capd.mit.edu/blog/2022/02/16/interviewing-primer-for-first-year-undergraduates/) — Read the self-introduction and behavioral-answer guidance; adapt beyond student examples.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · University guide:** [MIT CAPD: Interviewing Primer](https://capd.mit.edu/blog/2022/02/16/interviewing-primer-for-first-year-undergraduates/) — Read the self-introduction and behavioral-answer guidance; adapt beyond student examples.
 - **University guide and worksheet:** [MIT CAPD: Using the STAR method](https://capd.mit.edu/resources/the-star-method-for-behavioral-interviews/) — Structure truthful examples and identify your personal contribution.
 - **Article and template:** [Julia Evans: Get your work recognized: write a brag document](https://jvns.ca/blog/brag-documents/) — Collect concrete work, collaboration, learning, and supporting evidence.
 - **Article:** [Will Larson: Promotion packets](https://staffeng.com/guides/promo-packets/) — Connect scope and accomplishments to specific, reviewable evidence.
@@ -49,8 +48,8 @@ Explain your relevant trajectory and next direction with examples that stay cons
 
 ## Related topics
 
-[Project selection](/technical-leadership/project-deep-dives-and-articulation/project-selection/) · [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/) · [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
+- [Project selection](/technical-leadership/project-deep-dives-and-articulation/project-selection/)
+- [Personal contribution](/technical-leadership/project-deep-dives-and-articulation/personal-contribution/)
+- [Responding to probing questions](/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

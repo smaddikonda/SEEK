@@ -5,7 +5,7 @@ sidebar:
   order: 29
 ---
 
-## Definition
+## What it is
 
 Vector indexing organizes embeddings for exact or approximate similarity search. Index structure, distance metric, filtering, and update policy jointly determine recall, latency, memory use, and operational cost.
 
@@ -26,10 +26,9 @@ An embedding model alone does not provide a reliable, permission-aware search se
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Illustrated tutorial:** [Pinecone: HNSW explained](https://www.pinecone.io/learn/series/faiss/hnsw/) — Read graph construction, recall, and search parameters.
 - **Worked tutorial:** [Faiss: Getting started](https://github.com/facebookresearch/faiss/wiki/Getting-started) — Build an exact-search baseline and inspect distances.
-- **Illustrated tutorial:** [Pinecone: HNSW explained](https://www.pinecone.io/learn/series/faiss/hnsw/) — Read graph construction, recall, and search parameters.
 - **Code tutorial:** [pgvector: Indexing and filtering](https://github.com/pgvector/pgvector#hnsw) — Select approximate indexes and filtering tradeoffs.
 - **Worked guide:** [Qdrant: Indexing](https://qdrant.tech/documentation/concepts/indexing/) — Compare vector and payload indexes.
 - **Worked guide:** [Qdrant: Filtering](https://qdrant.tech/documentation/concepts/filtering/) — Read payload filters and nested conditions.
@@ -49,8 +48,8 @@ Choose an index using measured recall and latency under realistic filtering, upd
 
 ## Related topics
 
-[Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/) · [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/) · [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
+- [Embeddings](/specialization-paths/ai-application-and-agent-engineering/embeddings/)
+- [Hybrid search](/specialization-paths/ai-application-and-agent-engineering/hybrid-search/)
+- [Document ingestion and freshness](/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

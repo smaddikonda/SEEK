@@ -1,11 +1,11 @@
 ---
 title: "Testing strategy"
-description: "Concepts, resources, and practice for testing strategy."
+description: "Investing testing effort where it provides meaningful confidence about behavior."
 sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 A testing strategy chooses which risks to check, at which boundaries, and with what feedback speed and confidence. Unit, integration, contract, end-to-end, exploratory, and performance tests reveal different failures.
 
@@ -31,9 +31,8 @@ Apply the concept in a language you use. Language-specific references illustrate
 
 ## Learn
 
-Choose a starting explanation, then use the other formats to fill specific gaps in **What to know**. These are alternatives and targeted follow-ups, not a required reading list. Language-specific examples illustrate the concept; use APIs matching your runtime.
-
-- **Short original article:** [Martin Fowler: Test Double](https://martinfowler.com/bliki/TestDouble.html) — Distinguish dummies, fakes, stubs, spies, and mocks before choosing a test seam.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short original article:** [Martin Fowler: Test Double](https://martinfowler.com/bliki/TestDouble.html) — Distinguish dummies, fakes, stubs, spies, and mocks before choosing a test seam.
 - **Original article:** [Martin Fowler: Mocks Aren’t Stubs](https://martinfowler.com/articles/mocksArentStubs.html) — Compare state verification with interaction verification using the order example.
 - **University reading:** [MIT Software Construction: Testing](https://web.mit.edu/6.031/www/sp21/classes/03-testing/) — Use partitions, boundary cases, and test selection; work the small examples.
 - **Hands-on guide:** [pytest: How to Use Fixtures](https://docs.pytest.org/en/stable/how-to/fixtures.html) — Study setup, teardown, scope, and safe fixture composition.
@@ -55,9 +54,8 @@ Map major risks to tests and describe what the suite cannot establish.
 
 ## Related topics
 
-[Testing tools](/technical-foundations/programming-language-fluency/testing-tools/) · [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) · [Error models](/technical-foundations/software-construction-and-lld/error-models/)
+- [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
+- [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
+- [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
-
-_Resources reviewed: December 12, 2026._
-

@@ -5,7 +5,7 @@ sidebar:
   order: 27
 ---
 
-## Definition
+## What it is
 
 Context engineering selects and organizes information supplied to a model. Memory persists selected information across steps or sessions; conversation history, task state, and durable user knowledge have different lifecycles and trust requirements.
 
@@ -26,9 +26,8 @@ More context can add distraction, stale beliefs, private data, and storage oblig
 
 ## Learn
 
-Free reading and videos; hosted exercises can incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate). Older videos teach concepts; use compatible current documentation for APIs.
-
-- **Article:** [Anthropic: Effective context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — Read context selection, compaction, and memory.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Article:** [Anthropic: Effective context engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) — Read context selection, compaction, and memory.
 - **Selected guide:** [LangGraph: Memory](https://docs.langchain.com/oss/python/concepts/memory) — Compare thread state and long-term memory.
 - **Worked guide:** [LangChain: Long-term memory](https://docs.langchain.com/oss/python/langchain/long-term-memory) — Read stores, namespaces, and memory access.
 - **Worked guide:** [Agent Skills: Overview](https://agentskills.io/what-are-skills) — Compare procedural knowledge with tools and subagents.
@@ -49,8 +48,8 @@ Demonstrate a bounded context policy and memory lifecycle, including conflicting
 
 ## Related topics
 
-[Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/) · [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/) · [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
+- [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
+- [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/)
+- [Data leakage](/specialization-paths/ai-application-and-agent-engineering/data-leakage/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

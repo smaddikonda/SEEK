@@ -5,7 +5,7 @@ sidebar:
   order: 18
 ---
 
-## Definition
+## What it is
 
 Permissions define which identities may read data or perform actions. AI applications enforce authorization at every retrieval and tool boundary using trusted identity, explicit scope, and constrained execution.
 
@@ -26,9 +26,8 @@ A model selecting a resource or action does not establish the caller’s authori
 
 ## Learn
 
-Start with an explanation, then fill checklist gaps. Reading and videos are free; hosted examples may incur charges. Allow roughly 10–20 minutes per selected reading (editorial estimate); use the indicated sections of longer resources.
-
-- **Selected guide:** [OWASP: Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — Read deny-by-default and per-request access checks.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all. Some hosted exercises and optional services can incur charges.
+- **Start with this · Selected guide:** [OWASP: Authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — Read deny-by-default and per-request access checks.
 - **Selected guide:** [OWASP: AI agent security](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) — Read least privilege, isolation, and human approval.
 - **Worked security guide:** [MCP: Security best practices](https://modelcontextprotocol.io/docs/draft/tutorials/security/security_best_practices) — Select confused-deputy and token-passthrough examples.
 - **Article:** [Anthropic: Sandboxing](https://www.anthropic.com/research/claude-code-sandboxing) — Read filesystem and network isolation tradeoffs.
@@ -49,8 +48,10 @@ Show that manipulated prompts and tool arguments cannot bypass resource authoriz
 
 ## Related topics
 
-[Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/) · [Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/) · [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/) · [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/) · [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/)
+- [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
+- [Prompt injection](/specialization-paths/ai-application-and-agent-engineering/prompt-injection/)
+- [Human oversight](/specialization-paths/ai-application-and-agent-engineering/human-oversight/)
+- [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/)
+- [Deployment and agent runtimes](/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/)
 
 [Back to AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/)
-
-_Resources reviewed: December 12, 2026._

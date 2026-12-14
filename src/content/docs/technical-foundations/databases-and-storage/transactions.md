@@ -1,11 +1,11 @@
 ---
 title: "Transactions"
-description: "A field guide to Transactions."
+description: "Correct transaction boundaries protect invariants while avoiding long-held resources and unreliable dual writes."
 sidebar:
   order: 6
 ---
 
-## Definition
+## What it is
 
 A transaction groups database operations into a unit with defined commit and rollback behavior. ACID summarizes atomicity, consistency, isolation, and durability, but each property has a specific scope. Consistency includes application invariants and constraints; it does not mean every replica immediately has the same view.
 
@@ -30,8 +30,7 @@ Correct transaction boundaries protect invariants while avoiding long-held resou
 
 ## Learn
 
-Choose resources by gaps in **What to know**. Start with an explanation, try a worked example, and consult the reference when you need precision. Full courses and conference talks are optional; use the scope notes below.
-
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
 ### Watch
 
 - [CMU Database Group: Concurrency Control Theory](https://www.youtube.com/watch?v=4y656idl8ZU) — University video · Select anomalies, schedules, and serializability. Full lecture is optional.
@@ -39,14 +38,14 @@ Choose resources by gaps in **What to know**. Start with an explanation, try a w
 
 ### Read and practice
 
-- **Start here:** [PostgreSQL: Write-ahead logging introduction](https://www.postgresql.org/docs/current/wal-intro.html) — Short guide · Connect log durability to crash recovery.
+- **Guide:** [PostgreSQL: Write-ahead logging introduction](https://www.postgresql.org/docs/current/wal-intro.html) — Short guide · Connect log durability to crash recovery.
 - **Explore:** [PostgreSQL: Transaction isolation](https://www.postgresql.org/docs/current/transaction-iso.html) — Guide · Compare anomalies and retry behavior using two concurrent sessions.
 - **Explore:** [AWS Prescriptive Guidance: Transactional outbox](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) — Pattern tutorial · Trace commit, publish, duplicate delivery, and consumer idempotency.
 - **Explore:** [Martin Kleppmann: Hermitage](https://github.com/ept/hermitage) — Executable examples · Run isolation anomaly tests in a disposable database.
 
 ### Further reading and reference
 
-- **Reference:** [PostgreSQL: Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Study commit, rollback, and savepoints; use concurrency chapters for isolation guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-transactions-doc" aria-label="Resource details for PostgreSQL: Transactions tutorial">Resource details</a>
+- **Start with this · Reference:** [PostgreSQL: Transactions tutorial](https://www.postgresql.org/docs/current/tutorial-transactions.html) — Study commit, rollback, and savepoints; use concurrency chapters for isolation guarantees. <a class="resource-details" href="/start-here/resource-catalog/#db-transactions-doc" aria-label="Resource details for PostgreSQL: Transactions tutorial">Resource details</a>
 - **Reference:** [PostgreSQL: Write-Ahead Logging](https://www.postgresql.org/docs/current/wal.html) — Understand crash-recovery and durability principles; engine settings affect the guarantee. <a class="resource-details" href="/start-here/resource-catalog/#db-wal-doc" aria-label="Resource details for PostgreSQL: Write-Ahead Logging">Resource details</a>
 
 ## Practice
@@ -61,9 +60,8 @@ Demonstrate an invariant-preserving transaction and explain which effects remain
 
 ## Related topics
 
-[Isolation](/technical-foundations/databases-and-storage/isolation/) · [Constraints](/technical-foundations/databases-and-storage/constraints/) · [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/)
+- [Isolation](/technical-foundations/databases-and-storage/isolation/)
+- [Constraints](/technical-foundations/databases-and-storage/constraints/)
+- [Change-data capture (CDC)](/technical-foundations/databases-and-storage/cdc/)
 
 [Back to Databases, storage, and data platforms](/technical-foundations/databases-and-storage/)
-
-_Resources reviewed: December 12, 2026._
-

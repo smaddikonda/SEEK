@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-## Definition
+## What it is
 
 Adapting an explanation changes its entry point, detail, vocabulary, and format to match a listener’s knowledge and purpose. The underlying facts, limitations, and consequences stay consistent. Choose the information needed for this audience’s task, and provide a path to deeper evidence when useful.
 
@@ -26,9 +26,8 @@ The same technically accurate account can be confusing or unhelpful to different
 
 ## Learn
 
-Choose a starting explanation, then fill specific checklist gaps. These free resources offer alternatives; use the named sections of longer talks and chapters.
-
-- **Short lesson and exercises:** [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) — Identify what readers need and what they already understand.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson and exercises:** [Google Technical Writing: Audience](https://developers.google.com/tech-writing/one/audience) — Identify what readers need and what they already understand.
 - **University guide:** [MIT EECS Communication Lab: Elevator Pitch](https://mitcommlab.mit.edu/eecs/commkit/elevator-pitch/) — Connect the problem, audience, approach, and value in plain language.
 - **University interview and transcript:** [Stanford GSB: How to Make Complex Ideas More Accessible](https://www.gsb.stanford.edu/insights/how-make-complex-ideas-more-accessible) — Focus on audience needs, accessible explanations, and concision.
 - **Selected lesson:** [Google Technical Writing: Organizing large documents](https://developers.google.com/tech-writing/two/large-docs) — Read outlines and progressive disclosure; keep deeper detail discoverable.
@@ -49,8 +48,8 @@ Adapt one explanation for distinct audiences whose summaries remain accurate and
 
 ## Related topics
 
-[Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/) · [Executive communication](/technical-leadership/project-deep-dives-and-articulation/executive-communication/) · [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/)
+- [Explaining complexity](/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/)
+- [Executive communication](/technical-leadership/project-deep-dives-and-articulation/executive-communication/)
+- [Architecture walkthroughs](/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/)
 
 [Back to Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/)
-
-_Resources reviewed: December 12, 2026._

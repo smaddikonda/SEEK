@@ -5,7 +5,7 @@ sidebar:
   order: 25
 ---
 
-## Definition
+## What it is
 
 Rendering strategy selects where and when an application produces HTML and interactive behavior. Client rendering, server rendering, and static generation trade runtime cost, freshness, caching, and user-visible delivery behavior.
 
@@ -26,9 +26,8 @@ The right strategy depends on the page’s workload and users, not only a framew
 
 ## Learn
 
-Free reading and videos. Allow roughly 10–20 minutes per selected reading (editorial estimate). Use the named sections of longer resources; older videos explain concepts, while current documentation governs APIs and support.
-
-- **Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
+Start with the highlighted pick, then use the other resources to close specific gaps in **What to know**. You do not need to finish them all.
+- **Start with this · Short lesson:** [web.dev: Rendering on the web](https://web.dev/articles/rendering-on-the-web) — Compare CSR, SSR, static output, and hydration.
 - **Worked tutorial:** [React: Render and commit](https://react.dev/learn/render-and-commit) — Separate rendering calculations from DOM updates.
 - **Illustrated guide:** [Astro: Islands architecture](https://docs.astro.build/en/concepts/islands/) — Read independently hydrated interactive regions.
 - **Illustrated guide:** [Vue: Rendering mechanism](https://vuejs.org/guide/extras/rendering-mechanism.html) — Compare virtual DOM, compilation, and runtime behavior.
@@ -49,8 +48,8 @@ Defend a route-level rendering choice using freshness, user experience, deployme
 
 ## Related topics
 
-[Streaming, hydration, and islands](/specialization-paths/frontend-engineering-and-ux/streaming-hydration-and-islands/) · [Routing, code splitting, and metadata](/specialization-paths/frontend-engineering-and-ux/routing-code-splitting-and-seo/) · [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
+- [Streaming, hydration, and islands](/specialization-paths/frontend-engineering-and-ux/streaming-hydration-and-islands/)
+- [Routing, code splitting, and metadata](/specialization-paths/frontend-engineering-and-ux/routing-code-splitting-and-seo/)
+- [Framework evaluation and migration](/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/)
 
 [Back to Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/)
-
-_Resources reviewed: December 12, 2026._

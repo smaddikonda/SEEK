@@ -44,7 +44,8 @@ Confirm the role expectations and test one suspected gap independently before pl
 
 ### Related topics
 
-[Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/) · [Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/)
+- [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
+- [Baseline assessments](/start-here/roles-scope-and-strategy/baseline-assessments/)
 
 ## Turn practice results into next week’s plan
 
