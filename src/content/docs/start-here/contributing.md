@@ -28,11 +28,33 @@ A public fork or an open PR does not update the official guide. PR checks valida
 
 ## Content quality
 
-Follow the [topic format and resource rules](/start-here/topic-format/#resource-rules): under 500 words per learning topic, at least eight focused direct learning resources, two useful videos, practice exercises, readiness checks, and related topics. Worksheets and prompt collections use their own established resource-page format.
+Every learning topic follows the [topic format](/start-here/topic-format/): a short explanation, why it matters, a checklist, depth and priority, learning resources with one highlighted pick, practice, a readiness check, and related topics. Worksheets and prompt collections use their own established resource-page format.
+
+Keep each topic's explanation under 500 words, with the checklist, resources, and exercises outside that limit.
 
 Verify resource destinations and video relevance. Explain what each resource teaches, prefer focused explanations and worked examples, and distinguish an automated check blocked by a site from a confirmed broken link. Put broad books and courses on overviews.
 
 Write original summaries, attribute sources, label fictional examples, and verify factual claims. You are responsible for AI-assisted submissions. Do not contribute confidential work or material you lack permission to share.
+
+## Resource rules
+
+- Lead with clear explanations, worked examples, and focused tutorials from original authors, educators, universities, or official project sources. Keep papers, RFCs, and specifications as optional depth references.
+- Offer a free route wherever possible; label paid resources, prerequisites, format, and length.
+- Say briefly what each resource is good for.
+- Separate vendor-neutral concepts from vendor-specific implementations.
+- Provide at least eight distinct direct resources per topic, including two to three relevant videos where available and a mix of articles, tutorials, selected documentation, and open book chapters. Each must cover a specific checklist item or add a distinct teaching approach. Avoid padding with broad homepages, search results, or repeated URLs.
+- Mark exactly one resource per topic as the **Start with this** pick, using the criteria on [how resources are chosen and checked](/start-here/curation/#the-start-with-this-pick). Give its bullet the label `Start with this · <format>`, and keep it first in the list unless the section has subheadings.
+- Link to the useful section or chapter of a long resource and state the reading scope. Put whole books and broad courses on track overviews, with author, purpose, and cost or access notes.
+- Attribute sources and write original summaries. Use editorial estimates for reading time, and do not present unverified video durations as measured facts.
+- Verify destinations and titles before adding a resource. Run `node scripts/check-links.mjs` to refresh the link record that each topic page displays.
+
+## Resource details badges
+
+Existing clickable **Resource details** badges link to entries in the [resource catalog](/start-here/resource-catalog/); keep them linked, with an accessible label that identifies the resource. New resources can state their format and suggested scope inline instead.
+
+## Further reading exception
+
+The Further reading section is a reading list, not a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.
 
 ## Licensing and attribution
 

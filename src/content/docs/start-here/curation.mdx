@@ -1,0 +1,57 @@
+---
+title: How resources are chosen and checked
+description: The criteria behind each resource and its Start with this pick, and how links are verified.
+sidebar:
+  order: 0
+---
+
+import record from '../../../data/link-check.json';
+
+SEEK points to other people's work, so it owes you a clear account of why a link is there and how you know it still works.
+
+## What gets listed
+
+- **Original and official sources first.** Authors, universities, official documentation, and recognized practitioners. Papers, RFCs, and specifications are kept as optional depth, not starting points.
+- **A free route wherever possible.** Anything paid, or any exercise that can incur charges, is labeled.
+- **A specific reason to be there.** Each resource covers a particular item on the topic's checklist or teaches it in a distinct way. Homepages, search results, and repeated links are left out.
+- **The scope is stated.** For a long book, talk, or course, the link names the section to use.
+- **Concept before product.** Vendor-neutral ideas are kept separate from vendor-specific implementations.
+
+Older videos explain concepts well. For current APIs, features, and limits, the official documentation for your version is the authority.
+
+## The "Start with this" pick
+
+Every topic highlights one resource as the best first read. It is chosen by these criteria, in this order:
+
+1. **Accessible.** A clear explanation, tutorial, worked example, or short demo beats a specification, paper, or reference.
+2. **Broad coverage.** It addresses the largest share of the items under **What to know**.
+3. **Credible source.** An original author, official documentation, a university, or a recognized practitioner.
+4. **Reasonable length.** Ideally under about 30 minutes, or a named section of something longer.
+5. **Free to access.**
+
+When several resources tie, a short introductory video wins for visual or procedural ideas, and a written guide wins when the video is long or dated.
+
+A pick is an editorial judgment about fit for a first read. It is based on each resource's title, source, scope, and how well it matches the topic's checklist. It is not a ranking of everything available on the subject, and the other resources are there for specific gaps.
+
+## How links are checked
+
+A script, `scripts/check-links.mjs`, requests every external link on the topic pages and records the result. YouTube videos are checked through YouTube's oEmbed service, which reports videos that were removed or made private. Other pages are requested directly. Each link ends in one of four states:
+
+| Result | Meaning |
+|---|---|
+| Reachable | The page or video responded successfully. |
+| Blocked | The site refused an automated request (for example a 403). The link usually still works in a browser. |
+| Unverified | The request timed out or failed in a way that does not prove the link is gone. |
+| Needs attention | The page is gone (404 or 410) or the host name does not exist. |
+
+The latest run was on **{new Date(`${record.checkedAt}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}**. It checked {record.uniqueLinks.toLocaleString('en-US')} distinct links across the topic pages: {record.summary.ok.toLocaleString('en-US')} reachable, {record.summary.blocked.toLocaleString('en-US')} blocked, {record.summary.unverified} unverified, and {record.summary.broken} needing attention. Every topic page ends with the result for its own links.
+
+Almost all of the blocked links are LeetCode problem pages, because LeetCode refuses automated requests. Problem numbers, titles, and difficulty labels were matched against a public problem list when each practice list was built, and they are not re-checked automatically.
+
+### What the check does not do
+
+A link that loads can still be out of date, thin, or no longer the best explanation. The check confirms that a resource is there, not that it has been re-read since it was added. If you find a link that is wrong or a better first read, see [how to contribute](/start-here/contributing/).
+
+## How SEEK is made
+
+SEEK is written and curated by Sai Maddikonda with the help of AI tools for drafting, research, and code. Sai decides what is included and approves what is published. AI assistance can introduce mistakes, so treat the content as a well-organized starting point and check anything important against the sources it links to.

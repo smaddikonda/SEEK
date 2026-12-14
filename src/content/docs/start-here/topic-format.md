@@ -11,9 +11,9 @@ This page explains that structure and the labels used on those pages. Read it on
 
 How a topic page is meant to be used:
 
-1. Read the **Definition** and **Why it matters** to learn what the concept is and when it matters.
-2. Use **What to know** as a checklist to find your gaps.
-3. Follow the links under **Learn** to study the concept in depth. Each link explains its format and useful scope inline or through a Resource details badge.
+1. Read **What it is** and **Why it matters** to learn what the concept is and when it matters.
+2. Use **What to know** as a checklist to find your gaps. Tick items as you cover them; your progress is saved in this browser only.
+3. Open the highlighted **Start with this** resource under **Learn**, then use the others to close specific gaps. Each link states its format and the part to use. See [how resources are chosen and checked](/start-here/curation/).
 4. Work through **Practice**, then try the **Readiness check** to confirm you can apply the concept, not only recognize it.
 5. Use **Related topics** to continue to connected concepts.
 
@@ -23,12 +23,12 @@ How a topic page is meant to be used:
 
 > **Topic: Idempotency**
 >
-> - **Definition:** A broad explanation of the concept.
+> - **What it is:** A broad explanation of the concept.
 > - **Why it matters:** The engineering problems and decisions where it becomes relevant.
 > - **What to know:** A precise checklist of concepts.
 > - **Depth:** Explain, apply, implement, or defend.
 > - **Priority:** Core, role-dependent, or advanced.
-> - **Learn:** At least eight focused resources across formats, with an accessible starting point and two to three useful videos where available.
+> - **Learn:** Several focused resources across formats. One is highlighted as **Start with this**, the best first read for someone new to the topic.
 > - **Practice:** Two to four bullet points with concrete problems or scenarios.
 >   - In Coding and problem solving, and the SQL and Joins and window functions topics, Practice lists relevant LeetCode problems grouped by difficulty (Easy, Medium, Hard) after the exercises.
 > - **Readiness check:** An observable demonstration of understanding.
@@ -55,22 +55,10 @@ How a topic page is meant to be used:
 
 Design an idempotent payment request API. Explain concurrent retries, key expiration, and what happens if the payment succeeds but saving the response fails.
 
-## Resource rules
+## Three dimensions of understanding
 
-- Lead with clear explanations, worked examples, and focused tutorials from original authors, educators, universities, or official project sources. Keep papers, RFCs, and specifications as optional depth references.
-- Offer a free route wherever possible; label paid resources, prerequisites, format, and length.
-- Say briefly what each resource is good for.
-- Separate vendor-neutral concepts from vendor-specific implementations.
-- Provide at least eight distinct direct resources per implemented topic, including two to three relevant videos where available and a mix of articles, tutorials, selected documentation, and open book chapters. Each must cover a specific checklist item or add a distinct teaching approach; avoid padding with broad homepages, search results, or repeated URLs.
-- Link to the useful section or chapter of a long resource and state the reading scope. Put whole books and broad courses on track overviews, with author, purpose, and cost/access notes.
-- Record the last-reviewed date. Attribute sources and write original summaries.
-- Preserve the [resource catalog](/start-here/resource-catalog/) for existing detailed entries. New additions may carry format and scope inline. Verify destinations and titles; distinguish a blocked check from a confirmed broken link.
+- **Conceptual understanding:** you can explain the idea, its purpose, and its tradeoffs.
+- **Hands-on ability:** you can apply it to build, test, debug, and improve software. Timed exercises are useful when preparing for interviews.
+- **Experience evidence:** you can show you did it. Studying consensus is possible; demonstrating organizational influence requires real examples.
 
-## Resource details badges
-
-Keep existing clickable **Resource details** badges linked to their catalog entries, with an accessible label identifying the resource. New resources can instead state format and suggested scope inline. Use editorial estimates for reading time, and do not present unverified video durations as measured facts.
-
-## Further reading exception
-
-The Further reading section is a reading list rather than a topic guide. Each entry contains only a linked title, author or organization, and publication year, grouped by subject. Do not add definitions, interpretation, practice, readiness checks, or resource-details badges to these entries.
-
+Reading supports conceptual understanding. Practice and real projects help you develop ability and gather experience evidence. Assess all three separately.

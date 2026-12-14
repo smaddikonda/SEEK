@@ -1,0 +1,7323 @@
+{
+ "checkedAt": "2026-12-13",
+ "tool": "scripts/check-links.mjs",
+ "uniqueLinks": 2569,
+ "summary": {
+  "ok": 2135,
+  "blocked": 433,
+  "unverified": 1,
+  "broken": 0
+ },
+ "pages": {
+  "/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/container-lifecycle/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/orchestration/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/probes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/resource-placement-and-disruption/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/bulkheads/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/capacity-planning/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/load-shedding/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/containers-versus-vms/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/docker-fundamentals/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/local-development/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/test-levels/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/traffic-policies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/migration-planning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/error-budgets/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/mitigation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/mesh-deployment-modes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/mesh-identity/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/service-mesh/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/secrets/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/ssrf/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/data-leakage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/permissions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/network-policies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/service-discovery-and-gateways/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/namespaces-and-cgroups/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/dependency-debugging/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/container-networking-and-storage/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/failure-analysis/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/concurrency-limits/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/architecture-decomposition/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/architecture-evolution/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/quality-attributes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/tradeoff-communication/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/feature-and-dependency-boundaries/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/framework-evaluation-and-migration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/micro-frontends/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/design-proposals-and-decision-records/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/architecture-governance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/decision-records/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/reversible-and-irreversible-decisions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/oci-and-registries/": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/alert-quality/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/metrics-logs-and-traces/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/observability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/least-privilege/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/incident-response/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/postmortems/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/root-cause-analysis/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/runbooks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/testing/": {
+   "total": 23,
+   "ok": 8,
+   "blocked": 15,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/testing-tools/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/invariants/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/practical-implementation-exercises/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/testing-strategy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/adoption-strategy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/measuring-impact/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/standardization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/operational-ownership/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/schema-evolution/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/migration-strategy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/data-models/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/relational-modeling/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/geographic-distribution/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/availability-and-durability/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/identity-federation/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/disaster-recovery/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/recovery-objectives/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/restore-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/representative-design-exercises/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/requirements-clarification/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/percentiles/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/backups/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/cost-analysis/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/cost-attribution/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/performance-versus-cost-tradeoffs/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/apis/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/retry-policies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/deduplication/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/delivery-semantics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/idempotency/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-external-effects/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/partial-failure/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/reconciliation/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/sagas/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/network-failures/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/timeouts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/api-design/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/error-models/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/latency-and-throughput/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/queueing-fundamentals/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/circuit-breakers/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/overload-and-backpressure/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/architecture-walkthroughs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/executive-communication/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/technical-vision/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/caching/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/hot-spots/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/caching/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/extensibility/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/interfaces-and-contracts/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/error-handling/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/cohesion-and-coupling/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/domain-modeling/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/organizational-boundaries/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/fan-out/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/synchronous-versus-asynchronous-workflows/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/capacity-estimation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/partitioning/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/caching-semantics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/refactoring/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/queues-and-streams/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/tail-amplification/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/bottleneck-analysis/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/utilization-and-saturation/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/cqrs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/event-sourcing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/transactional-outbox/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/constraints/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-quality/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/high-level-system-design/multi-tenancy/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/sql-versus-nosql/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/connection-pools/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/authorization/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/benchmarking/": {
+   "total": 9,
+   "ok": 8,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/load-and-stress-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/batching/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/rpc/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/quorums/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/storage-efficiency/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-producers/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-throughput-and-backpressure/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/partitioning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/retention/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/time-series-storage/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/database-models/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/sharding/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/messaging-patterns/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/messaging-selection/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/reliability-and-operations/queue-operations/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/dead-letter-handling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-consumer-groups/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/performance-and-efficiency/profiling/": {
+   "total": 9,
+   "ok": 8,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/profiling/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/testing-environments-and-profiling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-durability/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-exactly-once/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-partition-ordering/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/ordering-guarantees/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/websockets/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-fundamentals/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/connection-pooling/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/promises-and-event-loop/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/runtime-memory-and-workers/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/event-loops/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/query-plans/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/connection-management/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/audit-logging/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-governance/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-lakes/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-lifecycle/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/object-storage/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-platform-operations/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/replication/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/file-layout-and-compaction/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/lakehouse-table-formats/": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/table-maintenance/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/file-formats/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/failure/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/improving-standards/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/organizational-learning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/failures-and-learning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/observability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/error-logs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/evaluating-team-health/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/abuse-prevention/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/authentication/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/input-validation/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/communicating-risks-progress-and-recommendations/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/sessions-third-parties-and-privacy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/cookies-and-sessions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/guardrails-and-output-safety/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/browser-security-and-safe-rendering/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/injection/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/structured-outputs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/tool-calling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-catalogs/": {
+   "total": 12,
+   "ok": 12,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-lineage/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/interview-logistics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/interview-environment-constraints/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/behavioral-mocks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/readiness-reviews/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/take-homes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/coding-mocks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/interviewer-collaboration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/time-management/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/baseline-assessments/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/gap-analysis/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/interview-formats/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/readiness-criteria/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/explaining-solutions/": {
+   "total": 22,
+   "ok": 8,
+   "blocked": 14,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/timed-practice/": {
+   "total": 30,
+   "ok": 10,
+   "blocked": 20,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/design-mocks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/practical-coding-and-debugging/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/project-deep-dives/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/interview-practice-and-calibration/spaced-repetition/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/preparation-prioritization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/study-schedules/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/portfolio-case-studies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/resume-evidence/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/career-narrative/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/personal-contribution/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/project-selection/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/debugging/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/interview-application/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/hiring-manager-questions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/responding-to-probing-questions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/conflict/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/delegation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/feedback/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/mentoring/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/recruiter-conversations/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/referrals-and-networking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/target-company-research/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/shared-goals-and-team-working-agreements/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/application-tracking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/level-calibration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/generalist-versus-specialist-roles/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/team-versus-organization-scope/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/github-profile/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/role-fit/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/company-specific-leveling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/interpreting-job-descriptions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/senior-versus-staff-versus-principal/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/start-here/roles-scope-and-strategy/technical-versus-management-paths/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/google-seo/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/personal-website/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/offer-comparison/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/cross-functional-communication/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/customer-focus/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/stakeholder-alignment/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/linkedin-profile/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/negotiation-preparation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/practice-and-job-search/job-search-and-role-selection/technical-blog/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/documentation-and-knowledge-transfer/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/technical-writing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/advanced-and-agentic-rag/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/agent-skills-and-sandboxed-execution/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/context-engineering-and-memory/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/routing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/workflow-orchestration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/human-oversight/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/prompt-injection/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/framework-selection/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/adapting-explanations-to-different-audiences/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/elevator-pitches/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/explaining-complexity/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/agentic-evaluation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/quality-measurement/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/hallucination-handling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/model-changes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/strands-agents/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/caching/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/cost/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/latency/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/inference/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/model-fundamentals/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/model-selection-and-adaptation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/retrieval/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/chunking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/document-ingestion-and-freshness/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/langfuse/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/embeddings/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/hybrid-search/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/reranking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/crewai/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/deployment-and-agent-runtimes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/vector-indexing-and-search/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/prompt-engineering/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/ai-application-and-agent-engineering/multimodal-applications/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/accessibility-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/accessible-names-and-aria/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/design-systems-and-governance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/forms-and-validation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/semantic-html/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/progressive-enhancement/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/animation-and-reduced-motion/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/dom-events-and-delegation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/browser-javascript-and-typescript/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/browser-rendering-pipeline/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/streaming-hydration-and-islands/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/workers-and-off-main-thread-work/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/async-errors-and-cancellation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/runtime-boundary-validation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/typescript-contracts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/bundle-images-and-fonts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/profiling-and-memory-leaks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/rendering-strategies/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/syntax-functions-and-modules/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/testing-debugging-and-tooling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/typography-tokens-and-themes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/generics-and-types/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/scope-this-and-prototypes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/routing-code-splitting-and-seo/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/cascade-and-box-model/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/component-boundaries-and-composition/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/optimistic-updates-and-recovery/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/state-ownership-and-transitions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/responsive-layouts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/flexbox-and-grid/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/virtualization-search-and-autocomplete/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/internationalization-and-localization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/positioning-and-stacking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/offline-and-synchronization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/server-sent-events/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/serialization/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/collections-and-complexity/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/sorting-and-comparators/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/equality-hashing-and-mutation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/implementation-milestone/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/concurrency-and-memory-model/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/atomics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/executors-and-virtual-threads/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/jvm-diagnostics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/synchronization/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/generics-and-exceptions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/object-design-and-immutability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/records-patterns-and-modern-java/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/equality-and-hashing/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/syntax-types-and-methods/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/lambdas-streams-and-collectors/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/testing-and-tooling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/optional-language-specific-refreshers/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/java-refresher/numbers-overflow-and-boxing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/numbers-bigint-and-bitwise/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/numeric-semantics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/numeric-behavior-and-overflow/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/arrays-maps-and-sets/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/implementation-milestone/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/queues-heaps-and-priorities/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/functional-tools-and-iteration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/sorting-and-comparators/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/standard-collections/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/javascript-refresher/equality-coercion-and-mutation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/sorting-and-comparators/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/bit-manipulation/": {
+   "total": 31,
+   "ok": 9,
+   "blocked": 22,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/value-and-reference-semantics/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/memory-management/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/heaps-and-bisect/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/heaps/": {
+   "total": 33,
+   "ok": 11,
+   "blocked": 22,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/intervals/": {
+   "total": 25,
+   "ok": 9,
+   "blocked": 16,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/asyncio-and-cancellation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/concurrency-apis/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/resource-ownership/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/syntax-functions-and-errors/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/classes-dataclasses-and-types/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/defaults-closures-and-scope/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/equality-and-hashability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/identity-copying-and-mutation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/iterators-generators-and-comprehensions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/composition-and-inheritance/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/recursion-and-memoization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/sorting-and-key-functions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/collections-and-operation-costs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/implementation-milestone/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/specialization-paths/python-refresher/threads-processes-and-free-threading/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/binary-search/": {
+   "total": 33,
+   "ok": 10,
+   "blocked": 23,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/choosing-a-language/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/programming-language-fluency/mutability/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/arrays-and-strings/": {
+   "total": 36,
+   "ok": 8,
+   "blocked": 28,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/prioritization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/business-context/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/investment-prioritization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/roadmaps/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/influence-without-authority/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/ownership/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/sliding-windows/": {
+   "total": 27,
+   "ok": 8,
+   "blocked": 19,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/complexity-analysis/": {
+   "total": 21,
+   "ok": 8,
+   "blocked": 13,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/sorting-and-selection/": {
+   "total": 27,
+   "ok": 9,
+   "blocked": 18,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/two-pointers/": {
+   "total": 29,
+   "ok": 8,
+   "blocked": 21,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/": {
+   "total": 23,
+   "ok": 8,
+   "blocked": 15,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/deadlocks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/dynamic-programming/": {
+   "total": 46,
+   "ok": 10,
+   "blocked": 36,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/backtracking/": {
+   "total": 32,
+   "ok": 10,
+   "blocked": 22,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/monotonic-structures/": {
+   "total": 27,
+   "ok": 9,
+   "blocked": 18,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/recursion/": {
+   "total": 28,
+   "ok": 12,
+   "blocked": 16,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/stacks-and-queues/": {
+   "total": 31,
+   "ok": 9,
+   "blocked": 22,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/tries/": {
+   "total": 25,
+   "ok": 9,
+   "blocked": 16,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/": {
+   "total": 34,
+   "ok": 9,
+   "blocked": 25,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/graphs/": {
+   "total": 27,
+   "ok": 10,
+   "blocked": 17,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/greedy-algorithms/": {
+   "total": 30,
+   "ok": 11,
+   "blocked": 19,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/shortest-paths/": {
+   "total": 24,
+   "ok": 10,
+   "blocked": 14,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/topological-sorting/": {
+   "total": 21,
+   "ok": 10,
+   "blocked": 11,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/union-find/": {
+   "total": 24,
+   "ok": 9,
+   "blocked": 15,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/prefix-sums/": {
+   "total": 27,
+   "ok": 8,
+   "blocked": 19,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/linked-lists/": {
+   "total": 35,
+   "ok": 11,
+   "blocked": 24,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/hashing/": {
+   "total": 32,
+   "ok": 10,
+   "blocked": 22,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/coding-and-problem-solving/trees-and-bsts/": {
+   "total": 44,
+   "ok": 12,
+   "blocked": 32,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/cs-and-runtime-fundamentals/scheduling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/batch-and-streaming-pipelines/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/event-time-and-watermarks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/stream-processing/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/transactions/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/incremental-processing/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/etl-versus-elt/": {
+   "total": 11,
+   "ok": 11,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/oltp-versus-olap/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/cdc/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/dimensional-modeling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/sql/": {
+   "total": 16,
+   "ok": 10,
+   "blocked": 6,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/joins-and-window-functions/": {
+   "total": 15,
+   "ok": 8,
+   "blocked": 7,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/pipeline-orchestration/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/storage-compute-separation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/isolation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/clocks-and-ordering/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/event-schemas-and-registries/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/locking-and-mvcc/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/distributed-transactions/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/data-warehouses/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/row-and-columnar-storage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/indexes/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/databases-and-storage/search-indexes/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/consensus-fundamentals/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/distributed-coordination/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/leader-election/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/split-brain-behavior/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/consistency-models/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/replication/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-offsets-and-recovery/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/distributed-systems/kafka-retention-and-compaction/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/cdns/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/dns/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/tcp-and-udp/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/tls/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/load-balancing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/networking-and-web-foundations/proxies/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 0,
+   "unverified": 1,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/thread-safety/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/encapsulation/": {
+   "total": 10,
+   "ok": 10,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/requirements-decomposition/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/state-machines/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/code-review/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/dependency-management/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-foundations/software-construction-and-lld/design-patterns-and-their-tradeoffs/": {
+   "total": 9,
+   "ok": 9,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/technical-debt/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/ambiguity/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/delivering-results/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/collaborative-decision-making/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/judgment/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/handling-uncertainty/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/disagreement/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/leadership-and-behavioral/ethical-decisions/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/technical-strategy-and-influence/succession-and-knowledge-transfer/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/diagrams/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  },
+  "/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0
+  }
+ },
+ "issues": [
+  {
+   "url": "https://leetcode.com/problems/01-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/132-pattern/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/3sum-closest/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/3sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/4sum-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/4sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/accounts-merge/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/add-binary/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/add-strings/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/add-two-numbers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/all-ancestors-of-a-node-in-a-directed-acyclic-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/as-far-from-land-as-possible/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/assign-cookies/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/asteroid-collision/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/backspace-string-compare/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/balanced-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/basic-calculator-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/basic-calculator/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/beautiful-arrangement/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-number-with-alternating-bits/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-search-tree-iterator/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-search/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-postorder-traversal/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/boats-to-save-people/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/brick-wall/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/build-a-matrix-with-conditions/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/burst-balloons/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/candy/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/car-fleet/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/car-pooling/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/intervals/",
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/climbing-stairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/clone-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/coin-change-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/coin-change/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/combination-sum-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/combination-sum-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/combination-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/combinations/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/combine-two-tables/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/concatenated-words/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/consecutive-numbers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/constrained-subsequence-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/container-with-most-water/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/contains-duplicate/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/contiguous-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/corporate-flight-bookings/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/count-of-smaller-numbers-after-self/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/count-primes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/counting-bits/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/course-schedule/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/critical-connections-in-a-network/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/customers-who-never-order/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/daily-temperatures/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/decode-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/decode-ways/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/delete-node-in-a-bst/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/department-highest-salary/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/department-top-three-salaries/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/design-circular-queue/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/design-hashset/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/design-twitter/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/distinct-subsequences/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/divide-two-integers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/duplicate-emails/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/edit-distance/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/evaluate-division/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/exclusive-time-of-functions/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/expression-add-operators/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/fibonacci-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-all-possible-recipes-from-given-supplies/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-center-of-star-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-eventual-safe-states/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-if-path-exists-in-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-k-closest-elements/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-k-th-smallest-pair-distance/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-peak-element/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-pivot-index/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-the-difference/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/find-the-town-judge/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/first-bad-version/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/first-missing-positive/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/first-unique-character-in-a-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/flatten-binary-tree-to-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/flood-fill/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/fruit-into-baskets/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/furthest-building-you-can-reach/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/game-of-life/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/gas-station/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/generate-parentheses/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/",
+    "/technical-foundations/coding-and-problem-solving/recursion/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/get-equal-substrings-within-budget/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/gray-code/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/group-anagrams/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/grumpy-bookstore-owner/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/guess-number-higher-or-lower/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/h-index/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/hamming-distance/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/hand-of-straights/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/happy-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/house-robber-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/house-robber-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/house-robber/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/human-traffic-of-stadium/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/implement-magic-dictionary/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/implement-queue-using-stacks/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/implement-stack-using-queues/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/insert-delete-getrandom-o1/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/insert-interval/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/insert-into-a-binary-search-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/insertion-sort-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/integer-to-roman/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/interleaving-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/intersection-of-two-arrays/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/interval-list-intersections/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/invert-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/ipo/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/is-graph-bipartite/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/is-subsequence/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/isomorphic-strings/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/jump-game-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/jump-game-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/jump-game-vi/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/jump-game/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/k-th-symbol-in-grammar/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/keys-and-rooms/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/koko-eating-bananas/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/largest-color-value-in-a-directed-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/largest-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/last-stone-weight/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/lemonade-change/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/lexicographical-numbers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/linked-list-cycle-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/linked-list-cycle/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-common-prefix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-common-subsequence/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/longest-valid-parentheses/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/loud-and-rich/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/lru-cache/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/majority-element/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/make-sum-divisible-by-p/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/making-a-large-island/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/map-sum-pairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/matchsticks-to-square/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/max-area-of-island/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/max-consecutive-ones-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/max-points-on-a-line/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximal-rectangle/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximal-square/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-gap/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-performance-of-a-team/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-product-of-word-lengths/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-product-subarray/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-subarray/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-width-ramp/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/",
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/meeting-rooms-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/merge-intervals/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/intervals/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/",
+    "/technical-foundations/coding-and-problem-solving/testing/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/merge-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/middle-of-the-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/min-stack/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-cost-to-make-at-least-one-valid-path-in-a-grid/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-depth-of-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-falling-path-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-flips-to-make-a-or-b-equal-to-c/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-genetic-mutation/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-height-trees/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-obstacle-removal-to-reach-corner/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-path-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-value-to-get-positive-step-by-step-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/minimum-window-substring/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/missing-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/monthly-transactions-i/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/move-zeroes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/multiply-strings/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/my-calendar-i/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/my-calendar-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/my-calendar-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/n-queens-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/nearest-exit-from-entrance-in-maze/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/network-delay-time/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/next-greater-element-i/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/next-greater-element-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/next-permutation/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-complement/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-closed-islands/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-islands/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-recent-calls/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-submatrices-that-sum-to-target/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/number-of-ways-to-arrive-at-destination/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/odd-even-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/ones-and-zeroes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/online-stock-span/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/open-the-lock/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/palindrome-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/palindrome-pairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/palindrome-partitioning/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/palindromic-substrings/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/parallel-courses-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/partition-labels/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/intervals/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/partition-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/partition-to-k-equal-sum-subsets/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/pascals-triangle-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/pascals-triangle/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/path-sum-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/path-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/path-with-maximum-gold/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/path-with-maximum-probability/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/perfect-squares/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/permutation-in-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/permutations-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/permutations/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/plus-one/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/possible-bipartition/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/power-of-four/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/power-of-two/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/powx-n/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/prefix-and-suffix-search/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/product-of-array-except-self/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/queue-reconstruction-by-height/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/range-sum-query-2d-immutable/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/range-sum-query-mutable/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rank-scores/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/ransom-note/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reachable-nodes-in-subdivided-graph/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/recover-binary-search-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/recyclable-and-low-fat-products/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/redundant-connection-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/redundant-connection/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/regions-cut-by-slashes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/relative-sort-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-covered-intervals/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-duplicate-letters/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-element/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-invalid-parentheses/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-linked-list-elements/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-max-number-of-edges-to-keep-graph-fully-traversable/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reorder-data-in-log-files/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reorder-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reorganize-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/replace-words/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/restore-ip-addresses/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-bits/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-integer/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-linked-list-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-linked-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-pairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/reverse-words-in-a-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rising-temperature/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/joins-and-window-functions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/roman-to-integer/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rotate-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rotate-image/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rotate-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/rotting-oranges/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/running-sum-of-1d-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/russian-doll-envelopes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/satisfiability-of-equality-equations/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-in-rotated-sorted-array-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/testing/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-insert-position/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/search-suggestions-system/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/seat-reservation-manager/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/second-highest-salary/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/short-encoding-of-words/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-bridge/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-path-visiting-all-nodes/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-path-with-alternating-colors/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/shortest-unsorted-continuous-subarray/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/simplify-path/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/single-number-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/single-number-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/single-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/single-threaded-cpu/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sliding-window-maximum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sliding-window-median/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/smallest-string-with-swaps/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/snakes-and-ladders/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sort-an-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sort-characters-by-frequency/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sort-colors/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/topological-sorting/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sort-list/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/spiral-matrix/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/split-array-largest-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sqrtx/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/",
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/squares-of-a-sorted-array/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/steps-to-make-array-non-decreasing/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/stone-game/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/stream-of-characters/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/string-to-integer-atoi/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/",
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/prefix-sums/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/subarrays-with-k-different-integers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/subsets-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/substring-with-concatenation-of-all-words/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sliding-windows/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/successful-pairs-of-spells-and-potions/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/binary-search/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sudoku-solver/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sum-of-subarray-minimums/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sum-of-two-integers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/sum-root-to-leaf-numbers/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/summary-ranges/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/super-egg-drop/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/surrounded-regions/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/swap-nodes-in-pairs/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/linked-lists/",
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/swim-in-rising-water/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/",
+    "/technical-foundations/coding-and-problem-solving/union-find/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/symmetric-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/target-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/task-scheduler/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/",
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/text-justification/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/the-skyline-problem/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/top-k-frequent-words/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/heaps/",
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/total-hamming-distance/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/trapping-rain-water/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/correctness-and-invariants/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/monotonic-structures/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/triangle/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/trips-and-users/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/databases-and-storage/sql/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/two-sum/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/ugly-number-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/complexity-analysis/",
+    "/technical-foundations/coding-and-problem-solving/heaps/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/unique-binary-search-trees-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/unique-paths-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/unique-paths-iii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/unique-paths/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/utf-8-validation/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-anagram/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-number/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/testing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-palindrome/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/",
+    "/technical-foundations/coding-and-problem-solving/two-pointers/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-parentheses/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/",
+    "/technical-foundations/coding-and-problem-solving/stacks-and-queues/",
+    "/technical-foundations/coding-and-problem-solving/testing/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/greedy-algorithms/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/valid-sudoku/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/recursion/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/",
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/trees-and-bsts/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/video-stitching/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/intervals/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/wiggle-sort-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/sorting-and-selection/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/wildcard-matching/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-break/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/dynamic-programming/",
+    "/technical-foundations/coding-and-problem-solving/explaining-solutions/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-ladder-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-ladder/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bfs-and-dfs/",
+    "/technical-foundations/coding-and-problem-solving/graphs/",
+    "/technical-foundations/coding-and-problem-solving/shortest-paths/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-pattern/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/hashing/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-search-ii/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/",
+    "/technical-foundations/coding-and-problem-solving/tries/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/word-search/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/backtracking/",
+    "/technical-foundations/coding-and-problem-solving/timed-practice/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/xor-queries-of-a-subarray/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/bit-manipulation/"
+   ]
+  },
+  {
+   "url": "https://leetcode.com/problems/zigzag-conversion/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-foundations/coding-and-problem-solving/arrays-and-strings/"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/328",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/performance-and-efficiency/memory-efficiency/",
+    "/designing-and-operating-systems/performance-and-efficiency/profiling/"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/projects/code-tools/jmh/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/performance-and-efficiency/benchmarking/"
+   ]
+  },
+  {
+   "url": "https://withpersona.com/careers/ai-policy",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/practice-and-job-search/interview-practice-and-calibration/allowed-tool-policies/"
+   ]
+  },
+  {
+   "url": "https://www.acm.org/code-of-ethics",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/technical-leadership/leadership-and-behavioral/customer-focus/",
+    "/technical-leadership/leadership-and-behavioral/ethical-decisions/"
+   ]
+  },
+  {
+   "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
+   "status": "unverified",
+   "code": 0,
+   "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "pages": [
+    "/technical-foundations/networking-and-web-foundations/proxies/"
+   ]
+  }
+ ]
+}

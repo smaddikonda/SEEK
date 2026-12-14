@@ -1145,6 +1145,7 @@ export default defineConfig({
     "resources/ai-prompts/ai-application-work"
   ]
 },
+"start-here/curation",
 "start-here/resource-catalog"
 ],
 			  },
