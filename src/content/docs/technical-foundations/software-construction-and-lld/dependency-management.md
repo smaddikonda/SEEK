@@ -59,4 +59,7 @@ Explain who constructs, owns, and releases collaborators without introducing int
 - [Cohesion and coupling](/technical-foundations/software-construction-and-lld/cohesion-and-coupling/)
 - [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
+- [Dependency Inversion Principle (DIP)](/technical-foundations/object-oriented-design-and-design-patterns/dependency-inversion-principle/)
+- [Dependency injection and inversion of control](/technical-foundations/object-oriented-design-and-design-patterns/dependency-injection-and-inversion-of-control/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

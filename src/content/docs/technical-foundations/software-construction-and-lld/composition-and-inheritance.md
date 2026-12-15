@@ -60,4 +60,8 @@ Defend the relationship using substitutability and expected changes rather than 
 - [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
 - [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 
+- [Composition over inheritance](/technical-foundations/object-oriented-design-and-design-patterns/composition-over-inheritance/)
+- [Inheritance and subtyping](/technical-foundations/object-oriented-design-and-design-patterns/inheritance-and-subtyping/)
+- [Favor delegation over inheritance](/technical-foundations/object-oriented-design-and-design-patterns/favor-delegation-over-inheritance/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

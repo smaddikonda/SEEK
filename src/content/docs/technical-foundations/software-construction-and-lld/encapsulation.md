@@ -60,4 +60,8 @@ Show that callers cannot bypass the intended rules and explain why each public o
 - [Mutability](/technical-foundations/programming-language-fluency/mutability/)
 - [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 
+- [Encapsulation and information hiding](/technical-foundations/object-oriented-design-and-design-patterns/encapsulation-and-information-hiding/)
+- [Tell, don't ask](/technical-foundations/object-oriented-design-and-design-patterns/tell-dont-ask/)
+- [Law of Demeter](/technical-foundations/object-oriented-design-and-design-patterns/law-of-demeter/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

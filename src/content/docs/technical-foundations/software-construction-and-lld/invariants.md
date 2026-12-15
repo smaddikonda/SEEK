@@ -59,4 +59,7 @@ State the property and its observation boundary, then explain why every operatio
 - [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 - [Thread safety](/technical-foundations/software-construction-and-lld/thread-safety/)
 
+- [Design by contract](/technical-foundations/object-oriented-design-and-design-patterns/design-by-contract/)
+- [Object lifecycle, mutability and immutability](/technical-foundations/object-oriented-design-and-design-patterns/object-lifecycle-mutability-and-immutability/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

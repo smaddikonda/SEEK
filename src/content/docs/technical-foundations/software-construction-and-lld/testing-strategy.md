@@ -58,4 +58,6 @@ Map major risks to tests and describe what the suite cannot establish.
 - [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 - [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
+- [Testability and object-oriented design](/technical-foundations/object-oriented-design-and-design-patterns/testability-and-object-oriented-design/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

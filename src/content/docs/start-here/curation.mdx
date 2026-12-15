@@ -44,9 +44,11 @@ A script, `scripts/check-links.mjs`, requests every external link on the topic p
 | Unverified | The request timed out or failed in a way that does not prove the link is gone. |
 | Needs attention | The page is gone (404 or 410) or the host name does not exist. |
 
-The latest run was on **{new Date(`${record.checkedAt}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}**. It checked {record.uniqueLinks.toLocaleString('en-US')} distinct links across the topic pages: {record.summary.ok.toLocaleString('en-US')} reachable, {record.summary.blocked.toLocaleString('en-US')} blocked, {record.summary.unverified} unverified, and {record.summary.broken} needing attention. Every topic page ends with the result for its own links.
+The latest full-site run was on **{new Date(`${record.checkedAt}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}**. It checked {record.uniqueLinks.toLocaleString('en-US')} distinct links across the topic pages: {record.summary.ok.toLocaleString('en-US')} reachable, {record.summary.blocked.toLocaleString('en-US')} blocked, {record.summary.unverified} unverified, and {record.summary.broken} needing attention. Every topic page ends with the result for its own links. A later scoped check may give an individual topic a newer date.
 
-Almost all of the blocked links are LeetCode problem pages, because LeetCode refuses automated requests. Problem numbers, titles, and difficulty labels were matched against a public problem list when each practice list was built, and they are not re-checked automatically.
+{(record.scopedChecks ?? []).map(check => <p>On <strong>{new Date(`${check.checkedAt}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', year: 'numeric', month: 'long', day: 'numeric' })}</strong>, a scoped check of {check.scope} covered {check.topicPages} topics and {check.uniqueLinks} distinct links: {check.summary.ok} reachable, {check.summary.blocked} blocked, {check.summary.unverified} unverified, and {check.summary.broken} needing attention. These results are reflected on those topic pages, separately from the last full-site totals.</p>)}
+
+Almost all of the blocked links in the last full-site check are LeetCode problem pages, because LeetCode refuses automated requests. Problem numbers, titles, and difficulty labels were matched against a public problem list when each practice list was built, and they are not re-checked automatically.
 
 ### What the check does not do
 

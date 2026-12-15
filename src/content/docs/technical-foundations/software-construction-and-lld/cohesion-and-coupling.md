@@ -59,4 +59,7 @@ Explain which changes stay local and identify coupling that remains despite an i
 - [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 - [Refactoring](/technical-foundations/software-construction-and-lld/refactoring/)
 
+- [Coupling and cohesion](/technical-foundations/object-oriented-design-and-design-patterns/coupling-and-cohesion/)
+- [Single Responsibility Principle (SRP)](/technical-foundations/object-oriented-design-and-design-patterns/single-responsibility-principle/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

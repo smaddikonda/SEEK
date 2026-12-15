@@ -97,7 +97,7 @@ Optional companions; every topic has a free learning route.
 
 ## Related tracks
 
-Use [Programming language fluency](/technical-foundations/programming-language-fluency/) for shared concepts, [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) for algorithmic practice, and [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) for object/API design. [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) supplies broader measurement principles.
+Use [Programming language fluency](/technical-foundations/programming-language-fluency/) for shared concepts, [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) for algorithmic practice, and [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) for object/API design. Use [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) for SOLID, object responsibilities, and pattern selection. [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) supplies broader measurement principles.
 
 [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) applies the language in browser interfaces; this refresher also covers Node-specific differences.
 

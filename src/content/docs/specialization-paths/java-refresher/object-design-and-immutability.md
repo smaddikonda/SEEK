@@ -48,6 +48,8 @@ Demonstrate enforced invariants, controlled ownership, and a testable object bou
 
 ## Related topics
 
+- [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/)
+
 - [Java generics and exceptions](/specialization-paths/java-refresher/generics-and-exceptions/)
 - [Records, patterns, and modern Java](/specialization-paths/java-refresher/records-patterns-and-modern-java/)
 - [Java testing and tooling](/specialization-paths/java-refresher/testing-and-tooling/)

@@ -11,6 +11,8 @@ A design pattern names a recurring arrangement of responsibilities used to solve
 
 Evaluate the problem, variation, dependencies, and failure behavior before choosing a pattern. Strategy, adapter, factory, observer, decorator, and command each solve different concerns. A direct function or simple conditional may be sufficient; the pattern earns its place when it makes the actual constraints clearer.
 
+> **Study the underlying problem, not the class structure.** SEEK aims to teach engineers to recognize the underlying design problem rather than memorize a pattern's class structure. The original GoF patterns are useful vocabulary, not mandatory class diagrams. Modern language features can express the same intent more simply. See all 23 patterns and SOLID in the [dedicated track](/technical-foundations/object-oriented-design-and-design-patterns/).
+
 ## Why it matters
 
 Recognizing useful structures while avoiding design by pattern count.
@@ -58,5 +60,9 @@ Explain the concrete problem solved and the new costs introduced by the pattern.
 - [Extensibility](/technical-foundations/software-construction-and-lld/extensibility/)
 - [Composition and inheritance](/technical-foundations/software-construction-and-lld/composition-and-inheritance/)
 - [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
+
+- [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/)
+- [Design pattern selection and tradeoffs](/technical-foundations/object-oriented-design-and-design-patterns/design-pattern-selection-and-tradeoffs/)
+- [Modern alternatives to GoF patterns](/technical-foundations/object-oriented-design-and-design-patterns/modern-alternatives-to-gof-patterns/)
 
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

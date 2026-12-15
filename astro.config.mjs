@@ -150,6 +150,113 @@ export default defineConfig({
   ]
 },
   {
+  "label": "Object-oriented design and design patterns",
+  "collapsed": true,
+  "items": [
+    {
+      "slug": "technical-foundations/object-oriented-design-and-design-patterns",
+      "label": "Overview"
+    },
+    {
+      "label": "Object-oriented programming fundamentals",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/classes-objects-and-object-identity",
+        "technical-foundations/object-oriented-design-and-design-patterns/encapsulation-and-information-hiding",
+        "technical-foundations/object-oriented-design-and-design-patterns/abstraction-and-abstract-classes",
+        "technical-foundations/object-oriented-design-and-design-patterns/inheritance-and-subtyping",
+        "technical-foundations/object-oriented-design-and-design-patterns/polymorphism-and-dynamic-dispatch",
+        "technical-foundations/object-oriented-design-and-design-patterns/interfaces-and-contracts",
+        "technical-foundations/object-oriented-design-and-design-patterns/association-aggregation-and-composition",
+        "technical-foundations/object-oriented-design-and-design-patterns/composition-over-inheritance",
+        "technical-foundations/object-oriented-design-and-design-patterns/coupling-and-cohesion",
+        "technical-foundations/object-oriented-design-and-design-patterns/object-lifecycle-mutability-and-immutability"
+      ]
+    },
+    {
+      "label": "SOLID principles",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/single-responsibility-principle",
+        "technical-foundations/object-oriented-design-and-design-patterns/open-closed-principle",
+        "technical-foundations/object-oriented-design-and-design-patterns/liskov-substitution-principle",
+        "technical-foundations/object-oriented-design-and-design-patterns/interface-segregation-principle",
+        "technical-foundations/object-oriented-design-and-design-patterns/dependency-inversion-principle"
+      ]
+    },
+    {
+      "label": "Other design principles",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/dry-kiss-and-yagni",
+        "technical-foundations/object-oriented-design-and-design-patterns/separation-of-concerns",
+        "technical-foundations/object-oriented-design-and-design-patterns/law-of-demeter",
+        "technical-foundations/object-oriented-design-and-design-patterns/tell-dont-ask",
+        "technical-foundations/object-oriented-design-and-design-patterns/favor-delegation-over-inheritance",
+        "technical-foundations/object-oriented-design-and-design-patterns/dependency-injection-and-inversion-of-control",
+        "technical-foundations/object-oriented-design-and-design-patterns/design-by-contract",
+        "technical-foundations/object-oriented-design-and-design-patterns/grasp-principles"
+      ]
+    },
+    {
+      "label": "Creational design patterns",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/factory-method",
+        "technical-foundations/object-oriented-design-and-design-patterns/abstract-factory",
+        "technical-foundations/object-oriented-design-and-design-patterns/builder",
+        "technical-foundations/object-oriented-design-and-design-patterns/prototype",
+        "technical-foundations/object-oriented-design-and-design-patterns/singleton"
+      ]
+    },
+    {
+      "label": "Structural design patterns",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/adapter",
+        "technical-foundations/object-oriented-design-and-design-patterns/bridge",
+        "technical-foundations/object-oriented-design-and-design-patterns/composite",
+        "technical-foundations/object-oriented-design-and-design-patterns/decorator",
+        "technical-foundations/object-oriented-design-and-design-patterns/facade",
+        "technical-foundations/object-oriented-design-and-design-patterns/flyweight",
+        "technical-foundations/object-oriented-design-and-design-patterns/proxy"
+      ]
+    },
+    {
+      "label": "Behavioral design patterns",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/chain-of-responsibility",
+        "technical-foundations/object-oriented-design-and-design-patterns/command",
+        "technical-foundations/object-oriented-design-and-design-patterns/interpreter",
+        "technical-foundations/object-oriented-design-and-design-patterns/iterator",
+        "technical-foundations/object-oriented-design-and-design-patterns/mediator",
+        "technical-foundations/object-oriented-design-and-design-patterns/memento",
+        "technical-foundations/object-oriented-design-and-design-patterns/observer",
+        "technical-foundations/object-oriented-design-and-design-patterns/state",
+        "technical-foundations/object-oriented-design-and-design-patterns/strategy",
+        "technical-foundations/object-oriented-design-and-design-patterns/template-method",
+        "technical-foundations/object-oriented-design-and-design-patterns/visitor"
+      ]
+    },
+    {
+      "label": "Applied object-oriented design",
+      "collapsed": true,
+      "items": [
+        "technical-foundations/object-oriented-design-and-design-patterns/uml-class-and-sequence-diagrams",
+        "technical-foundations/object-oriented-design-and-design-patterns/domain-modeling-and-responsibility-assignment",
+        "technical-foundations/object-oriented-design-and-design-patterns/entities-and-value-objects",
+        "technical-foundations/object-oriented-design-and-design-patterns/object-oriented-design-anti-patterns",
+        "technical-foundations/object-oriented-design-and-design-patterns/refactoring-towards-patterns",
+        "technical-foundations/object-oriented-design-and-design-patterns/testability-and-object-oriented-design",
+        "technical-foundations/object-oriented-design-and-design-patterns/object-oriented-vs-functional-design",
+        "technical-foundations/object-oriented-design-and-design-patterns/design-pattern-selection-and-tradeoffs",
+        "technical-foundations/object-oriented-design-and-design-patterns/modern-alternatives-to-gof-patterns"
+      ]
+    }
+  ]
+},
+  {
     "label": "Computer science and runtime fundamentals",
     "collapsed": true,
     "items": [

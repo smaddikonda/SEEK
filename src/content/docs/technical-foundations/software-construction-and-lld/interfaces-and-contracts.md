@@ -59,4 +59,9 @@ Identify which behavior callers rely on and demonstrate that an alternative impl
 - [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 - [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 
+- [Interfaces and behavioral contracts](/technical-foundations/object-oriented-design-and-design-patterns/interfaces-and-contracts/)
+- [Liskov Substitution Principle (LSP)](/technical-foundations/object-oriented-design-and-design-patterns/liskov-substitution-principle/)
+- [Interface Segregation Principle (ISP)](/technical-foundations/object-oriented-design-and-design-patterns/interface-segregation-principle/)
+- [Design by contract](/technical-foundations/object-oriented-design-and-design-patterns/design-by-contract/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

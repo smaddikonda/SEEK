@@ -58,4 +58,7 @@ Explain the preserved behavior and the evidence that makes each step safe.
 - [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 - [Code review](/technical-foundations/software-construction-and-lld/code-review/)
 
+- [Refactoring towards patterns](/technical-foundations/object-oriented-design-and-design-patterns/refactoring-towards-patterns/)
+- [Object-oriented design anti-patterns](/technical-foundations/object-oriented-design-and-design-patterns/object-oriented-design-anti-patterns/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

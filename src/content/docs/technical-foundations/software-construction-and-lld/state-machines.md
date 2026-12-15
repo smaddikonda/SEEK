@@ -59,4 +59,6 @@ Explain every transition and what happens when an event repeats, arrives late, o
 - [Invariants](/technical-foundations/software-construction-and-lld/invariants/)
 - [Error models](/technical-foundations/software-construction-and-lld/error-models/)
 
+- [State](/technical-foundations/object-oriented-design-and-design-patterns/state/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

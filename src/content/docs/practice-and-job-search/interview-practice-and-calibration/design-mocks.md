@@ -48,6 +48,8 @@ Trace one request end to end, explain persistence and failure recovery, and revi
 
 ## Related topics
 
+- [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/)
+
 - [Interview time management](/practice-and-job-search/interview-practice-and-calibration/time-management/)
 - [Feedback rubrics and calibration](/practice-and-job-search/interview-practice-and-calibration/feedback-rubrics/)
 - [Full-loop simulations](/practice-and-job-search/interview-practice-and-calibration/full-loop-simulations/)

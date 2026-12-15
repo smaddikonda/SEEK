@@ -51,7 +51,7 @@ function formatDate(isoDate) {
 function verificationFooter(route) {
 	const page = record?.pages?.[route];
 	if (!page) return null;
-	const date = formatDate(record.checkedAt);
+	const date = formatDate(page.checkedAt ?? record.checkedAt);
 	const parts = [];
 	if (page.ok === page.total) {
 		parts.push(`all ${page.total} links reachable`);

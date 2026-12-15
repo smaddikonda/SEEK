@@ -59,4 +59,7 @@ Name the changes the design supports and explain why the extension seam is worth
 - [Dependency management](/technical-foundations/software-construction-and-lld/dependency-management/)
 - [Design patterns and their tradeoffs](/technical-foundations/software-construction-and-lld/design-patterns-and-their-tradeoffs/)
 
+- [Open-Closed Principle (OCP)](/technical-foundations/object-oriented-design-and-design-patterns/open-closed-principle/)
+- [DRY, KISS and YAGNI](/technical-foundations/object-oriented-design-and-design-patterns/dry-kiss-and-yagni/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

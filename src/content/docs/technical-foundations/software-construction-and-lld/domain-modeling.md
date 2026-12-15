@@ -60,4 +60,8 @@ Explain the model through business scenarios and show where its rules are enforc
 - [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/)
 - [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 
+- [Domain modeling and responsibility assignment](/technical-foundations/object-oriented-design-and-design-patterns/domain-modeling-and-responsibility-assignment/)
+- [Entities and value objects](/technical-foundations/object-oriented-design-and-design-patterns/entities-and-value-objects/)
+- [GRASP principles](/technical-foundations/object-oriented-design-and-design-patterns/grasp-principles/)
+
 [Back to Software construction and low-level design](/technical-foundations/software-construction-and-lld/)

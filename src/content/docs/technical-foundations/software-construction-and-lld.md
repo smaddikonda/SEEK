@@ -13,6 +13,8 @@ Use the topic pages to identify gaps, follow the external resources, and practic
 
 Core means foundational to this track, not expertise in every language or framework. Select a language for hands-on work and distinguish conceptual understanding, practical ability, and actual experience.
 
+For deeper study of object responsibilities, the five SOLID principles and each of the 23 GoF patterns, use [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/). The topics here cover broader construction concerns and remain useful introductions.
+
 ## Topics
 
 | Topic | Focus | Depth / priority |
