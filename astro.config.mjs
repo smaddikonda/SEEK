@@ -19,7 +19,7 @@ export default defineConfig({
 			description: 'Software Engineer’s Essential Knowledge. A field guide to understanding, building, and reasoning about software.',
 			routeMiddleware: './src/routeData.ts',
 			customCss: ['./src/styles/custom.css'],
-			components: { ThemeSelect: './src/components/ThemeSelect.astro', Sidebar: './src/components/Sidebar.astro' },
+			components: { ThemeSelect: './src/components/ThemeSelect.astro', Sidebar: './src/components/Sidebar.astro', Hero: './src/components/HomeHero.astro' },
 			favicon: '/seek-favicon.png',
 			head: [
 				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/seek-apple-touch-icon.png' } },

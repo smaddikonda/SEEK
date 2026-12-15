@@ -1,0 +1,237 @@
+---
+import DefaultHero from '@astrojs/starlight/components/Hero.astro';
+import { getCollection } from 'astro:content';
+
+const isHome = Astro.url.pathname === '/';
+const entries = isHome ? await getCollection('docs') : [];
+const topics = entries.filter(({ id, body }) => id.split('/').length === 3 && body?.includes('## What to know'));
+const trackCount = new Set(topics.map(({ id }) => id.split('/').slice(0, 2).join('/'))).size;
+const discoveries = [
+  {
+    area: 'Object-oriented design', title: 'Design for change.',
+    detail: 'Understand SOLID principles and the tradeoffs behind all 23 GoF design patterns.',
+    link: '/technical-foundations/object-oriented-design-and-design-patterns/', label: 'Explore design patterns',
+    prompt: 'how do we make change easier?',
+  },
+  {
+    area: 'Distributed systems', title: 'Think beyond one machine.',
+    detail: 'Reason about consistency, failures, communication, and the systems that keep software running.',
+    link: '/technical-foundations/distributed-systems/', label: 'Explore distributed systems',
+    prompt: 'what happens when a node fails?',
+  },
+  {
+    area: 'Coding and algorithms', title: 'Get better at problem solving.',
+    detail: 'Recognize patterns, reason about complexity, and turn what you know into deliberate practice.',
+    link: '/technical-foundations/coding-and-problem-solving/', label: 'Explore algorithms',
+    prompt: 'can we do this more efficiently?',
+  },
+  {
+    area: 'AI engineering', title: 'Build with AI, not just prompts.',
+    detail: 'Connect models, retrieval, tools, agents, and evaluations into reliable AI applications.',
+    link: '/specialization-paths/ai-application-and-agent-engineering/', label: 'Explore AI engineering',
+    prompt: 'how reliable is this agent?',
+  },
+  {
+    area: 'System design', title: 'Reason about the big picture.',
+    detail: 'Work from requirements to architecture, explore alternatives, and make tradeoffs explicit.',
+    link: '/designing-and-operating-systems/high-level-system-design/', label: 'Explore system design',
+    prompt: 'which tradeoff makes sense?',
+  },
+  {
+    area: 'Interview practice', title: 'Make your knowledge count.',
+    detail: 'Rehearse coding, design, and behavioral questions, and calibrate your readiness.',
+    link: '/practice-and-job-search/interview-practice-and-calibration/', label: 'Explore interview practice',
+    prompt: 'can I explain my reasoning?',
+  },
+];
+---
+{isHome ? (
+  <section class="seek-hero" aria-label="Welcome to SEEK">
+    <div class="intro">
+      <div class="brand">
+        <img src="/seek-apple-touch-icon.png" alt="" width="43" height="43" />
+        <span>SEEK<span class="brand-period">.</span></span>
+      </div>
+      <p class="expansion">Software Engineer’s Essential Knowledge</p>
+      <h1 id="_top" data-page-title>Keep your <span class="marker">craft sharp.</span></h1>
+      <p class="tagline">A field guide to understanding, building, and reasoning about software.</p>
+      <div class="hero-actions">
+        <a class="home-action primary" href="/start-here/how-to-use/">Start here <span aria-hidden="true">↗</span></a>
+        <a class="home-action secondary" href="/start-here/tracks/">Browse the tracks</a>
+      </div>
+      <div class="hero-facts">
+        <div><strong>{trackCount}</strong><span> tracks</span></div>
+        <span class="fact-divider" aria-hidden="true"></span>
+        <div><strong>{topics.length}</strong><span> topics</span></div>
+        <span class="fact-divider" aria-hidden="true"></span>
+        <a href="https://github.com/smaddikonda/SEEK">Free &amp; open source <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <seek-discovery class="discovery" aria-roledescription="carousel" aria-label="Explore topics in SEEK">
+      <div class="discovery-header">
+        <div class="terminal-label"><span aria-hidden="true" class="terminal-icon">&gt;_</span> explore.seek()</div>
+        <div class="autoplay-controls" data-controls hidden>
+          <button class="play-toggle" type="button" aria-label="Pause automatic topic rotation" aria-pressed="false">
+            <span class="pause-icon" aria-hidden="true">Ⅱ</span><span class="play-icon" aria-hidden="true">▶</span>
+          </button>
+        </div>
+      </div>
+      <div class="discovery-stage" data-stage aria-live="off">
+        {discoveries.map((item, i) => (
+          <article class="discovery-slide" data-slide={i} hidden={i !== 0} aria-label={item.area}>
+            <div class="prompt"><span aria-hidden="true">/</span> {item.prompt}</div>
+            <p class="slide-area"><span class="area-dot" aria-hidden="true"></span>{item.area}</p>
+            <h2>{item.title}</h2>
+            <p class="slide-detail">{item.detail}</p>
+            <a class="explore-link" href={item.link}>{item.label} <span aria-hidden="true">↗</span></a>
+          </article>
+        ))}
+      </div>
+      <div class="discovery-footer" data-controls hidden>
+        <div class="dots" aria-label="Choose a topic">
+          {discoveries.map((item, i) => <button type="button" class="dot-btn" data-goto={i} aria-label={`Show ${item.area}`} aria-current={i === 0 ? 'true' : undefined}><span></span></button>)}
+        </div>
+        <div class="stepper">
+          <button type="button" data-prev aria-label="Previous topic">←</button>
+          <button type="button" data-next aria-label="Next topic">→</button>
+        </div>
+      </div>
+    </seek-discovery>
+  </section>
+) : <DefaultHero />}
+
+<script>
+  class SeekDiscovery extends HTMLElement {
+    private timer: number | undefined;
+    private cleanup: (() => void) | undefined;
+    connectedCallback() {
+      if (this.cleanup) return;
+      const slides = Array.from(this.querySelectorAll<HTMLElement>('[data-slide]'));
+      const dots = Array.from(this.querySelectorAll<HTMLButtonElement>('[data-goto]'));
+      const pauseButton = this.querySelector<HTMLButtonElement>('.play-toggle')!;
+      const stage = this.querySelector<HTMLElement>('[data-stage]')!;
+      const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+      const controller = new AbortController();
+      const opts = { signal: controller.signal };
+      let index = 0;
+      let paused = reducedMotion.matches;
+      let hover = false;
+      let focus = false;
+      const stop = () => { window.clearInterval(this.timer); this.timer = undefined; };
+      const syncToggle = () => {
+        pauseButton.setAttribute('aria-pressed', String(paused));
+        pauseButton.setAttribute('aria-label', paused ? 'Resume automatic topic rotation' : 'Pause automatic topic rotation');
+        stage.setAttribute('aria-live', paused ? 'polite' : 'off');
+      };
+      const show = (next: number, manual = false) => {
+        index = (next + slides.length) % slides.length;
+        slides.forEach((slide, i) => slide.hidden = i !== index);
+        dots.forEach((dot, i) => i === index ? dot.setAttribute('aria-current', 'true') : dot.removeAttribute('aria-current'));
+        if (manual) restart();
+      };
+      const restart = () => {
+        stop();
+        if (!paused && !hover && !focus && !document.hidden) {
+          this.timer = window.setInterval(() => show(index + 1), 5200);
+        }
+      };
+      this.querySelectorAll<HTMLElement>('[data-controls]').forEach(el => el.hidden = false);
+      dots.forEach((dot, i) => dot.addEventListener('click', () => show(i, true), opts));
+      this.querySelector('[data-prev]')?.addEventListener('click', () => show(index - 1, true), opts);
+      this.querySelector('[data-next]')?.addEventListener('click', () => show(index + 1, true), opts);
+      pauseButton.addEventListener('click', () => { paused = !paused; syncToggle(); restart(); }, opts);
+      this.addEventListener('mouseenter', () => { hover = true; restart(); }, opts);
+      this.addEventListener('mouseleave', () => { hover = false; restart(); }, opts);
+      this.addEventListener('focusin', () => { focus = true; restart(); }, opts);
+      this.addEventListener('focusout', (event) => { focus = this.contains(event.relatedTarget as Node); restart(); }, opts);
+      document.addEventListener('visibilitychange', restart, opts);
+      reducedMotion.addEventListener('change', () => { paused = reducedMotion.matches; syncToggle(); restart(); }, opts);
+      syncToggle();
+      restart();
+      this.cleanup = () => { stop(); controller.abort(); };
+    }
+    disconnectedCallback() { this.cleanup?.(); this.cleanup = undefined; }
+  }
+  if (!customElements.get('seek-discovery')) customElements.define('seek-discovery', SeekDiscovery);
+</script>
+
+<style>
+  .seek-hero { --gold: #fdd35a; display:grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items:center; gap:clamp(1.5rem, 4vw, 4.25rem); padding-block:clamp(2.2rem, 4.2vw, 4.4rem) 2.6rem; }
+  .intro { min-width:0; }
+  .brand { display:flex; align-items:center; gap:.65rem; color:var(--sl-color-white); font-family:var(--sl-font-heading); font-weight:700; font-size:2.75rem; letter-spacing:-.035em; line-height:1; }
+  .brand img { border-radius:.55rem; flex-shrink:0; }
+  .brand-period { color:#d9a721; }
+  :global([data-theme='dark']) .brand-period { color:var(--gold); }
+  .expansion { margin:.7rem 0 1.55rem; color:var(--sl-color-gray-3); font-size:.88rem; font-weight:600; }
+  h1 { margin:0; font-size:clamp(3.1rem, 5.3vw, 5.25rem); line-height:.96; font-weight:700; letter-spacing:-.045em; color:var(--sl-color-white); max-width:12ch; }
+  .marker { white-space:nowrap; background:linear-gradient(transparent 72%, #fdd35a 72%, #fdd35a 92%, transparent 92%); }
+  :global([data-theme='dark']) .marker { background:linear-gradient(transparent 72%, #8a6b22 72%, #8a6b22 92%, transparent 92%); }
+  .tagline { max-width:33rem; color:var(--sl-color-gray-2); font-size:clamp(1rem, 1.5vw, 1.22rem); line-height:1.65; margin:1.35rem 0 1.55rem; }
+  .hero-actions { display:flex; flex-wrap:wrap; gap:.8rem; align-items:center; }
+  .home-action { display:inline-flex; align-items:center; justify-content:center; gap:.7rem; min-height:3rem; padding:.68rem 1.1rem; border:1.5px solid var(--seek-ink); border-radius:.65rem; font-size:.9rem; line-height:1.25; font-weight:650; text-decoration:none; box-shadow:0 3px 0 var(--seek-ink); transition:transform .15s, box-shadow .15s, background .15s; }
+  .home-action.primary { background:var(--gold); color:#211b0c; border-color:#332917; }
+  .home-action.secondary { color:var(--sl-color-white); background:var(--seek-card); }
+  .home-action:hover { transform:translateY(-2px); box-shadow:0 5px 0 var(--seek-ink); }
+  .home-action:active { transform:translateY(2px); box-shadow:0 1px 0 var(--seek-ink); }
+  .hero-facts { margin-top:1.7rem; display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; color:var(--sl-color-gray-3); font-family:var(--sl-font); font-size:.81rem; }
+  .hero-facts strong { color:var(--sl-color-white); font-size:.95rem; }
+  .hero-facts a { color:var(--sl-color-gray-2); font-weight:500; text-decoration:none; }
+  .hero-facts a:hover { text-decoration:underline; }
+  .fact-divider { height:1em; width:1px; background:var(--sl-color-gray-5); }
+  .discovery { display:block; color:#f7f2e7; background:#20201c; border:1px solid #49443a; border-radius:1.15rem; overflow:hidden; box-shadow:0 7px 0 #d7cbb2, 0 18px 45px #40321b19; min-width:0; }
+  :global([data-theme='dark']) .discovery { background:#1e1e1a; border-color:#5c5235; box-shadow:0 7px 0 #473b23, 0 18px 45px #0005; }
+  .discovery-header { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #ffffff14; padding:.65rem 1rem; min-height:3.3rem; }
+  .terminal-label { display:flex; align-items:center; gap:.55rem; color:#d2cbbd; font:600 .88rem var(--sl-font-mono); }
+  .terminal-icon { font-family:var(--sl-font-mono); color:#fdd35a; font-size:1.18rem; font-weight:700;}
+  .autoplay-controls button, .stepper button { display:grid; place-items:center; background:transparent; color:#f6f1e7; border:1px solid #ffffff2c; border-radius:.4rem; width:2.15rem; height:2.15rem; font-size:1rem; cursor:pointer; line-height:1; }
+  .autoplay-controls button:hover,.stepper button:hover { background:#ffffff15; border-color:#fdd35a; }
+  .play-toggle[aria-pressed='false'] .play-icon, .play-toggle[aria-pressed='true'] .pause-icon { display:none; }
+  .discovery-stage { min-height:18.7rem; display:grid; }
+  .discovery-slide { padding:1.45rem 1.6rem 1.65rem; display:flex; flex-direction:column; align-items:flex-start; min-width:0; animation:slide-in .38s ease both; }
+  .discovery-slide[hidden] { display:none; }
+  @keyframes slide-in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
+  .prompt { font:400 .85rem/1.4 var(--sl-font-mono); color:#b1ac9e; margin-bottom:1.55rem; min-height:1.2rem; }
+  .prompt > span { color:var(--gold); }
+  .slide-area { color:var(--gold); display:flex; align-items:center; gap:.45rem; font-size:.72rem; font-weight:700; letter-spacing:.085em; text-transform:uppercase; margin:0 0 .5rem; }
+  .area-dot { display:inline-block; width:.42rem; height:.42rem; border-radius:50%; background:var(--gold); }
+  .discovery-slide h2 { font-family:var(--sl-font-heading); font-size:clamp(1.9rem, 2.7vw, 2.5rem); letter-spacing:-.022em; line-height:1.04; margin:0 0 .65rem; color:#fffaf0; }
+  .slide-detail { color:#d4cfc3; font-size:.93rem; line-height:1.56; margin:0 0 1.3rem; }
+  .explore-link { margin-top:auto; color:var(--gold); font:600 .91rem var(--sl-font); display:inline-flex; align-items:center; gap:.55rem; text-decoration:none; }
+  .explore-link:hover { text-decoration:underline; }
+  .discovery-footer { display:flex; align-items:center; justify-content:space-between; border-top:1px solid #ffffff14; padding:.65rem 1rem; }
+  [data-controls][hidden] { display:none; }
+  .dots, .stepper { display:flex; align-items:center; gap:.35rem; }
+  .dot-btn { display:grid; place-items:center; padding:.45rem .15rem; border:0; background:transparent; color:inherit; cursor:pointer; width:1.25rem; height:2.15rem; }
+  .dot-btn span { display:block; width:.83rem; height:.25rem; border-radius:99px; background:#706d62; transition:background .2s; }
+  .dot-btn[aria-current='true'] span { background:var(--gold); }
+  .dot-btn:hover span { background:#fff1be; }
+  button:focus-visible, a:focus-visible { outline:2px solid var(--sl-color-text-accent); outline-offset:3px; }
+  .discovery button:focus-visible,.discovery a:focus-visible { outline-color:#fdd35a; }
+  @media (max-width:59rem) {
+    .seek-hero { grid-template-columns:1fr 1fr; gap:1.4rem; }
+    h1 { font-size:clamp(2.8rem, 5.8vw, 4.3rem); }
+    .marker { white-space:normal; }
+    .discovery-slide { padding:1.15rem; }
+  }
+  @media (max-width:44rem) {
+    .seek-hero { grid-template-columns:1fr; padding-block:1.25rem 1.5rem; gap:1.8rem; }
+    .brand { font-size:2.15rem; }
+    .brand img { width:36px; height:36px; }
+    .expansion { margin:.5rem 0 1rem; font-size:.83rem; }
+    h1 { font-size:clamp(2.7rem, 11.5vw, 4rem); max-width:none; }
+    .tagline { font-size:.98rem; margin:1rem 0 1.15rem; }
+    .hero-actions { gap:.65rem; }
+    .home-action { min-height:2.85rem; padding:.65rem .85rem; }
+    .hero-facts { margin-top:1.2rem; font-size:.78rem; }
+    .discovery-stage { min-height:16.5rem; }
+    .discovery-slide { padding:1.15rem 1.25rem 1.4rem; }
+    .prompt { margin-bottom:1.15rem; }
+    .discovery-slide h2 { font-size:2rem; }
+  }
+  @media (prefers-reduced-motion:reduce) {
+    .discovery-slide { animation:none; }
+    .home-action,.dot-btn span { transition:none; }
+    .home-action:hover,.home-action:active { transform:none; }
+  }
+</style>
