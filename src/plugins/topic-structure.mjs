@@ -1,6 +1,6 @@
 // Gives topic pages their structure without changing the Markdown source:
 //  - "What to know" checklists record how many items they hold, so CSS can show it.
-//  - The "Depth and priority" line renders Depth and Priority as badges.
+//  - "Depth and priority" moves to the shared page title on topic pages.
 //  - The resource marked "Start with this" is flagged so CSS can highlight it.
 //  - Each topic page ends with the result of the latest automated link check.
 import fs from 'node:fs';
@@ -9,7 +9,25 @@ import { defineMdastPlugin } from 'satteri';
 
 const DEPTHS = ['explain', 'apply', 'implement', 'defend'];
 const PRIORITIES = { core: 'Core', 'role-dependent': 'Role-dependent', advanced: 'Advanced' };
-const META = /^Depth:\s*(\w+)\.\s*Priority:\s*([\w-]+)(?: for this track)?\.\s*Prerequisites:\s*(.+)$/s;
+const META = /^Depth:\s*(\w+)\.\s*Priority:\s*([\w-]+)( for this track)?\.\s*Prerequisites:\s*(.+)$/s;
+
+function parseTopicMetaLine(text) {
+	const match = META.exec(text.trim());
+	if (!match) return null;
+	const depth = match[1].toLowerCase();
+	const priority = match[2].toLowerCase();
+	const level = DEPTHS.indexOf(depth);
+	if (level === -1 || !Object.hasOwn(PRIORITIES, priority)) return null;
+	return {
+		depth,
+		depthLabel: depth[0].toUpperCase() + depth.slice(1),
+		dots: DEPTHS.map((_, i) => (i <= level ? '●' : '○')).join(''),
+		priority,
+		priorityLabel: PRIORITIES[priority],
+		trackScoped: Boolean(match[3]),
+		prerequisites: match[4].trim(),
+	};
+}
 
 const escapeHtml = (value) => value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -74,25 +92,49 @@ function verificationFooter(route) {
 export const topicStructure = defineMdastPlugin({
 	name: 'seek-topic-structure',
 
-	paragraph(node, ctx) {
-		const match = META.exec(ctx.textContent(node).trim());
-		if (!match) return;
-		const depth = match[1].toLowerCase();
-		const priority = match[2].toLowerCase();
-		const level = DEPTHS.indexOf(depth);
-		if (level === -1 || !(priority in PRIORITIES)) return;
+	before(root, ctx) {
+		const route = routeOf(ctx.fileURL);
+		if (!route || route.split('/').filter(Boolean).length !== 3) return;
+		const frontmatter = ctx.data.astro?.frontmatter;
+		if (!frontmatter) return;
 
-		const dots = DEPTHS.map((_, i) => (i <= level ? '\u25cf' : '\u25cb')).join('');
-		const depthLabel = depth[0].toUpperCase() + depth.slice(1);
+		const children = root.children ?? [];
+		const start = children.findIndex((node) =>
+			node.type === 'heading' && node.depth === 2 && ctx.textContent(node).trim() === 'Depth and priority');
+		if (start === -1) return;
+		const nextHeading = children.findIndex((node, index) =>
+			index > start && node.type === 'heading' && node.depth <= 2);
+		const section = children.slice(start + 1, nextHeading === -1 ? children.length : nextHeading);
+		if (!section.length || section.some((node) => node.type !== 'paragraph')) return;
+		const [metadata, ...guidance] = section;
+		const meta = parseTopicMetaLine(ctx.textContent(metadata));
+		if (!meta) return;
+
+		// Leave richer Markdown in place instead of flattening it into plain text.
+		if (metadata.children.some((node) => node.type !== 'text' &&
+			!(node.type === 'strong' && /^(Depth|Priority|Prerequisites):$/.test(ctx.textContent(node))))) return;
+		if (guidance.some((node) => node.children.some((child) => child.type !== 'text'))) return;
+
+		// Pass the extracted metadata to the shared title via Astro's rendered
+		// frontmatter (not the source file). Only remove the section when we can
+		// render it in the header; cached and unsupported pages remain intact.
+		frontmatter.seekTopicMeta = { ...meta, notes: guidance.map((node) => ctx.textContent(node)) };
+		for (const node of [children[start], ...section]) ctx.removeNode(node);
+	},
+
+	paragraph(node, ctx) {
+		// Retain the existing inline badges for non-topic or unsupported sections.
+		const meta = parseTopicMetaLine(ctx.textContent(node));
+		if (!meta) return;
 		return {
 			raw:
 				`<p data-topic-meta>` +
 				`<span class="meta-item"><span class="meta-label">Depth</span>` +
-				`<span class="badge badge-depth badge-depth-${depth}"><span class="depth-dots" aria-hidden="true">${dots}</span>${depthLabel}</span></span>` +
+				`<span class="badge badge-depth badge-depth-${meta.depth}"><span class="depth-dots" aria-hidden="true">${meta.dots}</span>${meta.depthLabel}</span></span>` +
 				`<span class="meta-item"><span class="meta-label">Priority</span>` +
-				`<span class="badge badge-priority badge-priority-${priority}">${PRIORITIES[priority]}</span></span>` +
+				`<span class="badge badge-priority badge-priority-${meta.priority}">${meta.priorityLabel}</span></span>` +
 				`<span class="meta-item meta-prereq"><span class="meta-label">Prerequisites</span>` +
-				`<span class="meta-text">${escapeHtml(match[3].trim())}</span></span>` +
+				`<span class="meta-text">${escapeHtml(meta.prerequisites)}</span></span>` +
 				`</p>`,
 		};
 	},

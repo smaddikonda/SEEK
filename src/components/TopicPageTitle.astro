@@ -1,0 +1,78 @@
+---
+import DefaultPageTitle from '@astrojs/starlight/components/PageTitle.astro';
+
+const { entry } = Astro.locals.starlightRoute;
+const meta = entry.rendered?.metadata?.frontmatter?.seekTopicMeta;
+---
+
+<DefaultPageTitle />
+{meta && (
+	<section class="topic-meta" id="depth-and-priority" aria-label="Depth and priority">
+		<div class="topic-badges">
+			<span class="meta-item">
+				<span class="meta-label">Depth</span>
+				<span class:list={['badge', 'badge-depth', `badge-depth-${meta.depth}`]}>
+					<span class="depth-dots" aria-hidden="true">{meta.dots}</span>{meta.depthLabel}
+				</span>
+			</span>
+			<span class="meta-item">
+				<span class="meta-label">Priority</span>
+				<span class:list={['badge', 'badge-priority', `badge-priority-${meta.priority}`]}>{meta.priorityLabel}</span>
+				{meta.trackScoped && <span class="priority-scope">for this track</span>}
+			</span>
+		</div>
+		<div class="topic-prerequisites">
+			<span class="meta-label">Prerequisites</span>
+			<span class="meta-text">{meta.prerequisites}</span>
+		</div>
+		{meta.notes.map((note) => <p class="topic-guidance">{note}</p>)}
+	</section>
+)}
+
+<style>
+	.topic-meta {
+		display: grid;
+		gap: 0.75rem;
+		margin-top: 1rem;
+		padding: 0.85rem 1rem;
+		border: 1px solid var(--sl-color-hairline);
+		border-radius: 0.75rem;
+		background: var(--seek-card);
+		font-size: 0.875rem;
+		line-height: 1.5;
+		min-width: 0;
+	}
+	.topic-badges {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.55rem 1.25rem;
+	}
+	.meta-item {
+		flex-wrap: wrap;
+		min-width: 0;
+	}
+	.priority-scope {
+		color: var(--sl-color-gray-3);
+		font-size: 0.75rem;
+	}
+	.topic-prerequisites {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 0.6rem;
+	}
+	.topic-prerequisites .meta-text {
+		min-width: 0;
+		overflow-wrap: anywhere;
+	}
+	.topic-guidance {
+		color: var(--sl-color-gray-3);
+		margin: 0;
+		border-top: 1px solid var(--sl-color-hairline);
+		padding-top: 0.65rem;
+	}
+	@media (max-width: 30rem) {
+		.topic-meta { padding: 0.75rem; }
+	}
+</style>
