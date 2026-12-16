@@ -161,14 +161,14 @@
 	gap: 0.625rem;
 }
 
-/* Landing: align both content edges with the fixed header's responsive gutter.
-   Keep the reading width of all documentation pages unchanged. */
+/* Landing: center the content on wide displays, retaining the fixed header's
+   responsive gutters on smaller screens. Leave documentation pages unchanged. */
 :root:has(.seek-hero) .main-pane > main > .content-panel {
 	padding-inline: var(--sl-nav-pad-x);
 }
 :root:has(.seek-hero) .main-pane > main > .content-panel > .sl-container {
-	max-width: none;
-	margin-inline: 0;
+	max-width: 75rem;
+	margin-inline: auto;
 }
 
 /* Landing: less empty space between the hero and the cards below it */
