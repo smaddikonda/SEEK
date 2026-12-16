@@ -1,4 +1,5 @@
 ---
+import { Icon } from '@astrojs/starlight/components';
 import DefaultHero from '@astrojs/starlight/components/Hero.astro';
 import { getCollection } from 'astro:content';
 
@@ -56,7 +57,7 @@ const discoveries = [
       <h1 id="_top" data-page-title>Keep your <span class="marker">craft sharp.</span></h1>
       <p class="tagline">A field guide to understanding, building, and reasoning about software.</p>
       <div class="hero-actions">
-        <a class="home-action primary" href="/start-here/how-to-use/">Start here <span aria-hidden="true">↗</span></a>
+        <a class="home-action primary" href="/start-here/how-to-use/">Start here <Icon name="right-arrow" size="1rem" /></a>
         <a class="home-action secondary" href="/start-here/tracks/">Browse the tracks</a>
       </div>
       <div class="hero-facts">
@@ -64,7 +65,7 @@ const discoveries = [
         <span class="fact-divider" aria-hidden="true"></span>
         <div><strong>{topics.length}</strong><span> topics</span></div>
         <span class="fact-divider" aria-hidden="true"></span>
-        <a href="https://github.com/smaddikonda/SEEK">Free &amp; open source <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/smaddikonda/SEEK">Free &amp; open source <Icon name="external" size=".9rem" /></a>
       </div>
     </div>
 
@@ -73,7 +74,7 @@ const discoveries = [
         <div class="terminal-label"><span aria-hidden="true" class="terminal-icon">&gt;_</span> explore.seek()</div>
         <div class="autoplay-controls" data-controls hidden>
           <button class="play-toggle" type="button" aria-label="Pause automatic topic rotation" aria-pressed="false">
-            <span class="pause-icon" aria-hidden="true">Ⅱ</span><span class="play-icon" aria-hidden="true">▶</span>
+            <span class="pause-icon" aria-hidden="true"></span><span class="play-icon" aria-hidden="true"></span>
           </button>
         </div>
       </div>
@@ -84,7 +85,7 @@ const discoveries = [
             <p class="slide-area"><span class="area-dot" aria-hidden="true"></span>{item.area}</p>
             <h2>{item.title}</h2>
             <p class="slide-detail">{item.detail}</p>
-            <a class="explore-link" href={item.link}>{item.label} <span aria-hidden="true">↗</span></a>
+            <a class="explore-link" href={item.link}>{item.label} <Icon name="right-arrow" size="1rem" /></a>
           </article>
         ))}
       </div>
@@ -93,8 +94,8 @@ const discoveries = [
           {discoveries.map((item, i) => <button type="button" class="dot-btn" data-goto={i} aria-label={`Show ${item.area}`} aria-current={i === 0 ? 'true' : undefined}><span></span></button>)}
         </div>
         <div class="stepper">
-          <button type="button" data-prev aria-label="Previous topic">←</button>
-          <button type="button" data-next aria-label="Next topic">→</button>
+          <button type="button" data-prev aria-label="Previous topic"><Icon name="left-arrow" size="1.25rem" /></button>
+          <button type="button" data-next aria-label="Next topic"><Icon name="right-arrow" size="1.25rem" /></button>
         </div>
       </div>
     </seek-discovery>
@@ -176,7 +177,7 @@ const discoveries = [
   .home-action:active { transform:translateY(2px); box-shadow:0 1px 0 var(--seek-ink); }
   .hero-facts { margin-top:1.7rem; display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; color:var(--sl-color-gray-3); font-family:var(--sl-font); font-size:.81rem; }
   .hero-facts strong { color:var(--sl-color-white); font-size:.95rem; }
-  .hero-facts a { color:var(--sl-color-gray-2); font-weight:500; text-decoration:none; }
+  .hero-facts a { display:inline-flex; align-items:center; gap:.3rem; color:var(--sl-color-gray-2); font-weight:500; text-decoration:none; }
   .hero-facts a:hover { text-decoration:underline; }
   .fact-divider { height:1em; width:1px; background:var(--sl-color-gray-5); }
   .discovery { display:block; color:#f7f2e7; background:#20201c; border:1px solid #49443a; border-radius:1.15rem; overflow:hidden; box-shadow:0 7px 0 #d7cbb2, 0 18px 45px #40321b19; min-width:0; }
@@ -186,10 +187,14 @@ const discoveries = [
   .terminal-icon { font-family:var(--sl-font-mono); color:#fdd35a; font-size:1.18rem; font-weight:700;}
   .autoplay-controls button, .stepper button { display:grid; place-items:center; background:transparent; color:#f6f1e7; border:1px solid #ffffff2c; border-radius:.4rem; width:2.15rem; height:2.15rem; font-size:1rem; cursor:pointer; line-height:1; }
   .autoplay-controls button:hover,.stepper button:hover { background:#ffffff15; border-color:#fdd35a; }
+  .pause-icon { width:.7rem; height:.85rem; border-inline:2px solid currentColor; }
+  .play-icon { width:0; height:0; border-block:.45rem solid transparent; border-inline-start:.7rem solid currentColor; margin-inline-start:.15rem; }
   .play-toggle[aria-pressed='false'] .play-icon, .play-toggle[aria-pressed='true'] .pause-icon { display:none; }
-  .discovery-stage { min-height:18.7rem; display:grid; }
-  .discovery-slide { padding:1.45rem 1.6rem 1.65rem; display:flex; flex-direction:column; align-items:flex-start; min-width:0; animation:slide-in .38s ease both; }
-  .discovery-slide[hidden] { display:none; }
+  .discovery-stage { min-height:18.7rem; display:grid; grid-template-columns:minmax(0,1fr); }
+  .discovery-slide { grid-area:1 / 1; padding:1.45rem 1.6rem 1.65rem; display:flex; flex-direction:column; align-items:flex-start; min-width:0; animation:slide-in .38s ease both; }
+  /* Keep the tallest slide's space reserved while rotating, without exposing
+     inactive slides to keyboard focus or the accessibility tree. */
+  .discovery-slide[hidden] { display:flex; visibility:hidden; pointer-events:none; animation:none; }
   @keyframes slide-in { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
   .prompt { font:400 .85rem/1.4 var(--sl-font-mono); color:#b1ac9e; margin-bottom:1.55rem; min-height:1.2rem; }
   .prompt > span { color:var(--gold); }
@@ -209,25 +214,37 @@ const discoveries = [
   button:focus-visible, a:focus-visible { outline:2px solid var(--sl-color-text-accent); outline-offset:3px; }
   .discovery button:focus-visible,.discovery a:focus-visible { outline-color:#fdd35a; }
   @media (max-width:59rem) {
-    .seek-hero { grid-template-columns:1fr 1fr; gap:1.4rem; }
+    .seek-hero { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.4rem; }
     h1 { font-size:clamp(2.8rem, 5.8vw, 4.3rem); }
     .marker { white-space:normal; }
     .discovery-slide { padding:1.15rem; }
   }
-  @media (max-width:44rem) {
-    .seek-hero { grid-template-columns:1fr; padding-block:1.25rem 1.5rem; gap:1.8rem; }
+  @media (max-width:49.999rem) {
+    .seek-hero { grid-template-columns:minmax(0,1fr); padding-block:1.25rem 1.5rem; gap:1.8rem; }
     .brand { font-size:2.15rem; }
     .brand img { width:36px; height:36px; }
     .expansion { margin:.5rem 0 1rem; font-size:.83rem; }
-    h1 { font-size:clamp(2.7rem, 11.5vw, 4rem); max-width:none; }
+    h1 { font-size:clamp(2.45rem, 10.5vw, 3.55rem); max-width:none; overflow-wrap:anywhere; line-height:1.02; }
+    .marker { display:block; width:fit-content; max-width:100%; white-space:normal; }
     .tagline { font-size:.98rem; margin:1rem 0 1.15rem; }
-    .hero-actions { gap:.65rem; }
-    .home-action { min-height:2.85rem; padding:.65rem .85rem; }
-    .hero-facts { margin-top:1.2rem; font-size:.78rem; }
+    .hero-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; max-width:32rem; }
+    .home-action { min-height:3rem; min-width:0; padding:.65rem .7rem; text-align:center; }
+    .hero-facts { margin-top:1.2rem; font-size:.83rem; }
+    .hero-facts .fact-divider:last-of-type { display:none; }
+    .hero-facts a { flex-basis:100%; }
     .discovery-stage { min-height:16.5rem; }
     .discovery-slide { padding:1.15rem 1.25rem 1.4rem; }
     .prompt { margin-bottom:1.15rem; }
-    .discovery-slide h2 { font-size:2rem; }
+    .discovery-slide h2 { font-size:clamp(1.75rem, 7vw, 2.15rem); }
+    .discovery-slide p,.prompt,.explore-link { overflow-wrap:anywhere; }
+    .discovery-footer { flex-wrap:wrap; gap:.25rem; padding:.5rem .75rem; }
+    .dots,.stepper { gap:.15rem; max-width:100%; }
+    .dot-btn { width:1.5rem; height:2.75rem; }
+    .autoplay-controls button,.stepper button { width:2.75rem; height:2.75rem; }
+  }
+  @media (max-width:22rem) {
+    .hero-actions { grid-template-columns:minmax(0,1fr); }
+    .discovery-slide { padding-inline:1rem; }
   }
   @media (prefers-reduced-motion:reduce) {
     .discovery-slide { animation:none; }

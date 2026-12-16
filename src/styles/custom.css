@@ -167,6 +167,8 @@
 	padding-inline: var(--sl-nav-pad-x);
 }
 :root:has(.seek-hero) .main-pane > main > .content-panel > .sl-container {
+	width: 100%;
+	min-width: 0;
 	max-width: 75rem;
 	margin-inline: auto;
 }
@@ -639,6 +641,13 @@
 }
 .route-matrix-wrap {
 	@apply my-4 overflow-x-auto rounded-xl border;
+	/* Anchor the visually hidden cell labels inside this scroller instead of
+	   letting them enlarge the mobile layout viewport. */
+	position: relative;
+	contain: layout paint;
+	width: 100%;
+	min-width: 0;
+	max-width: 100%;
 	border-color: var(--sl-color-hairline);
 	background: var(--seek-card);
 }
@@ -663,6 +672,15 @@
 .route-matrix thead .rm-track {
 	background: var(--sl-color-bg-nav);
 }
+@media (max-width: 49.999rem) {
+	.route-matrix .rm-track {
+		width: clamp(8rem, 42vw, 12rem);
+		min-width: clamp(8rem, 42vw, 12rem);
+		max-width: clamp(8rem, 42vw, 12rem);
+		overflow-wrap: anywhere;
+	}
+}
+
 .route-matrix .rm-track a {
 	color: var(--sl-color-white);
 	text-decoration: none;
