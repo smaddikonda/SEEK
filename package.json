@@ -5,10 +5,11 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro build",
+    "build": "astro build --force && npm run check:topic-headers",
     "preview": "astro preview",
     "astro": "astro",
-    "check:resources": "node scripts/check-learning-resources.mjs"
+    "check:resources": "node scripts/check-learning-resources.mjs",
+    "check:topic-headers": "node scripts/check-topic-headers.mjs"
   },
   "dependencies": {
     "@astrojs/starlight": "^0.43.3",
