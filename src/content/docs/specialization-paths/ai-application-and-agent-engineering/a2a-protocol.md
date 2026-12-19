@@ -48,6 +48,9 @@ Demonstrate cross-service delegation with observable task state, result artifact
 
 ## Related topics
 
+- [Agent registries and discovery](/specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery/)
+- [Agent and tool gateways](/specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways/)
+
 - [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/)
 - [Multi-agent coordination](/specialization-paths/ai-application-and-agent-engineering/multi-agent-coordination/)
 - [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/)

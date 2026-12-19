@@ -48,6 +48,9 @@ Show an authenticated deployment with session isolation, scoped outbound access,
 
 ## Related topics
 
+- [Agent registries and discovery](/specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery/)
+- [Agent and tool gateways](/specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways/)
+
 - [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
 - [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
 - [Agent state and termination](/specialization-paths/ai-application-and-agent-engineering/agent-state-and-termination/)

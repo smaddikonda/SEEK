@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Build AI applications whose behavior, authority, failure recovery, and operating cost can be demonstrated. This track contains **46 implemented topics** covering model use, knowledge systems, agents, interoperability, frameworks, evaluation, security, and deployment. Every topic includes at least eight focused resources, two useful videos, practical exercises, and an observable readiness check.
+Build AI applications whose behavior, authority, failure recovery, and operating cost can be demonstrated. This track contains **48 implemented topics** covering model use, knowledge systems, agents, interoperability, frameworks, evaluation, security, and deployment. Every topic includes at least eight focused resources, two useful videos, practical exercises, and an observable readiness check.
 
 ## How to use this track
 
@@ -15,7 +15,7 @@ For every SDK, protocol, and runtime exercise, record the package and schema ver
 
 ## Coverage map
 
-The initial track covered RAG components and generic quality checks, but lacked explicit protocol and framework instruction. This pass makes those learning goals visible and adds missing implementation boundaries.
+The track connects application behavior with interoperability and production platform responsibilities. Registries, gateways, and runtimes are separate concerns even when a product bundles them.
 
 | Area | Explicit coverage |
 |---|---|
@@ -25,6 +25,7 @@ The initial track covered RAG components and generic quality checks, but lacked 
 | Interoperability | MCP, A2A, A2UI, AG-UI; identity, lifecycle, UI rendering, and version compatibility |
 | Frameworks/platforms | Strands, CrewAI, LangChain/LangGraph, Langfuse; workload-based comparison and alternatives |
 | Evaluation | Datasets, calibrated judges, retrieval/answer metrics, tool/trajectory/session checks, environment outcomes, repeated trials, release regressions |
+| Agent platform | Registries, capability discovery, publication governance, agent/tool gateways, policy enforcement, and integration failure recovery |
 | Production | Identity, injection/leakage defenses, guardrails, human control, telemetry, caching, routing, latency, cost, deployment/runtimes |
 
 ## Protocols, frameworks, and runtimes
@@ -35,6 +36,8 @@ These layers solve different problems and can coexist in one application.
 |---|---|---|
 | Tool/context integration | [MCP](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) | Discover and invoke tools; expose resources and prompts |
 | Independent agent services | [A2A](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/) | Discover capabilities; exchange messages, tasks, and artifacts |
+| Capability catalog | [Registries and discovery](/specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery/) | Publish, curate, find, and retire capability metadata |
+| Invocation mediation | [Agent and tool gateways](/specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways/) | Route calls, aggregate tools, enforce policy, and preserve protocol behavior |
 | Declarative interface content | [A2UI](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) | Describe UI using supported components and data |
 | Interactive application events | [AG-UI](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/) | Stream run, message, tool, and shared-state updates |
 | Agent/workflow implementation | [Strands](/specialization-paths/ai-application-and-agent-engineering/strands-agents/), [CrewAI](/specialization-paths/ai-application-and-agent-engineering/crewai/), [LangChain/LangGraph](/specialization-paths/ai-application-and-agent-engineering/langchain-and-langgraph/) | Implement tool loops, state, delegation, and control flow |
@@ -87,6 +90,8 @@ None of these layers grants application-level permission merely because a reques
 |---|---|---|
 | [Model Context Protocol (MCP)](/specialization-paths/ai-application-and-agent-engineering/model-context-protocol/) | Standard tool integration needs explicit discovery, transport, identity, and error behavior. | Implement / Role-dependent |
 | [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/) | Interoperable delegation still needs identity, lifecycle management, and a contract for partial results. | Implement / Role-dependent |
+| [Agent registries and discovery](/specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery/) | Find compatible, approved capabilities and handle stale metadata and revocation. | Implement / Role-dependent |
+| [Agent and tool gateways](/specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways/) | Mediate calls with scoped identity, protocol-aware routing, and bounded failures. | Implement / Role-dependent |
 | [A2UI and generative interfaces](/specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces/) | A useful agent interface must preserve application security, accessibility, and predictable user control. | Implement / Role-dependent |
 | [Agent–UI streaming (AG-UI)](/specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming/) | A streaming chat demo can conceal lost state, incomplete tools, and failed or duplicated actions. | Implement / Role-dependent |
 
@@ -136,7 +141,7 @@ None of these layers grants application-level permission merely because a reques
 1. **Build a baseline:** Models, tokens, prompts, context, and structured outputs; compare model choice with retrieval or adaptation.
 2. **Ground answers:** Ingest documents, build RAG, measure retrieval and answer quality, then test advanced retrieval against the baseline.
 3. **Control actions:** Tools, workflows, state, termination, memory, skills, sandboxing, and human review.
-4. **Connect boundaries:** MCP for tools, A2A for remote agents, A2UI for interface descriptions, AG-UI for interactive execution events. Implement only the boundaries your application needs.
+4. **Connect boundaries:** MCP for tools, A2A for remote agents, A2UI for interface descriptions, AG-UI for interactive execution events. Use a registry when capability catalogs outgrow fixed configuration and a gateway when invocation mediation is justified. Implement only the boundaries your application needs.
 5. **Choose a stack:** Compare a direct SDK baseline with Strands, CrewAI, or LangChain/LangGraph. Use Langfuse or another platform to connect traces and evaluations.
 6. **Prove and operate:** Test agent outcomes and safety, rehearse failures and model changes, then deploy with scoped identity, isolation, telemetry, budgets, and rollback.
 
@@ -187,4 +192,4 @@ Optional deeper companions; each topic provides a free learning route.
 
 Use [high-level system design](/designing-and-operating-systems/high-level-system-design/), [security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for shared foundations. Use [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) for browser behavior, interface architecture, accessibility, and performance.
 
-_Coverage and resources reviewed: December 12, 2026._
+_Coverage and resources reviewed: December 18, 2026._

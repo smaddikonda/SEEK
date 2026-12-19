@@ -804,6 +804,8 @@ export default defineConfig({
       "items": [
         "specialization-paths/ai-application-and-agent-engineering/model-context-protocol",
         "specialization-paths/ai-application-and-agent-engineering/a2a-protocol",
+        "specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery",
+        "specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways",
         "specialization-paths/ai-application-and-agent-engineering/a2ui-and-generative-interfaces",
         "specialization-paths/ai-application-and-agent-engineering/agent-ui-streaming"
       ]

@@ -49,6 +49,9 @@ Demonstrate discovery and execution across a client/server boundary with a pinne
 
 ## Related topics
 
+- [Agent registries and discovery](/specialization-paths/ai-application-and-agent-engineering/agent-registries-and-discovery/)
+- [Agent and tool gateways](/specialization-paths/ai-application-and-agent-engineering/agent-and-tool-gateways/)
+
 - [Tool calling](/specialization-paths/ai-application-and-agent-engineering/tool-calling/)
 - [Permissions](/specialization-paths/ai-application-and-agent-engineering/permissions/)
 - [Agent2Agent protocol (A2A)](/specialization-paths/ai-application-and-agent-engineering/a2a-protocol/)
