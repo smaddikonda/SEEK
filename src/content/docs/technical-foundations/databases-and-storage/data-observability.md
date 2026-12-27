@@ -50,6 +50,7 @@ Diagnose a synthetic quality incident with signal, lineage, blast radius and rec
 
 ## Related topics
 
+- [Model monitoring, data drift, and delayed labels](/specialization-paths/machine-learning-engineering-and-mlops/model-monitoring-and-drift/)
 - [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 - [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
 - [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)

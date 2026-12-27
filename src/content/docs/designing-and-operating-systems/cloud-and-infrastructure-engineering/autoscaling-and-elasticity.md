@@ -51,6 +51,7 @@ Defend an autoscaling policy whose behavior remains safe when the metric lags, a
 
 ## Related topics
 
+- [Inference capacity, batching, and performance](/specialization-paths/machine-learning-engineering-and-mlops/inference-capacity-and-performance/)
 - [Virtual machines, instance types, and machine images](/designing-and-operating-systems/cloud-and-infrastructure-engineering/virtual-machines-and-images/)
 - [Managed container platforms and orchestration choices](/designing-and-operating-systems/cloud-and-infrastructure-engineering/managed-container-platforms/)
 - [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)

@@ -193,3 +193,7 @@ Optional deeper companions; each topic provides a free learning route.
 Use [high-level system design](/designing-and-operating-systems/high-level-system-design/), [security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for shared foundations. Use [frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) for browser behavior, interface architecture, accessibility, and performance.
 
 _Coverage and resources reviewed: December 18, 2026._
+
+## Connected track
+
+- [Machine learning engineering and MLOps](/specialization-paths/machine-learning-engineering-and-mlops/)

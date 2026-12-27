@@ -48,6 +48,7 @@ Demonstrate safe reconnection, explicit conflicts, and upgrade behavior without 
 
 ## Related topics
 
+- [Offline-first apps, synchronization, and conflicts](/specialization-paths/mobile-application-engineering/offline-first-and-sync/)
 - [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/)
 - [Real-time updates and collaborative interfaces](/specialization-paths/frontend-engineering-and-ux/realtime-and-collaboration/)
 - [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/)

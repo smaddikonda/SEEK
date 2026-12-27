@@ -48,6 +48,7 @@ Use minimized telemetry and a synthetic journey to identify a release regression
 
 ## Related topics
 
+- [Mobile observability, crashes, and rollout health](/specialization-paths/mobile-application-engineering/mobile-observability/)
 - [Web Vitals and performance budgets](/specialization-paths/frontend-engineering-and-ux/web-vitals-and-performance-budgets/)
 - [Behavior tests and network failures](/specialization-paths/frontend-engineering-and-ux/behavior-tests-and-network-failures/)
 - [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/)

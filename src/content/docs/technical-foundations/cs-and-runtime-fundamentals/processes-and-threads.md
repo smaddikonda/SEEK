@@ -56,6 +56,7 @@ Draw two processes with two threads each. Identify what can be shared, what is i
 
 ## Related topics
 
+- [App lifecycle, process death, and state restoration](/specialization-paths/mobile-application-engineering/app-lifecycle-and-process-death/)
 - [Kernel, user space, and system calls](/technical-foundations/cs-and-runtime-fundamentals/kernel-and-system-calls/)
 - [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
 - [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)

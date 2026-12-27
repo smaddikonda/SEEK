@@ -132,5 +132,6 @@ Choose a book for a connected treatment across this track; topic pages offer sho
 
 ## Connected tracks
 
+- [Mobile application engineering](/specialization-paths/mobile-application-engineering/)
 [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) covers TLS, browser policy, cookies, and sessions. [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) covers governance, deletion, and recovery. [System design](/designing-and-operating-systems/high-level-system-design/) establishes architecture and tenant boundaries. [Production operations](/designing-and-operating-systems/reliability-and-operations/) supplies incident coordination and drills. [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) contains the related delivery inventory.
 

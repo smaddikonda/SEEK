@@ -88,6 +88,7 @@ Demonstrate a risk-based portfolio with meaningful assertions, a generated test,
 
 ## Connected tracks
 
+- [Mobile application engineering](/specialization-paths/mobile-application-engineering/)
 - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/)
 - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/)
 - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/)

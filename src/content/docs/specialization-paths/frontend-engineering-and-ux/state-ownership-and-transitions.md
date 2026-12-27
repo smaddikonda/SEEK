@@ -48,6 +48,7 @@ Explain the authority and lifecycle of every value and show transitions that can
 
 ## Related topics
 
+- [Mobile app architecture and state ownership](/specialization-paths/mobile-application-engineering/mobile-app-architecture/)
 - [Browser storage and navigation](/specialization-paths/frontend-engineering-and-ux/storage-and-navigation/)
 - [Fetching, caching, and invalidation](/specialization-paths/frontend-engineering-and-ux/fetching-caching-and-invalidation/)
 - [Complex workflows and data-heavy tables](/specialization-paths/frontend-engineering-and-ux/workflows-and-data-heavy-tables/)

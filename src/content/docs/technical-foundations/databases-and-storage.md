@@ -142,3 +142,7 @@ Books provide a continuous treatment across this track. Choose one by your goal;
 
 Keep a schema, query/plan analysis, concurrency experiment, restore record, and pipeline design as evidence. For broker ordering, replay, and event-time processing foundations, continue with [Distributed systems](/technical-foundations/distributed-systems/#messaging-and-streaming-platforms). The [further reading lists](/further-reading/) include storage and data-processing papers and case studies.
 
+
+## Connected track
+
+- [Machine learning engineering and MLOps](/specialization-paths/machine-learning-engineering-and-mlops/)

@@ -48,6 +48,7 @@ Explain an inference trace and identify whether prompt processing, generation, q
 
 ## Related topics
 
+- [Model serving: batch, online, streaming, and edge](/specialization-paths/machine-learning-engineering-and-mlops/model-serving-patterns/)
 - [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
 - [Latency](/specialization-paths/ai-application-and-agent-engineering/latency/)
 - [Cost](/specialization-paths/ai-application-and-agent-engineering/cost/)

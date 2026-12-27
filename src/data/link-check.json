@@ -4411,6 +4411,342 @@
    "unverified": 0,
    "broken": 0,
    "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/data-splits-and-leakage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/experiment-tracking-and-reproducibility/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/model-rollouts-and-experiments/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/ml-pipelines-and-continuous-training/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/feature-pipelines-and-stores/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/feature-engineering-and-preprocessing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/model-optimization-and-compression/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/unsupervised-learning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/evaluation-and-calibration/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/model-registry-and-lineage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/model-serving-patterns/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/supervised-learning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/retraining-and-feedback-loops/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/model-monitoring-and-drift/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/training-and-regularization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/distributed-training/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/problem-framing-and-baselines/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/neural-networks-and-transfer-learning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/probability-and-statistical-uncertainty/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/inference-capacity-and-performance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/machine-learning-engineering-and-mlops/responsible-ml-and-governance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/push-notifications/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-security-assurance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/adaptive-ui-and-state/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/app-signing-and-release/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/offline-first-and-sync/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/battery-and-energy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/background-execution/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/identity-and-secure-storage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/local-persistence-and-migrations/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-networking/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/app-lifecycle-and-process-death/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/navigation-and-deep-links/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/permissions-and-privacy/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/on-device-ml-and-device-capabilities/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/accessibility-and-localization/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-app-architecture/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-performance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/main-thread-and-concurrency/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/mobile-observability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/specialization-paths/mobile-application-engineering/native-and-cross-platform/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
   }
  },
  "issues": [
@@ -4451,12 +4787,32 @@
    ]
   },
   {
+   "url": "https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/specialization-paths/machine-learning-engineering-and-mlops/ml-pipelines-and-continuous-training/",
+    "/specialization-paths/machine-learning-engineering-and-mlops/feature-pipelines-and-stores/",
+    "/specialization-paths/machine-learning-engineering-and-mlops/model-serving-patterns/",
+    "/specialization-paths/machine-learning-engineering-and-mlops/retraining-and-feedback-loops/"
+   ]
+  },
+  {
    "url": "https://docs.cloud.google.com/security-command-center/docs/security-command-center-overview",
    "status": "blocked",
    "code": 403,
    "pages": [
     "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/",
     "/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/"
+   ]
+  },
+  {
+   "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
+   "status": "unverified",
+   "code": 0,
+   "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "pages": [
+    "/technical-foundations/networking-and-web-foundations/proxies/"
    ]
   },
   {
@@ -8399,15 +8755,6 @@
    "pages": [
     "/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/"
    ]
-  },
-  {
-   "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
-   "status": "unverified",
-   "code": 0,
-   "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "pages": [
-    "/technical-foundations/networking-and-web-foundations/proxies/"
-   ]
   }
  ],
  "scopedChecks": [
@@ -8433,6 +8780,27 @@
     "blocked": 19,
     "unverified": 0,
     "broken": 0
+   }
+  },
+  {
+   "scope": "Phase 3 ML/MLOps and mobile engineering additions",
+   "checkedAt": "2026-12-26",
+   "topicPages": 42,
+   "uniqueLinks": 252,
+   "summary": {
+    "ok": 251,
+    "blocked": 1,
+    "unverified": 0,
+    "broken": 0
+   },
+   "overviewLinks": {
+    "uniqueLinks": 15,
+    "summary": {
+     "ok": 15,
+     "blocked": 0,
+     "unverified": 0,
+     "broken": 0
+    }
    }
   }
  ]

@@ -50,6 +50,7 @@ Defend a prioritized suite and name risk that remains even when every test passe
 
 ## Related topics
 
+- [Mobile testing, device matrices, and automation](/specialization-paths/mobile-application-engineering/mobile-testing/)
 - [Verification and validation](/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/)
 - [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/)
 - [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/)

@@ -62,6 +62,7 @@ Explain and validate a standards-based integration without substituting access t
 
 ## Related topics
 
+- [Mobile identity, sessions, and secure storage](/specialization-paths/mobile-application-engineering/identity-and-secure-storage/)
 - [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/)
 - [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
 - [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)

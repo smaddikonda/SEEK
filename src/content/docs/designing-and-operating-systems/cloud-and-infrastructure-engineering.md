@@ -86,3 +86,7 @@ Each of the 15 topics follows SEEK's [topic format](/start-here/topic-format/). 
 - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/): Container internals, Kubernetes, service connectivity, CI/CD, developer platforms.
 - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/): Threat modeling, authorization, secrets, and data protection.
 - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/): SLOs, incidents, recovery and operational ownership.
+
+## Connected track
+
+- [Machine learning engineering and MLOps](/specialization-paths/machine-learning-engineering-and-mlops/)

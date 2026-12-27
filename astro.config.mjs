@@ -1187,6 +1187,116 @@ export default defineConfig({
   ]
 },
   {
+  "label": "Machine learning engineering and MLOps",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/machine-learning-engineering-and-mlops"
+    },
+    {
+      "label": "Learning foundations",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/machine-learning-engineering-and-mlops/problem-framing-and-baselines",
+        "specialization-paths/machine-learning-engineering-and-mlops/probability-and-statistical-uncertainty",
+        "specialization-paths/machine-learning-engineering-and-mlops/supervised-learning",
+        "specialization-paths/machine-learning-engineering-and-mlops/unsupervised-learning"
+      ]
+    },
+    {
+      "label": "Data and model development",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/machine-learning-engineering-and-mlops/data-splits-and-leakage",
+        "specialization-paths/machine-learning-engineering-and-mlops/feature-engineering-and-preprocessing",
+        "specialization-paths/machine-learning-engineering-and-mlops/evaluation-and-calibration",
+        "specialization-paths/machine-learning-engineering-and-mlops/training-and-regularization",
+        "specialization-paths/machine-learning-engineering-and-mlops/neural-networks-and-transfer-learning"
+      ]
+    },
+    {
+      "label": "MLOps and training systems",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/machine-learning-engineering-and-mlops/experiment-tracking-and-reproducibility",
+        "specialization-paths/machine-learning-engineering-and-mlops/feature-pipelines-and-stores",
+        "specialization-paths/machine-learning-engineering-and-mlops/model-registry-and-lineage",
+        "specialization-paths/machine-learning-engineering-and-mlops/ml-pipelines-and-continuous-training",
+        "specialization-paths/machine-learning-engineering-and-mlops/distributed-training"
+      ]
+    },
+    {
+      "label": "Serving and production reliability",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/machine-learning-engineering-and-mlops/model-serving-patterns",
+        "specialization-paths/machine-learning-engineering-and-mlops/model-optimization-and-compression",
+        "specialization-paths/machine-learning-engineering-and-mlops/inference-capacity-and-performance",
+        "specialization-paths/machine-learning-engineering-and-mlops/model-rollouts-and-experiments",
+        "specialization-paths/machine-learning-engineering-and-mlops/model-monitoring-and-drift",
+        "specialization-paths/machine-learning-engineering-and-mlops/retraining-and-feedback-loops",
+        "specialization-paths/machine-learning-engineering-and-mlops/responsible-ml-and-governance"
+      ]
+    }
+  ]
+},
+  {
+  "label": "Mobile application engineering",
+  "collapsed": true,
+  "items": [
+    {
+      "label": "Overview",
+      "slug": "specialization-paths/mobile-application-engineering"
+    },
+    {
+      "label": "App foundations",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/mobile-application-engineering/app-lifecycle-and-process-death",
+        "specialization-paths/mobile-application-engineering/mobile-app-architecture",
+        "specialization-paths/mobile-application-engineering/adaptive-ui-and-state",
+        "specialization-paths/mobile-application-engineering/main-thread-and-concurrency",
+        "specialization-paths/mobile-application-engineering/navigation-and-deep-links"
+      ]
+    },
+    {
+      "label": "Data and connectivity",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/mobile-application-engineering/local-persistence-and-migrations",
+        "specialization-paths/mobile-application-engineering/offline-first-and-sync",
+        "specialization-paths/mobile-application-engineering/mobile-networking",
+        "specialization-paths/mobile-application-engineering/background-execution",
+        "specialization-paths/mobile-application-engineering/push-notifications"
+      ]
+    },
+    {
+      "label": "Device integration and trust",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/mobile-application-engineering/on-device-ml-and-device-capabilities",
+        "specialization-paths/mobile-application-engineering/permissions-and-privacy",
+        "specialization-paths/mobile-application-engineering/mobile-security-assurance",
+        "specialization-paths/mobile-application-engineering/identity-and-secure-storage"
+      ]
+    },
+    {
+      "label": "Quality and operations",
+      "collapsed": true,
+      "items": [
+        "specialization-paths/mobile-application-engineering/mobile-performance",
+        "specialization-paths/mobile-application-engineering/battery-and-energy",
+        "specialization-paths/mobile-application-engineering/accessibility-and-localization",
+        "specialization-paths/mobile-application-engineering/mobile-testing",
+        "specialization-paths/mobile-application-engineering/app-signing-and-release",
+        "specialization-paths/mobile-application-engineering/mobile-observability",
+        "specialization-paths/mobile-application-engineering/native-and-cross-platform"
+      ]
+    }
+  ]
+},
+  {
   "label": "Java refresher",
   "collapsed": true,
   "items": [

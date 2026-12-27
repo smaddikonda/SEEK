@@ -48,6 +48,7 @@ Present a migration report that identifies regressions, rollout gates, rollback 
 
 ## Related topics
 
+- [Model rollouts, shadow testing, and online experiments](/specialization-paths/machine-learning-engineering-and-mlops/model-rollouts-and-experiments/)
 - [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
 - [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)
 - [Routing](/specialization-paths/ai-application-and-agent-engineering/routing/)

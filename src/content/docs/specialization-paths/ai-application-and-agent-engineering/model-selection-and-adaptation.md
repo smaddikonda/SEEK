@@ -48,6 +48,7 @@ Defend the smallest intervention that meets task constraints and demonstrate evi
 
 ## Related topics
 
+- [Neural networks and transfer learning](/specialization-paths/machine-learning-engineering-and-mlops/neural-networks-and-transfer-learning/)
 - [Model fundamentals](/specialization-paths/ai-application-and-agent-engineering/model-fundamentals/)
 - [Retrieval-augmented generation (RAG)](/specialization-paths/ai-application-and-agent-engineering/retrieval/)
 - [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)

@@ -63,6 +63,7 @@ Show that a published dataset meets defined business checks and can detect and r
 
 ## Related topics
 
+- [Datasets, splitting, and data leakage](/specialization-paths/machine-learning-engineering-and-mlops/data-splits-and-leakage/)
 - [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/)
 - [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/)
 - [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)

@@ -50,6 +50,7 @@ Defend a contract with machine-checkable evidence, semantic commitments and acco
 
 ## Related topics
 
+- [Feature pipelines, feature stores, and point-in-time correctness](/specialization-paths/machine-learning-engineering-and-mlops/feature-pipelines-and-stores/)
 - [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/)
 - [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 - [Event schemas and schema registries](/technical-foundations/distributed-systems/event-schemas-and-registries/)

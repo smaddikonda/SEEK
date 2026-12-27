@@ -48,6 +48,7 @@ Defend a release decision using task outcomes, validated grading, failure slices
 
 ## Related topics
 
+- [Model evaluation, calibration, and decision thresholds](/specialization-paths/machine-learning-engineering-and-mlops/evaluation-and-calibration/)
 - [Evaluation datasets](/specialization-paths/ai-application-and-agent-engineering/evaluation-datasets/)
 - [Observability](/specialization-paths/ai-application-and-agent-engineering/observability/)
 - [Model changes](/specialization-paths/ai-application-and-agent-engineering/model-changes/)

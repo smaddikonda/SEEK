@@ -197,3 +197,7 @@ Optional companions for depth; every topic offers a free learning route.
 Use [Programming language fluency](/technical-foundations/programming-language-fluency/) for shared language concepts and [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) for HTTP, transport, caching, and browser/server boundaries. Reuse [High-level system design](/designing-and-operating-systems/high-level-system-design/), [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/), [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/), and [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) for their common engineering foundations. [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/) adds A2UI and AG-UI when an interface integrates an agent.
 
 _Resources and coverage reviewed: December 12, 2026._
+
+## Connected track
+
+- [Mobile application engineering](/specialization-paths/mobile-application-engineering/)

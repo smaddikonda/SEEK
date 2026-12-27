@@ -48,6 +48,7 @@ Explain why a fluent answer can be wrong, then choose a model using task evidenc
 
 ## Related topics
 
+- [Supervised learning: regression and classification](/specialization-paths/machine-learning-engineering-and-mlops/supervised-learning/)
 - [Tokens and context](/specialization-paths/ai-application-and-agent-engineering/tokens-and-context/)
 - [Inference](/specialization-paths/ai-application-and-agent-engineering/inference/)
 - [Quality measurement](/specialization-paths/ai-application-and-agent-engineering/quality-measurement/)

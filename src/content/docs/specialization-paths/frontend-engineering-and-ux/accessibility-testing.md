@@ -48,6 +48,7 @@ Present a reproducible audit with automated and manual evidence, prioritized bar
 
 ## Related topics
 
+- [Mobile accessibility, localization, and inclusive design](/specialization-paths/mobile-application-engineering/accessibility-and-localization/)
 - [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/)
 - [Keyboard navigation, focus, and dialogs](/specialization-paths/frontend-engineering-and-ux/keyboard-focus-and-dialogs/)
 - [Screen readers and dynamic status](/specialization-paths/frontend-engineering-and-ux/screen-readers-and-status/)
