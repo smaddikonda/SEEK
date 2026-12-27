@@ -60,6 +60,9 @@ Explain why a successful TCP write does not establish that a remote business ope
 
 ## Related topics
 
+- [Network layering and the TCP/IP model](/technical-foundations/networking-and-web-foundations/network-layering/)
+- [IP addressing, CIDR, and subnetting](/technical-foundations/networking-and-web-foundations/ip-addressing-and-subnetting/)
+- [Routing, gateways, and network address translation](/technical-foundations/networking-and-web-foundations/routing-and-nat/)
 - [TLS](/technical-foundations/networking-and-web-foundations/tls/)
 - [HTTP semantics and versions](/technical-foundations/networking-and-web-foundations/http-semantics-and-versions/)
 - [Network failures](/technical-foundations/networking-and-web-foundations/network-failures/)

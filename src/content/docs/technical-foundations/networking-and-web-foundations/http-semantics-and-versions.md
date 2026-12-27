@@ -55,6 +55,7 @@ Explain an API request from method selection through error handling, including w
 
 ## Related topics
 
+- [QUIC and HTTP/3](/technical-foundations/networking-and-web-foundations/quic-and-http3/)
 - [Caching semantics](/technical-foundations/networking-and-web-foundations/caching-semantics/)
 - [RPC](/technical-foundations/networking-and-web-foundations/rpc/)
 - [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)

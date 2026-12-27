@@ -52,6 +52,7 @@ Present a capacity plan tied to measured limits, uncertainty, failure headroom, 
 
 ## Related topics
 
+- [Autoscaling, elasticity, and load distribution](/designing-and-operating-systems/cloud-and-infrastructure-engineering/autoscaling-and-elasticity/)
 - [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
 - [Load shedding](/designing-and-operating-systems/reliability-and-operations/load-shedding/)
 - [Cost analysis](/designing-and-operating-systems/high-level-system-design/cost-analysis/)

@@ -62,6 +62,7 @@ Show effective allowed and denied operations across the full trust chain and exp
 
 ## Related topics
 
+- [Cloud IAM and workload identity](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access/)
 - [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
 - [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
 - [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)

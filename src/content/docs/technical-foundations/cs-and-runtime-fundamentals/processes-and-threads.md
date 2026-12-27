@@ -56,6 +56,7 @@ Draw two processes with two threads each. Identify what can be shared, what is i
 
 ## Related topics
 
+- [Kernel, user space, and system calls](/technical-foundations/cs-and-runtime-fundamentals/kernel-and-system-calls/)
 - [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
 - [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/)
 - [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/)

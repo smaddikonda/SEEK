@@ -56,6 +56,8 @@ Offer competing explanations for a latency spike and choose measurements that di
 
 ## Related topics
 
+- [CPU architecture and instruction execution](/technical-foundations/cs-and-runtime-fundamentals/cpu-architecture/)
+- [CPU caches, memory hierarchy, and locality](/technical-foundations/cs-and-runtime-fundamentals/cpu-caches-and-locality/)
 - [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/)
 - [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
 - [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/)

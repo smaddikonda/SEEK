@@ -55,6 +55,7 @@ Trace what executes on the caller, a worker, and the operating system. Explain h
 
 ## Related topics
 
+- [File descriptors, filesystems, and durable I/O](/technical-foundations/cs-and-runtime-fundamentals/file-descriptors-and-filesystems/)
 - [Event loops](/technical-foundations/cs-and-runtime-fundamentals/event-loops/)
 - [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/)
 - [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/)

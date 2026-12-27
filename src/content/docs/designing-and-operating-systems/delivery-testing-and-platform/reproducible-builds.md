@@ -54,6 +54,8 @@ Explain every material build input and demonstrate artifact identity and a contr
 
 ## Related topics
 
+- [Package managers and dependency resolution](/technical-foundations/developer-tooling-and-workflow/package-managers-and-dependencies/)
+- [Build systems and task runners](/technical-foundations/developer-tooling-and-workflow/build-systems-and-task-runners/)
 - [Image layers, caching, multi-stage builds, tags, and digests](/designing-and-operating-systems/delivery-testing-and-platform/image-layers-and-digests/)
 - [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
 - [Rootless execution and container supply-chain controls](/designing-and-operating-systems/delivery-testing-and-platform/container-supply-chain/)

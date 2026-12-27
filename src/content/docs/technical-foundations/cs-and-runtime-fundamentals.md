@@ -9,7 +9,7 @@ Understand how programs execute, share resources, use memory, and fail. This tra
 
 ## How to use this track
 
-Start with execution and memory, then coordination and I/O, then runtime behavior and diagnosis. Follow prerequisites when a concept is unfamiliar. All 15 topics have definitions, checklists, depth and priority guidance, learning links, practice prompts, and readiness checks.
+Start with execution and memory, then coordination and I/O, then runtime behavior and diagnosis. Follow prerequisites when a concept is unfamiliar. All 20 topics have definitions, checklists, depth and priority guidance, learning links, practice prompts, and readiness checks.
 
 **Core** means foundational to this track, not mastery of every operating system or language implementation.
 
@@ -17,25 +17,31 @@ Start with execution and memory, then coordination and I/O, then runtime behavio
 
 | Topic | What to focus on | Depth |
 |---|---|---|
+| [CPU architecture and instruction execution](/technical-foundations/cs-and-runtime-fundamentals/cpu-architecture/) | Connect machine instructions, registers, cores, and hardware execution to software behavior. | Explain |
 | [Processes and threads](/technical-foundations/cs-and-runtime-fundamentals/processes-and-threads/) | Choosing worker models, containing failures, and understanding why shared state needs coordination. | Apply |
+| [Kernel, user space, and system calls](/technical-foundations/cs-and-runtime-fundamentals/kernel-and-system-calls/) | Understand privileged OS services and the boundary crossed when applications request them. | Apply |
 | [Scheduling](/technical-foundations/cs-and-runtime-fundamentals/scheduling/) | Explaining queueing latency, choosing pool sizes, and diagnosing CPU contention. | Apply |
 | [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/) | Interpreting memory metrics, allocation failures, and latency caused by paging. | Explain |
 | [Stack and heap](/technical-foundations/cs-and-runtime-fundamentals/stack-and-heap/) | Reasoning about recursion, object lifetime, resource ownership, and memory failures. | Apply |
+| [Memory allocation, fragmentation, and object lifetime](/technical-foundations/cs-and-runtime-fundamentals/memory-allocation/) | Connect allocation patterns, ownership, allocator overhead, and process memory metrics. | Apply |
 | [Synchronization](/technical-foundations/cs-and-runtime-fundamentals/synchronization/) | Preventing data races and preserving multi-step invariants without unnecessary contention. | Implement |
 | [Deadlocks](/technical-foundations/cs-and-runtime-fundamentals/deadlocks/) | Diagnosing hangs and preventing circular dependencies in concurrent code. | Apply |
 | [Atomics](/technical-foundations/cs-and-runtime-fundamentals/atomics/) | Choosing simple thread-safe updates without mistaking them for complete synchronization. | Implement |
 | [Memory visibility](/technical-foundations/cs-and-runtime-fundamentals/memory-visibility/) | Publishing initialized state safely and explaining concurrency bugs that ordinary tests may miss. | Apply |
+| [File descriptors, filesystems, and durable I/O](/technical-foundations/cs-and-runtime-fundamentals/file-descriptors-and-filesystems/) | Reason about open handles, filesystem metadata, and when writes become durable. | Apply |
 | [Synchronous and asynchronous I/O](/technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io/) | Choosing an I/O model and preventing unbounded concurrency from exhausting resources. | Apply |
 | [Event loops](/technical-foundations/cs-and-runtime-fundamentals/event-loops/) | Understanding responsiveness, callback ordering, and latency in event-driven services and interfaces. | Apply |
 | [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/) | Explaining pause-related latency, retained-memory growth, and runtime capacity. | Apply |
 | [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/) | Interpreting cold starts, warm-up, benchmark results, and runtime-dependent performance. | Explain |
+| [CPU caches, memory hierarchy, and locality](/technical-foundations/cs-and-runtime-fundamentals/cpu-caches-and-locality/) | Explain latency differences caused by access patterns and cache-line behavior. | Apply |
 | [CPU and memory bottlenecks](/technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks/) | Choosing optimizations and capacity changes based on evidence rather than utilization alone. | Apply |
 | [Profiling](/technical-foundations/cs-and-runtime-fundamentals/profiling/) | Locating expensive behavior and validating whether an optimization improves the workload. | Implement |
 | [Debugging](/technical-foundations/cs-and-runtime-fundamentals/debugging/) | Resolving unfamiliar failures systematically and communicating the limits of a diagnosis. | Implement |
 
 ## Suggested routes
 
-- **Execution and memory:** Processes and threads → Scheduling → Virtual memory → Stack and heap.
+- **Execution and memory:** CPU architecture → Processes and threads → Kernel, user space, and system calls → Scheduling → Virtual memory → Stack and heap → Memory allocation.
+- **Hardware and storage behavior:** CPU caches, memory hierarchy, and locality → File descriptors, filesystems, and durable I/O.
 - **Coordination:** Synchronization → Deadlocks → Memory visibility → Atomics.
 - **I/O and responsiveness:** Synchronous and asynchronous I/O → Event loops.
 - **Runtime and diagnosis:** Compilation and runtime behavior → Garbage collection → CPU and memory bottlenecks → Profiling → Debugging.

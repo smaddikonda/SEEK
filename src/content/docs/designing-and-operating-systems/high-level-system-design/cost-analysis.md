@@ -54,6 +54,7 @@ Present a cost model with stated inputs, unit costs, sensitivity, operational ef
 
 ## Related topics
 
+- [Cloud pricing, cost allocation, and FinOps](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-cost-and-finops/)
 - [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
 - [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/)
 - [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/)

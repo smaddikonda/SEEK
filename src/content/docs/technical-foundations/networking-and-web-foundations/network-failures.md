@@ -55,6 +55,8 @@ Investigate an intermittent timeout with a layer-by-layer evidence plan and prop
 
 ## Related topics
 
+- [Network diagnostics and troubleshooting tools](/technical-foundations/networking-and-web-foundations/network-diagnostics/)
+- [Firewalls, stateful filtering, and network segmentation](/technical-foundations/networking-and-web-foundations/firewalls-and-network-segmentation/)
 - [Timeouts](/technical-foundations/networking-and-web-foundations/timeouts/)
 - [Load balancing](/technical-foundations/networking-and-web-foundations/load-balancing/)
 - [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)

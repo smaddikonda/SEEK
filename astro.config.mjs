@@ -121,6 +121,48 @@ export default defineConfig({
   ]
 },
   {
+    "label": "Developer tooling and engineering workflow",
+    "collapsed": true,
+    "items": [
+      {
+        "slug": "technical-foundations/developer-tooling-and-workflow",
+        "label": "Overview"
+      },
+      {
+        "label": "Version control and collaboration",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/developer-tooling-and-workflow/git-fundamentals",
+          "technical-foundations/developer-tooling-and-workflow/branching-merging-rebasing",
+          "technical-foundations/developer-tooling-and-workflow/git-history-recovery",
+          "technical-foundations/developer-tooling-and-workflow/collaborative-version-control",
+          "technical-foundations/developer-tooling-and-workflow/branching-and-integration-strategies",
+          "technical-foundations/developer-tooling-and-workflow/release-versioning"
+        ]
+      },
+      {
+        "label": "Command line and automation",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/developer-tooling-and-workflow/command-line-fundamentals",
+          "technical-foundations/developer-tooling-and-workflow/streams-and-text-processing",
+          "technical-foundations/developer-tooling-and-workflow/shell-scripting",
+          "technical-foundations/developer-tooling-and-workflow/environment-configuration"
+        ]
+      },
+      {
+        "label": "Build and development workflow",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/developer-tooling-and-workflow/package-managers-and-dependencies",
+          "technical-foundations/developer-tooling-and-workflow/build-systems-and-task-runners",
+          "technical-foundations/developer-tooling-and-workflow/local-development-environments",
+          "technical-foundations/developer-tooling-and-workflow/repository-organization"
+        ]
+      }
+    ]
+  },
+  {
   "label": "Software construction and low-level design",
   "collapsed": true,
   "items": [
@@ -264,18 +306,23 @@ export default defineConfig({
         "slug": "technical-foundations/cs-and-runtime-fundamentals",
         "label": "Overview"
       },
+      "technical-foundations/cs-and-runtime-fundamentals/cpu-architecture",
       "technical-foundations/cs-and-runtime-fundamentals/processes-and-threads",
+      "technical-foundations/cs-and-runtime-fundamentals/kernel-and-system-calls",
       "technical-foundations/cs-and-runtime-fundamentals/scheduling",
       "technical-foundations/cs-and-runtime-fundamentals/virtual-memory",
       "technical-foundations/cs-and-runtime-fundamentals/stack-and-heap",
+      "technical-foundations/cs-and-runtime-fundamentals/memory-allocation",
       "technical-foundations/cs-and-runtime-fundamentals/synchronization",
       "technical-foundations/cs-and-runtime-fundamentals/deadlocks",
       "technical-foundations/cs-and-runtime-fundamentals/atomics",
       "technical-foundations/cs-and-runtime-fundamentals/memory-visibility",
+      "technical-foundations/cs-and-runtime-fundamentals/file-descriptors-and-filesystems",
       "technical-foundations/cs-and-runtime-fundamentals/synchronous-and-asynchronous-io",
       "technical-foundations/cs-and-runtime-fundamentals/event-loops",
       "technical-foundations/cs-and-runtime-fundamentals/garbage-collection",
       "technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior",
+      "technical-foundations/cs-and-runtime-fundamentals/cpu-caches-and-locality",
       "technical-foundations/cs-and-runtime-fundamentals/cpu-and-memory-bottlenecks",
       "technical-foundations/cs-and-runtime-fundamentals/profiling",
       "technical-foundations/cs-and-runtime-fundamentals/debugging"
@@ -286,10 +333,15 @@ export default defineConfig({
     collapsed: true,
     items: [
       { label: "Overview", slug: "technical-foundations/networking-and-web-foundations" },
+      "technical-foundations/networking-and-web-foundations/network-layering",
+      "technical-foundations/networking-and-web-foundations/ip-addressing-and-subnetting",
+      "technical-foundations/networking-and-web-foundations/routing-and-nat",
+      "technical-foundations/networking-and-web-foundations/firewalls-and-network-segmentation",
       "technical-foundations/networking-and-web-foundations/dns",
       "technical-foundations/networking-and-web-foundations/tcp-and-udp",
       "technical-foundations/networking-and-web-foundations/tls",
       "technical-foundations/networking-and-web-foundations/http-semantics-and-versions",
+      "technical-foundations/networking-and-web-foundations/quic-and-http3",
       "technical-foundations/networking-and-web-foundations/connection-management",
       "technical-foundations/networking-and-web-foundations/proxies",
       "technical-foundations/networking-and-web-foundations/load-balancing",
@@ -303,6 +355,7 @@ export default defineConfig({
       "technical-foundations/networking-and-web-foundations/timeouts",
       "technical-foundations/networking-and-web-foundations/connection-pooling",
       "technical-foundations/networking-and-web-foundations/network-failures",
+      "technical-foundations/networking-and-web-foundations/network-diagnostics",
       "technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle",
     ],
   },
@@ -458,6 +511,55 @@ export default defineConfig({
           "designing-and-operating-systems/high-level-system-design/tradeoff-communication",
           "designing-and-operating-systems/high-level-system-design/representative-design-exercises",
         ],
+      },
+      {
+        "label": "Cloud and infrastructure engineering",
+        "collapsed": true,
+        "items": [
+          {
+            "slug": "designing-and-operating-systems/cloud-and-infrastructure-engineering",
+            "label": "Overview"
+          },
+          {
+            "label": "Cloud foundations and compute",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-service-models",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/regions-and-availability-zones",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/virtual-machines-and-images",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/autoscaling-and-elasticity",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/serverless-functions",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/managed-container-platforms"
+            ]
+          },
+          {
+            "label": "Storage and connectivity",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-storage",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/virtual-cloud-networks",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/private-and-hybrid-connectivity"
+            ]
+          },
+          {
+            "label": "Identity, provisioning, and governance",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/landing-zones-and-governance"
+            ]
+          },
+          {
+            "label": "Operations and architecture",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-resource-operations",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-cost-and-finops",
+              "designing-and-operating-systems/cloud-and-infrastructure-engineering/hybrid-multicloud-and-managed-services"
+            ]
+          }
+        ]
       },
       {
         label: "Reliability and production operations",

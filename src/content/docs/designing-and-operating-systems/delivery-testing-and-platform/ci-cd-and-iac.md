@@ -53,6 +53,8 @@ Trace source and infrastructure changes through verified artifacts, scoped pipel
 
 ## Related topics
 
+- [Infrastructure provisioning, state, and drift](/designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code/)
+- [Trunk-based development and branching strategies](/technical-foundations/developer-tooling-and-workflow/branching-and-integration-strategies/)
 - [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/)
 - [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/)
 - [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/)

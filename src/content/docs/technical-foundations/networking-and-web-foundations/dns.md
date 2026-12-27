@@ -57,6 +57,7 @@ Explain a stale-answer incident and propose a migration plan that accounts for e
 
 ## Related topics
 
+- [Network diagnostics and troubleshooting tools](/technical-foundations/networking-and-web-foundations/network-diagnostics/)
 - [TCP and UDP](/technical-foundations/networking-and-web-foundations/tcp-and-udp/)
 - [CDNs](/technical-foundations/networking-and-web-foundations/cdns/)
 - [Browser-to-backend request lifecycle](/technical-foundations/networking-and-web-foundations/browser-to-backend-request-lifecycle/)

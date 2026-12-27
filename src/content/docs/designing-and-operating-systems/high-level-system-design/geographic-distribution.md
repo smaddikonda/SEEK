@@ -56,6 +56,7 @@ Defend regional placement and failover with consistency, recovery, capacity, sha
 
 ## Related topics
 
+- [Regions, availability zones, and failure domains](/designing-and-operating-systems/cloud-and-infrastructure-engineering/regions-and-availability-zones/)
 - [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/)
 - [Recovery objectives](/designing-and-operating-systems/reliability-and-operations/recovery-objectives/)
 - [Failure analysis](/designing-and-operating-systems/high-level-system-design/failure-analysis/)

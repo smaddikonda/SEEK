@@ -55,6 +55,7 @@ Explain why returning from a function may leave its objects alive, distinguish s
 
 ## Related topics
 
+- [Memory allocation, fragmentation, and object lifetime](/technical-foundations/cs-and-runtime-fundamentals/memory-allocation/)
 - [Virtual memory](/technical-foundations/cs-and-runtime-fundamentals/virtual-memory/)
 - [Garbage collection](/technical-foundations/cs-and-runtime-fundamentals/garbage-collection/)
 - [Compilation and runtime behavior](/technical-foundations/cs-and-runtime-fundamentals/compilation-and-runtime-behavior/)
