@@ -56,6 +56,14 @@ Then change one constraint: increase a hot tenant, require stricter durability, 
 
 Resources favor original engineering guidance, research, and official architecture documentation, with selected ByteByteGo videos for visual refreshers. Vendor examples illustrate choices; they are not universal prescriptions. The [resource catalog](/start-here/resource-catalog/) records format, prerequisites, scope, and suggested study time.
 
+## Product Engineer connections
+
+Use the [Product Engineer roadmap](/start-here/tracks/#product-engineer) with these related topics:
+
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
+- [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/)
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
+
 ## Books for deeper study
 
 Choose one broad book and use the others for the decisions you need to practice. These are commercial books; publisher previews, author material, and library access vary.

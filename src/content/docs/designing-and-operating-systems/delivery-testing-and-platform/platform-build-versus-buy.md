@@ -9,7 +9,7 @@ sidebar:
 
 Build-versus-buy compares implementing a capability, adopting open-source software, using a managed service, or choosing a simpler workflow. The decision includes integration, security, reliability, compliance needs, staffing, upgrades, support, portability, and exit cost rather than only license price or initial coding effort.
 
-A proof of concept should test the requirements most likely to invalidate an option. Managed services still need operating ownership; self-hosted software still has development and maintenance costs. Record assumptions, uncertainty, lock-in, failure dependencies, migration and data export paths, and review triggers. Avoid constructing a general platform for an unverified need.
+A proof of concept should test the requirements most likely to invalidate an option. Managed services still need operating ownership; self-hosted software still has development and maintenance costs. Record assumptions, uncertainty, lock-in, failure dependencies, migration and data export paths, and review triggers. Avoid constructing a general platform for an unverified need. For product features, retain differentiation and control; compare buying or reuse against building, simplifying, or doing nothing.
 
 ## Why it matters
 
@@ -54,6 +54,7 @@ Defend a platform investment with validated requirements, lifecycle cost, owners
 
 ## Related topics
 
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
 - [Choosing libraries, gateways, or a mesh](/designing-and-operating-systems/delivery-testing-and-platform/connectivity-selection/)
 - [Persistent volumes and stateful workload tradeoffs](/designing-and-operating-systems/delivery-testing-and-platform/persistent-workloads/)
 - [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/)

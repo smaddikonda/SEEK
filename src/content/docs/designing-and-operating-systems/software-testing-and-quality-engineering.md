@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-This track covers **15 topics** for generalist engineers, QA engineers, SDETs and automation specialists. Start with the risks and intended behavior, then design evidence, automate sustainable checks, and decide what confidence is sufficient. Testing is a shared engineering responsibility, not a final handoff.
+This track covers **17 topics** for generalist engineers, QA engineers, SDETs and automation specialists. Start with the risks and intended behavior, then design evidence, automate sustainable checks, and decide what confidence is sufficient. Testing is a shared engineering responsibility, not a final handoff.
 
 ## Existing foundations
 
@@ -25,6 +25,8 @@ Use the canonical topics below first; their URLs and checklist progress remain i
 | Topic | Focus | Depth | Priority |
 |---|---|---|---|
 | [Verification and validation](/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/) | Verification versus validation; product versus process evidence | Explain | Core |
+| [A/B testing and controlled product experiments](/designing-and-operating-systems/software-testing-and-quality-engineering/controlled-product-experiments/) | Design trustworthy experiments that estimate the effect of a product change. | Defend | Role-dependent |
+| [Interpreting experimental results](/designing-and-operating-systems/software-testing-and-quality-engineering/interpreting-experimental-results/) | Make defensible ship, iterate, or stop decisions under statistical uncertainty. | Defend | Role-dependent |
 | [Risk-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/) | Risk identification with stakeholders and failure modes | Defend | Core |
 | [Test case design techniques](/designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design/) | Valid and invalid equivalence classes; boundary values | Implement | Core |
 | [Exploratory and regression testing](/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/) | Charters, timeboxes, heuristics and note-taking | Apply | Core |
@@ -55,6 +57,13 @@ Use the canonical topics below first; their URLs and checklist progress remain i
 | [Code coverage and its limitations](/designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage/) | Statement, line, branch, condition and path coverage | Apply | Core |
 | [Continuous testing and quality gates](/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/) | Feedback stages, test selection and artifact identity | Defend | Core |
 
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [A/B testing and controlled product experiments](/designing-and-operating-systems/software-testing-and-quality-engineering/controlled-product-experiments/)
+- [Interpreting experimental results](/designing-and-operating-systems/software-testing-and-quality-engineering/interpreting-experimental-results/)
+
 ## Suggested routes
 
 - **Generalist:** [Verification and validation](/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/) → [Risk-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/) → [Test case design techniques](/designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design/) → [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) → [Test doubles, mocks, stubs, and fakes](/designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles/) → [Code coverage and its limitations](/designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage/).
@@ -74,6 +83,7 @@ Start with a small service and an unfamiliar user journey. Create a risk registe
 | [Growing Object-Oriented Software, Guided by Tests — Steve Freeman and Nat Pryce](https://www.pearson.com/en-us/subject-catalog/p/growing-object-oriented-software-guided-by-tests/P200000009298) | Test-driven design, seams and feedback | Paid book; publisher preview |
 | [Explore It! — Elisabeth Hendrickson](https://pragprog.com/titles/ehxta/explore-it/) | Exploratory charters and investigative testing | Paid book |
 | [Agile Testing — Lisa Crispin and Janet Gregory](https://www.informit.com/store/agile-testing-a-practical-guide-for-testers-and-agile-9780321534460) | Collaborative quality and test strategy | Paid book; publisher preview |
+| [Trustworthy Online Controlled Experiments — Ron Kohavi, Diane Tang and Ya Xu](https://experimentguide.com/) | A/B testing design, metrics, validity, and interpretation | Paid book; sample material free online |
 
 ## Courses and resources across the track
 

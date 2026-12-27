@@ -53,6 +53,9 @@ Produce a scoped problem statement with measurable outcomes, assumptions, exclus
 
 ## Related topics
 
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
+- [Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/)
+- [Product success metrics and guardrails](/technical-leadership/technical-strategy-and-influence/product-success-metrics/)
 - [Quality attributes](/designing-and-operating-systems/high-level-system-design/quality-attributes/)
 - [Capacity estimation](/designing-and-operating-systems/high-level-system-design/capacity-estimation/)
 - [Tradeoff communication](/designing-and-operating-systems/high-level-system-design/tradeoff-communication/)

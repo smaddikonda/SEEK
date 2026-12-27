@@ -7,7 +7,7 @@ sidebar:
 
 ## What it is
 
-Ownership means making sure an outcome has a clear path to completion, including risks and work between team boundaries. It includes asking for help, assigning responsibility explicitly, and following through after launch. Sustainable ownership leaves others able to operate and improve the work.
+Ownership means making sure an outcome has a clear path to completion, including discovery, implementation, measurement, risks, and work between team boundaries. It includes asking for help, assigning responsibility explicitly, and following through after launch. Sustainable ownership leaves others able to operate and improve the work.
 
 ## Why it matters
 
@@ -48,6 +48,7 @@ Show an outcome, unresolved risks, named owners, and a handoff that survives you
 
 ## Related topics
 
+- [Post-launch evaluation and product lifecycle management](/designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership/)
 - [Stakeholder alignment](/technical-leadership/leadership-and-behavioral/stakeholder-alignment/)
 - [Mentoring](/technical-leadership/leadership-and-behavioral/mentoring/)
 - [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)

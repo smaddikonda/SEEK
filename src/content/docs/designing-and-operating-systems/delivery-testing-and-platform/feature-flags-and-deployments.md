@@ -52,6 +52,8 @@ Defend a staged release and its safe recovery path through mixed code, configura
 
 ## Related topics
 
+- [A/B testing and controlled product experiments](/designing-and-operating-systems/software-testing-and-quality-engineering/controlled-product-experiments/)
+- [Post-launch evaluation and product lifecycle management](/designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership/)
 - [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)
 - [Autoscaling, rollout, rollback, and safe termination](/designing-and-operating-systems/delivery-testing-and-platform/autoscaling-and-safe-rollouts/)
 - [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)

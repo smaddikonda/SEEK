@@ -7,7 +7,7 @@ sidebar:
 
 ## What it is
 
-Prioritization allocates limited attention and capacity across competing outcomes. It considers expected benefit, risk, dependencies, uncertainty, and opportunity cost. A useful ranking makes exclusions explicit and changes when evidence or constraints change; numerical scoring can support judgment but cannot replace it.
+Prioritization allocates limited attention and capacity across competing outcomes. It considers expected benefit, risk, dependencies, uncertainty, and opportunity cost. For features, compare reach, expected customer impact, confidence, effort, dependencies and ongoing cost; use a fixed appetite or a smallest useful slice instead of sacrificing quality. A useful ranking makes exclusions explicit and changes when evidence or constraints change; numerical scoring can support judgment but cannot replace it.
 
 ## Why it matters
 
@@ -48,6 +48,8 @@ Defend a ranked plan, its exclusions, and the evidence that would change the ord
 
 ## Related topics
 
+- [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/)
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
 - [Delegation](/technical-leadership/leadership-and-behavioral/delegation/)
 
 [Back to Leadership and collaboration](/technical-leadership/leadership-and-behavioral/)

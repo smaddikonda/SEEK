@@ -171,6 +171,8 @@ export default defineConfig({
       "label": "Overview"
     },
     "technical-foundations/software-construction-and-lld/requirements-decomposition",
+    "technical-foundations/software-construction-and-lld/hypothesis-driven-development",
+    "technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping",
     "technical-foundations/software-construction-and-lld/domain-modeling",
     "technical-foundations/software-construction-and-lld/interfaces-and-contracts",
     "technical-foundations/software-construction-and-lld/encapsulation",
@@ -431,6 +433,14 @@ export default defineConfig({
           "technical-foundations/databases-and-storage/data-contracts",
           "technical-foundations/databases-and-storage/data-observability",
           "technical-foundations/databases-and-storage/semantic-layers-and-metrics"
+        ]
+      },
+      {
+        "label": "Product analytics",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/databases-and-storage/product-analytics-instrumentation",
+          "technical-foundations/databases-and-storage/funnels-adoption-and-retention"
         ]
       },
     ],
@@ -730,6 +740,7 @@ export default defineConfig({
               "designing-and-operating-systems/delivery-testing-and-platform/test-levels",
               "designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing",
               "designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments",
+              "designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership",
               "designing-and-operating-systems/delivery-testing-and-platform/orchestration",
               "designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture",
               "designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads",
@@ -782,6 +793,8 @@ export default defineConfig({
             "collapsed": true,
             "items": [
               "designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/controlled-product-experiments",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/interpreting-experimental-results",
               "designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing",
               "designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design",
               "designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing"
@@ -835,6 +848,8 @@ export default defineConfig({
       "items": [
         "technical-leadership/leadership-and-behavioral/ownership",
         "technical-leadership/leadership-and-behavioral/customer-focus",
+        "technical-leadership/leadership-and-behavioral/product-discovery-and-user-research",
+        "technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done",
         "technical-leadership/leadership-and-behavioral/ambiguity",
         "technical-leadership/leadership-and-behavioral/prioritization",
         "technical-leadership/leadership-and-behavioral/judgment"
@@ -885,6 +900,7 @@ export default defineConfig({
         "technical-leadership/technical-strategy-and-influence/technical-vision",
         "technical-leadership/technical-strategy-and-influence/roadmaps",
         "technical-leadership/technical-strategy-and-influence/investment-prioritization",
+        "technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics",
         "technical-leadership/technical-strategy-and-influence/technical-debt"
       ]
     },
@@ -907,6 +923,7 @@ export default defineConfig({
         "technical-leadership/technical-strategy-and-influence/standardization",
         "technical-leadership/technical-strategy-and-influence/adoption-strategy",
         "technical-leadership/technical-strategy-and-influence/measuring-impact",
+        "technical-leadership/technical-strategy-and-influence/product-success-metrics",
         "technical-leadership/technical-strategy-and-influence/succession-and-knowledge-transfer",
         "technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs"
       ]
@@ -1149,6 +1166,7 @@ export default defineConfig({
         "specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow",
         "specialization-paths/frontend-engineering-and-ux/accessibility-testing",
         "specialization-paths/frontend-engineering-and-ux/interaction-and-recovery",
+        "specialization-paths/frontend-engineering-and-ux/usability-and-user-testing",
         "specialization-paths/frontend-engineering-and-ux/internationalization-and-localization"
       ]
     },

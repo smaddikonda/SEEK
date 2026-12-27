@@ -9,7 +9,7 @@ Setting direction across systems and teams.
 
 ## How to use this track
 
-Use these 15 topics to connect engineering choices to shared outcomes and carry changes across team boundaries. Each page includes a definition, a focused checklist, eight learning resources, three practice scenarios, and an observable readiness check.
+Use these 17 topics to connect engineering choices to shared outcomes and carry changes across team boundaries. Each page includes a definition, a focused checklist, eight learning resources, three practice scenarios, and an observable readiness check.
 
 Work from a real service or organization when possible. Keep a strategy note, roadmap, dependency map, migration plan, decision record, impact review, and handoff as evidence. Label hypothetical exercises separately from results you have achieved.
 
@@ -23,6 +23,7 @@ Work from a real service or organization when possible. Keep a strategy note, ro
 | [Cross-team dependencies](/technical-leadership/technical-strategy-and-influence/cross-team-dependencies/) | Managing commitments and interfaces between independently planned teams. | Apply / Core |
 | [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/) | Moving systems and teams safely to a new approach and retiring the old one. | Defend / Core |
 | [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/) | Allocating engineering capacity across capabilities, risk reduction, and maintenance. | Defend / Core |
+| [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/) | Connect technical decisions to sustainable delivery of customer and business value. | Defend / Role-dependent |
 | [Technical debt](/technical-leadership/technical-strategy-and-influence/technical-debt/) | Understanding and managing the future cost created by design limitations. | Defend / Core |
 | [Reversible and irreversible decisions](/technical-leadership/technical-strategy-and-influence/reversible-and-irreversible-decisions/) | Matching decision speed and scrutiny to the real cost of changing course. | Defend / Core |
 | [Standardization](/technical-leadership/technical-strategy-and-influence/standardization/) | Choosing shared defaults that reduce repeated work while allowing justified exceptions. | Defend / Core |
@@ -30,8 +31,16 @@ Work from a real service or organization when possible. Keep a strategy note, ro
 | [Organizational boundaries](/technical-leadership/technical-strategy-and-influence/organizational-boundaries/) | Placing ownership and interactions where teams can work effectively. | Defend / Core |
 | [Decision records](/technical-leadership/technical-strategy-and-influence/decision-records/) | Preserving the context and consequences behind significant technical choices. | Apply / Core |
 | [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/) | Testing whether an engineering investment produced the intended benefit. | Apply / Core |
+| [Product success metrics and guardrails](/technical-leadership/technical-strategy-and-influence/product-success-metrics/) | Define customer and business outcomes before delivery and guard against misleading optimization. | Apply / Role-dependent |
 | [Succession and knowledge transfer](/technical-leadership/technical-strategy-and-influence/succession-and-knowledge-transfer/) | Making ownership and expertise durable beyond any one person. | Apply / Core |
 | [Balancing local and organization-wide needs](/technical-leadership/technical-strategy-and-influence/balancing-local-and-organization-wide-needs/) | Resolving tradeoffs between team autonomy and shared organizational outcomes. | Defend / Core |
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Product success metrics and guardrails](/technical-leadership/technical-strategy-and-influence/product-success-metrics/)
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
 
 ## Suggested route
 

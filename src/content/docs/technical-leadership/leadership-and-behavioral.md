@@ -9,7 +9,7 @@ Working with others to make sound decisions, deliver outcomes, and improve engin
 
 ## How to use this track
 
-Work through the 22 topics using a real project or the practice scenarios. Each page follows the common topic format and includes focused learning resources, three exercises, and an observable readiness check. These skills apply across companies and individual-contributor levels; interview application is optional.
+Work through the 24 topics using a real project or the practice scenarios. Each page follows the common topic format and includes focused learning resources, three exercises, and an observable readiness check. These skills apply across companies and individual-contributor levels; interview application is optional.
 
 Aim to produce evidence: a decision note, stakeholder agreement, delegated outcome, feedback conversation, or verified improvement. Distinguish a proposed approach from something you have actually done.
 
@@ -19,6 +19,8 @@ Aim to produce evidence: a decision note, stakeholder agreement, delegated outco
 |---|---|---|
 | [Ownership](/technical-leadership/leadership-and-behavioral/ownership/) | Taking responsibility for an outcome through delivery, operation, and handoff. | Apply / Core |
 | [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/) | Grounding engineering choices in user needs and observable outcomes. | Apply / Core |
+| [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/) | Learn whether a customer problem is real, consequential, and worth solving. | Apply / Role-dependent |
+| [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/) | Identify meaningful opportunities without locking in a predetermined feature. | Apply / Role-dependent |
 | [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/) | Making progress when the problem, constraints, or path are unclear. | Apply / Core |
 | [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/) | Choosing what to pursue, defer, reduce, or stop under constraints. | Defend / Core |
 | [Judgment](/technical-leadership/leadership-and-behavioral/judgment/) | Choosing a defensible course of action with incomplete evidence. | Defend / Core |
@@ -39,6 +41,13 @@ Aim to produce evidence: a decision note, stakeholder agreement, delegated outco
 | [Cross-functional communication](/technical-leadership/leadership-and-behavioral/cross-functional-communication/) | Exchanging context across disciplines so people can coordinate and decide. | Apply / Core |
 | [Reflecting on decisions and outcomes](/technical-leadership/leadership-and-behavioral/reflecting-on-decisions-and-outcomes/) | Reviewing what happened to improve future reasoning and behavior. | Apply / Core |
 | [Interview application](/technical-leadership/leadership-and-behavioral/interview-application/) | Using truthful examples to explain leadership behavior under follow-up questions. | Apply / Role-dependent |
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/)
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
 
 ## Suggested route
 
@@ -64,6 +73,7 @@ These are optional deeper companions. Topic pages provide a free learning route.
 | [Resilient Management](https://resilient-management.com/) | Lara Hogan | Coaching, delegation, feedback, and supporting a team. | Paid book; author articles and worksheets are free. |
 | [The Fearless Organization](https://www.wiley.com/en-us/The-Fearless-Organization-p-9781119477242) | Amy C. Edmondson | Psychological safety, speaking up, and learning while maintaining accountability. | Paid book; author talks and resources are free. |
 | [Shape Up](https://basecamp.com/shapeup) | Ryan Singer | Boundaries, scope, and delivery; adapt its workflow to your context. | Free online book; print edition paid. |
+| [Continuous Discovery Habits](https://www.producttalk.org/continuous-discovery-habits/) | Teresa Torres | Discovery interviews, opportunities, and assumption tests with a cross-functional product team. | Paid book; author articles are free. |
 
 ## Overarching resources
 

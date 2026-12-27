@@ -20,6 +20,8 @@ For deeper study of object responsibilities, the five SOLID principles and each 
 | Topic | Focus | Depth / priority |
 |---|---|---|
 | [Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/) | Choosing the right problem and making progress reviewable before implementation expands. | Apply / Core |
+| [Assumption testing and hypothesis-driven development](/technical-foundations/software-construction-and-lld/hypothesis-driven-development/) | Turn uncertain product and technical beliefs into decisions informed by evidence. | Apply / Role-dependent |
+| [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/) | Choose the smallest safe end-to-end solution that enables learning. | Apply / Role-dependent |
 | [Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/) | Keeping business rules coherent and making discussions with domain experts more precise. | Apply / Core |
 | [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/) | Making collaboration across modules predictable and supporting safe implementation changes. | Defend / Core |
 | [Encapsulation](/technical-foundations/software-construction-and-lld/encapsulation/) | Protecting valid state and limiting the spread of implementation knowledge. | Implement / Core |
@@ -38,6 +40,13 @@ For deeper study of object responsibilities, the five SOLID principles and each 
 | [Code review](/technical-foundations/software-construction-and-lld/code-review/) | Improving decisions and sharing ownership through concrete, actionable feedback. | Apply / Core |
 | [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/) | Investing testing effort where it provides meaningful confidence about behavior. | Defend / Core |
 | [Practical implementation exercises](/technical-foundations/software-construction-and-lld/practical-implementation-exercises/) | Checking whether design concepts survive implementation and realistic requirement changes. | Implement / Core |
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Assumption testing and hypothesis-driven development](/technical-foundations/software-construction-and-lld/hypothesis-driven-development/)
+- [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/)
 
 ## Suggested route
 

@@ -55,6 +55,10 @@ Distinguish requirements from design choices and explain how each slice can be a
 
 ## Related topics
 
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
+- [Assumption testing and hypothesis-driven development](/technical-foundations/software-construction-and-lld/hypothesis-driven-development/)
+- [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/)
+- [Requirements clarification](/designing-and-operating-systems/high-level-system-design/requirements-clarification/)
 - [Domain modeling](/technical-foundations/software-construction-and-lld/domain-modeling/)
 - [State machines](/technical-foundations/software-construction-and-lld/state-machines/)
 - [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)

@@ -48,6 +48,8 @@ Produce an audience-appropriate message that the recipient can turn into a clear
 
 ## Related topics
 
+- [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/)
+- [Business context](/technical-leadership/project-deep-dives-and-articulation/business-context/)
 - [Customer focus](/technical-leadership/leadership-and-behavioral/customer-focus/)
 - [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
 - [Judgment](/technical-leadership/leadership-and-behavioral/judgment/)

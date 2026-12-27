@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-This track follows software from declared build inputs through tests, deployment, connectivity, and the platform experience that supports its teams. It covers **38 topics in four areas**.
+This track follows software from declared build inputs through tests, deployment, connectivity, and the platform experience that supports its teams. It covers **39 topics in four areas**.
 
 Aim for conceptual familiarity across the track, then choose implementation depth according to your role. Understanding why orchestration or a mesh exists does not require operating a production cluster. Each topic includes a definition, checklist, learning links, three practice scenarios, and an observable readiness check.
 
@@ -35,6 +35,7 @@ Aim for conceptual familiarity across the track, then choose implementation dept
 | [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/) | Scope and evidence of unit/integration/contract/end-to-end tests | Implement | Core |
 | [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/) | Controlled clocks, randomness/seeds, locale, environment, and input data | Implement | Core |
 | [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/) | Deployment versus release; flags, cohorts, access, and retirement | Defend | Core |
+| [Post-launch evaluation and product lifecycle management](/designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership/) | Own a delivered feature through improvement, maintenance, and responsible retirement. | Apply | Role-dependent |
 | [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/) | Desired/observed state, reconciliation loops, idempotence, and convergence | Explain | Core |
 | [Kubernetes control plane, nodes, pods, and controllers](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-architecture/) | API server, state store, scheduler, controller manager, and node agents | Apply | Role-dependent |
 | [Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs](/designing-and-operating-systems/delivery-testing-and-platform/kubernetes-workloads/) | Deployment/ReplicaSet ownership and replaceable replicas | Apply | Role-dependent |
@@ -71,6 +72,12 @@ Aim for conceptual familiarity across the track, then choose implementation dept
 
 
 Core identifies foundations for this track; role-dependent topics need deeper hands-on study when the platform is part of your work. The [topic format](/start-here/topic-format/) explains depth and priority labels.
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Post-launch evaluation and product lifecycle management](/designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership/)
 
 ## Suggested routes
 

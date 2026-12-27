@@ -7,7 +7,7 @@ sidebar:
 
 ## What it is
 
-Judgment combines evidence, experience, uncertainty, and consequences to choose an action. Good judgment examines alternatives, seeks disconfirming information, and calibrates the amount of analysis to the stakes. Evaluate the reasoning using what was knowable at the time, while learning from the eventual outcome.
+Judgment combines evidence, experience, uncertainty, and consequences to choose an action. Good judgment examines alternatives, seeks disconfirming information, and calibrates the amount of analysis to the stakes. Evaluate the reasoning using what was knowable at the time. First-principles thinking separates observed needs and hard constraints from assumptions or precedents, then rebuilds options from those facts; test uncertain premises rather than discarding useful experience.
 
 ## Why it matters
 
@@ -19,6 +19,7 @@ A lucky result can conceal poor reasoning, and a sound decision can still fail.
 - [ ] Reversibility, blast radius, and cost of delay
 - [ ] Alternatives and disconfirming perspectives
 - [ ] Decision quality versus outcome quality
+- [ ] First-principles decomposition: facts, constraints, assumptions, and alternatives
 
 ## Depth and priority
 
@@ -40,6 +41,7 @@ Start with the highlighted pick, then use the other resources to close specific 
 
 - Compare immediate mitigation with waiting for a more certain diagnosis.
 - Write a decision note including confidence and a reversal condition.
+- Reframe a feature request from verified constraints and user needs, then compare it with the conventional solution.
 - Review a successful choice and identify where luck contributed.
 
 ## Readiness check
@@ -48,6 +50,7 @@ Defend a decision against an alternative and explain how new evidence would chan
 
 ## Related topics
 
+- [Assumption testing and hypothesis-driven development](/technical-foundations/software-construction-and-lld/hypothesis-driven-development/)
 - [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
 - [Prioritization](/technical-leadership/leadership-and-behavioral/prioritization/)
 - [Disagreement](/technical-leadership/leadership-and-behavioral/disagreement/)

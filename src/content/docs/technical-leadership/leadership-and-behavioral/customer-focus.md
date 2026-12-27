@@ -48,6 +48,9 @@ Explain the user problem, supporting evidence, excluded populations, and how you
 
 ## Related topics
 
+- [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/)
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
+- [Product success metrics and guardrails](/technical-leadership/technical-strategy-and-influence/product-success-metrics/)
 - [Ambiguity](/technical-leadership/leadership-and-behavioral/ambiguity/)
 - [Ethical decisions](/technical-leadership/leadership-and-behavioral/ethical-decisions/)
 

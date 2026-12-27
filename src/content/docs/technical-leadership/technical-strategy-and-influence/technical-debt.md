@@ -48,6 +48,8 @@ Explain a specific debt’s mechanism, consequences, repayment options, and why 
 
 ## Related topics
 
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
+- [Minimum viable products and rapid prototyping](/technical-foundations/software-construction-and-lld/mvp-and-rapid-prototyping/)
 - [Investment prioritization](/technical-leadership/technical-strategy-and-influence/investment-prioritization/)
 - [Migration strategy](/technical-leadership/technical-strategy-and-influence/migration-strategy/)
 - [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)

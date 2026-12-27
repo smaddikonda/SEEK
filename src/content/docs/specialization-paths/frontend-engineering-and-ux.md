@@ -5,13 +5,14 @@ sidebar:
   order: 2
 ---
 
-Learn how browsers behave, how interface code is organized, and how people complete tasks through it. These **48 implemented topics** cover the original inventory through focused concept pages, curated resources, practical exercises, and observable readiness checks. Frameworks provide worked examples; the learning goals transfer across frameworks.
+Learn how browsers behave, how interface code is organized, and how people complete tasks through it. These **49 implemented topics** cover the original inventory through focused concept pages, curated resources, practical exercises, and observable readiness checks. Frameworks provide worked examples; the learning goals transfer across frameworks.
 
 ## Choose your depth
 
 | Reader | Suggested emphasis |
 |---|---|
 | Backend engineer seeking breadth | Semantic HTML, forms, events, browser execution, rendering strategies, accessibility, security, and user-centric performance |
+| Product Engineer | Prioritize task success, usability testing, accessibility, recovery, and user-centered metrics; deepen architecture as needed. |
 | Full-stack engineer | Add components, state ownership, fetching, races, recovery, routing, testing, and production tooling |
 | Frontend specialist or technical lead | Add profiling, design systems, collaborative/offline interfaces, complex workflows, architecture migrations, and cross-team ownership |
 
@@ -109,6 +110,7 @@ Each original inventory area now maps to implemented topic pages.
 | [Contrast, zoom, and reflow](/specialization-paths/frontend-engineering-and-ux/contrast-zoom-and-reflow/) | A visually attractive default can fail when users change their environment. | Implement / Core |
 | [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/) | Many interaction and meaning failures cannot be inferred from markup checks alone. | Implement / Core |
 | [Interaction design, feedback, and recovery](/specialization-paths/frontend-engineering-and-ux/interaction-and-recovery/) | Ambiguous states cause duplicate submissions, abandoned tasks, and avoidable data loss. | Apply / Core |
+| [Usability and user testing](/specialization-paths/frontend-engineering-and-ux/usability-and-user-testing/) | Evaluate whether intended users can accomplish meaningful tasks, not just whether code works. | Apply / Core |
 | [Internationalization and localization](/specialization-paths/frontend-engineering-and-ux/internationalization-and-localization/) | Replacing English strings is insufficient when layout and data formats assume one language. | Implement / Role-dependent |
 
 ### Frontend system design
@@ -139,6 +141,12 @@ Each original inventory area now maps to implemented topic pages.
 | [Frontend observability and safe releases](/specialization-paths/frontend-engineering-and-ux/frontend-observability-and-releases/) | A successful deployment and server health dashboard can coexist with a broken client journey. | Defend / Core |
 | [Frontend tooling and engineering workflow](/specialization-paths/frontend-engineering-and-ux/frontend-tooling-and-workflow/) | A working development server can hide missing assets, exposed secrets, or unsupported production syntax. | Implement / Core |
 | [Frontend technical leadership](/specialization-paths/frontend-engineering-and-ux/frontend-technical-leadership/) | Cross-team improvements fail when their adoption and ongoing responsibilities are left implicit. | Defend / Role-dependent |
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Usability and user testing](/specialization-paths/frontend-engineering-and-ux/usability-and-user-testing/)
 
 ## Suggested route
 

@@ -48,6 +48,8 @@ Make the problem, intended benefit, constraints, and reason for action understan
 
 ## Related topics
 
+- [Problem framing and Jobs to Be Done](/technical-leadership/leadership-and-behavioral/problem-framing-and-jobs-to-be-done/)
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
 - [Elevator pitches](/technical-leadership/project-deep-dives-and-articulation/elevator-pitches/)
 - [Alternatives considered](/technical-leadership/project-deep-dives-and-articulation/alternatives-considered/)
 - [Evidence and metrics](/technical-leadership/project-deep-dives-and-articulation/evidence-and-metrics/)

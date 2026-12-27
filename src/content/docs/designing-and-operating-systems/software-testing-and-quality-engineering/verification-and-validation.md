@@ -50,6 +50,8 @@ Explain the evidence needed for both verification and validation of a new featur
 
 ## Related topics
 
+- [Usability and user testing](/specialization-paths/frontend-engineering-and-ux/usability-and-user-testing/)
+- [A/B testing and controlled product experiments](/designing-and-operating-systems/software-testing-and-quality-engineering/controlled-product-experiments/)
 - [Requirements decomposition](/technical-foundations/software-construction-and-lld/requirements-decomposition/)
 - [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
 

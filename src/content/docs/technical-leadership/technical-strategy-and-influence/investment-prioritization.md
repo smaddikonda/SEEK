@@ -48,6 +48,8 @@ Defend an allocation, its exclusions, lifecycle costs, and evidence that would c
 
 ## Related topics
 
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
+- [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/)
 - [Technical debt](/technical-leadership/technical-strategy-and-influence/technical-debt/)
 - [Roadmaps](/technical-leadership/technical-strategy-and-influence/roadmaps/)
 - [Measuring impact](/technical-leadership/technical-strategy-and-influence/measuring-impact/)

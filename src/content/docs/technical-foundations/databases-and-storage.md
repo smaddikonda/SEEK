@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-Follow data from an operational schema through storage, replication, analytical models, and reliable pipelines. This track covers 45 topics across four areas. Use the checklists to locate gaps, the links to study, and the practice scenarios to produce evidence of understanding.
+Follow data from an operational schema through storage, replication, analytical models, and reliable pipelines. This track covers 47 topics across five areas. Use the checklists to locate gaps, the links to study, and the practice scenarios to produce evidence of understanding.
 
 ## Topic pages
 
@@ -78,6 +78,20 @@ The [topic format](/start-here/topic-format/) explains depth and priority labels
 | [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/) | Producer, consumers, ownership and discoverability | Defend | Role-dependent |
 | [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/) | Dataset signals versus infrastructure and job health | Defend | Role-dependent |
 | [Semantic layers and consistent metrics](/technical-foundations/databases-and-storage/semantic-layers-and-metrics/) | Grain, entities, dimensions, measures and named metrics | Defend | Role-dependent |
+
+### Product analytics
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Product analytics and event instrumentation](/technical-foundations/databases-and-storage/product-analytics-instrumentation/) | Capture trustworthy, privacy-conscious evidence of customer behavior. | Implement | Role-dependent |
+| [Conversion funnels, adoption, engagement, and retention](/technical-foundations/databases-and-storage/funnels-adoption-and-retention/) | Explain where customers find value, encounter friction, or stop returning. | Apply | Role-dependent |
+
+## Product Engineer focus
+
+Use these topics with the [Product Engineer roadmap](/start-here/tracks/#product-engineer) to connect engineering decisions to customer outcomes.
+
+- [Product analytics and event instrumentation](/technical-foundations/databases-and-storage/product-analytics-instrumentation/)
+- [Conversion funnels, adoption, engagement, and retention](/technical-foundations/databases-and-storage/funnels-adoption-and-retention/)
 
 ## Suggested routes
 

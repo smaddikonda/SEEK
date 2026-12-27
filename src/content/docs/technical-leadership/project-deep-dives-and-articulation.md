@@ -54,6 +54,15 @@ Choose one project and prepare a short pitch, an architecture walkthrough, a dec
 
 Present one project to an unfamiliar peer. Explain the problem, architecture, your contribution, alternatives, evidence, and learning, then handle follow-ups about failure and changed requirements. Adapt the account for a non-specialist decision maker and produce a concise written artifact. Another engineer should be able to use your documentation for a meaningful task without hidden context from you.
 
+## Product Engineer connections
+
+Use the [Product Engineer roadmap](/start-here/tracks/#product-engineer) with these related topics:
+
+- [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/)
+- [Product success metrics and guardrails](/technical-leadership/technical-strategy-and-influence/product-success-metrics/)
+- [Product economics and unit economics for engineers](/technical-leadership/technical-strategy-and-influence/product-economics-and-unit-economics/)
+- [Interpreting experimental results](/designing-and-operating-systems/software-testing-and-quality-engineering/interpreting-experimental-results/)
+
 ## Books for this track
 
 Optional companions for deeper study; every topic has a free learning route.

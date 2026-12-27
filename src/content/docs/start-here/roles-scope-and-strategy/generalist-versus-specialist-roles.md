@@ -7,13 +7,12 @@ sidebar:
 
 ## What it is
 
-A specialist has deep expertise in a narrow area, such as databases, security, compilers, or machine learning, and is the person others consult when that area becomes hard. A generalist works across many areas, connects them, and can move to wherever the most important problem sits. Most engineers combine both: deep in one or two areas and competent across others, sometimes called a T-shaped profile.
+A specialist brings deep expertise in a narrower area such as databases or security; a generalist connects disciplines and works across boundaries. Most engineers combine depth in one or two areas with competence across others (a T-shaped profile).
 
-The balance shifts with the role and the company. Small companies often value breadth, because each person covers many responsibilities. Large organizations often have room for deep specialists, along with generalists who connect teams. At senior levels, breadth beyond writing code matters: understanding the product, users, costs, and operations improves the decisions you make.
+Smaller companies often need breadth, while larger ones support deeper specialization. The [Product Engineer orientation](/start-here/tracks/#product-engineer) adds discovery, delivery, measurement, and iteration to either profile. At senior levels, understanding users, costs, and operations improves technical judgment.
 
-When you target a role, check what it needs. A role that calls for deep expertise rewards evidence of depth: difficult problems solved, internals understood, and trade-offs defended. A broader role rewards evidence of range: projects across layers, quick learning in new areas, and results beyond your own code.
+Specialist roles reward evidence of difficult problems solved and tradeoffs defended; broader roles reward evidence of cross-layer projects and outcomes beyond one's code. Choose depth and breadth deliberately against your goals.
 
-Plan your growth on both axes. Choose where to go deep because the area matters to your goals, and broaden deliberately so your depth stays useful.
 
 ## Why it matters
 
@@ -35,10 +34,6 @@ Positioning yourself for roles, choosing what to learn next, and answering quest
 - **Start with this:** [The Product-Minded Software Engineer (The Pragmatic Engineer)](https://blog.pragmaticengineer.com/the-product-minded-engineer/) — See what an engineer’s range beyond implementation includes. <a class="resource-details" href="/start-here/resource-catalog/#product-minded" aria-label="Resource details for The Product-Minded Software Engineer (The Pragmatic Engineer)">Resource details</a>
 - **Complementary:** [Staff archetypes — Staff Engineer (Will Larson)](https://staffeng.com/guides/staff-archetypes/) — Notice which archetypes lean toward depth and which toward breadth. <a class="resource-details" href="/start-here/resource-catalog/#staff-archetypes" aria-label="Resource details for Staff archetypes — Staff Engineer (Will Larson)">Resource details</a>
 
-### More ways to learn
-
-Choose the resources that address your checklist gaps; reading every link is optional. Articles and guides assume only the prerequisites listed above; videos are free to watch.
-
 - **Video:** [Tanya Reilly: Technical leadership and glue work](https://www.youtube.com/watch?v=KClAPipnKqw) — Coordination, invisible work, and how recognition affects career growth.
 - **Conference video:** [Charity Majors: The Engineer/Manager Pendulum Goes Mainstream](https://www.youtube.com/watch?v=wixbxvSxOdo) — Moving between technical leadership and management; the organizational support required.
 - **Guide:** [Will Larson: Finding the right company](https://staffeng.com/guides/finding-the-right-company/) — Evaluate whether a role values your strengths and supports the scope you want.
@@ -58,6 +53,8 @@ Describe your profile with specific examples of depth and breadth, and explain h
 
 ## Related topics
 
+- [Product discovery and user research](/technical-leadership/leadership-and-behavioral/product-discovery-and-user-research/)
+- [Post-launch evaluation and product lifecycle management](/designing-and-operating-systems/delivery-testing-and-platform/product-lifecycle-and-post-launch-ownership/)
 - [Gap analysis](/start-here/roles-scope-and-strategy/gap-analysis/)
 - [Interpreting job descriptions](/start-here/roles-scope-and-strategy/interpreting-job-descriptions/)
 - [Preparation prioritization](/start-here/roles-scope-and-strategy/preparation-prioritization/)
