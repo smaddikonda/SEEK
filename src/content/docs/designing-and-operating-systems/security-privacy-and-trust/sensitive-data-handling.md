@@ -61,6 +61,7 @@ Trace necessary sensitive data and its copies, justify purpose and recipients, a
 
 ## Related topics
 
+- [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/)
 - [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/)
 - [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/)
 - [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)

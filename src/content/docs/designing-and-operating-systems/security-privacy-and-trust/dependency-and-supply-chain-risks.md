@@ -63,6 +63,8 @@ Demonstrate artifact and dependency traceability with verified trust policy, bou
 
 ## Related topics
 
+- [Vulnerability management and risk prioritization](/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/)
+- [Security testing and analysis: SAST, DAST, SCA, and review](/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/)
 - [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
 - [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
 - [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)

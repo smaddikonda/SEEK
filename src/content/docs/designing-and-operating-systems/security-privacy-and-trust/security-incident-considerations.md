@@ -63,6 +63,7 @@ Present a coordinated containment and clean-recovery plan that addresses continu
 
 ## Related topics
 
+- [Security monitoring and detection engineering](/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/)
 - [Secrets](/designing-and-operating-systems/security-privacy-and-trust/secrets/)
 - [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)
 - [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/)

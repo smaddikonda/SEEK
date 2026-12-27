@@ -63,6 +63,8 @@ Show that a published dataset meets defined business checks and can detect and r
 
 ## Related topics
 
+- [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/)
+- [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/)
 - [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
 - [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/)
 - [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)

@@ -54,6 +54,8 @@ Map major risks to tests and describe what the suite cannot establish.
 
 ## Related topics
 
+- [Verification and validation](/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/)
+- [Test case design techniques](/designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design/)
 - [Testing tools](/technical-foundations/programming-language-fluency/testing-tools/)
 - [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/)
 - [Error models](/technical-foundations/software-construction-and-lld/error-models/)

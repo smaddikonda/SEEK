@@ -48,6 +48,8 @@ Show a small reliable suite that catches an actual asynchronous or recovery bug 
 
 ## Related topics
 
+- [API and contract testing](/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/)
+- [Flaky tests and their mitigation](/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/)
 - [Pagination and asynchronous races](/specialization-paths/frontend-engineering-and-ux/pagination-and-async-races/)
 - [Visual and cross-browser testing](/specialization-paths/frontend-engineering-and-ux/visual-and-cross-browser-testing/)
 - [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/)

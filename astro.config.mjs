@@ -423,6 +423,16 @@ export default defineConfig({
           "technical-foundations/databases-and-storage/data-platform-operations",
         ],
       },
+      {
+        "label": "Data transformation and trust",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/databases-and-storage/sql-transformation-frameworks",
+          "technical-foundations/databases-and-storage/data-contracts",
+          "technical-foundations/databases-and-storage/data-observability",
+          "technical-foundations/databases-and-storage/semantic-layers-and-metrics"
+        ]
+      },
     ],
   },
   {
@@ -477,6 +487,18 @@ export default defineConfig({
           "technical-foundations/distributed-systems/dead-letter-handling",
           "technical-foundations/distributed-systems/messaging-selection",
         ],
+      },
+      {
+        "label": "Distributed data processing",
+        "collapsed": true,
+        "items": [
+          "technical-foundations/distributed-systems/mapreduce",
+          "technical-foundations/distributed-systems/distributed-execution-dags",
+          "technical-foundations/distributed-systems/distributed-joins-and-shuffling",
+          "technical-foundations/distributed-systems/data-skew-and-partitioning",
+          "technical-foundations/distributed-systems/apache-spark",
+          "technical-foundations/distributed-systems/apache-flink-and-stateful-processing"
+        ]
       },
     ],
   }
@@ -615,30 +637,68 @@ export default defineConfig({
         ],
       },
       {
-        label: "Security, privacy, and trust",
-        collapsed: true,
-        items: [
-          { label: "Overview", slug: "designing-and-operating-systems/security-privacy-and-trust" },
-          "designing-and-operating-systems/security-privacy-and-trust/threat-modeling",
-          "designing-and-operating-systems/security-privacy-and-trust/authentication",
-          "designing-and-operating-systems/security-privacy-and-trust/authorization",
-          "designing-and-operating-systems/security-privacy-and-trust/identity-federation",
-          "designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts",
-          "designing-and-operating-systems/security-privacy-and-trust/least-privilege",
-          "designing-and-operating-systems/security-privacy-and-trust/tenant-isolation",
-          "designing-and-operating-systems/security-privacy-and-trust/secrets",
-          "designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management",
-          "designing-and-operating-systems/security-privacy-and-trust/input-validation",
-          "designing-and-operating-systems/security-privacy-and-trust/injection",
-          "designing-and-operating-systems/security-privacy-and-trust/ssrf",
-          "designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities",
-          "designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks",
-          "designing-and-operating-systems/security-privacy-and-trust/audit-logging",
-          "designing-and-operating-systems/security-privacy-and-trust/abuse-prevention",
-          "designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling",
-          "designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion",
-          "designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations",
-        ],
+        "label": "Security, privacy, and trust",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "designing-and-operating-systems/security-privacy-and-trust"
+          },
+          {
+            "label": "Principles and identity",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/security-privacy-and-trust/threat-modeling",
+              "designing-and-operating-systems/security-privacy-and-trust/authentication",
+              "designing-and-operating-systems/security-privacy-and-trust/authorization",
+              "designing-and-operating-systems/security-privacy-and-trust/identity-federation",
+              "designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts",
+              "designing-and-operating-systems/security-privacy-and-trust/least-privilege",
+              "designing-and-operating-systems/security-privacy-and-trust/security-design-principles",
+              "designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access",
+              "designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture"
+            ]
+          },
+          {
+            "label": "Application assurance and lifecycle",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/security-privacy-and-trust/tenant-isolation",
+              "designing-and-operating-systems/security-privacy-and-trust/input-validation",
+              "designing-and-operating-systems/security-privacy-and-trust/injection",
+              "designing-and-operating-systems/security-privacy-and-trust/ssrf",
+              "designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities",
+              "designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks",
+              "designing-and-operating-systems/security-privacy-and-trust/abuse-prevention",
+              "designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle",
+              "designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis",
+              "designing-and-operating-systems/security-privacy-and-trust/api-security-assurance",
+              "designing-and-operating-systems/security-privacy-and-trust/vulnerability-management"
+            ]
+          },
+          {
+            "label": "Cloud and infrastructure security",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/security-privacy-and-trust/secrets",
+              "designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management",
+              "designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails",
+              "designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening"
+            ]
+          },
+          {
+            "label": "Data protection and security operations",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/security-privacy-and-trust/audit-logging",
+              "designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling",
+              "designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion",
+              "designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations",
+              "designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment",
+              "designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering"
+            ]
+          }
+        ]
       },
       {
         label: "Delivery, testing, and platform engineering",
@@ -708,6 +768,55 @@ export default defineConfig({
             ],
           },
         ],
+      },
+      {
+        "label": "Software testing and quality engineering",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Overview",
+            "slug": "designing-and-operating-systems/software-testing-and-quality-engineering"
+          },
+          {
+            "label": "Foundations and test design",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing"
+            ]
+          },
+          {
+            "label": "Generative and model-based testing",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/software-testing-and-quality-engineering/property-based-testing",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/mutation-testing",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/fuzz-testing",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/model-based-testing"
+            ]
+          },
+          {
+            "label": "Automation and interfaces",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture"
+            ]
+          },
+          {
+            "label": "Trustworthy feedback and delivery",
+            "collapsed": true,
+            "items": [
+              "designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage",
+              "designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates"
+            ]
+          }
+        ]
       },
     ],
   },

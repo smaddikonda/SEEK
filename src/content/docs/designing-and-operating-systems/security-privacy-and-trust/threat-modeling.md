@@ -61,6 +61,9 @@ Produce an actionable model that connects trust boundaries to prioritized threat
 
 ## Related topics
 
+- [Security design principles and assurance](/designing-and-operating-systems/security-privacy-and-trust/security-design-principles/)
+- [Secure software development lifecycle](/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/)
+- [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/)
 - [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
 - [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
 - [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)

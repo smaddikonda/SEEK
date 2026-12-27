@@ -30,10 +30,13 @@ Inside a track, topics carry their own priority: Core, Role-dependent, or Advanc
 - [Full-stack engineer](#fullstack)
 - [Frontend engineer](#frontend)
 - [AI application engineer](#ai)
-- [DevOps, SRE, or platform engineer](#infra)
-- [Security engineer (application or cloud)](#security)
+- [DevOps engineer](#devops)
+- [Site reliability engineer](#sre)
+- [Platform engineer](#platform)
+- [Application security engineer](#appsec)
+- [Cloud security engineer](#cloudsec)
 - [Data engineer](#data)
-- [Quality or test automation engineer](#qa)
+- [SDET / test automation engineer](#qa)
 
 **Goal-based paths**
 
@@ -76,6 +79,7 @@ Students seeking an internship and new graduates preparing for a first engineeri
    - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
    - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ someone else can run your project from your instructions and reproduce its tests.
 
@@ -144,6 +148,7 @@ Developers who learned outside a degree program, and experienced professionals m
    - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
    - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ your project has tests, a clear structure, and documented decisions.
@@ -203,6 +208,7 @@ Engineers who deliver well within a team and want to take on larger scope and am
    - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can describe how your service is measured, how it fails, and how a change reaches production safely.
 
@@ -352,6 +358,7 @@ Engineers who build and run services and want a complete, well-rounded backend f
    - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-rec">Recommended</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can describe how a change is tested, released, secured, and rolled back.
 
@@ -416,6 +423,7 @@ Engineers who work across the browser and the backend and want depth on both sid
    - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can design a complete feature across client, API, and data.
 
@@ -485,6 +493,7 @@ Engineers who specialize in interfaces and want browser depth while keeping the 
    - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
    - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can describe how a frontend change is tested, released, and rolled back.
@@ -564,6 +573,7 @@ Engineers building products on language models who want production-grade reliabi
    - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
    - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
 
    _Done when:_ you can present an AI system’s architecture and trade-offs.
 
@@ -581,279 +591,468 @@ Engineers building products on language models who want production-grade reliabi
 
 </details>
 
-<details class="path-accordion" id="infra">
-<summary><h3 id="infra-title">DevOps, SRE, or platform engineer</h3></summary>
+<span id="infra"></span>
 
-Engineers who run infrastructure, keep services reliable, or build the platforms other engineers use.
+<details class="path-accordion" id="devops">
+<summary><h3 id="devops-title">DevOps engineer</h3></summary>
 
-**Start with:** Basic experience running services and a scripting language. Use the developer tooling track to strengthen command-line and version-control proficiency.
+Automate dependable build, provisioning, release and operational feedback across teams. DevOps is a collaborative practice; this route emphasizes engineering the delivery flow.
 
-**Defer for now:** Frontend depth and application-level algorithm practice beyond what interviews require.
+**Start with:** Basic scripting, version control and experience running an application.
+
+**Defer for now:** Deep SLO governance or building an internal developer platform until delivery fundamentals are established.
 
 <Steps>
 
-1. **Orient.** These roles overlap, so a baseline and a look at your target role’s scope tell you where to emphasize.
+1. **Automate and diagnose.** Build repeatable tooling and understand host/network behavior.
 
-   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you have a ranked gap list and know whether the role is delivery, reliability, or platform focused.
+   Focus: [Shell scripting and automation](/technical-foundations/developer-tooling-and-workflow/shell-scripting/), [Build systems and task runners](/technical-foundations/developer-tooling-and-workflow/build-systems-and-task-runners/), [Network diagnostics and troubleshooting tools](/technical-foundations/networking-and-web-foundations/network-diagnostics/).
 
-2. **How systems run.** Everything in these roles rests on how processes, memory, and networks behave under load.
+   _Done when:_ you can automate a repeatable service setup and diagnose a failed connection.
+
+2. **Provision infrastructure.** Treat environments as declared, reviewable state.
+
+   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-core">Core</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Infrastructure provisioning, state, and drift](/designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code/), [Virtual cloud networks, subnets, routing, and NAT](/designing-and-operating-systems/cloud-and-infrastructure-engineering/virtual-cloud-networks/), [Cloud IAM and workload identity](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access/).
+
+   _Done when:_ you can plan, apply and diagnose a controlled infrastructure change without manual drift.
+
+3. **Build and release safely.** Establish artifact identity, pipeline evidence and rollback.
+
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-core">Core</span>
+
+   Focus: [Reproducible builds and dependency management](/designing-and-operating-systems/delivery-testing-and-platform/reproducible-builds/), [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/), [Feature flags, deployment strategies, and compatibility](/designing-and-operating-systems/delivery-testing-and-platform/feature-flags-and-deployments/), [Continuous testing and quality gates](/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/).
+
+   _Done when:_ you can deliver a versioned immutable artifact with quality gates and recovery criteria.
+
+4. **Operate and secure delivery.** Protect approvals, identities and runtime feedback.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Observability](/designing-and-operating-systems/reliability-and-operations/observability/), [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/), [Secure software development lifecycle](/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/).
+
+   _Done when:_ you can identify a broken rollout and restore a known-good version while preserving evidence.
+
+5. **Improve the delivery system.** Use evidence to reduce friction rather than just add tools.
+
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/), [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/).
+
+   _Done when:_ you can explain a measured improvement in lead time, feedback or change safety.
+
+</Steps>
+
+**Milestone:** A reusable pipeline and infrastructure definition for a small service, with an artifact digest, test gate, protected deploy identity, rollout verification and rollback record.
+
+</details>
+
+<details class="path-accordion" id="sre">
+<summary><h3 id="sre-title">Site reliability engineer (SRE)</h3></summary>
+
+Own service reliability through SLOs, error budgets, operational readiness, incident response and engineering away toil.
+
+**Start with:** Experience running a service and reading operational signals.
+
+**Defer for now:** Deep platform product work and exhaustive delivery-tool coverage.
+
+<Steps>
+
+1. **Understand failure and resource limits.** Build an operational model of hosts, networks and services.
 
    - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
    - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can diagnose a slow or failing host or connection from first principles.
+   Focus: [Partial failure](/technical-foundations/distributed-systems/partial-failure/), [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/), [Network diagnostics and troubleshooting tools](/technical-foundations/networking-and-web-foundations/network-diagnostics/).
 
-3. **Automation and code.** Operations work is increasingly software work: tools, pipelines, and platform APIs.
+   _Done when:_ you can diagnose a saturated dependency and distinguish delay from failure.
 
-   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
-   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-rec">Recommended</span>
-   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
-   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
-   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you write and test automation without lookups.
-
-4. **Delivery and platforms.** This is the defining area: build, deploy, orchestrate, and give engineers a dependable platform.
-
-   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-core">Core</span>
-   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
-
-   _Done when:_ you can describe how a change is built, released, observed, and rolled back.
-
-5. **Reliability and performance.** Reliability goals, incident response, and capacity are the daily substance of SRE.
+2. **Define reliability and signals.** Start with user outcomes rather than infrastructure dashboards.
 
    - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
    - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-core">Core</span>
 
-   _Done when:_ you can set a service objective, respond to an incident, and verify recovery.
+   Focus: [SLIs, SLOs, and SLAs](/designing-and-operating-systems/reliability-and-operations/slis-slos-and-slas/), [Error budgets](/designing-and-operating-systems/reliability-and-operations/error-budgets/), [Alert quality](/designing-and-operating-systems/reliability-and-operations/alert-quality/), [Telemetry cardinality](/designing-and-operating-systems/reliability-and-operations/telemetry-cardinality/).
 
-6. **Distributed design.** Failures in distributed systems drive most incidents. Design judgment lets you prevent them.
+   _Done when:_ you can derive an SLI, SLO, error budget and actionable alert.
 
-   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
+3. **Engineer resilience.** Design controls for capacity, dependency failures and safe change.
+
    - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-core">Core</span>
    - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can describe how a design fails and how it recovers.
+   Focus: [Capacity planning](/designing-and-operating-systems/reliability-and-operations/capacity-planning/), [Bulkheads](/designing-and-operating-systems/reliability-and-operations/bulkheads/), [Disaster recovery](/designing-and-operating-systems/reliability-and-operations/disaster-recovery/), [Autoscaling, elasticity, and load distribution](/designing-and-operating-systems/cloud-and-infrastructure-engineering/autoscaling-and-elasticity/).
 
-7. **Security.** Infrastructure holds the keys. Least privilege, trust boundaries, and secrets handling belong to the role.
+   _Done when:_ you can explain failure boundaries and quantify recovery objectives.
 
-   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+4. **Respond and learn.** Practice diagnosis, mitigation, incident coordination and prevention.
 
-   _Done when:_ you can review an infrastructure change for identity and trust-boundary risks.
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
 
-8. **Collaborate and practice.** These roles serve other engineers, so communication and incident leadership matter.
+   Focus: [Incident response](/designing-and-operating-systems/reliability-and-operations/incident-response/), [Runbooks](/designing-and-operating-systems/reliability-and-operations/runbooks/), [Postmortems](/designing-and-operating-systems/reliability-and-operations/postmortems/), [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/).
 
-   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   _Done when:_ you can run a tabletop, restore data and write a blameless follow-up.
+
+5. **Remove toil.** Automate recurring work while preserving controls and operational ownership.
+
    - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
-   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can lead and explain an incident review.
+   Focus: [Operational ownership](/designing-and-operating-systems/reliability-and-operations/operational-ownership/), [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/).
+
+   _Done when:_ you can distinguish toil reduction from merely shifting work to another team.
 
 </Steps>
 
-**Milestone:** A delivery or reliability improvement you can measure, with the incident or toil it removed.
+**Milestone:** An SLO-backed service with telemetry and paging, a load/failure exercise, incident record and measured toil or reliability improvement.
 
 </details>
 
-<details class="path-accordion" id="security">
-<summary><h3 id="security-title">Security engineer (application or cloud)</h3></summary>
+<details class="path-accordion" id="platform">
+<summary><h3 id="platform-title">Platform engineer</h3></summary>
 
-Engineers who secure applications, cloud environments, or both.
+Build an internal developer platform as a product: paved paths, stable APIs, self-service and safe operational defaults.
 
-**Start with:** Experience reading and writing code, and basic familiarity with how web and cloud systems fit together.
+**Start with:** Experience shipping or operating services and understanding developers’ workflows.
 
-**Defer for now:** Frontend design and non-security specialization.
+**Defer for now:** Deep incident-specialist or bespoke application feature development unless needed for the platform.
 
 <Steps>
 
-1. **Orient.** A baseline separates application-security from cloud-security gaps.
+1. **Understand users and integration.** Identify developer journeys and repeated friction; automate the common paths.
 
-   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you know whether your emphasis is application, cloud, or both.
-
-2. **How systems work.** You cannot secure what you cannot explain. Networks, runtimes, and code are the ground you review.
-
-   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-rec">Recommended</span>
-   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
-   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
-   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
-   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you can trace data and authority through a request across layers.
-
-3. **Security in depth.** This is your core track: identity, authority, trust boundaries, data protection, and recovery.
-
-   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-rec">Recommended</span>
-   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
-
-   _Done when:_ you can threat-model a system and defend controls for each risk.
-
-4. **Secure design and delivery.** Controls are cheapest when built into design and pipelines.
-
-   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
    - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
-   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you can add security requirements to a design and a pipeline.
-
-5. **Data, distribution, and operations.** Data stores, distributed trust, and incident response are where many real failures occur.
-
-   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
-   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-rec">Recommended</span>
-   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you can describe detection and recovery for a security incident.
-
-6. **Communicate and practice.** Security work succeeds when findings are understood and acted on.
-
    - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
    - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
-   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can explain a finding to engineers and to leadership.
+   Focus: [Developer experience, self-service, and paved paths](/designing-and-operating-systems/delivery-testing-and-platform/developer-experience/), [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/), [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/).
+
+   _Done when:_ you can define a platform user segment, common task and success measure.
+
+2. **Build a dependable control plane.** Use infrastructure APIs, desired state and lifecycle controls.
+
+   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-rec">Recommended</span>
+   - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Infrastructure provisioning, state, and drift](/designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code/), [Orchestration: desired state and reconciliation](/designing-and-operating-systems/delivery-testing-and-platform/orchestration/), [Control plane versus data plane](/designing-and-operating-systems/delivery-testing-and-platform/control-and-data-planes/).
+
+   _Done when:_ you can provision and reconcile a service with auditable state and clear failure status.
+
+3. **Design interfaces and paved paths.** Treat templates and platform APIs as long-lived products.
+
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/), [Build-versus-buy and platform operating cost](/designing-and-operating-systems/delivery-testing-and-platform/platform-build-versus-buy/), [Interfaces and contracts](/technical-foundations/software-construction-and-lld/interfaces-and-contracts/).
+
+   _Done when:_ you can design versioned service onboarding with documented ownership and escape hatches.
+
+4. **Provide guardrails and evidence.** Bake in safe identity, workload isolation, delivery checks and observability.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Cloud security posture and preventive guardrails](/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/), [Namespaces, RBAC, and workload isolation](/designing-and-operating-systems/delivery-testing-and-platform/workload-isolation/), [Continuous testing and quality gates](/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/).
+
+   _Done when:_ you can run a small workload through the paved path and verify its policy and test outcomes.
+
+5. **Operate the platform as a product.** Manage adoption, support, upgrades and cost rather than maximizing abstraction.
+
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Platform adoption, documentation, and feedback](/designing-and-operating-systems/delivery-testing-and-platform/platform-adoption/), [Ownership boundaries and support responsibilities](/designing-and-operating-systems/delivery-testing-and-platform/platform-ownership/), [Cloud pricing, cost allocation, and FinOps](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-cost-and-finops/).
+
+   _Done when:_ you can explain adoption, support boundaries and operational burden with user evidence.
 
 </Steps>
 
-**Milestone:** A threat model and review for a real system, with findings, fixes, and remaining risks stated plainly.
+**Milestone:** A self-service onboarding path with a versioned API or template, secure defaults, lifecycle/rollback, documentation, a service ownership boundary and adoption feedback.
+
+</details>
+
+<span id="security"></span>
+
+<details class="path-accordion" id="appsec">
+<summary><h3 id="appsec-title">Application security engineer</h3></summary>
+
+Partner with development teams to prevent, find, prioritize and verify application security issues throughout the SDLC.
+
+**Start with:** Experience reading code, HTTP requests, identity and data flows.
+
+**Defer for now:** Deep cloud fleet governance or specialized reverse engineering unless the role requires it.
+
+<Steps>
+
+1. **Understand the application.** Trace untrusted data and identity across interfaces and components.
+
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-rec">Recommended</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [API design](/technical-foundations/software-construction-and-lld/api-design/), [Security design principles and assurance](/designing-and-operating-systems/security-privacy-and-trust/security-design-principles/), [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/).
+
+   _Done when:_ you can draw a request path with trust boundaries and protected resources.
+
+2. **Design application controls.** Build correct identity, authorization and input handling.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+   - [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/), [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/), [Common web vulnerabilities](/designing-and-operating-systems/security-privacy-and-trust/common-web-vulnerabilities/), [API security design and assurance](/designing-and-operating-systems/security-privacy-and-trust/api-security-assurance/).
+
+   _Done when:_ you can design negative tests for tenant separation, authentication and untrusted inputs.
+
+3. **Verify controls.** Combine review and automated security testing with explicitly authorized manual verification.
+
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Security testing and analysis: SAST, DAST, SCA, and review](/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/), [Fuzz testing](/designing-and-operating-systems/software-testing-and-quality-engineering/fuzz-testing/), [API and contract testing](/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/).
+
+   _Done when:_ you can provide evidence of a control failure and a remediation regression test in an owned environment.
+
+4. **Embed security in delivery.** Prioritize findings and make release controls sustainable.
+
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Secure software development lifecycle](/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/), [Vulnerability management and risk prioritization](/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/), [Dependency and supply-chain risks](/designing-and-operating-systems/security-privacy-and-trust/dependency-and-supply-chain-risks/).
+
+   _Done when:_ you can triage findings, validate fixes and defend a time-bound exception.
+
+5. **Protect data and respond.** Maintain sensitive-data boundaries and support incident response.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/), [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/).
+
+   _Done when:_ you can clearly communicate a finding, impacted users, fix and remaining risk.
+
+</Steps>
+
+**Milestone:** A threat model and authorized application review, negative-control tests, prioritized findings with validated fixes and a sustainable secure-development gate.
+
+</details>
+
+<details class="path-accordion" id="cloudsec">
+<summary><h3 id="cloudsec-title">Cloud security engineer</h3></summary>
+
+Design and monitor cloud identity, network boundaries, resource posture, workload isolation and incident readiness across environments.
+
+**Start with:** Basic cloud networking, operating-system concepts and service identities.
+
+**Defer for now:** Deep browser and application-specific exploitation techniques unless part of the role.
+
+<Steps>
+
+1. **Trace infrastructure boundaries.** Understand shared responsibility, network paths and workload isolation.
+
+   - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-core">Core</span>
+   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-core">Core</span>
+   - [Computer science and runtime fundamentals](/technical-foundations/cs-and-runtime-fundamentals/) <span class="lvl lvl-core">Core</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Cloud computing and service models](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-service-models/), [Virtual cloud networks, subnets, routing, and NAT](/designing-and-operating-systems/cloud-and-infrastructure-engineering/virtual-cloud-networks/), [Firewalls, stateful filtering, and network segmentation](/technical-foundations/networking-and-web-foundations/firewalls-and-network-segmentation/).
+
+   _Done when:_ you can draw control- and data-plane paths and assign control owners.
+
+2. **Govern access and trust.** Review human and machine entitlements, short-lived access and policy enforcement.
+
+   - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
+
+   Focus: [Cloud IAM and workload identity](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access/), [Identity governance and privileged access](/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/), [Zero trust architecture](/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/).
+
+   _Done when:_ you can evaluate an effective permission and plan credential revocation or emergency access.
+
+3. **Establish posture and workload guardrails.** Turn governance into reviewable infrastructure controls and runtime boundaries.
+
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Cloud landing zones, resource hierarchy, and governance](/designing-and-operating-systems/cloud-and-infrastructure-engineering/landing-zones-and-governance/), [Cloud security posture and preventive guardrails](/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/), [Workload and runtime hardening](/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/).
+
+   _Done when:_ you can identify drift, reject a prohibited change and verify workload isolation.
+
+4. **Detect and respond.** Build telemetry coverage, triage and recovery playbooks.
+
+   - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Security monitoring and detection engineering](/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/), [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/), [Vulnerability management and risk prioritization](/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/).
+
+   _Done when:_ you can test a synthetic cloud detection and explain containment, evidence and recovery.
+
+5. **Protect data and validate governance.** Classify storage, key custody, exceptions and accountability.
+
+   - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
+   - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Encryption and key management](/designing-and-operating-systems/security-privacy-and-trust/encryption-and-key-management/), [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/), [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/).
+
+   _Done when:_ you can present an access and posture review with verified remediation and remaining risk.
+
+</Steps>
+
+**Milestone:** A sandbox cloud security baseline with scoped identity, preventive guardrails, posture findings, workload hardening, synthetic detections and a verified incident playbook.
 
 </details>
 
 <details class="path-accordion" id="data">
 <summary><h3 id="data-title">Data engineer</h3></summary>
 
-Engineers who build the pipelines, storage, and platforms that analytics and machine learning depend on.
+Build trustworthy data products from ingestion and transformation through analytics, operations and governance.
 
-**Start with:** Experience with SQL and one programming language.
+**Start with:** SQL proficiency and experience programming transformations.
 
-**Defer for now:** Frontend depth and low-level systems detail.
+**Defer for now:** Deep frontend, application architecture or specific product certification until the data fundamentals are clear.
 
 <Steps>
 
-1. **Orient.** A baseline separates data-modeling gaps from engineering gaps.
-
-   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you have a ranked gap list.
-
-2. **Language and coding.** Pipelines are software. Clean code and problem solving carry the work and the interviews.
-
-   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
-   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
-   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
-   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you solve unseen problems and write testable transformations.
-
-3. **Data foundations.** This is the core: modeling, storage, query behavior, and data platforms.
+1. **Build data and query foundations.** Model at the right grain, understand query plans, and version transformations.
 
    - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-core">Core</span>
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
+   - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
+   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can model, query, and tune data and explain correctness and recovery guarantees.
+   Focus: [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/), [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/), [Query plans](/technical-foundations/databases-and-storage/query-plans/), [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/).
 
-4. **Distributed processing.** Data at scale is distributed, so messaging, ordering, and failure semantics matter.
+   _Done when:_ you can write correct joins and explain cardinality, storage layout and cost.
+
+2. **Reason about distributed execution.** Choose computation strategy from data movement, state and recovery rather than brand.
 
    - [Distributed systems](/technical-foundations/distributed-systems/) <span class="lvl lvl-core">Core</span>
-
-   _Done when:_ you can explain delivery guarantees and how a pipeline handles duplicates and failures.
-
-5. **Design, operate, and protect.** Pipelines must be designed for scale, observed, delivered safely, and secured.
-
    - [Cloud and infrastructure engineering](/designing-and-operating-systems/cloud-and-infrastructure-engineering/) <span class="lvl lvl-rec">Recommended</span>
-   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-core">Core</span>
+   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [MapReduce and distributed aggregation](/technical-foundations/distributed-systems/mapreduce/), [Distributed execution and DAGs](/technical-foundations/distributed-systems/distributed-execution-dags/), [Distributed joins and shuffling](/technical-foundations/distributed-systems/distributed-joins-and-shuffling/), [Data skew and compute partitioning](/technical-foundations/distributed-systems/data-skew-and-partitioning/), [Apache Spark and distributed batch execution](/technical-foundations/distributed-systems/apache-spark/), [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/).
+
+   _Done when:_ you can explain a distributed join plan, skew and task recovery; choose batch or streaming.
+
+3. **Transform and serve data.** Build reliable, incremental transformations and consistent business metrics.
+
+   - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/), [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/), [SQL transformation frameworks and analytics engineering](/technical-foundations/databases-and-storage/sql-transformation-frameworks/), [Semantic layers and consistent metrics](/technical-foundations/databases-and-storage/semantic-layers-and-metrics/).
+
+   _Done when:_ you can handle late updates, backfills and a metric at two grains.
+
+4. **Own data reliability.** Define contracts, checks, lineage and freshness; recover without silent corruption.
+
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-core">Core</span>
    - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-core">Core</span>
-   - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-core">Core</span>
-   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/), [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/), [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/), [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/).
+
+   _Done when:_ you can diagnose a green job with incorrect results and demonstrate reconciliation after recovery.
+
+5. **Protect and operate.** Design lifecycle, access, cost and stakeholder ownership.
+
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-core">Core</span>
-
-   _Done when:_ you can describe how a pipeline is monitored, released, and secured.
-
-6. **Build well.** Maintainable data code and sound interfaces reduce long-term cost.
-
-   - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-rec">Recommended</span>
-   - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
-   - [AI application and agent engineering](/specialization-paths/ai-application-and-agent-engineering/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you can structure a pipeline for testing and change.
-
-7. **Explain and practice.** Data engineers serve analysts and product teams, so communication is central.
-
    - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
    - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
-   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can explain data quality and trade-offs to non-engineers.
+   Focus: [Access control, privacy, retention, and deletion](/technical-foundations/databases-and-storage/data-governance/), [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/), [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/).
+
+   _Done when:_ you can explain data access, correction and retention decisions to a consumer.
 
 </Steps>
 
-**Milestone:** A pipeline you can design, test, run, and recover, with data quality and lineage addressed.
+**Milestone:** A reproducible pipeline with a declared contract, batch and streaming trade-off, versioned transformations, data quality checks, lineage, canonical metric and tested backfill.
 
 </details>
 
 <details class="path-accordion" id="qa">
-<summary><h3 id="qa-title">Quality or test automation engineer</h3></summary>
+<summary><h3 id="qa-title">SDET / test automation engineer</h3></summary>
 
-Engineers who design test strategy and build automation that gives teams fast, trustworthy feedback.
+Create reliable, maintainable test systems and improve the evidence teams use to ship software; include exploratory quality work, not just automation volume.
 
-**Start with:** Experience writing automated tests and reading application code.
+**Start with:** Ability to write and read code, run basic tests and understand acceptance criteria.
 
-**Defer for now:** Deep distributed-systems and architecture material.
+**Defer for now:** Specialist infrastructure depth until test architecture and evidence quality are established.
 
 <Steps>
 
-1. **Orient.** A baseline shows whether to build coding depth or testing depth first.
+1. **Design evidence from risk.** Choose techniques and coverage by failure consequences, not test count.
 
-   - [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) <span class="lvl lvl-rec">Recommended</span>
+   - [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/) <span class="lvl lvl-core">Core</span>
+   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you have a ranked gap list.
+   Focus: [Verification and validation](/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/), [Risk-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/), [Test case design techniques](/designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design/), [Exploratory and regression testing](/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/).
 
-2. **Language and coding.** Automation is software. Strong coding makes tests faster, clearer, and less flaky.
+   _Done when:_ you can derive boundary, decision-table and exploratory cases linked to meaningful risks.
 
-   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
+2. **Engineer maintainable automation.** Build testable software and credible replacements for dependencies.
+
    - [Programming language fluency](/technical-foundations/programming-language-fluency/) <span class="lvl lvl-core">Core</span>
-   - [Coding and problem solving](/technical-foundations/coding-and-problem-solving/) <span class="lvl lvl-core">Core</span>
-   - [Java](/specialization-paths/java-refresher/), [Python](/specialization-paths/python-refresher/), or [JavaScript](/specialization-paths/javascript-refresher/) refresher <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you write clear, maintainable test code in your language.
-
-3. **Construction and delivery.** Good tests depend on good design, and tests earn their value in pipelines.
-
+   - [Developer tooling and engineering workflow](/technical-foundations/developer-tooling-and-workflow/) <span class="lvl lvl-core">Core</span>
    - [Software construction and low-level design](/technical-foundations/software-construction-and-lld/) <span class="lvl lvl-core">Core</span>
    - [Object-oriented design and design patterns](/technical-foundations/object-oriented-design-and-design-patterns/) <span class="lvl lvl-rec">Recommended</span>
-   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
 
-   _Done when:_ you can design a risk-based suite and run it reliably in CI.
+   Focus: [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/), [Test doubles, mocks, stubs, and fakes](/designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles/), [API and contract testing](/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/), [Test data and environment management](/designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments/), [Test automation architecture](/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/).
 
-4. **Understand what you test.** Knowing networks, data, security, and interfaces lets you find defects other testers miss.
+   _Done when:_ you can automate critical journeys and API contracts with isolated realistic data.
+
+3. **Expand discovery.** Use generated inputs, models, mutation and structural coverage to expose blind spots.
 
    - [Networking and web foundations](/technical-foundations/networking-and-web-foundations/) <span class="lvl lvl-rec">Recommended</span>
    - [Databases, storage, and data platforms](/technical-foundations/databases-and-storage/) <span class="lvl lvl-rec">Recommended</span>
    - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/) <span class="lvl lvl-rec">Recommended</span>
    - [Frontend engineering and user experience](/specialization-paths/frontend-engineering-and-ux/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can explain how a defect could arise at each layer.
+   Focus: [Property-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/property-based-testing/), [Mutation testing](/designing-and-operating-systems/software-testing-and-quality-engineering/mutation-testing/), [Fuzz testing](/designing-and-operating-systems/software-testing-and-quality-engineering/fuzz-testing/), [Model-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/model-based-testing/), [Code coverage and its limitations](/designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage/).
 
-5. **Reliability, load, and design.** Quality extends to behavior under load and failure.
+   _Done when:_ you can reproduce a generated failure and explain why high coverage is insufficient.
 
+4. **Deliver trustworthy feedback.** Control flakiness and gate only on meaningful evidence.
+
+   - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/) <span class="lvl lvl-core">Core</span>
    - [Reliability and production operations](/designing-and-operating-systems/reliability-and-operations/) <span class="lvl lvl-rec">Recommended</span>
    - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/) <span class="lvl lvl-rec">Recommended</span>
+
+   Focus: [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/), [Flaky tests and their mitigation](/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/), [Continuous testing and quality gates](/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/).
+
+   _Done when:_ you can run parallel tests deterministically and diagnose a failure from artifacts.
+
+5. **Expand quality beyond happy paths.** Choose accessibility, performance, security, and recovery checks according to product risk.
+
    - [High-level system design](/designing-and-operating-systems/high-level-system-design/) <span class="lvl lvl-rec">Recommended</span>
-
-   _Done when:_ you can design a load or failure test and interpret its results.
-
-6. **Communicate and practice.** Quality work relies on clear defect reports and trade-off discussions.
-
-   - [Communicating technical work](/technical-leadership/project-deep-dives-and-articulation/) <span class="lvl lvl-rec">Recommended</span>
    - [Leadership and collaboration](/technical-leadership/leadership-and-behavioral/) <span class="lvl lvl-rec">Recommended</span>
-   - [Interview practice and calibration](/practice-and-job-search/interview-practice-and-calibration/) <span class="lvl lvl-rec">Recommended</span>
 
-   _Done when:_ you can explain what remains untested and why.
+   Focus: [Accessibility testing and audit](/specialization-paths/frontend-engineering-and-ux/accessibility-testing/), [Security testing and analysis: SAST, DAST, SCA, and review](/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/), [Load and stress testing](/designing-and-operating-systems/performance-and-efficiency/load-and-stress-testing/), [Restore testing](/designing-and-operating-systems/reliability-and-operations/restore-testing/).
+
+   _Done when:_ you can report remaining risk and the evidence for a release decision.
 
 </Steps>
 
-**Milestone:** A risk-based suite for a service or interface, run reliably in CI, with what remains untested stated honestly.
+**Milestone:** A layered test portfolio for an owned service with risk cases, exploration charter, API contract, generated test, isolated parallel runs, flake policy, quality gate and explicit residual risk.
 
 </details>
 
@@ -946,7 +1145,7 @@ For engineers who are not interviewing now but want to stay sharp and keep evide
 
 <div class="route-legend not-content"><span class="dot dot-core" aria-hidden="true"></span> Core <span class="dot dot-rec" aria-hidden="true"></span> Recommended <span class="dot dot-opt" aria-hidden="true"></span> Optional</div>
 
-<div class="not-content route-matrix-wrap" tabindex="0" role="region" aria-label="Track relevance by role"><table class="route-matrix"><thead><tr><th scope="col" class="rm-track">Track</th><th scope="col"><span>Student or new grad</span></th><th scope="col"><span>Career changer</span></th><th scope="col"><span>Mid-level to Senior</span></th><th scope="col"><span>Staff or Principal</span></th><th scope="col"><span>Backend</span></th><th scope="col"><span>Full-stack</span></th><th scope="col"><span>Frontend</span></th><th scope="col"><span>AI</span></th><th scope="col"><span>DevOps, SRE, platform</span></th><th scope="col"><span>Security</span></th><th scope="col"><span>Data</span></th><th scope="col"><span>Quality, test automation</span></th></tr></thead><tbody><tr class="rm-group"><th scope="rowgroup" colspan="13">Start here</th></tr><tr><th scope="row" class="rm-track"><a href="/start-here/roles-scope-and-strategy/">Roles, scope, and preparation strategy</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Technical foundations</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/coding-and-problem-solving/">Coding and problem solving</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/programming-language-fluency/">Programming language fluency</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/developer-tooling-and-workflow/">Developer tooling and engineering workflow</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/software-construction-and-lld/">Software construction and low-level design</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/object-oriented-design-and-design-patterns/">Object-oriented design and design patterns</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/cs-and-runtime-fundamentals/">Computer science and runtime fundamentals</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/networking-and-web-foundations/">Networking and web foundations</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/databases-and-storage/">Databases, storage, and data platforms</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/distributed-systems/">Distributed systems</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Building and running systems</th></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/high-level-system-design/">High-level system design</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/cloud-and-infrastructure-engineering/">Cloud and infrastructure engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/reliability-and-operations/">Reliability and production operations</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/performance-and-efficiency/">Performance and efficiency</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/security-privacy-and-trust/">Security, privacy, and trust</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/delivery-testing-and-platform/">Delivery, testing, and platform engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Technical leadership</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/leadership-and-behavioral/">Leadership and collaboration</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/technical-strategy-and-influence/">Technical strategy and organizational influence</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/project-deep-dives-and-articulation/">Communicating technical work</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Specialization paths</th></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/ai-application-and-agent-engineering/">AI application and agent engineering</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/frontend-engineering-and-ux/">Frontend engineering and user experience</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track">Language refreshers</th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="13">Practice and job search</th></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/interview-practice-and-calibration/">Interview practice and calibration</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/job-search-and-role-selection/">Job search and role selection</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr></tbody></table></div>
+<div class="not-content route-matrix-wrap" tabindex="0" role="region" aria-label="Track relevance by role"><table class="route-matrix"><thead><tr><th scope="col" class="rm-track">Track</th><th scope="col"><span>Student or new grad</span></th><th scope="col"><span>Career changer</span></th><th scope="col"><span>Mid-level to Senior</span></th><th scope="col"><span>Staff or Principal</span></th><th scope="col"><span>Backend</span></th><th scope="col"><span>Full-stack</span></th><th scope="col"><span>Frontend</span></th><th scope="col"><span>AI</span></th><th scope="col"><span>DevOps</span></th><th scope="col"><span>SRE</span></th><th scope="col"><span>Platform</span></th><th scope="col"><span>AppSec</span></th><th scope="col"><span>Cloud security</span></th><th scope="col"><span>Data</span></th><th scope="col"><span>SDET / test automation</span></th></tr></thead><tbody><tr class="rm-group"><th scope="rowgroup" colspan="16">Start here</th></tr><tr><th scope="row" class="rm-track"><a href="/start-here/roles-scope-and-strategy/">Roles, scope, and preparation strategy</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="16">Technical foundations</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/coding-and-problem-solving/">Coding and problem solving</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/programming-language-fluency/">Programming language fluency</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/developer-tooling-and-workflow/">Developer tooling and engineering workflow</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/software-construction-and-lld/">Software construction and low-level design</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/object-oriented-design-and-design-patterns/">Object-oriented design and design patterns</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/cs-and-runtime-fundamentals/">Computer science and runtime fundamentals</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/networking-and-web-foundations/">Networking and web foundations</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/databases-and-storage/">Databases, storage, and data platforms</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-foundations/distributed-systems/">Distributed systems</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="16">Building and running systems</th></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/high-level-system-design/">High-level system design</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/cloud-and-infrastructure-engineering/">Cloud and infrastructure engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/reliability-and-operations/">Reliability and production operations</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/performance-and-efficiency/">Performance and efficiency</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/security-privacy-and-trust/">Security, privacy, and trust</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/delivery-testing-and-platform/">Delivery, testing, and platform engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr><th scope="row" class="rm-track"><a href="/designing-and-operating-systems/software-testing-and-quality-engineering/">Software testing and quality engineering</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="16">Technical leadership</th></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/leadership-and-behavioral/">Leadership and collaboration</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/technical-strategy-and-influence/">Technical strategy and organizational influence</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/technical-leadership/project-deep-dives-and-articulation/">Communicating technical work</a></th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="16">Specialization paths</th></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/ai-application-and-agent-engineering/">AI application and agent engineering</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/specialization-paths/frontend-engineering-and-ux/">Frontend engineering and user experience</a></th><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td></tr><tr><th scope="row" class="rm-track">Language refreshers</th><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr class="rm-group"><th scope="rowgroup" colspan="16">Practice and job search</th></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/interview-practice-and-calibration/">Interview practice and calibration</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr><tr><th scope="row" class="rm-track"><a href="/practice-and-job-search/job-search-and-role-selection/">Job search and role selection</a></th><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-core" aria-hidden="true"></span><span class="sr-only">Core</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-rec" aria-hidden="true"></span><span class="sr-only">Recommended</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td><td><span class="dot dot-opt" aria-hidden="true"></span><span class="sr-only">Optional</span></td></tr></tbody></table></div>
 
 ## All tracks
 
@@ -974,6 +1173,7 @@ For engineers who are not interviewing now but want to stay sharp and keep evide
 - [Performance and efficiency](/designing-and-operating-systems/performance-and-efficiency/): Measure useful performance, locate bottlenecks, and defend efficiency tradeoffs.
 - [Security, privacy, and trust](/designing-and-operating-systems/security-privacy-and-trust/): Reason about identity, authority, trust boundaries, data protection, and secure recovery.
 - [Delivery, testing, and platform engineering](/designing-and-operating-systems/delivery-testing-and-platform/): Build trustworthy artifacts, test useful behavior, deliver safely, and operate developer platforms.
+- [Software testing and quality engineering](/designing-and-operating-systems/software-testing-and-quality-engineering/): Risk-based test design, generative testing, maintainable automation, and reliable delivery evidence.
 
 ### Technical leadership
 

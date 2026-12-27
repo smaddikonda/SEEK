@@ -52,6 +52,8 @@ Evaluate a hypothetical permission request and explain which policies grant acce
 
 ## Related topics
 
+- [Identity governance and privileged access](/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/)
+- [Zero trust architecture](/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/)
 - [Cloud landing zones, resource hierarchy, and governance](/designing-and-operating-systems/cloud-and-infrastructure-engineering/landing-zones-and-governance/)
 - [Infrastructure provisioning, state, and drift](/designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code/)
 - [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)

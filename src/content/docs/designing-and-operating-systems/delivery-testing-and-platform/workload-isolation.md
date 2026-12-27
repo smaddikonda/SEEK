@@ -55,6 +55,7 @@ Demonstrate the API, runtime, data, network, and capacity boundaries appropriate
 
 ## Related topics
 
+- [Workload and runtime hardening](/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/)
 - [Configuration, ConfigMaps, Secrets, and access controls](/designing-and-operating-systems/delivery-testing-and-platform/configuration-and-secrets/)
 - [Load balancing and network policies](/designing-and-operating-systems/delivery-testing-and-platform/network-policies/)
 - [Templates, platform APIs, and policy enforcement](/designing-and-operating-systems/delivery-testing-and-platform/platform-apis-and-policies/)

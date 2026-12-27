@@ -53,6 +53,9 @@ Reproduce a failing test from its recorded inputs and explain how time, state, r
 
 ## Related topics
 
+- [Flaky tests and their mitigation](/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/)
+- [Test data and environment management](/designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments/)
+- [Property-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/property-based-testing/)
 - [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
 - [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/)
 - [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)

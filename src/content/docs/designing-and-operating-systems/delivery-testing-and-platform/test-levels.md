@@ -54,6 +54,8 @@ Show complementary evidence for a local invariant, an integration contract, and 
 
 ## Related topics
 
+- [Test doubles, mocks, stubs, and fakes](/designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles/)
+- [API and contract testing](/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/)
 - [Test pyramids and alternatives](/designing-and-operating-systems/delivery-testing-and-platform/test-strategy/)
 - [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/)
 - [Environment consistency and local multi-service development](/designing-and-operating-systems/delivery-testing-and-platform/local-development/)

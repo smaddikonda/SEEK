@@ -60,6 +60,7 @@ Defend a star schema's grain and history model and verify aggregates against the
 
 ## Related topics
 
+- [Semantic layers and consistent metrics](/technical-foundations/databases-and-storage/semantic-layers-and-metrics/)
 - [Data warehouses](/technical-foundations/databases-and-storage/data-warehouses/)
 - [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/)
 - [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)

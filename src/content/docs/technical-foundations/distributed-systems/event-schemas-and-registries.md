@@ -52,6 +52,7 @@ Demonstrate compatible rollout and historical replay while separately validating
 
 ## Related topics
 
+- [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/)
 - [Event sourcing](/technical-foundations/distributed-systems/event-sourcing/)
 - [Retention, replay, compaction, and tombstones](/technical-foundations/distributed-systems/kafka-retention-and-compaction/)
 - [Ordering guarantees](/technical-foundations/distributed-systems/ordering-guarantees/)

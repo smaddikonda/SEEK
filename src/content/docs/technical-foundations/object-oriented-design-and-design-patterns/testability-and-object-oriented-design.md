@@ -52,6 +52,8 @@ Explain which test verifies the contract and which integration exercises real de
 
 ## Related topics
 
+- [Test automation architecture](/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/)
+- [Test doubles, mocks, stubs, and fakes](/designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles/)
 - [Testing strategy](/technical-foundations/software-construction-and-lld/testing-strategy/)
 - [Dependency injection and inversion of control](/technical-foundations/object-oriented-design-and-design-patterns/dependency-injection-and-inversion-of-control/)
 

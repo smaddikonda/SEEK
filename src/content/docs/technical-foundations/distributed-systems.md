@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Distributed systems require explicit reasoning about delay, uncertainty, concurrent work, and recovery. This track covers **36 topics**: general foundations and patterns, followed by messaging and Kafka as a concrete implementation example.
+Distributed systems require explicit reasoning about delay, uncertainty, concurrent work, and recovery. This track covers **42 topics**: general foundations and patterns, followed by messaging, Kafka, and distributed data processing as implementation examples.
 
 Each page includes a definition, concept checklist, depth and priority, learning links, three practice scenarios, and an observable readiness check. Focus on the invariant being protected and the scope of each guarantee.
 
@@ -57,7 +57,23 @@ Each page includes a definition, concept checklist, depth and priority, learning
 
 Kafka is an implementation example, not a requirement for every architecture. Core means a foundation for this track, including explaining Kafka's basic contract; specialist administration and implementing a production consensus protocol are optional. The [topic format](/start-here/topic-format/) defines the depth and priority labels.
 
+## Distributed compute
+
+### Distributed data processing
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [MapReduce and distributed aggregation](/technical-foundations/distributed-systems/mapreduce/) | Input splits, map, partition, shuffle, reduce and output | Apply | Role-dependent |
+| [Distributed execution and DAGs](/technical-foundations/distributed-systems/distributed-execution-dags/) | Logical versus physical plan; jobs, stages and tasks | Apply | Role-dependent |
+| [Distributed joins and shuffling](/technical-foundations/distributed-systems/distributed-joins-and-shuffling/) | Shuffle partitioning, network transfer, serialization and spill | Defend | Role-dependent |
+| [Data skew and compute partitioning](/technical-foundations/distributed-systems/data-skew-and-partitioning/) | Partition count, key distribution and task granularity | Defend | Role-dependent |
+| [Apache Spark and distributed batch execution](/technical-foundations/distributed-systems/apache-spark/) | Driver, executor, cluster manager, application and task | Apply | Role-dependent |
+| [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/) | Operator graph, parallel subtasks, keyBy and state ownership | Defend | Role-dependent |
+
 ## Suggested routes
+
+- **Distributed data processing:** [MapReduce and distributed aggregation](/technical-foundations/distributed-systems/mapreduce/) → [Distributed execution and DAGs](/technical-foundations/distributed-systems/distributed-execution-dags/) → [Distributed joins and shuffling](/technical-foundations/distributed-systems/distributed-joins-and-shuffling/) → [Data skew and compute partitioning](/technical-foundations/distributed-systems/data-skew-and-partitioning/) → [Apache Spark and distributed batch execution](/technical-foundations/distributed-systems/apache-spark/).
+- **Stateful streaming:** [Stream processing](/technical-foundations/distributed-systems/stream-processing/) → [Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/) → [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/).
 
 - **Reason about correctness:** [Partial failure](/technical-foundations/distributed-systems/partial-failure/) → [Clocks and ordering](/technical-foundations/distributed-systems/clocks-and-ordering/) → [Consistency models](/technical-foundations/distributed-systems/consistency-models/) → [Replication](/technical-foundations/distributed-systems/replication/) → [Quorums](/technical-foundations/distributed-systems/quorums/). Use concrete histories and state an invariant before selecting a guarantee.
 - **Reason about authority:** [Consensus](/technical-foundations/distributed-systems/consensus-fundamentals/) → [Leader election](/technical-foundations/distributed-systems/leader-election/) → [Coordination](/technical-foundations/distributed-systems/distributed-coordination/) → [Split brain](/technical-foundations/distributed-systems/split-brain-behavior/). Separate ownership decisions from enforcement at the protected resource.
@@ -85,6 +101,7 @@ Start with a broad conceptual book, then choose a messaging or workflow speciali
 | [Kafka: The Definitive Guide, 2nd edition — Gwen Shapira, Todd Palino, Rajini Sivaram, and Krit Petty](https://www.oreilly.com/library/view/kafka-the-definitive/9781492043072/) | Producers, consumers, internals, reliability, delivery, and operating clusters. Compare release-specific configuration and historical ZooKeeper material with your Kafka version. | Paid book/subscription; publisher preview available. |
 | [Streaming Systems — Tyler Akidau, Slava Chernyak, and Reuven Lax](https://www.oreilly.com/library/view/streaming-systems/9781491983867/) | Event time, watermarks, windows, triggers, state, and correctness. Read after basic Kafka and stream-processing concepts. | Paid book/subscription; publisher preview available. |
 | [Microservices Patterns — Chris Richardson](https://www.manning.com/books/microservices-patterns) | Transactional outbox, idempotent consumers, sagas, CQRS, and service data boundaries. Work through a single business workflow while reading. | Paid book; publisher samples available. |
+| [Learning Spark, 2nd edition — Jules Damji et al.](https://www.oreilly.com/library/view/learning-spark-2nd/9781492050032/) | Execution, DataFrames, shuffles and performance; apply concepts beyond Spark | Paid book; verify version-specific syntax |
 
 ## Overarching courses and practical resources
 
@@ -95,6 +112,8 @@ Start with a broad conceptual book, then choose a messaging or workflow speciali
 - [Jepsen: Consistency Models](https://jepsen.io/consistency) — An illustrated map for checking exactly which histories your application permits.
 - [The Secret Lives of Data: Raft](https://thesecretlivesofdata.com/raft/) — Interactive election, replication, and partition walkthroughs before the longer consensus papers.
 - [AWS Builders' Library](https://aws.amazon.com/builders-library/) — Production design articles on retries, idempotency, leader election, overload, and recovery; use the focused article links on topic pages.
+- [Apache Flink: DataStream training](https://nightlies.apache.org/flink/flink-docs-stable/docs/learn-flink/overview/) and [Spark: RDD guide](https://spark.apache.org/docs/latest/rdd-programming-guide.html) — Work through the execution and recovery concepts before API details.
+
 
 ## Track readiness
 

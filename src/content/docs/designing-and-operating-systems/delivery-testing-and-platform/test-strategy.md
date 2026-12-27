@@ -54,6 +54,9 @@ Defend a test portfolio by the faults it detects and the confidence gaps it deli
 
 ## Related topics
 
+- [Risk-based testing](/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/)
+- [Code coverage and its limitations](/designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage/)
+- [Continuous testing and quality gates](/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/)
 - [Unit, integration, contract, and end-to-end testing](/designing-and-operating-systems/delivery-testing-and-platform/test-levels/)
 - [Deterministic testing](/designing-and-operating-systems/delivery-testing-and-platform/deterministic-testing/)
 - [CI/CD and infrastructure as code](/designing-and-operating-systems/delivery-testing-and-platform/ci-cd-and-iac/)

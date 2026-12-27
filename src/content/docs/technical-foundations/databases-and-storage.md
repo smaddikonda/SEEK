@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-Follow data from an operational schema through storage, replication, analytical models, and reliable pipelines. This track covers 41 topics across three areas. Use the checklists to locate gaps, the links to study, and the practice scenarios to produce evidence of understanding.
+Follow data from an operational schema through storage, replication, analytical models, and reliable pipelines. This track covers 45 topics across four areas. Use the checklists to locate gaps, the links to study, and the practice scenarios to produce evidence of understanding.
 
 ## Topic pages
 
@@ -68,7 +68,22 @@ Follow data from an operational schema through storage, replication, analytical 
 
 The [topic format](/start-here/topic-format/) explains depth and priority labels. Core means a foundation for this track; it does not require memorizing every product's configuration. Role-dependent topics need deeper practice when the workload is part of your responsibilities.
 
+## Data engineering specialization
+
+### Data transformation and trust
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [SQL transformation frameworks and analytics engineering](/technical-foundations/databases-and-storage/sql-transformation-frameworks/) | Staging, intermediate and consumption model boundaries | Apply | Role-dependent |
+| [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/) | Producer, consumers, ownership and discoverability | Defend | Role-dependent |
+| [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/) | Dataset signals versus infrastructure and job health | Defend | Role-dependent |
+| [Semantic layers and consistent metrics](/technical-foundations/databases-and-storage/semantic-layers-and-metrics/) | Grain, entities, dimensions, measures and named metrics | Defend | Role-dependent |
+
 ## Suggested routes
+
+- **Analytics engineering:** [Fact tables, dimensions, and slowly changing dimensions](/technical-foundations/databases-and-storage/dimensional-modeling/) → [SQL transformation frameworks and analytics engineering](/technical-foundations/databases-and-storage/sql-transformation-frameworks/) → [Semantic layers and consistent metrics](/technical-foundations/databases-and-storage/semantic-layers-and-metrics/).
+- **Data trust:** [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/) → [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/) → [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/) → [Data lineage, provenance, and discoverability](/technical-foundations/databases-and-storage/data-lineage/).
+- **Compute at scale:** [Distributed execution and DAGs](/technical-foundations/distributed-systems/distributed-execution-dags/) → [Distributed joins and shuffling](/technical-foundations/distributed-systems/distributed-joins-and-shuffling/) → [Apache Spark and distributed batch execution](/technical-foundations/distributed-systems/apache-spark/) → [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/).
 
 - **Build a relational foundation:** [Relational modeling](/technical-foundations/databases-and-storage/relational-modeling/) → [Constraints](/technical-foundations/databases-and-storage/constraints/) → [SQL](/technical-foundations/databases-and-storage/sql/) → [Joins and window functions](/technical-foundations/databases-and-storage/joins-and-window-functions/) → [Indexes](/technical-foundations/databases-and-storage/indexes/) → [Query plans](/technical-foundations/databases-and-storage/query-plans/).
 - **Protect correctness and recoverability:** [Transactions](/technical-foundations/databases-and-storage/transactions/) → [Isolation](/technical-foundations/databases-and-storage/isolation/) → [Locking and MVCC](/technical-foundations/databases-and-storage/locking-and-mvcc/) → [Schema evolution](/technical-foundations/databases-and-storage/schema-evolution/) → [Replication](/technical-foundations/databases-and-storage/replication/) → [Backups](/technical-foundations/databases-and-storage/backups/).
@@ -101,6 +116,7 @@ Books provide a continuous treatment across this track. Choose one by your goal;
 | [Database Internals — Alex Petrov](https://www.databass.dev/) | Storage engines, B-trees, log-structured storage, logs, and distributed data systems | Start with the storage-engine chapters; implementation details are a deeper pass. |
 | [Database System Concepts — Silberschatz, Korth, and Sudarshan](https://www.db-book.com/) | Relational theory, SQL, query processing, transactions, and recovery | Use the SQL, indexing, concurrency, and recovery chapters with the authors' slides and labs. Textbook is commercial; selected online material is free. |
 | [The Data Warehouse Toolkit — Ralph Kimball and Margy Ross](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/books/) | Fact grain, dimensions, slowly changing dimensions, and dimensional modeling | Start with basic techniques, then choose a worked business-domain example. |
+| [Fundamentals of Data Engineering — Joe Reis and Matt Housley](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/) | End-to-end lifecycle, architecture, orchestration and stewardship | Paid book; use the lifecycle and serving chapters |
 
 ## Courses and resources across the track
 
@@ -111,6 +127,7 @@ Books provide a continuous treatment across this track. Choose one by your goal;
 | [PostgreSQL tutorial](https://www.postgresql.org/docs/current/tutorial.html) | Free hands-on documentation | Use one disposable database to connect modeling, SQL, constraints, and transactions. |
 | [Kimball dimensional modeling techniques](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/) | Free original concept explanations | Look up grain, fact types, dimensions, and history alongside warehouse exercises. |
 | [Google SRE: Data processing pipelines](https://sre.google/workbook/data-processing/) | Free open book chapter | Connect pipeline correctness with freshness, observability, capacity, and recovery. |
+| [dbt: SQL models](https://docs.getdbt.com/docs/build/sql-models) and [data tests](https://docs.getdbt.com/docs/build/data-tests) | Free focused guides | Model and verify a small transformation graph; compare materializations. |
 
 ## Track readiness
 

@@ -7,7 +7,7 @@ sidebar:
 
 Security reasoning identifies what a system must protect, which identities and inputs it trusts, and how its controls behave during normal use, change, and failure. Privacy adds purpose, minimization, recipients, and lifecycle responsibilities for data.
 
-This track covers **19 topics**. Each page includes a definition, checklist, learning links, three practical scenarios, and a readiness check. Treat controls as verifiable properties across the full data and authority path.
+This track covers **30 topics**. Each page includes a definition, checklist, learning links, three practical scenarios, and a readiness check. Treat controls as verifiable properties across the full data and authority path. Specialist topics deepen identity governance, secure development, cloud security, privacy engineering, and detection.
 
 ## Topic pages
 
@@ -35,7 +35,44 @@ This track covers **19 topics**. Each page includes a definition, checklist, lea
 
 Core means a foundation for this track; it does not mean every engineer must implement an identity provider or cryptographic primitive. Use maintained components and verify their configuration and integration. The [topic format](/start-here/topic-format/) defines depth labels.
 
+## Specialist security competencies
+
+### Principles and identity
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Security design principles and assurance](/designing-and-operating-systems/security-privacy-and-trust/security-design-principles/) | Assets, CIA properties, threat, vulnerability, exposure and risk | Defend | Core |
+| [Identity governance and privileged access](/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/) | Joiner, mover, leaver events; provisioning and deprovisioning | Defend | Role-dependent |
+| [Zero trust architecture](/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/) | Resource-oriented access and no implicit network trust | Defend | Role-dependent |
+
+### Application assurance and lifecycle
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Secure software development lifecycle](/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/) | Security requirements and design review before implementation | Defend | Core |
+| [Security testing and analysis: SAST, DAST, SCA, and review](/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/) | Static, dynamic, interactive and dependency analysis scopes | Apply | Core |
+| [API security design and assurance](/designing-and-operating-systems/security-privacy-and-trust/api-security-assurance/) | Object-, function- and property-level authorization | Implement | Core |
+| [Vulnerability management and risk prioritization](/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/) | Asset inventory, discovery, duplicates and affected-version evidence | Defend | Core |
+
+### Cloud and infrastructure security
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Cloud security posture and preventive guardrails](/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/) | Shared responsibility across infrastructure, managed services and SaaS | Defend | Role-dependent |
+| [Workload and runtime hardening](/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/) | Host, VM and container trust and isolation boundaries | Apply | Role-dependent |
+
+### Data protection and security operations
+
+| Topic | Focus | Depth | Priority |
+|---|---|---|---|
+| [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/) | Privacy versus confidentiality; data processing and individual impact | Defend | Role-dependent |
+| [Security monitoring and detection engineering](/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/) | Telemetry sources, event schemas, timestamps and identity correlation | Apply | Role-dependent |
+
 ## Suggested routes
+
+- **Application security:** [Security design principles and assurance](/designing-and-operating-systems/security-privacy-and-trust/security-design-principles/) → [Secure software development lifecycle](/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/) → [API security design and assurance](/designing-and-operating-systems/security-privacy-and-trust/api-security-assurance/) → [Security testing and analysis: SAST, DAST, SCA, and review](/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/) → [Vulnerability management and risk prioritization](/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/).
+- **Cloud security:** [Cloud IAM and workload identity](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access/) → [Identity governance and privileged access](/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/) → [Zero trust architecture](/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/) → [Cloud security posture and preventive guardrails](/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/) → [Workload and runtime hardening](/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/) → [Security monitoring and detection engineering](/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/).
+- **Privacy engineering:** [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/) → [Privacy engineering and impact assessment](/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/) → [Retention and deletion](/designing-and-operating-systems/security-privacy-and-trust/retention-and-deletion/).
 
 - **Map trust and risk:** [Threat modeling](/designing-and-operating-systems/security-privacy-and-trust/threat-modeling/) → [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/). Identify assets, identities, data copies, purpose, recipients, and prioritized misuse.
 - **Protect identity and authority:** [Authentication](/designing-and-operating-systems/security-privacy-and-trust/authentication/) → [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/) → [Identity federation](/designing-and-operating-systems/security-privacy-and-trust/identity-federation/) → [OAuth and OIDC concepts](/designing-and-operating-systems/security-privacy-and-trust/oauth-oidc-concepts/) → [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/) → [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/). Test negative cases and lifecycle changes as well as successful login.
@@ -67,6 +104,7 @@ Choose a book for a connected treatment across this track; topic pages offer sho
 | [Security Engineering — Ross Anderson](https://www.cl.cam.ac.uk/archive/rja14/book.html) | Threats, usability, cryptography, access control, boundaries, privacy, and assurance | Free third-edition chapters are available from the author's university page. Start with opponents, access control, and boundaries, then select relevant domains. |
 | [Secure by Design — Dan Bergh Johnsson, Daniel Deogun, and Daniel Sawano](https://www.manning.com/books/secure-by-design) | Making domain models, invariants, and software design carry security responsibilities | Read alongside input validation, authorization, and threat-modeling exercises. Commercial book. |
 | [Real-World Cryptography — David Wong](https://www.manning.com/books/real-world-cryptography) | Cryptographic primitives, protocols, authentication, and practical application choices | Start with hashes, authenticated encryption, and key exchange; use maintained libraries for implementation. Commercial book. |
+| [The Application Security Program Handbook — Derek Fisher](https://www.manning.com/books/application-security-program-handbook) | Secure lifecycle, risk ownership and security program practices | Paid book; use chapters on verification and vulnerability response |
 
 ## Courses and resources across the track
 
@@ -77,6 +115,7 @@ Choose a book for a connected treatment across this track; topic pages offer sho
 | [Threat Modeling Manifesto](https://www.threatmodelingmanifesto.org/) | Short original method and values | Use its questions to connect system diagrams, threats, mitigations, and verification. |
 | [LINDDUN](https://linddun.org/) | Free privacy threat-modeling method and materials | Add privacy risks and data lifecycle questions to security threat models. |
 | [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/) | Free verification framework | Select requirements after learning the concepts; record the applicable version and scope. |
+| [OWASP SAMM model](https://owaspsamm.org/model/) | Free maturity model | Map secure development activities and measures to a team’s delivery flow. |
 
 ## Track readiness
 

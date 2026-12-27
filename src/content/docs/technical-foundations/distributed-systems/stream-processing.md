@@ -55,6 +55,7 @@ Explain where state lives and how inputs, state, and outputs remain consistent d
 
 ## Related topics
 
+- [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/)
 - [Event time, windows, watermarks, and late data](/technical-foundations/distributed-systems/event-time-and-watermarks/)
 - [Offsets, checkpointing, lag, and recovery](/technical-foundations/distributed-systems/kafka-offsets-and-recovery/)
 - [Overload and backpressure](/technical-foundations/distributed-systems/overload-and-backpressure/)

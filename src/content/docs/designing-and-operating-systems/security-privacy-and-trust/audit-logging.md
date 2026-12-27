@@ -61,6 +61,7 @@ Reconstruct a significant action reliably while demonstrating controlled access,
 
 ## Related topics
 
+- [Security monitoring and detection engineering](/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/)
 - [Authorization](/designing-and-operating-systems/security-privacy-and-trust/authorization/)
 - [Sensitive-data handling](/designing-and-operating-systems/security-privacy-and-trust/sensitive-data-handling/)
 - [Security incident considerations](/designing-and-operating-systems/security-privacy-and-trust/security-incident-considerations/)

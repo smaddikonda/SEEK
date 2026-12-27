@@ -60,6 +60,7 @@ Choose a partition key from access and lifecycle requirements, and verify which 
 
 ## Related topics
 
+- [Data skew and compute partitioning](/technical-foundations/distributed-systems/data-skew-and-partitioning/)
 - [Sharding](/technical-foundations/databases-and-storage/sharding/)
 - [Partition pruning, file sizing, and compaction](/technical-foundations/databases-and-storage/file-layout-and-compaction/)
 - [Retention](/technical-foundations/databases-and-storage/retention/)

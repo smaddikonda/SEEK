@@ -63,6 +63,8 @@ Present dataset-level objectives, actionable alerts, a recovery runbook, and a c
 
 ## Related topics
 
+- [Data observability and quality incident response](/technical-foundations/databases-and-storage/data-observability/)
+- [Data skew and compute partitioning](/technical-foundations/distributed-systems/data-skew-and-partitioning/)
 - [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 - [Pipeline orchestration, dependencies, and backfills](/technical-foundations/databases-and-storage/pipeline-orchestration/)
 - [Separation of storage and compute](/technical-foundations/databases-and-storage/storage-compute-separation/)

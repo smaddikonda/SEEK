@@ -62,6 +62,7 @@ Present a staged migration with measurable gates, bounded load, and an honest ro
 
 ## Related topics
 
+- [Data contracts and producer-consumer ownership](/technical-foundations/databases-and-storage/data-contracts/)
 - [Constraints](/technical-foundations/databases-and-storage/constraints/)
 - [Snapshots, schema evolution, and table maintenance](/technical-foundations/databases-and-storage/table-maintenance/)
 - [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)

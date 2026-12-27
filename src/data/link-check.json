@@ -4123,9 +4123,342 @@
    "unverified": 0,
    "broken": 0,
    "checkedAt": "2026-12-15"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/api-security-assurance/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/": {
+   "total": 8,
+   "ok": 3,
+   "blocked": 5,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/privacy-engineering-and-assessment/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/secure-software-development-lifecycle/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/security-design-principles/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/": {
+   "total": 8,
+   "ok": 6,
+   "blocked": 2,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/security-testing-and-analysis/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/": {
+   "total": 8,
+   "ok": 6,
+   "blocked": 2,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/": {
+   "total": 8,
+   "ok": 5,
+   "blocked": 3,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/code-coverage/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/continuous-testing-and-quality-gates/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/": {
+   "total": 8,
+   "ok": 6,
+   "blocked": 2,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/": {
+   "total": 8,
+   "ok": 4,
+   "blocked": 4,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/fuzz-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/model-based-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/mutation-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/property-based-testing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/": {
+   "total": 8,
+   "ok": 7,
+   "blocked": 1,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/": {
+   "total": 8,
+   "ok": 3,
+   "blocked": 5,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/test-case-design/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments/": {
+   "total": 8,
+   "ok": 6,
+   "blocked": 2,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/test-doubles/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/designing-and-operating-systems/software-testing-and-quality-engineering/verification-and-validation/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/databases-and-storage/data-contracts/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/databases-and-storage/data-observability/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/databases-and-storage/semantic-layers-and-metrics/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/databases-and-storage/sql-transformation-frameworks/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/apache-spark/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/data-skew-and-partitioning/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/distributed-execution-dags/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/distributed-joins-and-shuffling/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
+  },
+  "/technical-foundations/distributed-systems/mapreduce/": {
+   "total": 8,
+   "ok": 8,
+   "blocked": 0,
+   "unverified": 0,
+   "broken": 0,
+   "checkedAt": "2026-12-26"
   }
  },
  "issues": [
+  {
+   "url": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/"
+   ]
+  },
+  {
+   "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/",
+    "/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/",
+    "/designing-and-operating-systems/security-privacy-and-trust/workload-and-runtime-hardening/",
+    "/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/"
+   ]
+  },
+  {
+   "url": "https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_findings.html",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/"
+   ]
+  },
+  {
+   "url": "https://docs.cloud.google.com/architecture/blueprints/security-foundations",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/",
+    "/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/"
+   ]
+  },
+  {
+   "url": "https://docs.cloud.google.com/security-command-center/docs/security-command-center-overview",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/",
+    "/designing-and-operating-systems/security-privacy-and-trust/security-monitoring-and-detection-engineering/"
+   ]
+  },
   {
    "url": "https://leetcode.com/problems/01-matrix/",
    "status": "blocked",
@@ -7734,6 +8067,74 @@
    ]
   },
   {
+   "url": "https://playwright.dev/docs/api-testing",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/api-and-contract-testing/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/best-practices",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/",
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/browser-contexts",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/",
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/clock",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/pom",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/test-fixtures",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/",
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-data-and-environments/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/test-parallel",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/"
+   ]
+  },
+  {
+   "url": "https://playwright.dev/docs/trace-viewer",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/flaky-tests/",
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/test-automation-architecture/"
+   ]
+  },
+  {
    "url": "https://withpersona.com/careers/ai-policy",
    "status": "blocked",
    "code": 403,
@@ -7748,15 +8149,6 @@
    "pages": [
     "/technical-leadership/leadership-and-behavioral/customer-focus/",
     "/technical-leadership/leadership-and-behavioral/ethical-decisions/"
-   ]
-  },
-  {
-   "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
-   "status": "unverified",
-   "code": 0,
-   "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
-   "pages": [
-    "/technical-foundations/networking-and-web-foundations/proxies/"
    ]
   },
   {
@@ -7805,6 +8197,38 @@
    "code": 429,
    "pages": [
     "/technical-foundations/object-oriented-design-and-design-patterns/visitor/"
+   ]
+  },
+  {
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/"
+   ]
+  },
+  {
+   "url": "https://www.cisa.gov/resources-tools/resources/minimum-requirements-vulnerability-exploitability-exchange-vex",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/vulnerability-management/"
+   ]
+  },
+  {
+   "url": "https://www.cisa.gov/resources-tools/resources/zero-trust-maturity-model",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/zero-trust-architecture/"
+   ]
+  },
+  {
+   "url": "https://www.cisecurity.org/cis-benchmarks",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/"
    ]
   },
   {
@@ -7958,6 +8382,32 @@
    "pages": [
     "/technical-foundations/object-oriented-design-and-design-patterns/singleton/"
    ]
+  },
+  {
+   "url": "https://www.satisfice.com/download/session-based-test-management",
+   "status": "blocked",
+   "code": 406,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/",
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/risk-based-testing/"
+   ]
+  },
+  {
+   "url": "https://www.stickyminds.com/article/use-session-based-testing-structure-exploratory-testing",
+   "status": "blocked",
+   "code": 403,
+   "pages": [
+    "/designing-and-operating-systems/software-testing-and-quality-engineering/exploratory-and-regression-testing/"
+   ]
+  },
+  {
+   "url": "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/",
+   "status": "unverified",
+   "code": 0,
+   "note": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+   "pages": [
+    "/technical-foundations/networking-and-web-foundations/proxies/"
+   ]
   }
  ],
  "scopedChecks": [
@@ -7969,6 +8419,18 @@
    "summary": {
     "ok": 348,
     "blocked": 25,
+    "unverified": 0,
+    "broken": 0
+   }
+  },
+  {
+   "scope": "Phase 2 specialist engineering additions",
+   "checkedAt": "2026-12-26",
+   "topicPages": 36,
+   "uniqueLinks": 200,
+   "summary": {
+    "ok": 181,
+    "blocked": 19,
     "unverified": 0,
     "broken": 0
    }

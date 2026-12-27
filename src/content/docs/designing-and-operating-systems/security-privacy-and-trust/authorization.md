@@ -61,6 +61,8 @@ Demonstrate server-side enforcement for every operation and resource, including 
 
 ## Related topics
 
+- [API security design and assurance](/designing-and-operating-systems/security-privacy-and-trust/api-security-assurance/)
+- [Identity governance and privileged access](/designing-and-operating-systems/security-privacy-and-trust/identity-governance-and-privileged-access/)
 - [Least privilege](/designing-and-operating-systems/security-privacy-and-trust/least-privilege/)
 - [Tenant isolation](/designing-and-operating-systems/security-privacy-and-trust/tenant-isolation/)
 - [Audit logging](/designing-and-operating-systems/security-privacy-and-trust/audit-logging/)

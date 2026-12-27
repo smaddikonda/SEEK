@@ -51,6 +51,7 @@ Explain how a new team obtains a governed environment without receiving organiza
 
 ## Related topics
 
+- [Cloud security posture and preventive guardrails](/designing-and-operating-systems/security-privacy-and-trust/cloud-security-posture-and-guardrails/)
 - [Cloud IAM and workload identity](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-identity-and-access/)
 - [Infrastructure provisioning, state, and drift](/designing-and-operating-systems/cloud-and-infrastructure-engineering/infrastructure-as-code/)
 - [Resource quotas, tagging, inventory, and configuration](/designing-and-operating-systems/cloud-and-infrastructure-engineering/cloud-resource-operations/)

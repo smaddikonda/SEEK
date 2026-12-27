@@ -51,6 +51,7 @@ Demonstrate the window result and state lifecycle for on-time, late, extremely l
 
 ## Related topics
 
+- [Apache Flink and stateful stream processing](/technical-foundations/distributed-systems/apache-flink-and-stateful-processing/)
 - [Stream processing](/technical-foundations/distributed-systems/stream-processing/)
 - [Per-partition versus global ordering](/technical-foundations/distributed-systems/kafka-partition-ordering/)
 - [Reconciliation](/technical-foundations/distributed-systems/reconciliation/)

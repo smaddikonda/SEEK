@@ -62,6 +62,8 @@ Present a rerunnable, interval-aware DAG with a bounded backfill plan and data-l
 
 ## Related topics
 
+- [Distributed execution and DAGs](/technical-foundations/distributed-systems/distributed-execution-dags/)
+- [SQL transformation frameworks and analytics engineering](/technical-foundations/databases-and-storage/sql-transformation-frameworks/)
 - [CDC integration and incremental processing](/technical-foundations/databases-and-storage/incremental-processing/)
 - [Data quality, validation, and reconciliation](/technical-foundations/databases-and-storage/data-quality/)
 - [Freshness, completeness, and cost](/technical-foundations/databases-and-storage/data-platform-operations/)
