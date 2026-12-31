@@ -13,7 +13,8 @@ Dependencies and incorporated third-party code retain their own licenses.
 ## Original written content: CC BY 4.0
 
 Original explanatory text, roadmaps, worksheets, and natural-language AI prompts
-in `src/content/docs/` are licensed under the
+in `src/content/docs/` and the learning-agent steering file
+`public/seek-learning-agent.md` are licensed under the
 [Creative Commons Attribution 4.0 International License](LICENSES/CC-BY-4.0.txt).
 See the [human-readable summary](https://creativecommons.org/licenses/by/4.0/).
 This content license takes precedence over the MIT license for that material.

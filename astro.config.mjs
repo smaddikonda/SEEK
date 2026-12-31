@@ -1569,6 +1569,7 @@ export default defineConfig({
 			  {
 			    label: "Resources",
 			    items: [
+			      "resources/ai-assisted-learning",
 {
   "label": "Copyable AI prompts",
   "collapsed": true,

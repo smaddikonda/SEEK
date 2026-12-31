@@ -5,6 +5,8 @@ description: Twenty-five reusable prompts for learning, practice, engineering re
 
 Use these **25 prompts in ten groups** to turn the guide into a conversation, practice session, review, or useful draft. Copy a prompt into your preferred LLM and provide the requested context. This is a supporting resource collection; the linked topics teach the underlying concepts.
 
+For an ongoing personalized learning experience rather than a single task, see [AI-assisted learning](/resources/ai-assisted-learning/).
+
 ## How to use the prompts
 
 1. Choose the task below. Read **Use it for** and **Provide** before copying.

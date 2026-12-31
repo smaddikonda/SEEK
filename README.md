@@ -10,6 +10,13 @@ SEEK brings together focused learning resources, exercises, readiness checks,
 role-based roadmaps, worksheets, and copyable AI prompts. It is built with
 [Astro Starlight](https://starlight.astro.build).
 
+## AI-assisted learning
+
+Use SEEK with your preferred AI assistant to plan study, teach topics, assess
+knowledge, and maintain a personal progress record. See the
+[AI-assisted learning guide](https://seek.smaddikonda.com/resources/ai-assisted-learning/)
+and give your agent the [learning-agent steering file](public/seek-learning-agent.md).
+
 ## Maintainer and editorial direction
 
 Created and maintained by **Sai Maddikonda**. Contributions are welcome; Sai has

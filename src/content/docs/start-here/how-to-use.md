@@ -1,6 +1,6 @@
 ---
 title: How to use this book
-description: Start in a minute. What SEEK is, three ways in, and how a topic page works.
+description: Start in a minute. What SEEK is, ways to get started, and how a topic page works.
 sidebar:
   order: 0
 ---
@@ -25,6 +25,10 @@ SEEK, Software Engineer’s Essential Knowledge, is a free and open source map o
 1. Start with [Roles, scope, and preparation strategy](/start-here/roles-scope-and-strategy/) to see what the next level expects and where you stand.
 2. Follow the [mid-level to Senior](/start-here/tracks/#mid-to-senior) or [Staff or Principal](/start-here/tracks/#staff-or-principal) roadmap.
 3. Keep evidence of your work as you go. The [worksheets](/practice-and-job-search/templates/) help.
+
+**I prefer AI-assisted learning.**
+
+Use the [AI-assisted learning guide](/resources/ai-assisted-learning/) to give your own AI assistant SEEK as a curriculum for tailored plans, interactive lessons, practice, and progress tracking.
 
 ## How a topic page works
 
