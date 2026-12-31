@@ -65,7 +65,11 @@ const discoveries = [
         <span class="fact-divider" aria-hidden="true"></span>
         <div><strong>{topics.length}</strong><span> topics</span></div>
         <span class="fact-divider" aria-hidden="true"></span>
-        <a href="https://github.com/smaddikonda/SEEK">Free &amp; open source <Icon name="external" size=".9rem" /></a>
+        <div class="hero-resource-links">
+          <a href="https://github.com/smaddikonda/SEEK">Free &amp; open source <Icon name="external" size=".9rem" /></a>
+          <span class="fact-divider" aria-hidden="true"></span>
+          <a class="learn-ai-link" href="/resources/ai-assisted-learning/">Learn with AI <Icon name="right-arrow" size=".9rem" /></a>
+        </div>
       </div>
     </div>
 
@@ -179,6 +183,8 @@ const discoveries = [
   .hero-facts strong { color:var(--sl-color-white); font-size:.95rem; }
   .hero-facts a { display:inline-flex; align-items:center; gap:.3rem; color:var(--sl-color-gray-2); font-weight:500; text-decoration:none; }
   .hero-facts a:hover { text-decoration:underline; }
+  .hero-resource-links { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; }
+  .hero-facts .learn-ai-link { color:var(--sl-color-text-accent); font-weight:600; }
   .fact-divider { height:1em; width:1px; background:var(--sl-color-gray-5); }
   .discovery { display:block; color:#f7f2e7; background:#20201c; border:1px solid #49443a; border-radius:1.15rem; overflow:hidden; box-shadow:0 7px 0 #d7cbb2, 0 18px 45px #40321b19; min-width:0; }
   :global([data-theme='dark']) .discovery { background:#1e1e1a; border-color:#5c5235; box-shadow:0 7px 0 #473b23, 0 18px 45px #0005; }
@@ -230,8 +236,8 @@ const discoveries = [
     .hero-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; max-width:32rem; }
     .home-action { min-height:3rem; min-width:0; padding:.65rem .7rem; text-align:center; }
     .hero-facts { margin-top:1.2rem; font-size:.83rem; }
-    .hero-facts .fact-divider:last-of-type { display:none; }
-    .hero-facts a { flex-basis:100%; }
+    .hero-facts > .fact-divider:last-of-type { display:none; }
+    .hero-resource-links { flex-basis:100%; }
     .discovery-stage { min-height:16.5rem; }
     .discovery-slide { padding:1.15rem 1.25rem 1.4rem; }
     .prompt { margin-bottom:1.15rem; }
