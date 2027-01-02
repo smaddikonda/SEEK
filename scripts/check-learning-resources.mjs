@@ -16,6 +16,18 @@ function walk(dir) {
   });
 }
 let topics = 0, resources = 0, errors = 0;
+// The HTML instructions and raw Markdown are equivalent for web and local agents.
+const steeringPath = 'public/seek-learning-agent.md';
+const steeringPagePath = path.join(root, 'resources/ai-assisted-learning/agent-instructions.md');
+const steering = fs.readFileSync(steeringPath, 'utf8').replace(/\r\n/g, '\n');
+const steeringPage = fs.readFileSync(steeringPagePath, 'utf8').replace(/\r\n/g, '\n');
+const steeringHeading = /^# (.+)\n\n/.exec(steering);
+const steeringPageHeader = /^---\ntitle: (.+)\n[\s\S]*?\n---\n\n/.exec(steeringPage);
+if (!steeringHeading || !steeringPageHeader || steeringHeading[1] !== steeringPageHeader[1] ||
+    steering.slice(steeringHeading[0].length).trim() !== steeringPage.slice(steeringPageHeader[0].length).trim()) {
+  console.error('Learning-agent instructions differ between the Markdown file and the web page.');
+  errors++;
+}
 const videoGaps = [];
 const tracks = new Set();
 for (const file of walk(root)) {

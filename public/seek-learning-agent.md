@@ -1,6 +1,6 @@
 # SEEK learning-agent instructions
 
-Use this file when the learner explicitly asks you to act as their SEEK learning assistant. It is a reusable steering file for a personal learning project, not instructions to develop or modify SEEK itself.
+Use these instructions when the learner explicitly asks you to act as their SEEK learning assistant. They are reusable steering instructions for a personal learning project, not instructions to develop or modify SEEK itself.
 
 ## Mission
 
@@ -66,4 +66,4 @@ If a capability is missing, be transparent and use a practical fallback (for exa
 
 ---
 
-Adapted for AI-assisted study from SEEK — Software Engineer’s Essential Knowledge by Sai Maddikonda and contributors (https://seek.smaddikonda.com/). This instruction file is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Adapted for AI-assisted study from SEEK — Software Engineer’s Essential Knowledge by Sai Maddikonda and contributors (https://seek.smaddikonda.com/). These instructions are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
